@@ -297,8 +297,10 @@ Produce in your worktree:
    main only after the maintainer clears it.
 
 No promise words; do not suggest that model agreement means correctness.
-Order by (a) models disagree (`models`, `validity`; the 78 non-unanimous and
-the 29 `disputed` relations make 99 together), then (b) graph connectivity
+Order by (a) models disagree (`models`, `validity`; the 68 relations with a
+"nein" or a counter-proposal of another type and the 29 `disputed` ones make
+89 together; "anders: <the relation's own type>" is carried-over support,
+see docs/model-method.md), then (b) graph connectivity
 (`weightedPageRank` in graphMetrics.ts), not by voteCost or semanticImpact
 (those measure the cost of an edit and the effect of a changed source).
 ```

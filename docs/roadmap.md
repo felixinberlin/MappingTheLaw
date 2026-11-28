@@ -502,17 +502,17 @@ Zwei Rechtefragen sind zu trennen: die Freigabe durch den Rechteinhaber von `kno
 
 Ohne Freiwillige bleibt jede Verbindung „offen“, auch wenn die Modelle sich einig sind. Dieser Strang läuft ab M3 neben den Meilensteinen her. Er braucht weniger Code als Zeit und Vertrauen.
 
-**Ausgangspunkt:** Fachleute beginnen nicht bei null. Die Modellrunden haben einen weit entwickelten Entwurf geliefert: Bei 590 von 668 Verbindungen stimmen alle antwortenden Modelle zu, bei 570 davon haben mindestens drei Modelle geantwortet (Stand 23.11.2026). Das ist ein Hinweis, kein Beweis, und es sagt nichts darüber, wie oft der Entwurf stimmt. Das zeigt erst die Trefferquote (siehe Messgrößen). Die Prüfpakete nutzen die Vorarbeit trotzdem: zuerst die 99 Verbindungen, bei denen Modelle uneinig sind (78) oder `knowledge` selbst Uneinigkeit markiert (29, davon 8 unter den 78), dann eine Zufallsstichprobe der übrigen.
+**Ausgangspunkt:** Fachleute beginnen nicht bei null. Die Modellrunden haben einen weit entwickelten Entwurf geliefert: Bei 600 von 668 Verbindungen stimmen alle antwortenden Modelle zu, bei 580 davon haben mindestens drei Modelle geantwortet (Stand 23.11.2026; Zustimmung aus einer Nachbarfrage mitgezählt, siehe [Methode](model-method.md#2-die-gewichtete-fassung)). Das ist ein Hinweis, kein Beweis, und es sagt nichts darüber, wie oft der Entwurf stimmt. Das zeigt erst die Trefferquote (siehe Messgrößen). Die Prüfpakete nutzen die Vorarbeit trotzdem: zuerst die 89 Verbindungen, bei denen Modelle uneinig sind (68) oder `knowledge` selbst Uneinigkeit markiert (29, davon 8 unter den 68), dann eine Zufallsstichprobe der übrigen.
 
 **Rechenbeispiel: Wie viel Prüfzeit braucht der Graph?** Annahmen: 10 Fachleute, je 10 Prüfungen im Monat, 15 Minuten je Prüfung, 3 Stimmen je Verbindung (Quorum nach Vorschlag E5). Das ergibt 100 Prüfungen im Monat und 2,5 Stunden je Person und Monat.
 
 | Umfang | Prüfungen (× 3) | Dauer bei 100 im Monat | Prüfzeit gesamt |
 | --- | --- | --- | --- |
-| Paket „Uneinigkeit“: 99 Verbindungen | 297 | rund 3 Monate | rund 74 Stunden |
+| Paket „Uneinigkeit“: 89 Verbindungen | 267 | knapp 3 Monate | rund 67 Stunden |
 | Ganzer Graph: 668 Verbindungen | 2.004 | rund 20 Monate | rund 501 Stunden |
 | zum Vergleich: ganzer Graph mit 2 Stimmen | 1.336 | rund 13 Monate | rund 334 Stunden |
 
-Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach etwa drei Monaten geprüft. Die Rechnung ist eine Modellannahme: Sie setzt gleichmäßige Beteiligung voraus und rechnet weder übersprungene Verbindungen („Nicht mein Fachgebiet“) noch neue Verbindungen oder erneute Prüfungen nach Gesetzesänderungen ein. Schwierige Rechtsfragen brauchen deutlich länger. Als kleiner Rechner auf der Projektseite kann sie Freiwilligen zeigen, was ihr Beitrag bewirkt.
+Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp drei Monaten geprüft. Die Rechnung ist eine Modellannahme: Sie setzt gleichmäßige Beteiligung voraus und rechnet weder übersprungene Verbindungen („Nicht mein Fachgebiet“) noch neue Verbindungen oder erneute Prüfungen nach Gesetzesänderungen ein. Schwierige Rechtsfragen brauchen deutlich länger. Als kleiner Rechner auf der Projektseite kann sie Freiwilligen zeigen, was ihr Beitrag bewirkt.
 
 **Grundsätze**
 
@@ -539,7 +539,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach etwa drei
 - Zeit von einem Einwand bis zum Release, der ihn bearbeitet.
 - Wie oft Fachleute und Modelle übereinstimmen. Diese Zahl zeigt, wo die Modellrunden verlässlich sind und wo nicht, und verbessert die nächsten Runden.
 - **Rückkopplung in die Modellrunden (Idee, an Bedingungen geknüpft):** Modellrunden liefern ihre Vorschläge im selben öffentlichen Format wie alle anderen Beitragenden, als Modellausgabe gekennzeichnet. Das setzt die Rechteprüfung der Modellausgaben (M8) voraus. Die Gewichte der Agenten in der nächsten Runde dürfen sich nur nach Daten aus dem Blind-Modus richten (sonst beeinflusst das Modellergebnis die Fachleute, und die Fachleute beeinflussen die Gewichte), und erst ab einer Mindestzahl an Stimmen je Agent. Die Gewichte ändern nur `modelAssessment`, nie den Fachstatus.
-- **Trefferquote des Entwurfs:** Aus allen Verbindungen, bei denen mindestens drei Modelle geantwortet haben und alle zustimmen (570, Stand 23.11.2026), wird eine Zufallsstichprobe gezogen (z. B. 50; Startwert und Ziehungsskript werden dokumentiert, damit die Ziehung nachvollziehbar ist). Jede Verbindung prüfen mindestens zwei Fachleute im Blind-Modus, also ohne das Modellergebnis zu sehen. Ein **Treffer** ist: beide stimmen zu. Uneinigkeit der Fachleute und Eingrenzungen werden getrennt ausgewiesen. Das Ergebnis erscheint mit Stichprobengröße, Konfidenzintervall und Stand. Bei 50 Verbindungen und 45 Treffern (90 %) reicht das 95-%-Intervall von etwa 79 % bis 96 %; für genauere Aussagen braucht es eine größere Stichprobe.
+- **Trefferquote des Entwurfs:** Aus allen Verbindungen, bei denen mindestens drei Modelle geantwortet haben und alle zustimmen (580, Stand 23.11.2026), wird eine Zufallsstichprobe gezogen (z. B. 50; Startwert und Ziehungsskript werden dokumentiert, damit die Ziehung nachvollziehbar ist). Jede Verbindung prüfen mindestens zwei Fachleute im Blind-Modus, also ohne das Modellergebnis zu sehen. Ein **Treffer** ist: beide stimmen zu. Uneinigkeit der Fachleute und Eingrenzungen werden getrennt ausgewiesen. Das Ergebnis erscheint mit Stichprobengröße, Konfidenzintervall und Stand. Bei 50 Verbindungen und 45 Treffern (90 %) reicht das 95-%-Intervall von etwa 79 % bis 96 %; für genauere Aussagen braucht es eine größere Stichprobe.
 
 **Beitragswege und Anerkennung**
 
