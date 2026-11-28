@@ -72,6 +72,8 @@ Vorschlag für E5: Quorum 3, Mehrheit 2/3, für „bestätigt“ mindestens zwei
 
 Ein einzelner belegter Einwand verhindert „bestätigt“. Das ist gewollt. Maintainer bearbeiten jeden Einwand: Sie übernehmen ihn (die Verbindung ändert sich, alle Stimmen veralten) oder dokumentieren, warum die Verbindung bleibt. Der Status bleibt dann strittig, bis neue Stimmen vorliegen.
 
+Anwendungen prüfen eine berechnete Bewertung mit `shouldAbstain(relation, assessment)`. Die Bewertung enthält `relationId`, `relationDigest` und `status`. Eine bestätigte ältere Fassung liefert nach einer Änderung eine Enthaltung mit dem Grund `fassung_geaendert`. Bei einer Enthaltung gibt der Kern außerdem einen kurzen deutschen Satz zurück.
+
 ## Datenformat
 
 **Stimme** (`data/votes/<jahr>/<id>.json`, Schema `schemas/expert-vote.schema.json`)

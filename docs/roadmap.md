@@ -243,7 +243,7 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 **Ziel:** Fachleute können einzelne Verbindungen prüfen. Der Status wird deterministisch aus Stimmen-Dateien berechnet. Details: [expert-voting.md](expert-voting.md).
 
-**Stand:** Der Kern prüft und zählt Fachstimmen mit eingespeister Historienreihenfolge. Der Entwurf des Dateispeichers prüft einen übergebenen Satz von Dateien und Referenzen. Ein Git-Adapter ermittelt die Folge auf dem First-Parent-Pfad, auch für Stimmen aus gemergten Zweigen. Tests behandeln Korrekturen von Fundstelle und Quellenstand, Einzelstimmen, Einwände, Enthaltungen und die vorgeschlagene Rollenregel. Die Parameter bilden den Entwurf E5 ab. Der Projektbefehl mit eingebundener Schema-Validierung, die Enthaltungsregel für Anwendungen und die verbindlichen Entscheidungen stehen aus.
+**Stand:** Der Kern prüft und zählt Fachstimmen mit eingespeister Historienreihenfolge. Der Entwurf des Dateispeichers prüft einen übergebenen Satz von Dateien und Referenzen. Ein Git-Adapter ermittelt die Folge auf dem First-Parent-Pfad, auch für Stimmen aus gemergten Zweigen. `shouldAbstain` prüft Fachstatus und Digest der aktuellen Fassung. Tests behandeln Korrekturen von Fundstelle und Quellenstand, Einwände, Enthaltungen und die vorgeschlagene Rollenregel. Die Parameter bilden den Entwurf E5 ab. Der Projektbefehl mit eingebundener Schema-Validierung und die verbindlichen Entscheidungen stehen aus.
 
 **Umfang**
 
@@ -399,11 +399,11 @@ data/releases/0.1.0/
 **Beispiel: Nutzung in einer Anwendung, mit Enthaltung**
 
 ```ts
-const status = release.status(relationId);
-if (status !== 'fachlich_bestaetigt') {
-  // offen, strittig, fachlich_abgelehnt und korrektur_vorgeschlagen führen alle zur Enthaltung
-  return { show: false, reason: 'Nicht fachlich bestätigt. Bitte Beratungsstelle fragen.' };
+const decision = shouldAbstain(relation, release.assessment(relation.id));
+if (decision.abstain) {
+  return { show: false, reason: decision.reason, message: decision.message };
 }
+return { show: true, relation };
 ```
 
 **Vor dem Tag:** Drift-Prüfung der Quellen (siehe M2), Falldaten-Scan über alle Dateien, Scan der zu veröffentlichenden Commits.

@@ -103,8 +103,13 @@ export interface Position {
   votes: AssessedVote[];
 }
 
-export interface Tally {
+export interface ExpertAssessment {
+  relationId: string;
+  relationDigest: string;
   status: ExpertStatus;
+}
+
+export interface Tally extends ExpertAssessment {
   /** All current valid verified votes, including abstentions. */
   counted: number;
   decisive: number;
@@ -211,6 +216,7 @@ export function tallyRelation(
     .filter(entry => entry.vote.choice !== 'enthalten')
     .map(entry => entry.expert.role))].sort();
   return {
+    relationId: relation.id, relationDigest: digest,
     status: statusFor(agree, reject, change, roles, policy),
     counted: counted.length, decisive: agree + reject + change, agree, reject, change, abstain,
     hints, stale, invalid, positions: positionsOf(counted), roles,
