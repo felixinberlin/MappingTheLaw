@@ -3,6 +3,7 @@
 // from the maintainer's knowledge repository (roadmap M2).
 
 export * from "./citations/index.js";
+export * from "./graphPackage/index.js";
 export * from "./knowledge/index.js";
 export * from "./standards/eli.js";
 export * from "./trust/index.js";

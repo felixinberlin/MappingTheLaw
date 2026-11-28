@@ -1,0 +1,208 @@
+// SPDX-License-Identifier: Apache-2.0
+// A graph package: a self-contained, readable slice of the graph (concepts,
+// norms, relations, governed_by links) with counted model answers and the
+// curation flag, as the demo and any application load it. Read as untrusted
+// input; editions (snapshots) select which relations of a package hold.
+// Pure: no files, no network, no clock.
+
+import { readSnapshot, type GraphSnapshot } from "../knowledge/graphSnapshot.js";
+
+export const GRAPH_PACKAGE_FORMAT = "mappingthelaw-sample-v0";
+
+export interface Applicability {
+  mode: string;
+  from?: string;
+  until?: string;
+}
+
+export interface ModelAssessment {
+  asked: number;
+  answered: number;
+  /** Answered "ja" to this relation. */
+  agree: number;
+  /** Named this relation's type in a neighbouring question ("anders: <same type>"): support, carried over. */
+  carried: number;
+  reject: number;
+  counterProposal: number;
+}
+
+export interface PackageRelation {
+  id: string;
+  s: string;
+  p: string;
+  o: string;
+  applicability: Applicability;
+  modelAssessment: ModelAssessment;
+  /** "maintainer" when the project curated the relation; never an expert review. */
+  curation: "maintainer" | null;
+  /** "offen" until experts vote; a package never claims another status by itself. */
+  expertStatus: "offen";
+}
+
+/** A governed_by link from a concept to a norm of the package. */
+export interface PackageNormLink {
+  id: string;
+  concept: string;
+  /** Id of the norm in this package, e.g. "SGB I § 66". */
+  paragraph: string;
+  applicability: Applicability;
+  modelAssessment: ModelAssessment;
+  curation: "maintainer" | null;
+  expertStatus: "offen";
+}
+
+export interface PackageConcept {
+  id: string;
+  label: string;
+  definition: string | null;
+  /** Ids of the norms the concept belongs to. */
+  paragraphs: string[];
+}
+
+export interface PackageNorm {
+  /** Unique id within the package, e.g. "SGB I § 66". */
+  paragraph: string;
+  /** Short display label, e.g. "§ 66 SGB I". */
+  label?: string;
+  citation: string;
+  title: string | null;
+  /** Official text on gesetze-im-internet.de, or null when unknown. */
+  url: string | null;
+  /** Day the norm text was compared with the official source; null if unknown. */
+  checkedAt: string | null;
+}
+
+export interface GraphPackage {
+  format: typeof GRAPH_PACKAGE_FORMAT;
+  package: string;
+  scope: string;
+  knownAt: string;
+  source: { repository: string; commit: string };
+  note: string;
+  concepts: PackageConcept[];
+  norms: PackageNorm[];
+  relations: PackageRelation[];
+  normLinks: PackageNormLink[];
+}
+
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const OFFICIAL = /^https:\/\/www\.gesetze-im-internet\.de\/[a-z0-9_]+\/__[0-9a-z_]+\.html$/;
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+
+function checkCounts(m: ModelAssessment | undefined, where: string, problems: string[]) {
+  const counts = [m?.asked, m?.answered, m?.agree, m?.carried, m?.reject, m?.counterProposal];
+  if (!m || !counts.every((n) => Number.isInteger(n) && (n as number) >= 0)) {
+    problems.push(`${where}: model counts missing or not whole numbers`);
+    return;
+  }
+  if (m.agree + m.carried + m.reject + m.counterProposal !== m.answered || m.answered > m.asked) {
+    problems.push(`${where}: model counts do not add up`);
+  }
+}
+
+function checkDates(a: Applicability | undefined, where: string, problems: string[]) {
+  if (!isRecord(a) || typeof a.mode !== "string") {
+    problems.push(`${where}: applicability missing`);
+    return;
+  }
+  for (const date of [a.from, a.until]) {
+    if (date !== undefined && date !== null && !DATE.test(String(date))) problems.push(`${where}: validity date ${String(date)}`);
+  }
+}
+
+/**
+ * Reads a graph package as untrusted input and returns it typed. Throws with a
+ * list of every problem found, so a broken file fails loudly instead of
+ * rendering wrong facts. A package can never claim an expert status.
+ */
+export function readGraphPackage(input: unknown): GraphPackage {
+  const problems: string[] = [];
+  const pkg = (isRecord(input) ? input : {}) as Partial<GraphPackage>;
+
+  if (pkg.format !== GRAPH_PACKAGE_FORMAT) problems.push("format: unexpected value");
+  if (!DATE.test(pkg.knownAt ?? "")) problems.push("knownAt: not a date");
+  for (const field of ["concepts", "norms", "relations", "normLinks"] as const) {
+    if (!Array.isArray(pkg[field])) problems.push(`${field}: not a list`);
+  }
+  if (problems.length > 0) throw new Error(`Invalid sample:\n- ${problems.join("\n- ")}`);
+
+  const conceptIds = new Set<string>();
+  for (const concept of pkg.concepts!) {
+    if (conceptIds.has(concept.id)) problems.push(`concept ${concept.id}: duplicate id`);
+    conceptIds.add(concept.id);
+    if (!concept.label?.trim()) problems.push(`concept ${concept.id}: label missing`);
+  }
+
+  const paragraphs = new Set<string>();
+  for (const norm of pkg.norms!) {
+    if (paragraphs.has(norm.paragraph)) problems.push(`norm ${norm.paragraph}: duplicate id`);
+    paragraphs.add(norm.paragraph);
+    if (norm.url !== null && !OFFICIAL.test(norm.url ?? "")) problems.push(`norm ${norm.paragraph}: not an official gesetze-im-internet.de link`);
+    if (norm.checkedAt !== null && !DATE.test(norm.checkedAt ?? "")) problems.push(`norm ${norm.paragraph}: checkedAt not a date`);
+  }
+
+  const ids = new Set<string>();
+  for (const rel of pkg.relations!) {
+    if (ids.has(rel.id)) problems.push(`relation ${rel.id}: duplicate id`);
+    ids.add(rel.id);
+    if (!conceptIds.has(rel.s)) problems.push(`relation ${rel.id}: unknown subject ${rel.s}`);
+    if (!conceptIds.has(rel.o)) problems.push(`relation ${rel.id}: unknown object ${rel.o}`);
+    if (rel.expertStatus !== "offen") problems.push(`relation ${rel.id}: expert status must be "offen" (no expert votes exist)`);
+    checkCounts(rel.modelAssessment, `relation ${rel.id}`, problems);
+    checkDates(rel.applicability, `relation ${rel.id}`, problems);
+  }
+
+  for (const link of pkg.normLinks!) {
+    if (ids.has(link.id)) problems.push(`norm link ${link.id}: duplicate id`);
+    ids.add(link.id);
+    if (!conceptIds.has(link.concept)) problems.push(`norm link ${link.id}: unknown concept ${link.concept}`);
+    if (!paragraphs.has(link.paragraph)) problems.push(`norm link ${link.id}: paragraph ${link.paragraph} not in the package`);
+    if (link.expertStatus !== "offen") problems.push(`norm link ${link.id}: expert status must be "offen" (no expert votes exist)`);
+    checkCounts(link.modelAssessment, `norm link ${link.id}`, problems);
+  }
+
+  if (problems.length > 0) throw new Error(`Invalid sample:\n- ${problems.join("\n- ")}`);
+  return pkg as GraphPackage;
+}
+
+export interface EditionResult {
+  package: GraphPackage;
+  snapshot: GraphSnapshot;
+  /** Relations and norm links of the package that the edition holds. */
+  held: number;
+  /** Statements the edition holds that this package does not contain: counted, never invented. */
+  notInPackage: number;
+}
+
+/**
+ * Applies an edition (a graph snapshot, as Jobcenter-Hilfe switches whole
+ * graphs) to a package: only the relations and norm links it holds remain,
+ * concepts and norms stay so the view keeps its frame. The snapshot is read
+ * as untrusted input with readSnapshot.
+ */
+export function applyEdition(pkg: GraphPackage, snapshotFile: unknown): EditionResult {
+  const snapshot = readSnapshot(snapshotFile);
+  const held = new Set(snapshot.statements);
+  const relations = pkg.relations.filter((r) => held.has(r.id));
+  const normLinks = pkg.normLinks.filter((l) => held.has(l.id));
+  const inPackage = new Set([...pkg.relations, ...pkg.normLinks].map((r) => r.id));
+  return {
+    package: { ...pkg, package: `${pkg.package} · Fassung ${snapshot.id}`, relations, normLinks },
+    snapshot,
+    held: relations.length + normLinks.length,
+    notInPackage: snapshot.statements.filter((id) => !inPackage.has(id)).length,
+  };
+}
+
+/** Reads either a graph package or, given a base package, an edition of it. */
+export function readGraphFile(
+  value: unknown,
+  base?: GraphPackage,
+): { kind: "package"; package: GraphPackage } | ({ kind: "edition" } & EditionResult) {
+  if (isRecord(value) && value.format === "semantic-graph-snapshot-v1") {
+    if (!base) throw new Error("An edition needs a loaded graph to apply to.");
+    return { kind: "edition", ...applyEdition(base, value) };
+  }
+  return { kind: "package", package: readGraphPackage(value) };
+}
