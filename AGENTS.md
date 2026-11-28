@@ -13,8 +13,26 @@ Guide for coding agents and humans. Read [README.md](README.md) and [docs/vision
 
 ## Git
 
-- Small, semantic commits ([Conventional Commits](https://www.conventionalcommits.org/)): `feat(core):`, `fix(schema):`, `docs:`, `chore:`, `test:`. One concern per commit; data, schema and code changes separate.
-- Commit on local `main`. Push only when Félix asks. Do not add GitHub Actions triggers other than `workflow_dispatch` unless Félix asks (GitHub minutes are limited).
+`main` tells the project's story: a sequence of clean, semantic commits that a new contributor can read from the first commit on. Work happens on private branches; `main` is curated from them.
+
+```text
+wip/<topic>, agent/<task>, spike/<idea>   one branch per concern
+        │  merge --no-ff when its checks pass
+        ▼
+future-main                               integration branch until a working, installable demo
+        │  cherry-pick, squash or swap, only when Félix allows
+        ▼
+main                                      the published story
+```
+
+- **Integration branch `future-main`.** All work lands here until there is a working, installable demo. Start every branch from `future-main` and merge it back with `git merge --no-ff`, so each concern stays visible as one branch in the history. Merge only when `npm run check` passes on the branch.
+
+- **Never commit to `main` unless Félix explicitly allows that specific commit.** Approval for one commit does not cover the next.
+- **Work on private local branches, and use many of them**: one per task or experiment, e.g. `agent/<task-id>` (see [docs/agent-prompts.md](docs/agent-prompts.md)), `wip/<topic>` or `spike/<idea>`. Use `git worktree add ../mtl-<task> -b agent/<task>` when several agents work at once. Commit there as often as useful; messy history is fine on a private branch.
+- **Private means local.** This repository is public: pushing a branch publishes it, including every commit on it. Never push a private branch, and never push anything unless Félix asks.
+- **Curating `main`.** When Félix agrees, the work is brought to `main` as clean commits by cherry-picking, squashing or re-committing (`git cherry-pick`, `git merge --squash`, `git commit -p`). Each `main` commit is small and semantic ([Conventional Commits](https://www.conventionalcommits.org/)): `feat(core):`, `fix(schema):`, `docs:`, `chore:`, `test:`. One concern per commit; data, schema and code changes separate. Each commit passes the checks on its own.
+- Keep private branches until Félix says they can go; they are the record of how a result was reached.
+- Do not add GitHub Actions triggers other than `workflow_dispatch` unless Félix asks (GitHub minutes are limited).
 - Code imported from sibling repositories keeps its history where practical (`git filter-repo` on selected paths) or names its source commit in the commit message.
 
 ## Sources inside the workspace (read-only unless Félix says otherwise)
@@ -35,4 +53,15 @@ Guide for coding agents and humans. Read [README.md](README.md) and [docs/vision
 
 ## Checks
 
-There is no code yet. Once added, document the commands here (tests, schema validation, build) and run them before every commit. Do not install packages or start servers unless the task needs it and Félix agreed.
+Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmrc`: `save-exact`).
+
+| Command | What it does |
+| --- | --- |
+| `npm ci` | install exactly what `package-lock.json` records |
+| `npm run typecheck` | TypeScript check of root tests and config and of every workspace |
+| `npm test` | Vitest, once, offline |
+| `npm run build` | build every workspace (the demo into `apps/demo/dist`) |
+| `npm run check` | typecheck, tests, build; run before every commit and before every merge into `future-main` |
+| `npm run dev` | start the demo (`apps/demo`) with Vite on `http://localhost:5173`; only when the task needs a running server |
+
+Run checks so that a failure stops you: do not pipe them through `tail` or `grep` without keeping the exit code. Every commit passes the checks on its own. Do not install further packages or start servers unless the task needs it and Félix agreed; a new dependency gets its own commit with the reason in the message.
