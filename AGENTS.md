@@ -61,7 +61,9 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm run typecheck` | TypeScript check of root tests and config and of every workspace |
 | `npm test` | Vitest, once, offline |
 | `npm run build` | build every workspace (the demo into `apps/demo/dist`) |
-| `npm run check` | typecheck, tests, build; run before every commit and before every merge into `future-main` |
+| `npm run validate` | schema examples behave as named; data files match their schemas (part of `check`) |
+| `npm run check` | typecheck, tests, validate, build; run before every commit and before every merge into `future-main` |
+| `npm run votes:check` | check the vote store (schemas, core rules, Git order) and print the expert status of relations with votes |
 | `npm run scan -- --range <a>..<b>` | pre-push scan of the commits in the range; exit code 1 on any blocking finding |
 | `npm run export:prov -- <release-folder> [--repo <path>] [--ref <rev>]` | PROV-O (Turtle) of a release's expert votes and trust records, checked against the manifest and the Git history of `data/votes/` |
 | `npm run dev` | start the demo (`apps/demo`) with Vite on `http://localhost:5173`; only when the task needs a running server |
