@@ -127,7 +127,7 @@ npm run validate -- data/votes   # nur Stimmen
 
 **Ziel:** `packages/core` enthält die Logik aus `knowledge`, **ohne** eingebaute Daten. Daten kommen als Parameter herein.
 
-**Stand 28.11.2026:** `packages/core` (`@mappingthelaw/core`, privat) enthält den Zitationsparser und die Prüfung auf Versprechenswörter, unverändert übernommen (Quellen-Commit im Commit-Text) und getestet. Die Demo nutzt die Prüfung bereits in ihren Tests. Zwei bekannte Grenzen des Parsers sind als Tests festgehalten: Bereiche wie „§§ 60–67“ lassen Paragraphen mit Buchstaben (§ 65a) aus, und Artikel („Art. 13 DSGVO“) werden nicht erkannt.
+**Stand 28.11.2026:** `packages/core` (`@mappingthelaw/core`, privat) enthält den Zitationsparser, die Sprachprüfung, das Prüfprotokoll mit Drifterkennung sowie die Logik für Modellkonsens, Relationen, Editionen, Snapshots und Folgenabschätzung. Die übernommenen Module behalten ihr Verhalten. Die Demo nutzt die Sprachprüfung in ihren Tests. Zwei Tests halten das Verhalten des Parsers fest. Bereiche wie „§§ 60–67“ lassen Paragraphen mit Buchstaben (§ 65a) aus, und Artikel („Art. 13 DSGVO“) werden nicht erkannt.
 
 **Voraussetzung:** Freigabe der Quelle (E15, siehe [oben](#voraussetzung-rechte-an-den-quellen)).
 
