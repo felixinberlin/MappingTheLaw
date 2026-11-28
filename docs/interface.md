@@ -93,6 +93,8 @@ Verbinden mehrere Verbindungen dasselbe Begriffspaar, verlaufen sie als nebenein
 
 ## Später
 
+- **Vielleicht: Startzustand wählen.** Beim Öffnen der Demo oder des Explorers wählen, womit man beginnt: (1) mit einem **leeren Graphen**, um selbst Begriffe und Verbindungen anzulegen oder einen eigenen Rechtsbereich zu beginnen; (2) mit dem **kleinen Beispielgraphen** (heute: Prüfpaket „Mitwirkung“, 25 Verbindungen), gut zum Lernen und für Tutorials; (3) mit dem **vollständigen Beispielgraphen** (alle veröffentlichten Verbindungen eines Releases). Offene Fragen: Wo liegt ein selbst angelegter Graph (nur im Browser, als Datei zum Herunterladen, später als Vorschlag per Pull Request)? Wie bleibt erkennbar, dass ein eigener Graph keine Modellbewertung und keinen Fachstatus hat? Zusammenhang mit dem Wachstums-Diagramm: Der leere Start und das Abspielen ab Schritt 0 erzählen dieselbe Geschichte. Voraussetzung für (3): ein erster Release (Roadmap M5) und Daten für mehr als ein Paket.
+
 - Fortschritt je Person („Meine Beiträge“), sobald es Freiwillige gibt.
 - Bildschirm „Änderungen“: Eine Norm ändert sich, nur die betroffenen Verbindungen werden erneut geprüft; sobald Drift und Release-Diff im Kern sind.
 - Graph-Ansicht als Ergänzung zur Liste, nicht als Hauptansicht.
