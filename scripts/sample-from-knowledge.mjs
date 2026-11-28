@@ -156,7 +156,12 @@ const normLinks = relationsFile.relations
   .filter((rel) => rel.p === "governed_by" && conceptIds.has(bare(rel.s)))
   .map((rel) => ({ rel, paragraph: paragraphOfNormKey(rel.o) }))
   .filter(({ paragraph }) => paragraph !== undefined && (values.all || scopedKeys.has(paragraph)))
-  .map(({ rel, paragraph }) => ({ id: rel.id, concept: bare(rel.s), paragraph, ...common(rel) }))
+  .map(({ rel, paragraph }) => {
+    // The exact norm in knowledge (e.g. sgb2_41a3 = § 41a Abs. 3), finer than the paragraph.
+    const normKey = rel.o.replace(/^norm:/, "");
+    const entry = norms[normKey];
+    return { id: rel.id, concept: bare(rel.s), paragraph, normKey, ...(entry?.t ? { normCitation: entry.t } : {}), ...common(rel) };
+  })
   .sort((a, b) => a.id.localeCompare(b.id));
 
 const normKeys = [...new Set([...paragraphKeys, ...normLinks.map((l) => l.paragraph)])].sort(byNumber);

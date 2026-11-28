@@ -66,6 +66,10 @@ export interface PackageNormLink {
   concept: string;
   /** Id of the norm in this package, e.g. "SGB I § 66". */
   paragraph: string;
+  /** The exact norm in the source, finer than the paragraph, e.g. "sgb2_41a3" (§ 41a Abs. 3). */
+  normKey?: string;
+  /** Citation of that exact norm, e.g. "§ 41a Abs. 3 SGB II". */
+  normCitation?: string;
   applicability: Applicability;
   modelAssessment: ModelAssessment;
   curation: "maintainer" | null;
@@ -207,6 +211,7 @@ export function readGraphPackage(input: unknown): GraphPackage {
     ids.add(link.id);
     if (!conceptIds.has(link.concept)) problems.push(`norm link ${link.id}: unknown concept ${link.concept}`);
     if (!paragraphs.has(link.paragraph)) problems.push(`norm link ${link.id}: paragraph ${link.paragraph} not in the package`);
+    if (link.normKey !== undefined && !/^[a-z0-9_]+$/.test(link.normKey)) problems.push(`norm link ${link.id}: invalid norm key`);
     if (link.expertStatus !== "offen") problems.push(`norm link ${link.id}: expert status must be "offen" (no expert votes exist)`);
     checkCounts(link.modelAssessment, `norm link ${link.id}`, problems);
   }
