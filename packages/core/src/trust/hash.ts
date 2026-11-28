@@ -78,16 +78,32 @@ export function sha256Hex(text: string): string {
  * text and a digest cannot depend on how a record happened to be written.
  */
 export function canonicalJson(value: unknown): string {
+  return serializeCanonicalJson(value, text => JSON.stringify(text.normalize('NFC')));
+}
+
+/** RFC 8785 canonical JSON for parsed I-JSON values. Preserves Unicode code points. */
+export function jcsJson(value: unknown): string {
+  return serializeCanonicalJson(value, text => {
+    if (/[\uD800-\uDFFF]/u.test(text)) throw new Error('Lone surrogate in JSON string');
+    return JSON.stringify(text);
+  });
+}
+
+function serializeCanonicalJson(value: unknown, serializeString: (text: string) => string): string {
   if (value === null) return 'null';
   switch (typeof value) {
     case 'boolean': return value ? 'true' : 'false';
     case 'number':
       if (!Number.isFinite(value)) throw new Error('Non-finite number in canonical JSON');
       return JSON.stringify(value);
-    case 'string': return JSON.stringify(value.normalize('NFC'));
+    case 'string': return serializeString(value);
     case 'object': {
       // A hole is no JSON value: map() would skip it and join() write it as '', the same text as an empty array.
-      if (Array.isArray(value)) return `[${Array.from(value, (item: unknown, i) => (i in value ? canonicalJson(item) : canonicalJson(undefined))).join(',')}]`;
+      if (Array.isArray(value)) {
+        const items = Array.from(value, (item: unknown, i) =>
+          serializeCanonicalJson(i in value ? item : undefined, serializeString));
+        return `[${items.join(',')}]`;
+      }
       // Object.getPrototypeOf and Object.entries are typed any in the lib; the values are read as unknown instead.
       const prototype: unknown = Object.getPrototypeOf(value);
       if (prototype !== Object.prototype && prototype !== null) throw new Error('Only plain objects in canonical JSON');
@@ -95,7 +111,7 @@ export function canonicalJson(value: unknown): string {
       const entries = Object.keys(value).sort().map(key => {
         const inner = felder.get(key);
         if (inner === undefined) throw new Error(`Undefined value at key ${key}`);
-        return `${JSON.stringify(key.normalize('NFC'))}:${canonicalJson(inner)}`;
+        return `${serializeString(key)}:${serializeCanonicalJson(inner, serializeString)}`;
       });
       return `{${entries.join(',')}}`;
     }
