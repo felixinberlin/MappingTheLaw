@@ -454,6 +454,8 @@ Fachleute:    Strittig
 
 **Ziel:** Weitere Teile des SGB-II-Graphen aus `knowledge` veröffentlichen, nachdem ihre Rechte geprüft sind.
 
+**Stand:** Die [Vorprüfung](notes/a5-rights-inventory.md) erfasst die Felder mit Freitext und die Treffer des Musterscans. Die Sichtung der markierten Einträge und die Freigabe einzelner Bestände nach E8 stehen aus.
+
 **Prüfschritte je Datenbestand**
 
 | Bestand | Frage | Ergebnis wird festgehalten in |
