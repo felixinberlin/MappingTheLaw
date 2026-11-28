@@ -1,0 +1,1379 @@
+[
+  {
+    "key": "asylblg_18",
+    "fundstelle": "§ 18 AsylbLG",
+    "url": "https://www.gesetze-im-internet.de/asylblg/__18.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "asylg_16",
+    "fundstelle": "§ 16 AsylG",
+    "url": null,
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "bgb_204",
+    "fundstelle": "§ 204 BGB",
+    "url": "https://www.gesetze-im-internet.de/bgb/__204.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "bgb_535",
+    "fundstelle": "§ 535 BGB",
+    "url": "https://www.gesetze-im-internet.de/bgb/__535.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "bgb_556",
+    "fundstelle": "§ 556 BGB",
+    "url": "https://www.gesetze-im-internet.de/bgb/__556.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "bgb_631",
+    "fundstelle": "§ 631 BGB",
+    "url": "https://www.gesetze-im-internet.de/bgb/__631.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "bgb_812",
+    "fundstelle": "§ 812 BGB",
+    "url": "https://www.gesetze-im-internet.de/bgb/__812.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "estg_82",
+    "fundstelle": "§ 82 EStG",
+    "url": "https://www.gesetze-im-internet.de/estg/__82.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "estg_9",
+    "fundstelle": "§ 9 EStG",
+    "url": "https://www.gesetze-im-internet.de/estg/__9.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "grusigv_3",
+    "fundstelle": "§ 3 Abs. 2, 3, 4, 7 GrusiGV",
+    "title": "Einkommen aus selbständiger Arbeit (Anlage EKS)",
+    "url": "https://www.gesetze-im-internet.de/algiiv_2008/__3.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_16",
+    "fundstelle": "§ 16 Abs. 2, 3 SGB I",
+    "title": "Antragstellung",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__16.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_16_2",
+    "fundstelle": "§ 16 Abs. 2 SGB I",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__16.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_16_3",
+    "fundstelle": "§ 16 Abs. 3 SGB I",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__16.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_39",
+    "fundstelle": "§ 39 Abs. 1 SGB I",
+    "title": "Ermessen",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__39.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_42",
+    "fundstelle": "§ 42 Abs. 1 SGB I",
+    "title": "Vorschüsse",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__42.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_46",
+    "fundstelle": "§ 46 SGB I",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__46.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_60",
+    "fundstelle": "§ 60 Abs. 1 SGB I",
+    "title": "Mitwirkung: Angabe von Tatsachen",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_61",
+    "fundstelle": "§ 61 SGB I",
+    "title": "Persönliches Erscheinen",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__61.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_62",
+    "fundstelle": "§ 62 SGB I",
+    "title": "Ärztliche und psychologische Untersuchungen",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__62.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_63",
+    "fundstelle": "§ 63 SGB I",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__63.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_64",
+    "fundstelle": "§ 64 SGB I",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__64.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_65",
+    "fundstelle": "§ 65 SGB I",
+    "title": "Grenzen der Mitwirkung",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
+    "quellenstand": "2026-10-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_65a",
+    "fundstelle": "§ 65a SGB I",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__65a.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_66",
+    "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+    "title": "Fehlende Mitwirkung",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb1_67",
+    "fundstelle": "§ 67 SGB I",
+    "title": "Nachholung der Mitwirkung",
+    "url": "https://www.gesetze-im-internet.de/sgb_1/__67.html",
+    "quellenstand": "2026-10-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_102",
+    "fundstelle": "§ 102 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__102.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_104",
+    "fundstelle": "§ 104 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__104.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_107",
+    "fundstelle": "§ 107 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__107.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_12",
+    "fundstelle": "§ 12 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__12.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_13",
+    "fundstelle": "§ 13 Abs. 4 SGB X",
+    "title": "Beistand",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__13.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_20",
+    "fundstelle": "§ 20 Abs. 1, 3 SGB X",
+    "title": "Ermittlung von Amts wegen, Annahme von Anträgen",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__20.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_21",
+    "fundstelle": "§ 21 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__21.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_24",
+    "fundstelle": "§ 24 Abs. 1 SGB X",
+    "title": "Anhörung",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__24.html",
+    "quellenstand": "2026-10-19",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_28",
+    "fundstelle": "§ 28 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__28.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_31",
+    "fundstelle": "§ 31 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__31.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_33",
+    "fundstelle": "§ 33 Abs. 2 SGB X",
+    "title": "Schriftliche Bestätigung",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__33.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_34",
+    "fundstelle": "§ 34 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__34.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_35",
+    "fundstelle": "§ 35 SGB X",
+    "title": "Begründung",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__35.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_37",
+    "fundstelle": "§ 37 Abs. 2 SGB X",
+    "title": "Bekanntgabe am vierten Tag",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__37.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_39",
+    "fundstelle": "§ 39 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__39.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_41",
+    "fundstelle": "§ 41 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__41.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_42",
+    "fundstelle": "§ 42 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__42.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_44",
+    "fundstelle": "§ 44 SGB X",
+    "title": "Überprüfungsantrag",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__44.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_44_4",
+    "fundstelle": "§ 44 Abs. 4 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__44.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_45",
+    "fundstelle": "§ 45 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__45.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_46",
+    "fundstelle": "§ 46 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__46.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_47",
+    "fundstelle": "§ 47 SGB X",
+    "title": "Widerruf eines rechtmäßigen begünstigenden Verwaltungsaktes",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__47.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_48",
+    "fundstelle": "§ 48 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__48.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_49",
+    "fundstelle": "§ 49 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__49.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_50",
+    "fundstelle": "§ 50 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__50.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_52",
+    "fundstelle": "§ 52 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__52.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_62",
+    "fundstelle": "§ 62 SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__62.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_67a",
+    "fundstelle": "§ 67a SGB X",
+    "title": "Erhebung von Sozialdaten",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__67a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb10_67b",
+    "fundstelle": "§ 67b SGB X",
+    "url": "https://www.gesetze-im-internet.de/sgb_10/__67b.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb12_116a",
+    "fundstelle": "§ 116a SGB XII",
+    "url": "https://www.gesetze-im-internet.de/sgb_12/__116a.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb12_82",
+    "fundstelle": "§ 82 SGB XII",
+    "url": "https://www.gesetze-im-internet.de/sgb_12/__82.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb12_84",
+    "fundstelle": "§ 84 SGB XII",
+    "url": "https://www.gesetze-im-internet.de/sgb_12/__84.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_10",
+    "fundstelle": "§ 10 Abs. 2 Nr. 5 SGB II",
+    "title": "Zumutbarkeit bei Selbständigen",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__10.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_11",
+    "fundstelle": "§ 11 Abs. 1–3 SGB II",
+    "title": "Einkommen und Zuflussmonat",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__11.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_11a",
+    "fundstelle": "§ 11a SGB II",
+    "title": "Nicht zu berücksichtigendes Einkommen",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__11a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_11b",
+    "fundstelle": "§ 11b Abs. 3 SGB II",
+    "title": "Erwerbstätigenfreibetrag",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_11b_2",
+    "fundstelle": "§ 11b Abs. 2 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_12",
+    "fundstelle": "§ 12 Abs. 2 SGB II",
+    "title": "Vermögen",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__12.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_12a",
+    "fundstelle": "§ 12a SGB II",
+    "title": "Vorrangige Leistungen",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__12a.html",
+    "quellenstand": "2026-10-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_15",
+    "fundstelle": "§ 15 SGB II",
+    "title": "Kooperationsplan",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__15.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_15a",
+    "fundstelle": "§ 15a SGB II",
+    "title": "Verpflichtung durch Verwaltungsakt",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__15a.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16",
+    "fundstelle": "§ 16 Abs. 1 SGB II",
+    "title": "Leistungen zur Eingliederung (AVGS und Vermittlungsbudget)",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16b",
+    "fundstelle": "§ 16b SGB II",
+    "title": "Einstiegsgeld",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16b.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16c",
+    "fundstelle": "§ 16c SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16c.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16c1",
+    "fundstelle": "§ 16c Abs. 1 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16c.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16c2",
+    "fundstelle": "§ 16c Abs. 2 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16c.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16c3",
+    "fundstelle": "§ 16c Abs. 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16c.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16d",
+    "fundstelle": "§ 16d SGB II",
+    "title": "Arbeitsgelegenheiten mit Mehraufwandsentschädigung",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16d.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_16k",
+    "fundstelle": "§ 16k SGB II",
+    "title": "Ganzheitliche Betreuung (freiwillig, keine Maßnahme-Sanktion)",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__16k.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_19",
+    "fundstelle": "§ 19 SGB II",
+    "title": "Grundsicherungsgeld und Leistungen für Bildung und Teilhabe",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__19.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_20",
+    "fundstelle": "§ 20 Abs. 1 SGB II",
+    "title": "Umfang des Regelbedarfs",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__20.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_21",
+    "fundstelle": "§ 21 Abs. 7 SGB II",
+    "title": "Mehrbedarf für dezentrale Warmwassererzeugung",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__21.html",
+    "quellenstand": "2026-10-17",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_21_2",
+    "fundstelle": "§ 21 Abs. 2 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__21.html",
+    "quellenstand": "2026-10-17",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_21_3",
+    "fundstelle": "§ 21 Abs. 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__21.html",
+    "quellenstand": "2026-10-17",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_21_5",
+    "fundstelle": "§ 21 Abs. 5 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__21.html",
+    "quellenstand": "2026-10-17",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22",
+    "fundstelle": "§ 22 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_1",
+    "fundstelle": "§ 22 Abs. 1 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_1s1",
+    "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_3",
+    "fundstelle": "§ 22 Abs. 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_4",
+    "fundstelle": "§ 22 Abs. 4 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_6",
+    "fundstelle": "§ 22 Abs. 6 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_7",
+    "fundstelle": "§ 22 Abs. 7 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_8",
+    "fundstelle": "§ 22 Abs. 8 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_22_senkung",
+    "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_24",
+    "fundstelle": "§ 24 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__24.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_24_3",
+    "fundstelle": "§ 24 Abs. 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__24.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_28",
+    "fundstelle": "§ 28 SGB II",
+    "title": "Bildung und Teilhabe",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__28.html",
+    "quellenstand": "2026-10-19",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_31",
+    "fundstelle": "§ 31 Abs. 1 SGB II",
+    "title": "Pflichtverletzungen",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__31.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_31a",
+    "fundstelle": "§ 31a SGB II",
+    "title": "Minderung",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_31a3",
+    "fundstelle": "§ 31a Abs. 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_31a4",
+    "fundstelle": "§ 31a Abs. 4 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_31b",
+    "fundstelle": "§ 31b Abs. 1 SGB II",
+    "title": "Beginn der Minderung, sechs Monate",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__31b.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_32",
+    "fundstelle": "§ 32 SGB II",
+    "title": "Meldeversäumnis",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_34",
+    "fundstelle": "§ 34 SGB II",
+    "title": "Ersatzansprüche bei sozialwidrigem Verhalten",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__34.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_36",
+    "fundstelle": "§ 36 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__36.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_37",
+    "fundstelle": "§ 37 SGB II",
+    "title": "Antragserfordernis",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_37_1",
+    "fundstelle": "§ 37 Abs. 1 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_39",
+    "fundstelle": "§ 39 SGB II",
+    "title": "Keine aufschiebende Wirkung",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__39.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_3a",
+    "fundstelle": "§ 3a SGB II",
+    "title": "Vorrang der Vermittlung und Ausnahme für Weiterbildung",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__3a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_3a_2s3",
+    "fundstelle": "§ 3a Abs. 2 Satz 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__3a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_40",
+    "fundstelle": "§ 40 Abs. 1 Satz 2 SGB II",
+    "title": "Überprüfung: Antrag bis vier Jahre, Nachzahlung ein Jahr",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__40.html",
+    "quellenstand": "2026-10-20",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_40_50",
+    "fundstelle": "§ 40 Abs. 1 Satz 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__40.html",
+    "quellenstand": "2026-10-20",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_41",
+    "fundstelle": "§ 41 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__41.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_41a",
+    "fundstelle": "§ 41a Abs. 3, 5 SGB II",
+    "title": "Vorläufige Entscheidung (Anlage EKS)",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__41a.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_41a3",
+    "fundstelle": "§ 41a Abs. 3 Satz 3–5 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__41a.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_42a",
+    "fundstelle": "§ 42a Abs. 1, 2 SGB II",
+    "title": "Darlehen und Tilgung",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__42a.html",
+    "quellenstand": "2026-10-19",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_44c",
+    "fundstelle": "§ 44c SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__44c.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_5",
+    "fundstelle": "§ 5 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__5.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_5_3",
+    "fundstelle": "§ 5 Abs. 3 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__5.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_51a",
+    "fundstelle": "§ 51a SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__51a.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_56",
+    "fundstelle": "§ 56 SGB II",
+    "title": "Anzeige- und Bescheinigungspflicht bei Arbeitsunfähigkeit",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__56.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_59",
+    "fundstelle": "§ 59 SGB II",
+    "title": "Meldepflicht",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__59.html",
+    "quellenstand": "2026-10-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_65",
+    "fundstelle": "§ 65 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__65.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_65a",
+    "fundstelle": "§ 65a SGB II",
+    "title": "Übergangsregelung zum 13. SGB II-Änderungsgesetz",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__65a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_65a2",
+    "fundstelle": "§ 65a Abs. 2 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__65a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_7",
+    "fundstelle": "§ 7 Abs. 2, 3 SGB II",
+    "title": "Bedarfsgemeinschaft und ihre Mitglieder",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__7.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_74",
+    "fundstelle": "§ 74 Abs. 1–3 SGB II",
+    "title": "Fiktionsbescheinigung und Leistungszugang",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__74.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_7a",
+    "fundstelle": "§ 7a SGB II",
+    "title": "Altersgrenze",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__7a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_7b",
+    "fundstelle": "§ 7b SGB II",
+    "title": "Erreichbarkeit und näherer Bereich",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__7b.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_7b2",
+    "fundstelle": "§ 7b Abs. 2 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__7b.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_85",
+    "fundstelle": "§ 85 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__85.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_86",
+    "fundstelle": "§ 86 SGB II",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__86.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb2_9",
+    "fundstelle": "§ 9 Abs. 1, 4 SGB II",
+    "title": "Hilfebedürftigkeit",
+    "url": "https://www.gesetze-im-internet.de/sgb_2/__9.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_106a",
+    "fundstelle": "§ 106a SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__106a.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_125",
+    "fundstelle": "§ 125 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__125.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_136",
+    "fundstelle": "§ 136 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__136.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_145",
+    "fundstelle": "§ 145 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__145.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_159",
+    "fundstelle": "§ 159 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__159.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_179",
+    "fundstelle": "§ 179 SGB III",
+    "title": "AZAV-Zulassung von Weiterbildungsmaßnahmen",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__179.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_22",
+    "fundstelle": "§ 22 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_22_4",
+    "fundstelle": "§ 22 Abs. 4 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__22.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_309",
+    "fundstelle": "§ 309 Abs. 1, 2 SGB III",
+    "title": "Allgemeine Meldepflicht",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__309.html",
+    "quellenstand": "2026-11-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_313",
+    "fundstelle": "§ 313 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__313.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_324",
+    "fundstelle": "§ 324 Abs. 1 SGB III",
+    "title": "Antrag vor Beginn bzw. Kostenentstehung",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__324.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_328",
+    "fundstelle": "§ 328 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__328.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_330",
+    "fundstelle": "§ 330 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__330.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_404",
+    "fundstelle": "§ 404 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__404.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_44",
+    "fundstelle": "§ 44 SGB III",
+    "title": "Förderung aus dem Vermittlungsbudget",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__44.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_45",
+    "fundstelle": "§ 45 Abs. 1, 2, 4 SGB III",
+    "title": "Aktivierungs- und Vermittlungsgutschein (AVGS)",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__45.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_45_1_nr4",
+    "fundstelle": "§ 45 Abs. 1 Satz 1 Nr. 4, Satz 4 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__45.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_45_7",
+    "fundstelle": "§ 45 Abs. 7 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__45.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_81",
+    "fundstelle": "§ 81 Abs. 1, 4 SGB III",
+    "title": "Förderung beruflicher Weiterbildung und Bildungsgutschein",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__81.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_81_2",
+    "fundstelle": "§ 81 Abs. 2 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__81.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_82",
+    "fundstelle": "§ 82 SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__82.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_83",
+    "fundstelle": "§ 83 SGB III",
+    "title": "Weiterbildungskosten im Überblick",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__83.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_84",
+    "fundstelle": "§ 84 SGB III",
+    "title": "Lehrgangskosten, Lernmittel und Prüfungsgebühren",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__84.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_85",
+    "fundstelle": "§ 85 SGB III",
+    "title": "Fahrkosten bei beruflicher Weiterbildung",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__85.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_86",
+    "fundstelle": "§ 86 SGB III",
+    "title": "Auswärtige Unterbringung und Verpflegung",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__86.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_87",
+    "fundstelle": "§ 87 SGB III",
+    "title": "Kinderbetreuungskosten bei Weiterbildung",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__87.html",
+    "quellenstand": "2026-11-12",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_87a",
+    "fundstelle": "§ 87a SGB III",
+    "title": "Weiterbildungsprämie und Weiterbildungsgeld",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__87a.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb3_9a",
+    "fundstelle": "§ 9a SGB III",
+    "url": "https://www.gesetze-im-internet.de/sgb_3/__9a.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb4_36a",
+    "fundstelle": "§ 36a SGB IV",
+    "url": "https://www.gesetze-im-internet.de/sgb_4/__36a.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_101",
+    "fundstelle": "§ 101 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__101.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_102",
+    "fundstelle": "§ 102 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__102.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_13",
+    "fundstelle": "§ 13 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__13.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_240",
+    "fundstelle": "§ 240 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__240.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_241",
+    "fundstelle": "§ 241 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__241.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_242",
+    "fundstelle": "§ 242 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__242.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_43",
+    "fundstelle": "§ 43 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__43.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgb6_45",
+    "fundstelle": "§ 45 SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__45.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_106",
+    "fundstelle": "§ 106 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__106.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_109",
+    "fundstelle": "§ 109 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__109.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_118",
+    "fundstelle": "§ 118 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__118.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_183",
+    "fundstelle": "§ 183 SGG",
+    "title": "Kostenfreiheit",
+    "url": "https://www.gesetze-im-internet.de/sgg/__183.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_54",
+    "fundstelle": "§ 54 SGG",
+    "title": "Klagearten im Sozialgerichtsverfahren",
+    "url": "https://www.gesetze-im-internet.de/sgg/__54.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_66",
+    "fundstelle": "§ 66 SGG",
+    "title": "Fehlende Rechtsbehelfsbelehrung",
+    "url": "https://www.gesetze-im-internet.de/sgg/__66.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_75",
+    "fundstelle": "§ 75 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__75.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_78",
+    "fundstelle": "§ 78 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__78.html",
+    "quellenstand": null,
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_84",
+    "fundstelle": "§ 84 Abs. 1 SGG",
+    "title": "Widerspruchsfrist",
+    "url": "https://www.gesetze-im-internet.de/sgg/__84.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_85",
+    "fundstelle": "§ 85 SGG",
+    "title": "Abhilfe und Widerspruchsbescheid",
+    "url": "https://www.gesetze-im-internet.de/sgg/__85.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_86a",
+    "fundstelle": "§ 86a Abs. 1 SGG",
+    "title": "Aufschiebende Wirkung (Grundsatz)",
+    "url": "https://www.gesetze-im-internet.de/sgg/__86a.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_86b",
+    "fundstelle": "§ 86b Abs. 2 SGG",
+    "title": "Eilverfahren",
+    "url": "https://www.gesetze-im-internet.de/sgg/__86b.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_87",
+    "fundstelle": "§ 87 SGG",
+    "title": "Klagefrist",
+    "url": "https://www.gesetze-im-internet.de/sgg/__87.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg_88",
+    "fundstelle": "§ 88 SGG",
+    "title": "Untätigkeitsklage",
+    "url": "https://www.gesetze-im-internet.de/sgg/__88.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg183",
+    "fundstelle": "§ 183 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__183.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg66",
+    "fundstelle": "§ 66 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__66.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg84",
+    "fundstelle": "§ 84 Abs. 1 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__84.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg86a",
+    "fundstelle": "§ 86a Abs. 1 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__86a.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg86b",
+    "fundstelle": "§ 86b Abs. 2 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__86b.html",
+    "quellenstand": "2026-10-11",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg87",
+    "fundstelle": "§ 87 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__87.html",
+    "quellenstand": "2026-10-16",
+    "eli": "unresolved"
+  },
+  {
+    "key": "sgg88",
+    "fundstelle": "§ 88 SGG",
+    "url": "https://www.gesetze-im-internet.de/sgg/__88.html",
+    "quellenstand": "2026-11-22",
+    "eli": "unresolved"
+  }
+]
