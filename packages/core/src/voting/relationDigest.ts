@@ -57,3 +57,12 @@ export function relationDigest(relation: VoteRelation): string {
   });
   return 'sha256:' + sha256Hex(canonical);
 }
+
+/**
+ * The content-based id of a statement in a release: SHA-256 over the
+ * canonical JSON of subject, type and object as release endpoints
+ * ("concept:…" or "norm:…"). Release builder and vote form use this one rule.
+ */
+export function releaseRelationId(s: string, p: string, o: string): string {
+  return 'rel:sha256:' + sha256Hex(jcsJson({ s, p, o }));
+}

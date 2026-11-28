@@ -13,7 +13,7 @@ import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
-import { DRAFT_VOTING_POLICY, jcsJson, readGraphPackage, tallyRelation } from "../packages/core/dist/index.js";
+import { DRAFT_VOTING_POLICY, readGraphPackage, releaseRelationId, tallyRelation } from "../packages/core/dist/index.js";
 
 const { values } = parseArgs({
   options: {
@@ -52,7 +52,7 @@ function applicability(a) {
   return { mode: "unspecified" };
 }
 
-const relationId = (s, p, o) => `rel:sha256:${sha256(jcsJson({ s, p, o }))}`;
+const relationId = releaseRelationId;
 const evidenceOut = (items = []) =>
   items.map((e) => ({ kind: e.kind, fundstelle: e.fundstelle, url: e.url, quellenstand: e.quellenstand }));
 

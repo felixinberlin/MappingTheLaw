@@ -56,3 +56,12 @@ describe('RFC 8785 canonical JSON', () => {
     expect(() => jcsJson({ ['\udc00']: 0 })).toThrow('Lone surrogate');
   });
 });
+
+describe('release relation id', () => {
+  it('is SHA-256 over the canonical subject, type and object, the same as in release 0.1.0', async () => {
+    const { readFileSync } = await import('node:fs');
+    const [first] = JSON.parse(readFileSync(new URL('../../../data/releases/0.1.0/relations.json', import.meta.url), 'utf8'));
+    const { releaseRelationId } = await import('../src/index.js');
+    expect(releaseRelationId(first.s, first.p, first.o)).toBe(first.id);
+  });
+});
