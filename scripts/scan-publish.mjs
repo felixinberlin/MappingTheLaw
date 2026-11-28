@@ -45,7 +45,10 @@ const TEXT_RULES = [
 ];
 
 const FUNDING_WORDS = /\b(Förderung|Bewerbung|Einkommen)\b/;
-const fundingWarnApplies = (path) => (path === "README.md" || path.startsWith("docs/")) && path !== "docs/agent-prompts.md";
+// Funding material would be prose, so only Markdown is checked; generated
+// images in docs/images name concepts such as "Einkommen" legitimately.
+const fundingWarnApplies = (path) =>
+  (path === "README.md" || (path.startsWith("docs/") && path.endsWith(".md"))) && path !== "docs/agent-prompts.md";
 
 const findings = [];
 const add = (severity, rule, commit, where) => findings.push({ severity, rule, commit: commit.slice(0, 7), where });

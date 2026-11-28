@@ -88,12 +88,18 @@ describe("scan-publish", () => {
 
   it("only warns about funding words in README and docs, not in the agent prompts", () => {
     const dir = repo();
-    commit(dir, { "docs/roadmap.md": "Einkommen nach SGB II\n", "docs/agent-prompts.md": "Förderung\n", "src/a.ts": "// Bewerbung\n" });
+    commit(dir, {
+      "docs/roadmap.md": "Einkommen nach SGB II\n",
+      "docs/agent-prompts.md": "Förderung\n",
+      "docs/images/growth-01.svg": "<svg><text>Anlage EK – Einkommen</text></svg>\n",
+      "src/a.ts": "// Bewerbung\n",
+    });
     const { status, out } = scan(dir);
     expect(status).toBe(0);
     expect(out).toMatch(/WARN\s+funding-word-read-manually\s+\w+\s+docs\/roadmap\.md/);
     expect(out).not.toContain("docs/agent-prompts.md");
     expect(out).not.toContain("src/a.ts");
+    expect(out).not.toContain("docs/images/growth-01.svg");
   });
 
   it("scans only the given range", () => {
