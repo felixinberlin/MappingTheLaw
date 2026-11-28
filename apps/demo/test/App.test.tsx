@@ -1,13 +1,23 @@
 import { renderToString } from "preact-render-to-string";
 import { describe, expect, it } from "vitest";
-import { App } from "../src/App.js";
+import { App, routeFromHash } from "../src/App.js";
 
-const html = renderToString(<App />);
-const text = html.replace(/<[^>]+>/g, " ");
+const textOf = (html: string) => html.replace(/<[^>]+>/g, " ");
 
-describe("demo start screen", () => {
+describe("routing", () => {
+  it("maps the hash to a page and falls back to the start page", () => {
+    expect(routeFromHash("#paket")).toBe("paket");
+    expect(routeFromHash("")).toBe("start");
+    expect(routeFromHash("#unbekannt")).toBe("start");
+  });
+});
+
+describe("start page", () => {
+  const html = renderToString(<App initialRoute="start" />);
+  const text = textOf(html);
+
   it("shows the title and the demo label", () => {
-    expect(html).toContain("<h1>Mapping the Law</h1>");
+    expect(html).toMatch(/<h1[^>]*>Mapping the Law<\/h1>/);
     expect(text).toContain("Demo");
   });
 
@@ -22,11 +32,21 @@ describe("demo start screen", () => {
     expect(text).toContain("Fachleute haben ihn noch nicht geprüft");
   });
 
-  it("carries the general-information notice", () => {
-    expect(text).toContain("keine Rechtsberatung im Einzelfall");
+  it("links to the review package", () => {
+    expect(html).toContain('href="#paket"');
   });
 
-  it("uses no promise words", () => {
-    expect(text).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
+  it("does not claim that every relation already names its source", () => {
+    expect(text).not.toContain("Jede Verbindung nennt ihre Fundstelle");
   });
+});
+
+describe("every page", () => {
+  for (const route of ["start", "paket"] as const) {
+    it(`carries the notice and no promise words (${route})`, () => {
+      const text = textOf(renderToString(<App initialRoute={route} />));
+      expect(text).toContain("keine Rechtsberatung im Einzelfall");
+      expect(text).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
+    });
+  }
 });

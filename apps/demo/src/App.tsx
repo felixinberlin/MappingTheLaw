@@ -1,89 +1,56 @@
+import { useEffect, useRef, useState } from "preact/hooks";
+import { PackageView } from "./package/PackageView.js";
+import { sample } from "./sample/index.js";
+import { StartPage } from "./StartPage.js";
 import "./styles.css";
 
-const steps = [
-  {
-    title: "Prüfpaket öffnen",
-    text: "Ein Paket enthält 10 bis 20 Verbindungen zu einem Thema, zum Beispiel zur Mitwirkung nach §§ 60–67 SGB I.",
-  },
-  {
-    title: "Eine Verbindung lesen",
-    text: "Jede Verbindung zeigt die Aussage, ihren Beleg mit Quellenstand, den Geltungszeitraum, die Bewertung durch Sprachmodelle und den Fachstatus.",
-  },
-  {
-    title: "Einschätzen",
-    text: "Stimmt so, stimmt nur eingeschränkt, stimmt nicht oder andere Beziehung. Wer widerspricht, nennt Fundstelle und Quellenstand. Nicht Ihr Fachgebiet? Dann überspringen Sie die Verbindung.",
-  },
-  {
-    title: "Veröffentlichen",
-    text: "Aus den Stimmen mehrerer Fachleute entsteht der Fachstatus. Er erscheint im nächsten Release, den jede Anwendung nutzen kann.",
-  },
-] as const;
+export type Route = "start" | "paket";
 
-const statuses = [
-  { mark: "●", label: "offen", text: "noch nicht von Fachleuten geprüft" },
-  { mark: "◐", label: "strittig", text: "Fachleute sind sich nicht einig; alle Positionen bleiben sichtbar" },
-  { mark: "✓", label: "fachlich bestätigt", text: "mehrere geprüfte Fachleute aus verschiedenen Rollen stimmen zu" },
-] as const;
+export function routeFromHash(hash: string): Route {
+  return hash === "#paket" ? "paket" : "start";
+}
 
-export function App() {
+function useRoute(): Route {
+  const [route, setRoute] = useState<Route>(() =>
+    typeof window === "undefined" ? "start" : routeFromHash(window.location.hash),
+  );
+  useEffect(() => {
+    const onChange = () => setRoute(routeFromHash(window.location.hash));
+    window.addEventListener("hashchange", onChange);
+    return () => window.removeEventListener("hashchange", onChange);
+  }, []);
+  return route;
+}
+
+export function App({ initialRoute }: { initialRoute?: Route }) {
+  const hashRoute = useRoute();
+  const route = initialRoute ?? hashRoute;
+  const main = useRef<HTMLElement>(null);
+  const firstRender = useRef(true);
+
+  // After a route change (not on first load), move focus to the new page's
+  // heading and scroll to the top, so keyboard and screen-reader users land
+  // where the content starts.
+  useEffect(() => {
+    if (firstRender.current) {
+      firstRender.current = false;
+      return;
+    }
+    window.scrollTo(0, 0);
+    main.current?.querySelector<HTMLElement>("h1")?.focus();
+  }, [route]);
+
   return (
     <div class="page">
       <header class="topbar">
-        <span class="brand">Mapping the Law</span>
+        <a class="brand" href="#">
+          Mapping the Law
+        </a>
         <span class="badge">Demo</span>
       </header>
 
-      <main class="content">
-        <h1>Mapping the Law</h1>
-        <p class="lead">Offenes Rechtswissen zum Sozialrecht, gemeinsam geprüft.</p>
-
-        <section aria-labelledby="about">
-          <h2 id="about">Worum es geht</h2>
-          <p>
-            Mapping the Law verbindet Normen, Bescheide, Formulare und Verfahrensschritte des
-            Sozialrechts zu einem Wissensgraphen. Jede Verbindung nennt ihre Fundstelle und ihren
-            Geltungszeitraum. Fachleute aus Sozialberatung und Sozialrecht können jede Verbindung
-            prüfen, bestreiten oder korrigieren.
-          </p>
-          <p class="note">
-            Den Graphen haben bisher Sprachmodelle erarbeitet; das Projekt hat ihn gesichtet. Fachleute
-            haben ihn noch nicht geprüft. Deshalb ist der Fachstatus jeder Verbindung zunächst offen.
-          </p>
-        </section>
-
-        <section aria-labelledby="howto">
-          <h2 id="howto">So funktioniert die Prüfung</h2>
-          <ol class="steps">
-            {steps.map((step) => (
-              <li key={step.title}>
-                <strong>{step.title}</strong>
-                <span>{step.text}</span>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        <section aria-labelledby="legend">
-          <h2 id="legend">Was die Zeichen bedeuten</h2>
-          <dl class="legend">
-            {statuses.map((status) => (
-              <div key={status.label}>
-                <dt>
-                  <span aria-hidden="true" class="mark">
-                    {status.mark}
-                  </span>{" "}
-                  {status.label}
-                </dt>
-                <dd>{status.text}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-
-        <p class="next">
-          In dieser Demo lässt sich noch nichts bedienen. Als Nächstes folgt das erste Prüfpaket zum
-          Lesen.
-        </p>
+      <main class="content" ref={main}>
+        {route === "paket" ? <PackageView sample={sample} /> : <StartPage />}
       </main>
 
       <footer class="footer">
