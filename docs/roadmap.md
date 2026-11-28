@@ -600,7 +600,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 
 | Nr. | Frage | Vorschlag | Nötig vor | Status |
 | --- | --- | --- | --- | --- |
-| E1 | Git-Historie aus `knowledge` übernehmen? | Nein. Neue Commits, die Quelle mit Commit-Hash im Commit-Text | M2 | offen |
+| E1 | Git-Historie aus `knowledge` übernehmen? | Nein. Neue Commits, die Quelle mit Commit-Hash im Commit-Text | M2 | **entschieden** (28.11.2026) |
 | E2 | Paketverwaltung und Node | npm-Workspaces, Node ≥ 24 (`.nvmrc` 24), exakt gepinnte Versionen; TypeScript 5.9.3 und Vitest 5.0.1 wie in `knowledge` | M1 | **entschieden** (28.11.2026) |
 | E3 | Wo liegen Stimmen, und wie ist ihre Reihenfolge? | Eine JSON-Datei je Stimme in `data/votes/`; Reihenfolge nach Git-Historie; SQLite nur als lokaler, neu erzeugbarer Index | M3 | offen |
 | E4 | Identität der Fachleute | Pseudonym im Repository, Prüfung durch Maintainer außerhalb; Einreichung durch Maintainer. Konto mit OIDC später | M6 | offen |
@@ -615,7 +615,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | E13 | Wie bildet das Datenmodell eine Eingrenzung ab? | Optionales Feld `scope` an der Verbindung (eigene Beschreibung, Teil des Digests). Eine Eingrenzung ändert `scope` oder fügt eine Verbindung hinzu, nie nur den Text eines Belegs. | M1 | offen |
 | E14 | Wie gelangt eine Stimmen-Datei von der Fachperson zum Maintainer? | Nicht öffentlich (Projektadresse oder Formular ohne Konto); Löschung der Übergabe nach dem Commit | M6, F4 | offen |
 | E15 | Rechte an `knowledge`, Jobcenter-Hilfe und den Dateien des AI-Studio-Zweigs | Der Maintainer hält die Rechte an allen drei Quellen. Jede Übernahme gilt als Freigabe unter Apache-2.0 (Code) bzw. CC BY 4.0 (Daten, Dokumentation), vermerkt in `NOTICE` und im Commit-Text; Dateikopfzeilen werden durch SPDX-Hinweise ersetzt. Inhalte Dritter in den Daten bleiben davon unberührt (A5, M8). | M2, M2b, M6 | **entschieden** (28.11.2026) |
-| E16 | Name und Veröffentlichung des Kerns als Paket | Name `@mappingthelaw/core` (Scope und npm-Konto noch zu klären); Veröffentlichung auf npm erst nach M2b | M2b | offen |
+| E16 | Name und Veröffentlichung des Kerns als Paket | Name `@mappingthelaw/core` (Scope und npm-Konto noch zu klären); Veröffentlichung auf npm erst nach M2b | M2b | **entschieden** (28.11.2026): Name `@mappingthelaw/core`; Veröffentlichung auf npm nach M2b |
 | E17 | Verhältnis zu den privaten Repositories | Mapping the Law ist der gemeinsame Kern; private Repositories beziehen ihn, nie umgekehrt (M2b) | M2b | **entschieden** (28.11.2026) |
 | E18 | Skripte der Modellrunden | Später öffentlich machen, damit die Methode vollständig nachvollziehbar ist; bis dahin beschreibt `docs/model-method.md` sie | Strang F | offen |
 | E19 | Rechtswerte (`rechtswerte` in `knowledge`) | Vorerst privat; späterer Kandidat für den Kern | – | offen |
