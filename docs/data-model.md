@@ -29,7 +29,7 @@ Ein Rechtsbegriff, ein Dokument oder ein Verfahrensschritt, z. B. „Versagung /
 { "id": "DEC_REFUSAL_SGBI_66", "label": "Versagung / Entziehung", "definition": "…", "paragraphs": ["66"] }
 ```
 
-Heute: `knowledge` (386 Begriffe), Demo (16 im Prüfpaket „Mitwirkung“).
+Heute: `knowledge` (386 Begriffe), Demo (18 im Prüfpaket „Mitwirkung“).
 
 ### Norm
 

@@ -13,6 +13,19 @@ describe("sample package Mitwirkung", () => {
 
   it("keeps every expert status open, because no expert has voted", () => {
     expect(new Set(sample.relations.map((r) => r.expertStatus))).toEqual(new Set(["offen"]));
+    expect(new Set(sample.normLinks.map((l) => l.expertStatus))).toEqual(new Set(["offen"]));
+  });
+
+  it("links concepts only to paragraphs of the package", () => {
+    expect(sample.normLinks.length).toBeGreaterThan(0);
+    const paragraphs = new Set(sample.norms.map((n) => n.paragraph));
+    for (const link of sample.normLinks) expect(paragraphs.has(link.paragraph), link.id).toBe(true);
+  });
+
+  it("rejects a norm link to a paragraph outside the package", () => {
+    const tampered = structuredClone(sample);
+    tampered.normLinks[0]!.paragraph = "99";
+    expect(() => validateSample(tampered)).toThrow(/not in the package/);
   });
 
   it("covers every paragraph of §§ 60–67 SGB I, including § 65a", () => {

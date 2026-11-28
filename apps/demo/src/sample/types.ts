@@ -30,6 +30,18 @@ export interface SampleRelation {
   expertStatus: "offen";
 }
 
+/** A governed_by link from a concept to a paragraph of the package. */
+export interface SampleNormLink {
+  id: string;
+  concept: string;
+  /** Paragraph number of SGB I, e.g. "66". */
+  paragraph: string;
+  applicability: Applicability;
+  modelAssessment: ModelAssessment;
+  curation: "maintainer" | null;
+  expertStatus: "offen";
+}
+
 export interface SampleConcept {
   id: string;
   label: string;
@@ -57,4 +69,5 @@ export interface Sample {
   concepts: SampleConcept[];
   norms: SampleNorm[];
   relations: SampleRelation[];
+  normLinks: SampleNormLink[];
 }

@@ -41,6 +41,19 @@ export function validateSample(input: unknown): Sample {
     }
   }
 
+  const paragraphs = new Set((sample?.norms ?? []).map((n) => n.paragraph));
+  for (const link of sample?.normLinks ?? []) {
+    if (ids.has(link.id)) problems.push(`norm link ${link.id}: duplicate id`);
+    ids.add(link.id);
+    if (!conceptIds.has(link.concept)) problems.push(`norm link ${link.id}: unknown concept ${link.concept}`);
+    if (!paragraphs.has(link.paragraph)) problems.push(`norm link ${link.id}: paragraph ${link.paragraph} not in the package`);
+    if (link.expertStatus !== "offen") problems.push(`norm link ${link.id}: expert status must be "offen" (no expert votes exist)`);
+    const m = link.modelAssessment;
+    if (m.agree + m.reject + m.counterProposal !== m.answered || m.answered > m.asked) {
+      problems.push(`norm link ${link.id}: model counts do not add up`);
+    }
+  }
+
   if (problems.length > 0) throw new Error(`Invalid sample:\n- ${problems.join("\n- ")}`);
   return sample;
 }

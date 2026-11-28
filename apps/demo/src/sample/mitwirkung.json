@@ -10,6 +10,19 @@
   "note": "Alle Bewertungen stammen aus Modellrunden oder aus der Sichtung durch das Projekt. Fachleute haben diese Verbindungen noch nicht geprüft.",
   "concepts": [
     {
+      "id": "ANLAGE_KDU",
+      "label": "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "definition": "Formular/Anlage zur Ermittlung und Angabe von Bedarfen für Unterkunft und Heizung im Rahmen von Anträgen nach dem Zweiten Buch Sozialgesetzbuch (SGB II).",
+      "paragraphs": [
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65"
+      ]
+    },
+    {
       "id": "CONCEPT_ANGABE_TATSACHEN",
       "label": "Angabe von Tatsachen",
       "definition": "Pflicht von Antragstellern und Leistungsempfängern, alle für die Sozialleistung erheblichen Tatsachen wahrheitsgemäß und vollständig anzugeben sowie Änderungen unverzüglich mitzuteilen.",
@@ -49,6 +62,14 @@
       "definition": "Möglichkeit auf Antrag Ersatz notwendiger Auslagen und Verdienstausfalls für Mitwirkungen nach §§ 61, 62 SGB I zu erhalten. Bei persönlichem Erscheinen nur in Härtefällen.",
       "paragraphs": [
         "65a"
+      ]
+    },
+    {
+      "id": "CONCEPT_AUSKUNFTSVERWEIGERUNG",
+      "label": "Recht auf Verweigerung von Angaben bei Verfolgungsgefahr",
+      "definition": "Recht zur Verweigerung von Auskünften, wenn die Angaben den Betroffenen oder ihm nahestehende Personen der Gefahr einer straf- oder ordnungswidrigkeitenrechtlichen Verfolgung aussetzen würden.",
+      "paragraphs": [
+        "65"
       ]
     },
     {
@@ -685,6 +706,317 @@
         "counterProposal": 0
       },
       "curation": "maintainer",
+      "expertStatus": "offen"
+    }
+  ],
+  "normLinks": [
+    {
+      "id": "DEC_REFUSAL_SGBI_66|governed_by|sgb1_66",
+      "concept": "DEC_REFUSAL_SGBI_66",
+      "paragraph": "66",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 8,
+        "agree": 8,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "decision.versagung__ROW_270|governed_by|sgb1_66",
+      "concept": "decision.versagung__ROW_270",
+      "paragraph": "66",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 8,
+        "agree": 8,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:20f6b77b2d81d777e5b7c10bb6d8289a26791f96f195a6c3c12bf8270b56a6a7",
+      "concept": "ANLAGE_KDU",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:2fd4843764d6b48db542dcd4776f4e9b0d04ace26199421a5dfadf34e3023d1c",
+      "concept": "CONCEPT_RECHTSFOLGENBELEHRUNG",
+      "paragraph": "66",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:3e6569c0150a332fb99efe70bf028b60c0de617c16f5a4adcce0e0ae77b4624e",
+      "concept": "CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:3f70349182e714cd8e9198bde4b68a262eb9de296b1033760f68b885f68d1272",
+      "concept": "CONCEPT_NACHHOLUNG_MITWIRKUNG",
+      "paragraph": "67",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 8,
+        "agree": 8,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:4214a84bb413a8a9e5e0ca426e6fed126ee2476ff8dce91d04adff170745aeb1",
+      "concept": "CONCEPT_MITWIRKUNGSPFLICHT",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:4ba476544ed424b85bc7638633a365413638e7e4625f53f65572c00815fd8dfa",
+      "concept": "CONCEPT_BEZEICHNUNG_BEWEISMITTEL",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 5,
+        "agree": 5,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:50ad23ffa3d1842f7c8b2258ffabbf3fc15231042848a5d9bc35e9016a2c47c6",
+      "concept": "CONCEPT_ANLAGE_VM",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:7d82a8f5abcddf6e0250733d75829a8b2bd04264a65f6957e3e7a5edc33c853c",
+      "concept": "CONCEPT_SGB2_KONTOAUSZUGSPFLICHT",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 5,
+        "agree": 5,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:83519fa96e9d59e8255aa902a08240ee659b22263f9f38e66b42800fc699598e",
+      "concept": "CONCEPT_ANGABE_TATSACHEN",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:8c02c59a01e83c392af38e8737b12b0babe0cef32afe51ae700e90ccf6606812",
+      "concept": "CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
+      "paragraph": "65",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:8d43eebe9da33630f2376bfa3477d77f7634b021e675629ab9191bf7ea35f600",
+      "concept": "CONCEPT_AUSKUNFTSVERWEIGERUNG",
+      "paragraph": "65",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:8e4be1c51c0138dbbedd06a410e90b64c6671523c8d693bcda40b731b49ddb3a",
+      "concept": "CONCEPT_UNTERSUCHUNGEN",
+      "paragraph": "65",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:93d44bb57b8ad944027876b7717292fcbf05aa53061f8376823a20a83a3d19d2",
+      "concept": "CONCEPT_MITWIRKUNGSPFLICHT",
+      "paragraph": "65",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:be1727e007e009c2d77990e298c4f3adbf02dbcfe9818d89b7dc2d199848f0f7",
+      "concept": "CONCEPT_ANLAGE_EK",
+      "paragraph": "60",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": "maintainer",
+      "expertStatus": "offen"
+    },
+    {
+      "id": "ledger:bf30b21218ded0f23448edc7c938ca828d66f42fb5038c5f43a5d6654fa44729",
+      "concept": "CONCEPT_MITWIRKUNGSPFLICHTEN",
+      "paragraph": "65",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 5,
+        "agree": 5,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
+      "expertStatus": "offen"
+    },
+    {
+      "id": "procedure.mitwirkung.request__ROW_263|governed_by|sgb1_66",
+      "concept": "procedure.mitwirkung.request__ROW_263",
+      "paragraph": "66",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "modelAssessment": {
+        "asked": 9,
+        "answered": 8,
+        "agree": 8,
+        "reject": 0,
+        "counterProposal": 0
+      },
+      "curation": null,
       "expertStatus": "offen"
     }
   ]

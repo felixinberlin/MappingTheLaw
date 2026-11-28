@@ -42,6 +42,7 @@ const sample: Sample = {
     { paragraph: "66", citation: "§ 66 SGB I", title: null, url: "https://www.gesetze-im-internet.de/sgb_1/__66.html", checkedAt: "2026-10-16" },
   ],
   relations: [],
+  normLinks: [],
 };
 
 describe("statement", () => {
