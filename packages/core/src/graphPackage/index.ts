@@ -30,6 +30,19 @@ export interface ModelAssessment {
   band?: "model_high" | "model_supported" | "model_uncertain" | "model_rejected" | "model_none" | null;
 }
 
+/** A citation for a relation and how far it can be trusted. */
+export interface PackageEvidence {
+  /**
+   * authored: checked against the statute text by the project or experts;
+   * model_cited: a statute an agent named for this relation (not checked);
+   * concept_norm: a norm one of the two concepts is governed by (fallback, no citation for the relation).
+   */
+  kind: "authored" | "model_cited" | "concept_norm";
+  fundstelle: string;
+  url: string | null;
+  quellenstand: string | null;
+}
+
 export interface PackageRelation {
   id: string;
   s: string;
@@ -41,6 +54,10 @@ export interface PackageRelation {
   curation: "maintainer" | null;
   /** "offen" until experts vote; a package never claims another status by itself. */
   expertStatus: "offen";
+  /** Citations, strongest first; absent in older packages. */
+  evidence?: PackageEvidence[];
+  /** "geprueft" only with at least one authored citation; otherwise "ausstehend". */
+  evidenceStatus?: "geprueft" | "ausstehend";
 }
 
 /** A governed_by link from a concept to a norm of the package. */
@@ -121,6 +138,27 @@ function checkDates(a: Applicability | undefined, where: string, problems: strin
   }
 }
 
+const EVIDENCE_KINDS = new Set(["authored", "model_cited", "concept_norm"]);
+
+function checkEvidence(rel: PackageRelation, where: string, problems: string[]) {
+  if (rel.evidence !== undefined && !Array.isArray(rel.evidence)) {
+    problems.push(`${where}: evidence is not a list`);
+    return;
+  }
+  for (const item of rel.evidence ?? []) {
+    if (!EVIDENCE_KINDS.has(item?.kind)) problems.push(`${where}: unknown evidence kind`);
+    if (!item?.fundstelle?.trim()) problems.push(`${where}: evidence without citation`);
+    if (item?.url !== null && !OFFICIAL.test(item?.url ?? "")) problems.push(`${where}: evidence link is not gesetze-im-internet.de`);
+    if (item?.quellenstand !== null && !DATE.test(item?.quellenstand ?? "")) problems.push(`${where}: evidence date not a date`);
+  }
+  if (rel.evidenceStatus !== undefined && rel.evidenceStatus !== "geprueft" && rel.evidenceStatus !== "ausstehend") {
+    problems.push(`${where}: unknown evidence status`);
+  }
+  if (rel.evidenceStatus === "geprueft" && !(rel.evidence ?? []).some((item) => item.kind === "authored")) {
+    problems.push(`${where}: evidence status "geprueft" needs an authored citation`);
+  }
+}
+
 /**
  * Reads a graph package as untrusted input and returns it typed. Throws with a
  * list of every problem found, so a broken file fails loudly instead of
@@ -161,6 +199,7 @@ export function readGraphPackage(input: unknown): GraphPackage {
     if (rel.expertStatus !== "offen") problems.push(`relation ${rel.id}: expert status must be "offen" (no expert votes exist)`);
     checkCounts(rel.modelAssessment, `relation ${rel.id}`, problems);
     checkDates(rel.applicability, `relation ${rel.id}`, problems);
+    checkEvidence(rel, `relation ${rel.id}`, problems);
   }
 
   for (const link of pkg.normLinks!) {

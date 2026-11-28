@@ -49,6 +49,12 @@ describe("readGraphPackage", () => {
     ["an impossible validity date format", (p: GraphPackage) => (p.relations[1]!.applicability = { mode: "open_ended", from: "1.1.2005" })],
     ["a value outside 0..1", (p: GraphPackage) => (p.relations[0]!.modelAssessment = { ...counts, score: 1.5 })],
     ["an unknown band", (p: GraphPackage) => (p.relations[0]!.modelAssessment = { ...counts, band: "verified" as never })],
+    ["a checked status without an authored citation", (p: GraphPackage) => {
+      p.relations[0]!.evidence = [{ kind: "model_cited", fundstelle: "§ 59 SGB II", url: null, quellenstand: null }];
+      p.relations[0]!.evidenceStatus = "geprueft";
+    }],
+    ["an unknown evidence kind", (p: GraphPackage) => (p.relations[0]!.evidence = [{ kind: "rumour" as never, fundstelle: "§ 59 SGB II", url: null, quellenstand: null }])],
+    ["evidence linking elsewhere", (p: GraphPackage) => (p.relations[0]!.evidence = [{ kind: "model_cited", fundstelle: "§ 59 SGB II", url: "https://example.org", quellenstand: null }])],
   ])("rejects %s", (_, breakIt) => {
     const broken = structuredClone(pkg);
     breakIt(broken);
@@ -59,6 +65,18 @@ describe("readGraphPackage", () => {
     expect(() => readGraphPackage("hello")).toThrow(/format: unexpected value/);
     expect(() => readGraphPackage({ format: "mappingthelaw-sample-v0", knownAt: "2026-11-23" })).toThrow(/concepts: not a list/);
   });
+});
+
+it("accepts pending evidence of every kind and a checked status with an authored citation", () => {
+  const p = structuredClone(pkg);
+  p.relations[0]!.evidence = [
+    { kind: "model_cited", fundstelle: "§ 59 SGB II (Meldepflicht)", url: "https://www.gesetze-im-internet.de/sgb_2/__59.html", quellenstand: "2026-10-16" },
+    { kind: "concept_norm", fundstelle: "§ 66 SGB I", url: null, quellenstand: null },
+  ];
+  p.relations[0]!.evidenceStatus = "ausstehend";
+  p.relations[1]!.evidence = [{ kind: "authored", fundstelle: "§ 66 Abs. 3 SGB I", url: null, quellenstand: "2026-11-23" }];
+  p.relations[1]!.evidenceStatus = "geprueft";
+  expect(() => readGraphPackage(p)).not.toThrow();
 });
 
 describe("applyEdition", () => {
