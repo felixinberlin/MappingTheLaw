@@ -22,20 +22,38 @@ export interface VoteRelation {
   evidence: readonly VoteCitation[];
 }
 
-/** Fingerprint the proposition and the exact source references that an expert sees. */
+/** Text as an expert reads it: Unicode NFC, any run of white space (incl. NBSP) as one space, trimmed. */
+const text = (value: string) => value.normalize('NFC').replace(/\s+/g, ' ').trim();
+
+/** Code-point order, independent of locale, so the digest is the same everywhere. */
+const byCodePoint = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
+
+/**
+ * Fingerprint the proposition and the exact source references that an expert
+ * sees. It changes with every change of substance (relation, period, scope,
+ * cited location, source date) and with none of presentation: order or
+ * repetition of citations, white space, Unicode form, a null or an empty value
+ * where nothing is stated.
+ */
 export function relationDigest(relation: VoteRelation): string {
   const { s, p, o, applicability: { mode, from, until }, scope, evidence } = relation;
+  const citations = new Map<string, { fundstelle: string; quellenstand: string }>();
+  for (const { fundstelle, quellenstand } of evidence) {
+    const entry = { fundstelle: text(fundstelle), quellenstand: text(quellenstand) };
+    citations.set(jcsJson(entry), entry);
+  }
+  const normalizedScope = scope === undefined ? '' : text(scope);
   const canonical = jcsJson({
     s,
     p,
     o,
     applicability: {
       mode,
-      ...(from === undefined ? {} : { from }),
-      ...(until === undefined ? {} : { until }),
+      ...(from === undefined || from === null ? {} : { from }),
+      ...(until === undefined || until === null ? {} : { until }),
     },
-    ...(scope === undefined ? {} : { scope }),
-    evidence: evidence.map(({ fundstelle, quellenstand }) => ({ fundstelle, quellenstand })),
+    ...(normalizedScope === '' ? {} : { scope: normalizedScope }),
+    evidence: [...citations.keys()].sort(byCodePoint).map((key) => citations.get(key)!),
   });
   return 'sha256:' + sha256Hex(canonical);
 }
