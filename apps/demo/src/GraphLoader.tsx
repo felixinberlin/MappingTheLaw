@@ -1,5 +1,6 @@
 import { useRef, useState } from "preact/hooks";
 import { describeSource, loadGraphText, type GraphSource } from "./graphSource.js";
+import { loadRelease, RELEASE_VERSION } from "./releaseSource.js";
 
 interface Props {
   source: GraphSource;
@@ -12,6 +13,19 @@ interface Props {
 export function GraphLoader({ source, onLoad, onReset, compact = false }: Props) {
   const input = useRef<HTMLInputElement>(null);
   const [problems, setProblems] = useState<string[]>([]);
+  const [loadingRelease, setLoadingRelease] = useState(false);
+
+  const openRelease = async () => {
+    setLoadingRelease(true);
+    try {
+      onLoad(await loadRelease());
+      setProblems([]);
+    } catch (error) {
+      setProblems([`Der Release konnte nicht geladen werden: ${error instanceof Error ? error.message : String(error)}`]);
+    } finally {
+      setLoadingRelease(false);
+    }
+  };
 
   const choose = async (file: File | undefined) => {
     if (!file) return;
@@ -42,6 +56,11 @@ export function GraphLoader({ source, onLoad, onReset, compact = false }: Props)
             onChange={(event) => choose(event.currentTarget.files?.[0])}
           />
         </label>
+        {source.kind !== "release" && (
+          <button type="button" class="control" onClick={openRelease} disabled={loadingRelease}>
+            {loadingRelease ? "Lädt …" : `Gesamten Graphen laden (Release ${RELEASE_VERSION})`}
+          </button>
+        )}
         {source.kind !== "example" && (
           <button type="button" class="control" onClick={() => { setProblems([]); onReset(); }}>
             Beispiel wiederherstellen
@@ -50,7 +69,8 @@ export function GraphLoader({ source, onLoad, onReset, compact = false }: Props)
       </div>
       {!compact && (
         <p class="muted">
-          Ein Graph-Paket (zum Beispiel ein Export aus dem eigenen Wissensstand) ersetzt das Beispiel; eine Fassung
+          Der gesamte Graph kommt aus dem veröffentlichten Release. Ein Graph-Paket (zum Beispiel ein Export aus dem
+          eigenen Wissensstand) ersetzt das Beispiel; eine Fassung
           (Snapshot) wählt aus dem geladenen Graphen die Aussagen aus, die sie enthält. Die Datei bleibt in Ihrem
           Browser. Nichts wird hochgeladen.
         </p>

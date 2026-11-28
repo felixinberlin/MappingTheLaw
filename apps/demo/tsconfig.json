@@ -13,7 +13,9 @@
       "node",
       "vite/client"
     ],
-    "resolveJsonModule": true
+    "resolveJsonModule": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler"
   },
   "include": [
     "scripts/**/*.tsx",

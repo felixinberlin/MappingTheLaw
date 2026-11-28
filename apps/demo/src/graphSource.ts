@@ -12,7 +12,7 @@ export interface GraphSource {
   graph: GraphPackage;
   /** The last full graph; editions always apply to it, never to another edition. */
   base: GraphPackage;
-  kind: "example" | "file" | "edition";
+  kind: "example" | "file" | "edition" | "release";
   /** File name of a loaded graph or edition. */
   fileName?: string;
   /** For an edition: statements it holds that the base graph lacks. */
@@ -63,6 +63,7 @@ export function describeSource(source: GraphSource): string {
   const { graph } = source;
   const size = `${graph.relations.length} Verbindungen, ${graph.concepts.length} Begriffe, Datenstand ${formatDate(graph.knownAt)}`;
   if (source.kind === "example") return `Beispiel „${graph.package}“ (${graph.scope}) · ${size}`;
+  if (source.kind === "release") return `Gesamter Graph, ${graph.package} · ${size}`;
   if (source.kind === "edition") {
     const missing = source.notInGraph ? ` · ${source.notInGraph} Aussagen der Fassung fehlen im Graphen` : "";
     return `Fassung aus ${source.fileName} auf „${source.base.package}“ · ${size}${missing}`;

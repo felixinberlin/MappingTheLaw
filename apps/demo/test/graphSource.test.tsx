@@ -91,3 +91,17 @@ describe("the demo with a loaded graph", () => {
     expect(html).not.toContain('role="img"');
   });
 });
+
+describe("the whole graph from the release", () => {
+  it("loads release 0.1.0 through the core and shows all its relations", async () => {
+    const { loadRelease } = await import("../src/releaseSource.js");
+    const source = await loadRelease();
+    expect(source.kind).toBe("release");
+    expect(source.graph.relations.length + source.graph.normLinks.length).toBe(668);
+    expect(describeSource(source)).toContain("Gesamter Graph, Release 0.1.0");
+  });
+
+  it("offers the release on the start page", () => {
+    expect(renderToString(<App initialRoute="start" />)).toContain("Gesamten Graphen laden (Release 0.1.0)");
+  });
+});
