@@ -16,12 +16,15 @@
     "test": "vitest run",
     "build": "npm run build --workspaces --if-present",
     "dev": "npm run dev -w @mappingthelaw/demo",
-    "check": "npm run typecheck && npm test && npm run build",
+    "check": "npm run typecheck && npm test && npm run validate && npm run build",
     "export:prov": "node scripts/export-prov.mjs",
-    "scan": "node scripts/scan-publish.mjs"
+    "scan": "node scripts/scan-publish.mjs",
+    "validate": "node scripts/validate.mjs",
+    "votes:check": "npm run build -w @mappingthelaw/core --silent && node scripts/votes-check.mjs"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
+    "ajv": "8.20.0",
     "typescript": "5.9.3",
     "vitest": "5.0.1"
   }
