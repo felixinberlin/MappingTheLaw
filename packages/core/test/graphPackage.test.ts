@@ -47,6 +47,8 @@ describe("readGraphPackage", () => {
     ["a norm link outside the package", (p: GraphPackage) => (p.normLinks[0]!.paragraph = "SGB III § 1")],
     ["a duplicate concept", (p: GraphPackage) => p.concepts.push({ ...p.concepts[0]! })],
     ["an impossible validity date format", (p: GraphPackage) => (p.relations[1]!.applicability = { mode: "open_ended", from: "1.1.2005" })],
+    ["a value outside 0..1", (p: GraphPackage) => (p.relations[0]!.modelAssessment = { ...counts, score: 1.5 })],
+    ["an unknown band", (p: GraphPackage) => (p.relations[0]!.modelAssessment = { ...counts, band: "verified" as never })],
   ])("rejects %s", (_, breakIt) => {
     const broken = structuredClone(pkg);
     breakIt(broken);
