@@ -1,0 +1,51 @@
+{
+  "format": "semantic-predicates-v2",
+  "version": "1.2.0",
+  "note": "Relation types outside the four-model round, which pins predicates.json by hash; adding one here leaves model votes untouched. An admitted reviewer asserts them (Studio, scripts/graph-decision.mjs); automation may propose them for review, never review them.",
+  "predicates": [
+    {
+      "id": "exact_match",
+      "description": "Human-reviewed: both entries denote the same concept (a duplicate in the research inventory). Nothing is merged and nothing is inferred transitively.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "identifies",
+      "description": "Subject is a number or file reference that names exactly one object (a person, a household, a case); it says nothing about rights or duties. Added 8 November 2026 for identifiers such as the BG-Nummer and the Kundennummer.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "evidence_for",
+      "description": "Subject is a document or proof that shows the object (a fact, a ground, a requirement) is met; it says nothing about whether the proof suffices in a given case. Added 8 November 2026 (Félix), first for the Arbeitsunfähigkeitsbescheinigung and the wichtiger Grund.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "exception_to",
+      "description": "Subject excludes or excuses the application of the object (e.g. a wichtiger Grund excluding a sanction or Meldeversäumnis) when established; it does not state whether the exception applies in a concrete case. Added 12 November 2026 (CLEAN D1 / Argon Votum).",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    }
+  ]
+}

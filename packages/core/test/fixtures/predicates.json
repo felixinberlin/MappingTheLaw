@@ -1,0 +1,95 @@
+{
+  "format": "semantic-predicates-v2",
+  "version": "2.0.0",
+  "note": "Edit with review: each predicate is a meaning. No predicate is transitive and none is inferred; contradictions belong in the conflict register (TRUST-04), source support in the SEM-03 claim mappings and the pinned sources of each assertion.",
+  "predicates": [
+    {
+      "id": "broader_than",
+      "description": "Subject concept is more general than target; only directly asserted scope, no inferred hierarchy.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "part_of",
+      "description": "Subject concept is a constituent of the target concept in a specified context.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "requires",
+      "description": "Subject process or rule has an explicitly established dependency on target concept.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "triggers",
+      "description": "Subject event/concept may initiate the target process under stated conditions.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "supersedes",
+      "description": "Subject concept version explicitly replaces the target concept version; not automatically a statute repeal.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "governed_by",
+      "description": "Subject concept is governed by a specified local norm key; verify legal interpretation separately.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "norm"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "related_to",
+      "description": "Weak associative relationship without dependency, equivalence or legal inference.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "close_match",
+      "description": "Human-reviewed semantic similarity; no exact equivalence or transitive inference.",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": true
+    }
+  ]
+}
