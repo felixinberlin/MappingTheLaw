@@ -536,3 +536,44 @@ h1:focus:not(:focus-visible) {
   cursor: pointer;
   color: var(--color-link);
 }
+
+/* Date review in the package list */
+
+.date-review {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin: var(--space) 0;
+  padding: 0.75rem var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.date-review label {
+  font-weight: 600;
+}
+
+.date-review input[type="date"],
+.date-clear {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.date-clear {
+  cursor: pointer;
+}
+
+.date-review p {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.date-results:empty {
+  display: none;
+}
