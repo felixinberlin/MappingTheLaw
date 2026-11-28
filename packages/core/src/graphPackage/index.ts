@@ -260,3 +260,80 @@ export function readGraphFile(
   }
   return { kind: "package", package: readGraphPackage(value) };
 }
+
+/** The files of a release (data/releases/<version>/) a reader needs, already parsed. */
+export interface ReleaseFiles {
+  manifest: { release: string; knownAt: string; domain: string };
+  concepts: { id: string; label: string; definition: string | null }[];
+  norms: { key: string; fundstelle: string; title?: string; url: string | null; quellenstand: string | null }[];
+  relations: {
+    id: string;
+    legacyId?: string;
+    s: string;
+    p: string;
+    o: string;
+    applicability: Applicability;
+    evidence: { kind?: PackageEvidence["kind"]; fundstelle: string; url?: string | null; quellenstand: string | null }[];
+    evidenceStatus: "geprueft" | "ausstehend";
+    curation?: { by: "maintainer" };
+  }[];
+  modelAssessments: (ModelAssessment & { relationId: string })[];
+}
+
+/**
+ * Turns a release into a graph package, so any viewer of packages can show a
+ * release. governed_by relations become norm links; a citation without a kind
+ * counts as authored. The package reader then checks the result like any file.
+ */
+export function releaseToPackage(release: ReleaseFiles): GraphPackage {
+  const assessments = new Map(release.modelAssessments.map(({ relationId, ...m }) => [relationId, m]));
+  const zero: ModelAssessment = { asked: 0, answered: 0, agree: 0, carried: 0, reject: 0, counterProposal: 0 };
+  const bare = (end: string) => end.slice(end.indexOf(":") + 1);
+  const governed = new Map<string, string[]>();
+  const relations: PackageRelation[] = [];
+  const normLinks: PackageNormLink[] = [];
+  for (const r of release.relations) {
+    const common = {
+      applicability: r.applicability,
+      modelAssessment: assessments.get(r.id) ?? zero,
+      curation: r.curation ? ("maintainer" as const) : null,
+      expertStatus: "offen" as const,
+    };
+    if (r.p === "governed_by" && r.o.startsWith("norm:")) {
+      const concept = bare(r.s);
+      governed.set(concept, [...(governed.get(concept) ?? []), bare(r.o)]);
+      normLinks.push({ id: r.id, concept, paragraph: bare(r.o), normKey: bare(r.o), ...common });
+      continue;
+    }
+    relations.push({
+      id: r.id,
+      s: bare(r.s),
+      p: r.p,
+      o: bare(r.o),
+      ...common,
+      evidence: r.evidence.map((e) => ({ kind: e.kind ?? "authored", fundstelle: e.fundstelle, url: e.url ?? null, quellenstand: e.quellenstand })),
+      evidenceStatus: r.evidenceStatus,
+    });
+  }
+  // The citation without its parenthetical title: "§ 41a Abs. 3 SGB II (Vorläufige Entscheidung)" → "§ 41a Abs. 3 SGB II".
+  const shortLabel = (fundstelle: string) => fundstelle.replace(/\s*\([^)]*\)\s*$/, "").replace(/\s+/g, " ").trim();
+  return readGraphPackage({
+    format: GRAPH_PACKAGE_FORMAT,
+    package: `Release ${release.manifest.release}`,
+    scope: release.manifest.domain,
+    knownAt: release.manifest.knownAt,
+    source: { repository: "Mapping the Law release", commit: release.manifest.release },
+    note: "Ergebnis der Modellrunden und der Sichtung durch das Projekt. Fachleute haben diese Verbindungen noch nicht geprüft.",
+    concepts: release.concepts.map((c) => ({ id: c.id, label: c.label, definition: c.definition, paragraphs: governed.get(c.id) ?? [] })),
+    norms: release.norms.map((n) => ({
+      paragraph: n.key,
+      label: shortLabel(n.fundstelle),
+      citation: n.fundstelle,
+      title: n.title ?? null,
+      url: n.url,
+      checkedAt: n.quellenstand,
+    })),
+    relations,
+    normLinks,
+  });
+}

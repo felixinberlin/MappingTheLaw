@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import { describe, expect, it } from "vitest";
-import { applyEdition, readGraphFile, readGraphPackage, type GraphPackage } from "../src/index.js";
+import { applyEdition, readGraphFile, readGraphPackage, releaseToPackage, type GraphPackage } from "../src/index.js";
 
 const counts = { asked: 9, answered: 8, agree: 7, carried: 1, reject: 0, counterProposal: 0 };
 const pkg: GraphPackage = {
@@ -110,5 +110,56 @@ describe("readGraphFile", () => {
 
   it("needs a base graph for an edition", () => {
     expect(() => readGraphFile(snapshot(["r1"]))).toThrow(/needs a loaded graph/);
+  });
+});
+
+describe("releaseToPackage", () => {
+  const release = {
+    manifest: { release: "0.1.0", knownAt: "2026-11-23", domain: "test" },
+    concepts: [
+      { id: "A", label: "Meldeaufforderung", definition: null },
+      { id: "B", label: "Versagung", definition: null },
+    ],
+    norms: [{ key: "sgb2_59", fundstelle: "§ 59 SGB II (Meldepflicht)", url: "https://www.gesetze-im-internet.de/sgb_2/__59.html", quellenstand: "2026-11-23" }],
+    relations: [
+      {
+        id: "rel:sha256:" + "a".repeat(64),
+        s: "concept:A",
+        p: "requires",
+        o: "concept:B",
+        applicability: { mode: "atemporal" },
+        evidence: [{ fundstelle: "§ 66 Abs. 3 SGB I", quellenstand: "2026-11-23" }],
+        evidenceStatus: "geprueft" as const,
+        curation: { by: "maintainer" as const },
+      },
+      {
+        id: "rel:sha256:" + "b".repeat(64),
+        s: "concept:A",
+        p: "governed_by",
+        o: "norm:sgb2_59",
+        applicability: { mode: "atemporal" },
+        evidence: [],
+        evidenceStatus: "ausstehend" as const,
+      },
+    ],
+    modelAssessments: [{ relationId: "rel:sha256:" + "a".repeat(64), ...counts }],
+  };
+
+  it("turns relations, governed_by links, norms and assessments into a valid package", () => {
+    const p = releaseToPackage(release);
+    expect(p.relations).toHaveLength(1);
+    expect(p.normLinks).toEqual([expect.objectContaining({ concept: "A", paragraph: "sgb2_59", normKey: "sgb2_59" })]);
+    expect(p.concepts.find((c) => c.id === "A")!.paragraphs).toEqual(["sgb2_59"]);
+    expect(p.norms[0]).toMatchObject({ label: "§ 59 SGB II", citation: "§ 59 SGB II (Meldepflicht)" });
+    expect(p.relations[0]).toMatchObject({ curation: "maintainer", evidenceStatus: "geprueft", modelAssessment: counts });
+  });
+
+  it("reads a citation without kind as authored", () => {
+    expect(releaseToPackage(release).relations[0]!.evidence![0]!.kind).toBe("authored");
+  });
+
+  it("gives a relation without assessment zero counts instead of inventing them", () => {
+    const p = releaseToPackage({ ...release, modelAssessments: [] });
+    expect(p.relations[0]!.modelAssessment.answered).toBe(0);
   });
 });
