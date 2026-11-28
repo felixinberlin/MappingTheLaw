@@ -42,7 +42,7 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 
 | Teil | Inhalt |
 | --- | --- |
-| `packages/core` | Graphmodell, Prüfprotokoll (Trust Ledger), Zitationsparser, Statusregeln der Fachabstimmung |
+| `packages/core` | Graphmodell, Prüfprotokoll (Trust Ledger), Zitationsparser, Statusregeln der Fachabstimmung. Begonnen: Zitationsparser und Prüfung auf Versprechenswörter |
 | `schemas/` | Offenes Austauschformat (JSON Schema) |
 | `data/` | Versionierte Graph-Releases, nach Rechteprüfung |
 | `apps/explorer` | Oberfläche zum Erkunden, Abstimmen und Vorschlagen |

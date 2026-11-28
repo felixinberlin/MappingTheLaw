@@ -127,6 +127,8 @@ npm run validate -- data/votes   # nur Stimmen
 
 **Ziel:** `packages/core` enthält die Logik aus `knowledge`, **ohne** eingebaute Daten. Daten kommen als Parameter herein.
 
+**Stand 28.11.2026:** `packages/core` (`@mappingthelaw/core`, privat) enthält den Zitationsparser und die Prüfung auf Versprechenswörter, unverändert übernommen (Quellen-Commit im Commit-Text) und getestet. Die Demo nutzt die Prüfung bereits in ihren Tests. Zwei bekannte Grenzen des Parsers sind als Tests festgehalten: Bereiche wie „§§ 60–67“ lassen Paragraphen mit Buchstaben (§ 65a) aus, und Artikel („Art. 13 DSGVO“) werden nicht erkannt.
+
 **Voraussetzung:** Freigabe der Quelle (E15, siehe [oben](#voraussetzung-rechte-an-den-quellen)).
 
 **Warum der Umbau nötig ist:** Fünf Module in `knowledge/src/knowledge` importieren JSON aus `content/` direkt: `plainWords`, `conceptIdentity`, `conceptTable`, `graphTables` und `appGraph`. Die übrigen Kernmodule nennen `content/`-Pfade nur in Kommentaren und sind schon rein. Im Kern dürfen nur Funktionen stehen, die Daten übergeben bekommen, sonst stünden Daten vor ihrer Rechteprüfung im Repository. Das Muster, an einem echten Modul:
