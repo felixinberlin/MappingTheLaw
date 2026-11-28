@@ -18,14 +18,69 @@
       "pattern": "\\S"
     },
     "quellenstand": {
-      "type": "string",
-      "format": "date",
-      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
     "note": {
       "type": "string",
       "minLength": 1,
       "pattern": "\\S"
+    },
+    "kind": {
+      "enum": [
+        "authored",
+        "model_cited",
+        "concept_norm"
+      ],
+      "description": "Absent or authored: checked against the statute text (an expert's citation in a vote is always this); model_cited: named by a model for this relation, not checked; concept_norm: norm of one of the concepts, no citation for the relation."
+    },
+    "url": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://www\\.gesetze-im-internet\\.de/"
+        },
+        {
+          "type": "null"
+        }
+      ]
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "not": {
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "model_cited",
+                "concept_norm"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "quellenstand": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    }
+  ]
 }

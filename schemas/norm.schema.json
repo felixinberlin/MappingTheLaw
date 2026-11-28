@@ -26,14 +26,28 @@
       "pattern": "\\S"
     },
     "url": {
-      "type": "string",
-      "format": "uri",
-      "pattern": "^https://"
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
     "quellenstand": {
-      "type": "string",
-      "format": "date",
-      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
     },
     "quote": {
       "type": "string",

@@ -11,7 +11,8 @@
     "o",
     "origin",
     "applicability",
-    "evidence"
+    "evidence",
+    "evidenceStatus"
   ],
   "properties": {
     "id": {
@@ -19,7 +20,9 @@
     },
     "legacyId": {
       "type": "string",
-      "pattern": "^ledger:[0-9a-f]{64}$"
+      "minLength": 1,
+      "pattern": "\\S",
+      "description": "Id of the statement in the maintainer's knowledge repository."
     },
     "s": {
       "$ref": "#/$defs/endpoint"
@@ -44,7 +47,7 @@
       "items": {
         "$ref": "evidence.schema.json"
       },
-      "minItems": 1,
+      "minItems": 0,
       "uniqueItems": true
     },
     "scope": {
@@ -69,6 +72,13 @@
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         }
       }
+    },
+    "evidenceStatus": {
+      "enum": [
+        "geprueft",
+        "ausstehend"
+      ],
+      "description": "geprueft only with at least one authored citation; ausstehend while no checked citation exists."
     }
   },
   "$defs": {
@@ -78,7 +88,7 @@
     },
     "endpoint": {
       "type": "string",
-      "pattern": "^(concept:[A-Za-z0-9][A-Za-z0-9_-]*|norm:[a-z0-9_]+)$"
+      "pattern": "^(concept:[A-Za-z0-9][A-Za-z0-9_.-]*|norm:[a-z0-9_]+)$"
     },
     "predicate": {
       "type": "string",
@@ -154,5 +164,40 @@
         }
       ]
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "evidenceStatus": {
+            "const": "geprueft"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "contains": {
+              "type": "object",
+              "not": {
+                "required": [
+                  "kind"
+                ],
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "model_cited",
+                      "concept_norm"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }
