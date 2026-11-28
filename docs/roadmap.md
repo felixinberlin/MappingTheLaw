@@ -318,6 +318,8 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 ## M5 Erster Beispiel-Release
 
+**Stand 28.11.2026:** Release [0.1.0](../data/releases/0.1.0/) enthält nach Entscheidung des Maintainers den **gesamten** aktuellen Graphen (262 Begriffe, 186 Normen, 668 Verbindungen), nicht nur das Mitwirkungspaket; das bleibt das kleine Beispiel in der Demo. Belege: Fundstellen, die Modelle für eine Verbindung genannt haben (`model_cited`, 234 Verbindungen), sonst die Normen der Begriffe (`concept_norm`), jeweils mit `evidenceStatus: ausstehend`. Offen bis zum Abschluss: ELI-Kennungen (`unresolved`), signierter Tag (E7), Teilprüfung der Rechte (E8).
+
 **Ziel:** Ein kleiner, rechtlich unbedenklicher Release, den jede Anwendung einbinden kann.
 
 **Inhalt:** Mitwirkungspflichten nach §§ 60–67 und § 65a SGB I (feste Normliste). Normverweise, eigene Beschreibungen und Verbindungen.

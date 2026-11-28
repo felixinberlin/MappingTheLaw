@@ -10,6 +10,10 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgrap
 >
 > Den Graphen haben bisher Sprachmodelle erarbeitet; Fachleute haben ihn noch nicht geprüft.
 
+## Daten
+
+Release [0.1.0](data/releases/0.1.0/) enthält den gesamten aktuellen Graphen im offenen Austauschformat (262 Begriffe, 186 Normen, 668 Verbindungen, CC BY 4.0). Er ist das Ergebnis von Modellrunden und der Sichtung durch das Projekt; Fachleute haben ihn noch nicht geprüft. Details: [data/README.md](data/README.md).
+
 ## So wächst der Graph
 
 Das Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I) als Diagramm, erzeugt aus den Daten: Jede Linie ist genau eine Verbindung aus dem Graphen. Er wächst vom am stärksten verbundenen Begriff aus, eine Verbindung pro Schritt. Alle Bewertungen stammen bisher aus Modellrunden und der Sichtung durch das Projekt, nicht von Fachleuten.
