@@ -58,16 +58,38 @@ export type VoteProblem =
   | 'predicate_required'
   | 'predicate_unchanged'
   | 'scope_required'
-  | 'case_data_suspected';
+  | 'case_data_suspected'
+  | 'unknown_expert';
 
 const casePatterns = [
   /\b\d{3}[A-Z]\d{6}\b/i,
   /\b(?:Kundennummer|BG[- ]?Nummer|Aktenzeichen)\s*[:=]\s*(?=[0-9A-Z/-]*\d)[0-9A-Z/-]{4,}\b/i,
   /\b(?:geb(?:\.|oren)(?:\s+am)?|Geburtsdatum\s*:?)\s*(?:\d{1,2}\.\s*\d{1,2}\.\s*\d{2,4}|\d{4}-\d{2}-\d{2})/i,
-  /(?:^|[^\p{L}])(?:[\p{Lu}][\p{L}-]*(?:straße|str\.|gasse|platz|weg|allee)|[\p{Lu}][\p{L}-]*(?:\s+[\p{Lu}][\p{L}-]*)*\s+(?:Straße|Weg|Allee|Platz|Gasse))\s+\d+[a-z]?\b/u,
   /\bDE\d{2}(?: ?\d{4}){4} ?\d{2}\b/i,
   /\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/,
+  // Phone numbers: German (0176 1234567, 030/1234567) and international (+49 30 1234567).
+  /(?:\+49|\b0049)[\s/-]?[1-9]\d{1,4}[\s/-]?\d{3,}/,
+  /(?<![\d.-])\b0[1-9]\d{1,4}[\s/-]?\d{4,}\b/,
 ];
+
+const street =
+  /(?:^|[^\p{L}])([\p{Lu}][\p{L}-]*(?:straße|str\.|gasse|platz|weg|allee)|[\p{Lu}][\p{L}-]*(?:\s+[\p{Lu}][\p{L}-]*)*\s+(?:Straße|Weg|Allee|Platz|Gasse))\s+(\d+[a-z]?)\b/gu;
+/** Compounds on -weg or -platz that are legal or everyday terms, not addresses. */
+const notAStreet = /^(?:Rechts|Arbeits|Fahrt|Heim|Verwaltungs|Bildungs|Dienst|Pendel|Lösungs|Zahlungs|Ausbildungs|Studien)(?:weg|platz)$/u;
+/** A number that measures something or counts an instance is no house number. */
+const measureAfter = /^(?:[.,]\d|\.\s*\p{Lu}\p{Ll}*\s*Instanz|\s*(?:km|m\b|Meter|Kilometer|Std\.?|Stunden?|Minuten?|Min\.|h\b|%|Euro|EUR|€|Tage?n?|Wochen?|Monate?n?|Instanz))/u;
+
+function hasStreetAddress(value: string): boolean {
+  for (const match of value.matchAll(street)) {
+    const name = match[1]!;
+    const after = value.slice(match.index! + match[0].length);
+    if (notAStreet.test(name) || measureAfter.test(after)) continue;
+    return true;
+  }
+  return false;
+}
+
+const looksLikeCaseData = (value: string) => casePatterns.some((pattern) => pattern.test(value)) || hasStreetAddress(value);
 
 /** Semantic checks after schema validation. A match in free text requires review. */
 export function validateVote(
@@ -87,7 +109,7 @@ export function validateVote(
   }
   if (choice === 'eingrenzen' && !scopeNote?.trim()) problems.push('scope_required');
   if ([comment, scopeNote, citation?.fundstelle, citation?.note].some(
-    value => value !== undefined && casePatterns.some(pattern => pattern.test(value)),
+    value => value !== undefined && looksLikeCaseData(value),
   )) problems.push('case_data_suspected');
   return problems;
 }
@@ -200,7 +222,11 @@ export function tallyRelation(
       continue;
     }
     const expert = Object.hasOwn(experts, vote.expertId) ? experts[vote.expertId] : undefined;
-    if (!expert) continue;
+    if (!expert) {
+      // Never drop a vote silently: an unknown pseudonym is reported.
+      invalid.push({ voteId: vote.id, problems: ['unknown_expert'] });
+      continue;
+    }
     const entry = { vote, expert };
     if (vote.relationDigest !== digest) stale.push(entry);
     else if (!expert.verified) hints.push(entry);

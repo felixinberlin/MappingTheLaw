@@ -134,7 +134,8 @@ Nachweise (Mails, Ausweise, Bestätigungen) werden nach der Prüfung gelöscht u
 - **Rechtsgrundlage:** Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) mit Information nach Art. 13 DSGVO: was veröffentlicht wird, wo, wie lange, wie man widerruft.
 - **Löschen trotz Git:** Eine Git-Historie lässt sich praktisch nicht zurücknehmen. Deshalb steht im Repository nur das Pseudonym. Bei Widerruf (Art. 7 Abs. 3) oder Löschwunsch (Art. 17) löschen die Maintainer die Zuordnung und ersetzen einen veröffentlichten Namen durch das Pseudonym. Die Stimme bleibt ohne Personenbezug für die Maintainer erhalten oder wird, wenn gewünscht, entfernt und im nächsten Release nicht mehr gezählt.
 - **Einreichung durch Maintainer:** Stimmen werden von Maintainern committet, nicht von den Fachleuten selbst. So steht kein persönliches GitHub-Konto dauerhaft in der Historie.
-- **Keine Falldaten:** Freitextfelder werden automatisch auf BG- und Kundennummern, Aktenzeichen, Geburtsdaten und Anschriften geprüft, danach von einem Maintainer gelesen.
+- **Keine Falldaten:** Freitextfelder werden automatisch auf BG- und Kundennummern, Aktenzeichen, Geburtsdaten, Anschriften, Telefonnummern, IBAN und E-Mail-Adressen geprüft, danach von einem Maintainer gelesen. Rechtliche Begriffe wie „Arbeitsweg 2,5 Stunden“ oder „Rechtsweg“ gelten nicht als Anschrift.
+- **Keine stillen Verluste:** Eine Stimme mit einem Pseudonym, das nicht im Register steht, erscheint in der Auswertung als ungültig (`unknown_expert`), statt zu verschwinden.
 
 ## Erklärung zur Stimme (Entwurf, wird fachlich geprüft)
 
