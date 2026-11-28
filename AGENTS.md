@@ -9,7 +9,7 @@ Guide for coding agents and humans. Read [README.md](README.md) and [docs/vision
 - Never commit real case data, letters, names, customer or BG numbers, credentials, `.env` files or binary case documents. Examples and tests are synthetic (e.g. "Max Mustermann", `123D456789`).
 - Never commit funding, eligibility, income or personal planning material. That lives outside this repo (`~/felixinberlin/mappingthelaw-notes/`, not versioned, and `~/felixinberlin/jobcenter-hilfe/docs/business/`).
 - No third-party protected text (commentaries, textbooks). Statutes are free (§ 5 UrhG); BA guidance and other material only after a recorded rights check.
-- Before any push, scan the commits being pushed, not just the current tree, for the items above.
+- Before any push, scan the commits being pushed, not just the current tree, for the items above: `npm run scan -- --range origin/main..main` (or the range you are about to push). It must report 0 blocking findings; read every WARN line yourself.
 
 ## Git
 
@@ -62,6 +62,7 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm test` | Vitest, once, offline |
 | `npm run build` | build every workspace (the demo into `apps/demo/dist`) |
 | `npm run check` | typecheck, tests, build; run before every commit and before every merge into `future-main` |
+| `npm run scan -- --range <a>..<b>` | pre-push scan of the commits in the range; exit code 1 on any blocking finding |
 | `npm run dev` | start the demo (`apps/demo`) with Vite on `http://localhost:5173`; only when the task needs a running server |
 
 **Diagram frames.** `npm run frames -w @mappingthelaw/demo` writes every growth step as SVG into `apps/demo/frames/` (not tracked). The images in `docs/images/` are generated too and a test keeps them in sync with the data; after changing the data or the diagram, regenerate them:
