@@ -4,6 +4,7 @@
 import { describe, expect, it } from 'vitest';
 import { editionOf, type EditionStatement } from '../src/knowledge/graphEdition.js';
 import { matchSnapshot, readSnapshot, SNAPSHOT_FORMAT } from '../src/knowledge/graphSnapshot.js';
+import { baseTuning, tunedEdition, type ProfilesFile } from '../src/knowledge/graphTuning.js';
 import type { GraphProfile, TruthScoring } from '../src/knowledge/weightedTruth.js';
 
 const scoring: TruthScoring = {
@@ -38,6 +39,18 @@ describe('a snapshot edition', () => {
   });
   it('requires a statement list for a snapshot edition', () => {
     expect(() => editionOf(statements, { profile, scoring, symmetric: new Set() })).toThrow('statement list');
+  });
+
+  it('tunes model scores without changing the snapshot membership', () => {
+    const file: ProfilesFile = { active: 'ext', profiles: { ext: profile }, scoring };
+    const base = baseTuning(file);
+    const tuned = tunedEdition(file, { ...base, modelCap: 0.25 });
+    expect(tuned.profile).toMatchObject({ accept: 'snapshot', snapshot: 'ext' });
+    const changed = editionOf(statements, {
+      ...tuned, symmetric: new Set(), snapshot: new Set(['kept', 'weak']),
+    });
+    expect(changed.accepted.map(row => row.id)).toEqual(out.accepted.map(row => row.id));
+    expect(changed.accepted[1].t).toBeLessThan(out.accepted[1].t!);
   });
 });
 

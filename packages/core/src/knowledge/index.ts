@@ -1,11 +1,16 @@
 // SPDX-License-Identifier: Apache-2.0
 export * from "./agentConsensus.js";
+export * from "./conceptIdentity.js";
 export * from "./evidenceGate.js";
 export * from "./graphEdition.js";
 export * from "./graphMetrics.js";
+export * from "./graphProposal.js";
 export * from "./graphSnapshot.js";
+export * from "./graphTables.js";
+export * from "./graphTuning.js";
 export * from "./semanticCandidates.js";
 export * from "./semanticConcept.js";
+export * from "./semanticGraph.js";
 export * from "./semanticImpact.js";
 export * from "./semanticMerge.js";
 export * from "./semanticRelations.js";
