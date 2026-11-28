@@ -78,6 +78,19 @@ Die Demo zeigt nur diesen Bildschirm, ohne Abstimmen. Ein Klick auf eine Verbind
 
 Die Enthaltung (`enthalten`) bleibt im Datenformat erhalten, braucht in der ersten Oberfläche aber keinen eigenen Knopf.
 
+## Diagramm (`#diagramm`)
+
+Das Prüfpaket gibt es auch als Diagramm. Es wird aus denselben Daten erzeugt wie die Liste, nicht gezeichnet: Jede Linie ist genau eine Verbindung oder Zuordnung aus den Daten, und ein Test stellt sicher, dass nichts hinzukommt oder fehlt.
+
+- **Aufbau:** oben eine Zeile mit den Paragraphen, darunter die Begriffe beim Paragraphen, zu dem sie gehören. Pfeile zeigen vom Subjekt zum Objekt; symmetrische Beziehungsarten („hängt zusammen mit“) haben keinen Pfeil. Gestrichelt: „ist geregelt in“ (Begriff → Paragraph). Kräftig und farbig: Modelle uneinig.
+- **Wachstum:** Schritt 0 zeigt einen einzigen Begriff, den am stärksten verbundenen, vor der blassen Paragraphenzeile. Jeder Schritt fügt eine Verbindung hinzu, vom Start aus nach außen; die zuletzt hinzugekommene ist hervorgehoben. Die Positionen ändern sich nie, deshalb passen alle Bilder einer Folge genau übereinander. Die Reihenfolge folgt der Struktur des Graphen, nicht einer Zeitachse, weil die Daten keine Zeitpunkte je Verbindung haben.
+- **Bildunterschrift im Bild:** Paket, Datenstand, Schritt und „keine Fachprüfung“ stehen in jedem Bild, damit jeder Screenshot für sich verständlich bleibt.
+- **Export:** „Als SVG herunterladen“ speichert den aktuellen Schritt mit festen Farben.
+
+Ideen für die Dokumentation: eine Bildfolge „wie der Graph wächst“ für das README, und daraus ein kurzes Video. Die Bilder lassen sich später automatisch erzeugen (ein Skript ruft jeden Schritt auf und speichert ihn), echte Zeitpunkte könnten aus der Geschichte von `knowledge` kommen.
+
+Bekannte Schwäche: Verbinden zwei Verbindungen dasselbe Begriffspaar, überlagern sich ihre Beschriftungen.
+
 ## Später
 
 - Fortschritt je Person („Meine Beiträge“), sobald es Freiwillige gibt.
