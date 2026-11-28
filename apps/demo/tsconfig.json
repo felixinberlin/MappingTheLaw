@@ -12,9 +12,11 @@
     "types": [
       "node",
       "vite/client"
-    ]
+    ],
+    "resolveJsonModule": true
   },
   "include": [
+    "src/**/*.json",
     "src/**/*.ts",
     "src/**/*.tsx",
     "test/**/*.ts",
