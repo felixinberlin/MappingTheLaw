@@ -54,9 +54,9 @@ describe("first-parent vote file history", () => {
     const merge = git(["rev-parse", "HEAD"]);
     const history = readVoteHistory(directory);
     expect([...history.entries()]).toEqual([
-      [z, { order: 1, introducedIn: first, lastChangedCommit: first }],
-      [a, { order: 2, introducedIn: merge, lastChangedCommit: merge }],
-      [b, { order: 3, introducedIn: merge, lastChangedCommit: merge }],
+      [z, { order: 1, introducedIn: first, introducedPath: z, lastChangedCommit: first }],
+      [a, { order: 2, introducedIn: merge, introducedPath: a, lastChangedCommit: merge }],
+      [b, { order: 3, introducedIn: merge, introducedPath: b, lastChangedCommit: merge }],
     ]);
     expect(readVoteHistory(directory, first).has(b)).toBe(false);
     expect(readVoteHistory(directory, earlierSideCommit).get(b)?.order).toBe(1);
@@ -72,15 +72,15 @@ describe("first-parent vote file history", () => {
     const second = commit("add another vote");
     write(a, '{"changed":true}\n');
     const edit = commit("edit the first file");
-    expect(readVoteHistory(directory).get(a)).toEqual({ order: 1, introducedIn: first, lastChangedCommit: edit });
+    expect(readVoteHistory(directory).get(a)).toEqual({ order: 1, introducedIn: first, introducedPath: a, lastChangedCommit: edit });
     rmSync(join(directory, a));
     commit("remove the first file");
     write(a);
     const reintroduced = commit("add the first path again");
     write(votePath("untracked"));
     expect([...readVoteHistory(directory)]).toEqual([
-      [b, { order: 2, introducedIn: second, lastChangedCommit: second }],
-      [a, { order: 3, introducedIn: reintroduced, lastChangedCommit: reintroduced }],
+      [b, { order: 2, introducedIn: second, introducedPath: b, lastChangedCommit: second }],
+      [a, { order: 3, introducedIn: reintroduced, introducedPath: a, lastChangedCommit: reintroduced }],
     ]);
   });
 });

@@ -124,6 +124,16 @@ describe("export:prov script", () => {
     expect(run().stdout).toBe(first.stdout);
   });
 
+  it("still exports a vote whose file was later moved to another folder", () => {
+    mkdirSync(join(repo, "data/votes/archive"), { recursive: true });
+    git("mv", "data/votes/2026/vote-0001.json", "data/votes/archive/vote-0001.json");
+    git("commit", "-qm", "chore: move vote");
+    writeRelease([{ ...vote, sequence: 1 }]);
+    const result = run();
+    expect(result.status, result.stderr).toBe(0);
+    expect(result.stdout).toContain("mtl:gitCommit");
+  });
+
   it("refuses a release vote that differs from the vote recorded in Git", () => {
     writeRelease([{ ...vote, choice: "zustimmen", sequence: 1 }]);
     const result = run();

@@ -64,7 +64,7 @@ function gitOrigins(repository, revision, votes) {
     const { sequence, ...submitted } = vote;
     const entry = byId.get(submitted.id);
     if (!entry) throw new Error("No tracked source file for a release vote.");
-    const original = parse(git("show", entry.introducedIn + ":" + entry.path), "the vote source in Git");
+    const original = parse(git("show", entry.introducedIn + ":" + (entry.introducedPath ?? entry.path)), "the vote source in Git");
     if (!isDeepStrictEqual(original, submitted)) throw new Error("Release vote differs from the originally recorded vote.");
     const timestamp = new Date(git("show", "-s", "--format=%cI", entry.introducedIn).trim());
     if (!Number.isFinite(timestamp.getTime())) throw new Error("Invalid Git committer time.");
