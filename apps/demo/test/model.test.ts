@@ -51,8 +51,8 @@ describe("statement", () => {
   });
 
   it("falls back to the raw relation type it does not know", () => {
-    expect(statement(sample, rel("r", "close_match", 1, 1))).toBe("„Versagung“ – close_match – „Aufforderung zur Mitwirkung“.");
-    expect(predicateLabel("close_match")).toBe("close_match");
+    expect(statement(sample, rel("r", "unknown_type", 1, 1))).toBe("„Versagung“ – unknown_type – „Aufforderung zur Mitwirkung“.");
+    expect(predicateLabel("unknown_type")).toBe("unknown_type");
   });
 });
 

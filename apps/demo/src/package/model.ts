@@ -2,23 +2,10 @@
 // function here is unit-tested in test/model.test.ts.
 
 import type { Applicability, ModelAssessment, Sample, SampleNorm, SampleRelation } from "../sample/types.js";
-
-interface PredicateText {
-  /** Short label for the list, e.g. "setzt voraus". */
-  short: string;
-  /** Sentence with placeholders {s} and {o}. */
-  sentence: string;
-}
-
-const PREDICATES: Record<string, PredicateText> = {
-  requires: { short: "setzt voraus", sentence: "{s} setzt {o} voraus." },
-  related_to: { short: "hängt zusammen mit", sentence: "{s} hängt mit {o} zusammen." },
-  broader_than: { short: "umfasst", sentence: "{s} ist der Oberbegriff zu {o}." },
-  part_of: { short: "ist Teil von", sentence: "{s} ist Teil von {o}." },
-};
+import { predicateInfo } from "./predicates.js";
 
 export function predicateLabel(p: string): string {
-  return PREDICATES[p]?.short ?? p;
+  return predicateInfo(p)?.short ?? p;
 }
 
 export function conceptLabel(sample: Sample, id: string): string {
@@ -29,7 +16,7 @@ export function conceptLabel(sample: Sample, id: string): string {
 export function statement(sample: Sample, rel: SampleRelation): string {
   const s = `„${conceptLabel(sample, rel.s)}“`;
   const o = `„${conceptLabel(sample, rel.o)}“`;
-  const template = PREDICATES[rel.p]?.sentence ?? `{s} – ${rel.p} – {o}.`;
+  const template = predicateInfo(rel.p)?.sentence ?? `{s} – ${rel.p} – {o}.`;
   return template.replace("{s}", s).replace("{o}", o);
 }
 
