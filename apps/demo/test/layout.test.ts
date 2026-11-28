@@ -84,9 +84,9 @@ describe("layout", () => {
 
   it("puts concepts under the paragraph they are governed by when the data says so", () => {
     const column = assignColumns(sample);
-    expect(column.get("DEC_REFUSAL_SGBI_66")).toBe("66");
-    expect(column.get("CONCEPT_NACHHOLUNG_MITWIRKUNG")).toBe("67");
-    expect(byId.get("DEC_REFUSAL_SGBI_66")!.x).toBe(byId.get(normNodeId("66"))!.x);
+    expect(column.get("DEC_REFUSAL_SGBI_66")).toBe("SGB I § 66");
+    expect(column.get("CONCEPT_NACHHOLUNG_MITWIRKUNG")).toBe("SGB I § 67");
+    expect(byId.get("DEC_REFUSAL_SGBI_66")!.x).toBe(byId.get(normNodeId("SGB I § 66"))!.x);
   });
 });
 

@@ -14,12 +14,12 @@
       "label": "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
       "definition": "Formular/Anlage zur Ermittlung und Angabe von Bedarfen für Unterkunft und Heizung im Rahmen von Anträgen nach dem Zweiten Buch Sozialgesetzbuch (SGB II).",
       "paragraphs": [
-        "60",
-        "61",
-        "62",
-        "63",
-        "64",
-        "65"
+        "SGB I § 60",
+        "SGB I § 61",
+        "SGB I § 62",
+        "SGB I § 63",
+        "SGB I § 64",
+        "SGB I § 65"
       ]
     },
     {
@@ -27,7 +27,7 @@
       "label": "Angabe von Tatsachen",
       "definition": "Pflicht von Antragstellern und Leistungsempfängern, alle für die Sozialleistung erheblichen Tatsachen wahrheitsgemäß und vollständig anzugeben sowie Änderungen unverzüglich mitzuteilen.",
       "paragraphs": [
-        "60"
+        "SGB I § 60"
       ]
     },
     {
@@ -35,12 +35,12 @@
       "label": "Anlage EK – Einkommen einer Person der Bedarfsgemeinschaft ab 15 Jahren",
       "definition": "Zusatzformular (Anlage) zur Auskunft und zum Nachweis über das Einkommen einer Person ab 15 Jahren innerhalb einer Bedarfsgemeinschaft für den Anspruch auf Sozialleistungen nach dem SGB II.",
       "paragraphs": [
-        "60",
-        "61",
-        "62",
-        "63",
-        "64",
-        "65"
+        "SGB I § 60",
+        "SGB I § 61",
+        "SGB I § 62",
+        "SGB I § 63",
+        "SGB I § 64",
+        "SGB I § 65"
       ]
     },
     {
@@ -48,12 +48,12 @@
       "label": "Anlage VM – Vermögen der Personen der Bedarfsgemeinschaft",
       "definition": "Zusatzformular (Anlage) zum Hauptantrag, in dem die antragstellende Person das Vermögen aller Personen der Bedarfsgemeinschaft angibt und belegt (Konten, Bargeld, Geldanlagen, Versicherungen, Grundstücke, Fahrzeuge, sonstige Werte, Schenkungen).",
       "paragraphs": [
-        "60",
-        "61",
-        "62",
-        "63",
-        "64",
-        "65"
+        "SGB I § 60",
+        "SGB I § 61",
+        "SGB I § 62",
+        "SGB I § 63",
+        "SGB I § 64",
+        "SGB I § 65"
       ]
     },
     {
@@ -61,7 +61,7 @@
       "label": "Aufwendungsersatz für Mitwirkungshandlungen",
       "definition": "Möglichkeit auf Antrag Ersatz notwendiger Auslagen und Verdienstausfalls für Mitwirkungen nach §§ 61, 62 SGB I zu erhalten. Bei persönlichem Erscheinen nur in Härtefällen.",
       "paragraphs": [
-        "65a"
+        "SGB I § 65a"
       ]
     },
     {
@@ -69,7 +69,7 @@
       "label": "Recht auf Verweigerung von Angaben bei Verfolgungsgefahr",
       "definition": "Recht zur Verweigerung von Auskünften, wenn die Angaben den Betroffenen oder ihm nahestehende Personen der Gefahr einer straf- oder ordnungswidrigkeitenrechtlichen Verfolgung aussetzen würden.",
       "paragraphs": [
-        "65"
+        "SGB I § 65"
       ]
     },
     {
@@ -77,7 +77,7 @@
       "label": "Bezeichnung von Beweismitteln und Vorlage von Beweisurkunden",
       "definition": "Pflicht zur Bezeichnung von Beweismitteln sowie zur Vorlage oder Zustimmung der Vorlage von leistungserheblichen Beweisurkunden (z. B. Kontoauszüge, Bescheinigungen).",
       "paragraphs": [
-        "60"
+        "SGB I § 60"
       ]
     },
     {
@@ -85,7 +85,7 @@
       "label": "Mitwirkungspflichten",
       "definition": "Gesetzliche Pflicht des Antragstellers oder Leistungsberechtigten, erhebliche Tatsachen anzugeben, Änderungen unverzüglich mitzuteilen, Beweismittel vorzulegen oder zu Untersuchungen zu erscheinen.",
       "paragraphs": [
-        "60"
+        "SGB I § 60"
       ]
     },
     {
@@ -93,12 +93,12 @@
       "label": "Mitwirkungspflichten und Datenschutz",
       "definition": "Gesetzliche Pflicht zur unverzüglichen Mitteilung von Änderungen bezüglich Einnahmen oder Aufnahme einer Erwerbstätigkeit sowie Rechtshinweise zur Datenerhebung.",
       "paragraphs": [
-        "60",
-        "61",
-        "62",
-        "63",
-        "64",
-        "65"
+        "SGB I § 60",
+        "SGB I § 61",
+        "SGB I § 62",
+        "SGB I § 63",
+        "SGB I § 64",
+        "SGB I § 65"
       ]
     },
     {
@@ -106,7 +106,7 @@
       "label": "Nachholung der Mitwirkung und nachträgliche Leistung",
       "definition": "Möglichkeit der Ermessensentscheidung der Behörde, versagte oder entzogene Leistungen für die Vergangenheit nachträglich ganz oder teilweise zu erbringen, nachdem die fehlende Mitwirkungshandlung vollständig nachgeholt wurde.",
       "paragraphs": [
-        "67"
+        "SGB I § 67"
       ]
     },
     {
@@ -114,7 +114,7 @@
       "label": "Persönliches Erscheinen",
       "definition": "Aufforderung zur mündlichen Erörterung oder Vornahme anderer notwendiger Maßnahmen im Jobcenter zwecks Sachverhaltsaufklärung oder Identitätsprüfung.",
       "paragraphs": [
-        "61"
+        "SGB I § 61"
       ]
     },
     {
@@ -122,7 +122,7 @@
       "label": "Rechtsfolgenbelehrung",
       "definition": "Schriftlicher Hinweis im Schreiben, welche Folge eintreten kann, wenn eine Pflicht nicht erfüllt wird. Ohne vorherige schriftliche Belehrung dürfen Leistungen wegen fehlender Mitwirkung nicht versagt werden (§ 66 Abs. 3 SGB I); auch Minderungen setzen eine Belehrung oder Kenntnis der Folgen voraus.",
       "paragraphs": [
-        "66"
+        "SGB I § 66"
       ]
     },
     {
@@ -130,7 +130,7 @@
       "label": "Pflicht zur Vorlage von Kontoauszügen",
       "definition": "Auskunfts- und Mitwirkungspflicht der Mitglieder einer Bedarfsgemeinschaft zur regelmäßigen Vorlage vollständiger Kontoauszüge für die letzten drei Monate bei Erst- und Weiterbewilligungsanträgen.",
       "paragraphs": [
-        "60"
+        "SGB I § 60"
       ]
     },
     {
@@ -138,7 +138,7 @@
       "label": "Ärztliche und psychologische Untersuchungen",
       "definition": "Pflicht, sich auf Verlangen des Leistungsträgers ärztlichen oder psychologischen Untersuchungsmaßnahmen zu unterziehen, soweit dies zur Entscheidung über den Leistungsanspruch (z. B. Erwerbsfähigkeit) erforderlich ist.",
       "paragraphs": [
-        "62"
+        "SGB I § 62"
       ]
     },
     {
@@ -146,7 +146,7 @@
       "label": "Zustimmung zur Erteilung von Auskünften durch Dritte",
       "definition": "Mitwirkungsobliegenheit der leistungsberechtigten Person, auf Verlangen der Erteilung der für die Leistungsentscheidung erforderlichen Auskünfte durch Dritte (z. B. behandelnde Ärztinnen und Ärzte) zuzustimmen (§ 60 Abs. 1 Satz 1 Nr. 1 SGB I), begrenzt durch den Erforderlichkeitsgrundsatz der Sozialdatenerhebung (§ 67a SGB X) und die Grenzen der Mitwirkung (§ 65 SGB I, insbesondere Verhältnismäßigkeit, Zumutbarkeit und mildere Mittel der Sachverhaltsaufklärung).",
       "paragraphs": [
-        "65"
+        "SGB I § 65"
       ]
     },
     {
@@ -154,14 +154,14 @@
       "label": "Versagung / Entziehung",
       "definition": "Verfahrensrechtliche Entscheidung zur vollständigen oder teilweisen Versagung oder Entziehung von Leistungen wegen Verletzung von Mitwirkungspflichten ohne materielle Leistungsprüfung.",
       "paragraphs": [
-        "60",
-        "61",
-        "62",
-        "63",
-        "64",
-        "65",
-        "66",
-        "67"
+        "SGB I § 60",
+        "SGB I § 61",
+        "SGB I § 62",
+        "SGB I § 63",
+        "SGB I § 64",
+        "SGB I § 65",
+        "SGB I § 66",
+        "SGB I § 67"
       ]
     },
     {
@@ -169,7 +169,7 @@
       "label": "Versagungsbescheid wegen fehlender Mitwirkung",
       "definition": "Leistungsentzug wegen Nichtbefolgung von Mitwirkungspflichten ohne materielle Anspruchsprüfung.",
       "paragraphs": [
-        "66"
+        "SGB I § 66"
       ]
     },
     {
@@ -177,72 +177,81 @@
       "label": "Aufforderung zur Mitwirkung",
       "definition": "Hinweis auf gesetzliche Auskunfts- und Nachweispflichten mit Fristsetzung und Versagungsandrohung.",
       "paragraphs": [
-        "60",
-        "61",
-        "62",
-        "66"
+        "SGB I § 60",
+        "SGB I § 61",
+        "SGB I § 62",
+        "SGB I § 66"
       ]
     }
   ],
   "norms": [
     {
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
+      "label": "§ 60 SGB I",
       "citation": "§ 60 Abs. 1 SGB I",
       "title": "Mitwirkung: Angabe von Tatsachen",
       "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
       "checkedAt": "2026-11-22"
     },
     {
-      "paragraph": "61",
+      "paragraph": "SGB I § 61",
+      "label": "§ 61 SGB I",
       "citation": "§ 61 SGB I",
       "title": "Persönliches Erscheinen",
       "url": "https://www.gesetze-im-internet.de/sgb_1/__61.html",
       "checkedAt": "2026-11-16"
     },
     {
-      "paragraph": "62",
+      "paragraph": "SGB I § 62",
+      "label": "§ 62 SGB I",
       "citation": "§ 62 SGB I",
       "title": "Ärztliche und psychologische Untersuchungen",
       "url": "https://www.gesetze-im-internet.de/sgb_1/__62.html",
       "checkedAt": "2026-11-16"
     },
     {
-      "paragraph": "63",
+      "paragraph": "SGB I § 63",
+      "label": "§ 63 SGB I",
       "citation": "§ 63 SGB I",
       "title": null,
       "url": "https://www.gesetze-im-internet.de/sgb_1/__63.html",
       "checkedAt": null
     },
     {
-      "paragraph": "64",
+      "paragraph": "SGB I § 64",
+      "label": "§ 64 SGB I",
       "citation": "§ 64 SGB I",
       "title": null,
       "url": "https://www.gesetze-im-internet.de/sgb_1/__64.html",
       "checkedAt": null
     },
     {
-      "paragraph": "65",
+      "paragraph": "SGB I § 65",
+      "label": "§ 65 SGB I",
       "citation": "§ 65 SGB I",
       "title": "Grenzen der Mitwirkung",
       "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
       "checkedAt": "2026-10-22"
     },
     {
-      "paragraph": "65a",
+      "paragraph": "SGB I § 65a",
+      "label": "§ 65a SGB I",
       "citation": "§ 65a SGB I",
       "title": null,
       "url": "https://www.gesetze-im-internet.de/sgb_1/__65a.html",
       "checkedAt": null
     },
     {
-      "paragraph": "66",
+      "paragraph": "SGB I § 66",
+      "label": "§ 66 SGB I",
       "citation": "§ 66 Abs. 1, 3 SGB I",
       "title": "Fehlende Mitwirkung",
       "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
       "checkedAt": "2026-10-16"
     },
     {
-      "paragraph": "67",
+      "paragraph": "SGB I § 67",
+      "label": "§ 67 SGB I",
       "citation": "§ 67 SGB I",
       "title": "Nachholung der Mitwirkung",
       "url": "https://www.gesetze-im-internet.de/sgb_1/__67.html",
@@ -265,7 +274,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.87,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -284,7 +295,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.9,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -303,7 +316,9 @@
         "agree": 7,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.89,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -323,7 +338,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.85,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -342,7 +359,9 @@
         "agree": 3,
         "carried": 5,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.52,
+        "band": "uncertain"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -362,7 +381,9 @@
         "agree": 7,
         "carried": 0,
         "reject": 1,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.75,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -381,7 +402,9 @@
         "agree": 5,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 4
+        "counterProposal": 4,
+        "score": 0.51,
+        "band": "uncertain"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -401,7 +424,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.9,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -421,7 +446,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -441,7 +468,9 @@
         "agree": 5,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 4
+        "counterProposal": 4,
+        "score": 0.47,
+        "band": "uncertain"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -461,7 +490,9 @@
         "agree": 2,
         "carried": 7,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.74,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -481,7 +512,9 @@
         "agree": 2,
         "carried": 7,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.74,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -500,7 +533,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -519,7 +554,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -538,7 +575,9 @@
         "agree": 5,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.78,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -557,7 +596,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.9,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -576,7 +617,9 @@
         "agree": 1,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.78,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -595,7 +638,9 @@
         "agree": 5,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -614,7 +659,9 @@
         "agree": 4,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -633,7 +680,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.82,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -652,7 +701,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.76,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -671,7 +722,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -690,7 +743,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -709,7 +764,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -728,7 +785,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -738,7 +797,7 @@
     {
       "id": "DEC_REFUSAL_SGBI_66|governed_by|sgb1_66",
       "concept": "DEC_REFUSAL_SGBI_66",
-      "paragraph": "66",
+      "paragraph": "SGB I § 66",
       "applicability": {
         "mode": "open_ended",
         "from": "2023-01-01"
@@ -749,7 +808,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.9,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -757,7 +818,7 @@
     {
       "id": "decision.versagung__ROW_270|governed_by|sgb1_66",
       "concept": "decision.versagung__ROW_270",
-      "paragraph": "66",
+      "paragraph": "SGB I § 66",
       "applicability": {
         "mode": "atemporal"
       },
@@ -767,7 +828,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.9,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -775,7 +838,7 @@
     {
       "id": "ledger:20f6b77b2d81d777e5b7c10bb6d8289a26791f96f195a6c3c12bf8270b56a6a7",
       "concept": "ANLAGE_KDU",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -785,7 +848,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.67,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -793,7 +858,7 @@
     {
       "id": "ledger:2fd4843764d6b48db542dcd4776f4e9b0d04ace26199421a5dfadf34e3023d1c",
       "concept": "CONCEPT_RECHTSFOLGENBELEHRUNG",
-      "paragraph": "66",
+      "paragraph": "SGB I § 66",
       "applicability": {
         "mode": "atemporal"
       },
@@ -803,7 +868,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -811,7 +878,7 @@
     {
       "id": "ledger:3e6569c0150a332fb99efe70bf028b60c0de617c16f5a4adcce0e0ae77b4624e",
       "concept": "CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -821,7 +888,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.67,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -829,7 +898,7 @@
     {
       "id": "ledger:3f70349182e714cd8e9198bde4b68a262eb9de296b1033760f68b885f68d1272",
       "concept": "CONCEPT_NACHHOLUNG_MITWIRKUNG",
-      "paragraph": "67",
+      "paragraph": "SGB I § 67",
       "applicability": {
         "mode": "open_ended",
         "from": "2023-01-01"
@@ -840,7 +909,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.9,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -848,7 +919,7 @@
     {
       "id": "ledger:4214a84bb413a8a9e5e0ca426e6fed126ee2476ff8dce91d04adff170745aeb1",
       "concept": "CONCEPT_MITWIRKUNGSPFLICHT",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -858,7 +929,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.67,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -866,7 +939,7 @@
     {
       "id": "ledger:4ba476544ed424b85bc7638633a365413638e7e4625f53f65572c00815fd8dfa",
       "concept": "CONCEPT_BEZEICHNUNG_BEWEISMITTEL",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -876,7 +949,9 @@
         "agree": 5,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.85,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -884,7 +959,7 @@
     {
       "id": "ledger:50ad23ffa3d1842f7c8b2258ffabbf3fc15231042848a5d9bc35e9016a2c47c6",
       "concept": "CONCEPT_ANLAGE_VM",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -894,7 +969,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.67,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -902,7 +979,7 @@
     {
       "id": "ledger:7d82a8f5abcddf6e0250733d75829a8b2bd04264a65f6957e3e7a5edc33c853c",
       "concept": "CONCEPT_SGB2_KONTOAUSZUGSPFLICHT",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -912,7 +989,9 @@
         "agree": 5,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.85,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -920,7 +999,7 @@
     {
       "id": "ledger:83519fa96e9d59e8255aa902a08240ee659b22263f9f38e66b42800fc699598e",
       "concept": "CONCEPT_ANGABE_TATSACHEN",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -930,7 +1009,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.67,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -938,7 +1019,7 @@
     {
       "id": "ledger:8c02c59a01e83c392af38e8737b12b0babe0cef32afe51ae700e90ccf6606812",
       "concept": "CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
-      "paragraph": "65",
+      "paragraph": "SGB I § 65",
       "applicability": {
         "mode": "atemporal"
       },
@@ -948,7 +1029,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -956,7 +1039,7 @@
     {
       "id": "ledger:8d43eebe9da33630f2376bfa3477d77f7634b021e675629ab9191bf7ea35f600",
       "concept": "CONCEPT_AUSKUNFTSVERWEIGERUNG",
-      "paragraph": "65",
+      "paragraph": "SGB I § 65",
       "applicability": {
         "mode": "atemporal"
       },
@@ -966,7 +1049,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.76,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -974,7 +1059,7 @@
     {
       "id": "ledger:8e4be1c51c0138dbbedd06a410e90b64c6671523c8d693bcda40b731b49ddb3a",
       "concept": "CONCEPT_UNTERSUCHUNGEN",
-      "paragraph": "65",
+      "paragraph": "SGB I § 65",
       "applicability": {
         "mode": "atemporal"
       },
@@ -984,7 +1069,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -992,7 +1079,7 @@
     {
       "id": "ledger:93d44bb57b8ad944027876b7717292fcbf05aa53061f8376823a20a83a3d19d2",
       "concept": "CONCEPT_MITWIRKUNGSPFLICHT",
-      "paragraph": "65",
+      "paragraph": "SGB I § 65",
       "applicability": {
         "mode": "atemporal"
       },
@@ -1002,7 +1089,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.81,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1010,7 +1099,7 @@
     {
       "id": "ledger:be1727e007e009c2d77990e298c4f3adbf02dbcfe9818d89b7dc2d199848f0f7",
       "concept": "CONCEPT_ANLAGE_EK",
-      "paragraph": "60",
+      "paragraph": "SGB I § 60",
       "applicability": {
         "mode": "atemporal"
       },
@@ -1020,7 +1109,9 @@
         "agree": 3,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.67,
+        "band": "supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1028,7 +1119,7 @@
     {
       "id": "ledger:bf30b21218ded0f23448edc7c938ca828d66f42fb5038c5f43a5d6654fa44729",
       "concept": "CONCEPT_MITWIRKUNGSPFLICHTEN",
-      "paragraph": "65",
+      "paragraph": "SGB I § 65",
       "applicability": {
         "mode": "atemporal"
       },
@@ -1038,7 +1129,9 @@
         "agree": 5,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.78,
+        "band": "supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -1046,7 +1139,7 @@
     {
       "id": "procedure.mitwirkung.request__ROW_263|governed_by|sgb1_66",
       "concept": "procedure.mitwirkung.request__ROW_263",
-      "paragraph": "66",
+      "paragraph": "SGB I § 66",
       "applicability": {
         "mode": "open_ended",
         "from": "2023-01-01"
@@ -1057,7 +1150,9 @@
         "agree": 8,
         "carried": 0,
         "reject": 0,
-        "counterProposal": 0
+        "counterProposal": 0,
+        "score": 0.9,
+        "band": "model_high"
       },
       "curation": null,
       "expertStatus": "offen"

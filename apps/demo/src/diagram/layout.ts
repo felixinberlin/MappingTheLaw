@@ -125,7 +125,7 @@ export function layoutDiagram(sample: Sample): Diagram {
     nodes.set(normNodeId(norm.paragraph), {
       id: normNodeId(norm.paragraph),
       kind: "norm",
-      lines: [`§ ${norm.paragraph} SGB I`],
+      lines: [norm.label ?? norm.paragraph],
       x,
       y: L.margin,
       w,

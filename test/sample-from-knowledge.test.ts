@@ -31,7 +31,7 @@ const concepts = {
 
 const relations = {
   knownAt: "2026-11-23",
-  reviewers: ["a", "b", "c"],
+  reviewers: ["alpha-agent", "beta-agent", "gamma-agent"],
   relations: [
     { id: "r2", s: "concept:C_DUTY", p: "broader_than", o: "concept:C_FACTS", rank: "reviewed", models: ["ja", "anders: broader_than", null] },
     { id: "r1", s: "concept:C_REFUSAL", p: "requires", o: "concept:C_DUTY", rank: "supported", applicability: { mode: "open_ended", from: "2005-01-01" }, models: ["ja", "anders: triggers", "nein"] },
@@ -92,10 +92,10 @@ describe("sample-from-knowledge", () => {
   it("counts model answers and marks curation without turning it into expert review", () => {
     const sample = extract(join(root, "b.json"));
     const [r1, r2] = sample.relations;
-    expect(r1.modelAssessment).toEqual({ asked: 3, answered: 3, agree: 1, carried: 0, reject: 1, counterProposal: 1 });
+    expect(r1.modelAssessment).toEqual({ asked: 3, answered: 3, agree: 1, carried: 0, reject: 1, counterProposal: 1, score: null, band: null });
     expect(r1.curation).toBeNull();
     // "anders: broader_than" on a broader_than relation is carried-over support, not a counter-proposal.
-    expect(r2.modelAssessment).toEqual({ asked: 3, answered: 2, agree: 1, carried: 1, reject: 0, counterProposal: 0 });
+    expect(r2.modelAssessment).toEqual({ asked: 3, answered: 2, agree: 1, carried: 1, reject: 0, counterProposal: 0, score: null, band: null });
     expect(r2.curation).toBe("maintainer");
     expect(r2.applicability).toEqual({ mode: "atemporal" });
   });
@@ -103,8 +103,8 @@ describe("sample-from-knowledge", () => {
   it("lists governed_by links to the package's paragraphs only, including § 65a", () => {
     const sample = extract(join(root, "c.json"));
     expect(sample.normLinks.map((l: { id: string; paragraph: string }) => [l.id, l.paragraph])).toEqual([
-      ["g1", "66"],
-      ["g2", "65a"],
+      ["g1", "SGB I § 66"],
+      ["g2", "SGB I § 65a"],
     ]);
   });
 
@@ -115,9 +115,10 @@ describe("sample-from-knowledge", () => {
 
   it("writes one norm per paragraph in numeric order, with official link and known check date", () => {
     const sample = extract(join(root, "e.json"));
-    expect(sample.norms.map((n: { paragraph: string }) => n.paragraph)).toEqual(["60", "65a", "66"]);
+    expect(sample.norms.map((n: { paragraph: string }) => n.paragraph)).toEqual(["SGB I § 60", "SGB I § 65a", "SGB I § 66"]);
     expect(sample.norms[1]).toEqual({
-      paragraph: "65a",
+      paragraph: "SGB I § 65a",
+      label: "§ 65a SGB I",
       citation: "§ 65a SGB I",
       title: null,
       url: "https://www.gesetze-im-internet.de/sgb_1/__65a.html",
@@ -133,6 +134,49 @@ describe("sample-from-knowledge", () => {
     const sample = JSON.parse(first);
     expect(sample.source.commit).toMatch(/^[0-9a-f]{7,}$/);
     expect(first).not.toContain(root);
+  });
+
+  it("keeps each agent's answers private: only counts, value and band are written", () => {
+    extract(join(root, "p.json"));
+    const text = readFileSync(join(root, "p.json"), "utf8");
+    for (const agent of relations.reviewers) expect(text).not.toContain(agent);
+    expect(text).not.toContain("anders: triggers");
+    expect(text).not.toContain("proposedBy");
+  });
+
+  it("exports the whole graph with --all, including links to norms of other laws", () => {
+    const result = run(["--knowledge", knowledge, "--all", "--out", join(root, "all.json")]);
+    expect(result.status, result.stderr).toBe(0);
+    const sample = JSON.parse(readFileSync(join(root, "all.json"), "utf8"));
+    expect(sample.relations.map((r: { id: string }) => r.id).sort()).toEqual(["r1", "r2", "r3"]);
+    expect(sample.normLinks.map((l: { paragraph: string }) => l.paragraph).sort()).toEqual(["SGB I § 65a", "SGB I § 66", "SGB II § 59"]);
+    expect(sample.norms.find((n: { paragraph: string }) => n.paragraph === "SGB II § 59").url).toBe(
+      "https://www.gesetze-im-internet.de/sgb_2/__59.html",
+    );
+  });
+
+  it("selects other laws with --paragraphs and reads norm keys without an underscore", () => {
+    const dir = join(root, "k2");
+    writeJson(join(dir, "content/semantic/graph/concepts.json"), {
+      ...concepts,
+      paragraphs: { "SGB II § 41a": ["C_FACTS", "C_DUTY"] },
+    });
+    writeJson(join(dir, "content/semantic/graph/relations.json"), {
+      ...relations,
+      relations: [
+        relations.relations[0],
+        { id: "g9", s: "concept:C_DUTY", p: "governed_by", o: "norm:sgb2_41a3", rank: "supported", models: ["ja", "ja", "ja"] },
+      ],
+    });
+    writeJson(join(dir, "content/normen.json"), norms);
+    execFileSync("git", ["-C", dir, "init", "-q"]);
+    execFileSync("git", ["-C", dir, "add", "."]);
+    execFileSync("git", ["-C", dir, "-c", "user.name=T", "-c", "user.email=t@example.invalid", "commit", "-q", "-m", "x"]);
+    const result = run(["--knowledge", dir, "--paragraphs", "^SGB II § 41a$", "--package", "Test", "--out", join(root, "k2.json")]);
+    expect(result.status, result.stderr).toBe(0);
+    const sample = JSON.parse(readFileSync(join(root, "k2.json"), "utf8"));
+    expect(sample.package).toBe("Test");
+    expect(sample.normLinks.map((l: { paragraph: string }) => l.paragraph)).toEqual(["SGB II § 41a"]);
   });
 
   it("refuses unknown model answers instead of guessing", () => {

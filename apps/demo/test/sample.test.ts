@@ -29,7 +29,8 @@ describe("sample package Mitwirkung", () => {
   });
 
   it("covers every paragraph of §§ 60–67 SGB I, including § 65a", () => {
-    expect(sample.norms.map((n) => n.paragraph)).toEqual(["60", "61", "62", "63", "64", "65", "65a", "66", "67"]);
+    expect(sample.norms.map((n) => n.paragraph)).toEqual(["60", "61", "62", "63", "64", "65", "65a", "66", "67"].map((n) => `SGB I § ${n}`));
+    expect(sample.norms[0]!.label).toBe("§ 60 SGB I");
   });
 
   it("contains no private paths, e-mail addresses or promise words", () => {
