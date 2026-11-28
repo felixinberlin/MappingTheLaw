@@ -63,6 +63,7 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm run build` | build every workspace (the demo into `apps/demo/dist`) |
 | `npm run check` | typecheck, tests, build; run before every commit and before every merge into `future-main` |
 | `npm run scan -- --range <a>..<b>` | pre-push scan of the commits in the range; exit code 1 on any blocking finding |
+| `npm run export:prov -- <release-folder> [--repo <path>] [--ref <rev>]` | PROV-O (Turtle) of a release's expert votes and trust records, checked against the manifest and the Git history of `data/votes/` |
 | `npm run dev` | start the demo (`apps/demo`) with Vite on `http://localhost:5173`; only when the task needs a running server |
 
 **Diagram frames.** `npm run frames -w @mappingthelaw/demo` writes every growth step as SVG into `apps/demo/frames/` (not tracked). The images in `docs/images/` are generated too and a test keeps them in sync with the data; after changing the data or the diagram, regenerate them:

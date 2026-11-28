@@ -277,7 +277,7 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 **Ziel:** Normverweise sind maschinenlesbar mit amtlichen Kennungen verknüpft, und das Prüfprotokoll lässt sich in einem gängigen Vokabular exportieren.
 
-**Stand 28.11.2026:** Die [Standardsrecherche](notes/a4-standards.md) belegt das Kennungsmuster an § 59 SGB II. Der Kern unterscheidet Work-ELI, Fassungs-ELI und den Paragraphenverweis. Die neun Normschlüssel des Mitwirkungspakets sind als `unresolved` erfasst. Der PROV-O-Export steht aus.
+**Stand 28.11.2026:** Die [Standardsrecherche](notes/a4-standards.md) belegt das Kennungsmuster an § 59 SGB II. Der Kern unterscheidet Work-ELI, Fassungs-ELI und den Paragraphenverweis. Die neun Normschlüssel des Mitwirkungspakets sind als `unresolved` erfasst. Der PROV-O-Export ist vorhanden: `npm run export:prov -- <Release-Ordner>` schreibt Stimmen und Datensätze des Prüfprotokolls eines Releases als Turtle. Er prüft die Prüfsummen des Manifests, vergleicht jede Stimme mit ihrer ursprünglichen Datei in der Git-Historie, nimmt Commit und Commit-Zeit als Herkunft und schreibt keine Freitexte der Fachleute. Die Ausgabe ist sortiert und byteweise reproduzierbar. Der Namensraum `https://mappingthelaw.org/` ist ein Platzhalter, solange das Projekt keine eigene Domain hat.
 
 **Umfang**
 
