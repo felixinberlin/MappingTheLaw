@@ -18,3 +18,6 @@ data/*.sqlite
 *:Zone.Identifier
 .idea/
 .vscode/
+
+# Local browser checks
+.playwright-mcp/
