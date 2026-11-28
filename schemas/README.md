@@ -26,7 +26,7 @@ Die Schemas beschreiben einzelne Einträge. Releases bündeln die Einträge in d
 | Modellbewertung | `agreement`, `band`, `score`, `proposedBy` | `validity` wird zu `agreement`. Gewicht und Modellvorschlag kommen aus `t` und `proposedBy`. Modellbänder erhalten das Präfix `model_`. Das Quellenband `verified` entspricht `model_high`. |
 | Fachstimme | `id`, `relationId`, `relationDigest`, `expertId` | Neue Felder für Verweise auf Relation, Fassung und Pseudonym. |
 | Fachstimme | `choice`, `citation`, `alternativePredicate`, `scopeNote` | Neue Felder aus dem [Abstimmungsentwurf](../docs/expert-voting.md#ablauf-einer-stimme). Jede Ablehnung, Alternative und Eingrenzung braucht einen Beleg. Alternativen und Eingrenzungen brauchen ihre jeweilige Angabe. |
-| Fachstimme | `confidence`, `statement`, `sequence` | Optionale Selbsteinschätzung, Fassung der Erklärung und laufende Nummer. `sequence` erscheint erst im Release. |
+| Fachstimme | `confidence`, `comment`, `statement`, `sequence` | Optionale Selbsteinschätzung und allgemeine Erläuterung, Fassung der Erklärung und laufende Nummer. `sequence` erscheint erst im Release. |
 | Fachleute | `id`, `displayName`, `role`, `verified`, `verification`, `conflictsOfInterest` | Neues Register mit Pseudonym, optionalem Anzeigenamen im Pseudonymformat, festen Auswahlwerten und einem Prüfvermerk für verifizierte Einträge. |
 | Manifest | `format`, `release`, `domain`, `knownAt`, `license` | Neue Formatkennung und Metadaten des unveränderlichen Datenpakets. `knownAt` bezeichnet den Paketstand. |
 | Manifest | `counts`, `files`, `derived`, `changes`, `diff` | Neue Zählungen, SHA-256-Prüfsummen und Dateiverweise. `derived` benennt die aus den anderen Dateien berechenbaren Ergebnisse. |

@@ -96,6 +96,7 @@ Ein einzelner belegter Einwand verhindert „bestätigt“. Das ist gewollt. Mai
 
 - Kein Name, kein Konto, keine E-Mail-Adresse. Nur das Pseudonym `expertId`.
 - `statement` verweist auf die Fassung der Erklärung, der die Person zugestimmt hat (siehe unten).
+- `comment` ist eine optionale allgemeine Erläuterung. Die Prüfung auf mögliche Falldaten erfasst auch `scopeNote` und den Freitext im Beleg.
 - Die Reihenfolge der Stimmen ergibt sich aus der Git-Historie (Position im First-Parent-Verlauf), nicht aus einem Feld, das der Client setzt, und nicht aus Commit-Zeiten, die sich bei Rebase oder Cherry-Pick ändern. Im Release steht sie als laufende Nummer je Stimme. Die Commit-Zeit dient nur der Anzeige.
 - `relationDigest` ist SHA-256 über das kanonische JSON (RFC 8785) von `s`, `p`, `o`, `applicability`, dem Geltungsbereich `scope` (falls E13 ihn einführt) und Fundstelle plus Quellenstand jedes Belegs. Der Prototyp hasht nur `s`, `p`, `o` und den Geltungszeitraum; eine korrigierte Fundstelle würde dort Stimmen nicht veralten lassen.
 
