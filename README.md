@@ -1,0 +1,54 @@
+# Mapping the Law
+
+**Don't just map the law. Make the map trustworthy.**
+
+Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgraph, der Normen, Bescheide, Formulare und Verfahrensschritte des deutschen Sozialrechts verbindet. Jede Verbindung trägt ihre Fundstelle und ihren Geltungszeitraum. Fachleute aus Sozialberatung und Sozialrecht können jede Verbindung prüfen, bestreiten oder korrigieren. Geprüfte Fassungen erscheinen als versionierte, maschinenlesbare Releases, die jede Anwendung nachnutzen kann.
+
+*English:* Mapping the Law is open infrastructure for German social law. It is a knowledge graph in which every relation carries its source and period of validity. Experts review relations in public, and versioned releases can be reused by any application.
+
+> **Status: Projektstart.** Dieses Repository enthält bisher nur Lizenzen, Vision und Regeln für Beiträge. Code, Schemas und Daten folgen in den nächsten Commits. Bis dahin ist nichts hier lauffähig.
+
+## Warum
+
+Digitale Hilfen rund ums Jobcenter stützen sich auf Rechtswissen, das niemand von außen prüfen kann. Wenn eine App eine Frist oder Pflicht nennt, bleibt meist offen, worauf sie beruht und ob jemand mit Fachkenntnis sie geprüft hat. Jedes Projekt erschließt dasselbe Wissen neu, Fehler bleiben unsichtbar. Mapping the Law macht diese Grundlage offen, belegt und gemeinsam prüfbar.
+
+Mehr dazu: [Vision](docs/vision.md).
+
+## Grundsätze
+
+- **Belege statt Behauptungen.** Jede Verbindung nennt ihre Fundstelle und den Quellenstand. Wer widerspricht, belegt den Einwand.
+- **Modelle sind keine Fachleute.** Bewertungen durch Sprachmodelle stehen sichtbar neben der fachlichen Prüfung und zählen nie als solche.
+- **Unsicherheit bleibt sichtbar.** Strittige Auslegungen, Ausnahmen und veraltete Prüfungen werden gezeigt, nicht überstimmt.
+- **Offene Standards.** Normverweise sollen auf ELI-Kennungen und Akoma Ntoso abgebildet werden, die Daten auf dokumentierte JSON-Schemas.
+- **Ohne proprietäre Dienste.** Der Kern läuft lokal und deterministisch, ohne Cloud-Konto und ohne KI. KI-Unterstützung bleibt optional und austauschbar.
+- **Keine echten Falldaten.** Beispiele und Tests sind synthetisch.
+- **Gleicher Zugang.** Jede Anwendung kann die Releases nutzen, auch kommerzielle. Jobcenter-Hilfe ist ein Demonstrator unter mehreren, kein Sonderfall.
+
+## Geplanter Aufbau
+
+| Teil | Inhalt |
+| --- | --- |
+| `packages/core` | Graphmodell, Prüfprotokoll (Trust Ledger), Zitationsparser, Statusregeln der Fachabstimmung |
+| `schemas/` | Offenes Austauschformat (JSON Schema) |
+| `data/` | Versionierte Graph-Releases, nach Rechteprüfung |
+| `apps/explorer` | Oberfläche zum Erkunden, Abstimmen und Vorschlagen |
+| `apps/reference` | Kleine, statische Referenzanwendung, die nur einen Release liest |
+
+Der Aufbau ist ein Plan und wird in den nächsten Commits schrittweise umgesetzt.
+
+## Verwandte Projekte
+
+Mapping the Law ergänzt bestehende offene Projekte, statt sie zu ersetzen: [OpenFisca](https://openfisca.org/) und [GETTSIM](https://gettsim.readthedocs.io/) bilden Rechtsregeln für Berechnungen ab, [Law in Progress](https://www.prototypefund.de/projects/law-in-progress) zeigt Gesetzesänderungen als Synopse. Mapping the Law konzentriert sich auf die Verbindungen zwischen Normen, Dokumenten und Verfahrensschritten und auf ihre fachliche Prüfung.
+
+## Rechtlicher Hinweis
+
+Der Graph enthält allgemeine Rechtsinformation. Er ersetzt keine Beratung im Einzelfall und keine anwaltliche Prüfung.
+
+## Lizenzen
+
+- **Code:** [Apache License 2.0](LICENSE)
+- **Daten und Dokumentation:** [Creative Commons Attribution 4.0 International](DATA_LICENSE), soweit die Rechte daran beim Projekt liegen. Gesetzestexte sind als amtliche Werke frei (§ 5 UrhG); Inhalte Dritter behalten ihre eigenen Bedingungen und werden nur nach Rechteprüfung aufgenommen.
+
+## Mitwirken
+
+Fachliche Prüfung ist genauso willkommen wie Code. Siehe [CONTRIBUTING.md](CONTRIBUTING.md) und den [Verhaltenskodex](CODE_OF_CONDUCT.md). Datenschutz- oder Sicherheitsprobleme bitte vertraulich melden: [SECURITY.md](SECURITY.md).
