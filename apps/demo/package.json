@@ -12,6 +12,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
+    "preact-render-to-string": "6.7.0",
     "vite": "8.3.4"
   },
   "dependencies": {

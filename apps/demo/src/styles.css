@@ -1,0 +1,159 @@
+:root {
+  --color-bg: #fbf7f0;
+  --color-surface: #ffffff;
+  --color-text: #1d2a44;
+  --color-muted: #55607a;
+  --color-border: #e6dfd2;
+  --color-accent: #b86e00;
+  --color-accent-soft: #fbe9c8;
+  --color-note: #fff4e0;
+  --radius: 12px;
+  --space: 1rem;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #151a24;
+    --color-surface: #1d2431;
+    --color-text: #eef1f6;
+    --color-muted: #a9b2c3;
+    --color-border: #2f3849;
+    --color-accent: #f0a73a;
+    --color-accent-soft: #3a2c14;
+    --color-note: #2a2316;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font);
+  line-height: 1.55;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem var(--space);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.brand {
+  font-weight: 700;
+}
+
+.badge {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.content {
+  flex: 1;
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: calc(var(--space) * 2) var(--space);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.15;
+}
+
+.lead {
+  margin-top: 0.4rem;
+  color: var(--color-muted);
+  font-size: 1.15rem;
+}
+
+h2 {
+  margin-top: calc(var(--space) * 2);
+  font-size: 1.2rem;
+}
+
+.note {
+  padding: 0.75rem var(--space);
+  border-left: 4px solid var(--color-accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--color-note);
+}
+
+.steps {
+  display: grid;
+  gap: 0.75rem;
+  padding-left: 1.4rem;
+}
+
+.steps li {
+  padding-left: 0.25rem;
+}
+
+.steps strong,
+.steps span {
+  display: block;
+}
+
+.legend {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.legend div {
+  padding: 0.6rem var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.legend dt {
+  font-weight: 600;
+}
+
+.legend dd {
+  margin: 0.15rem 0 0;
+  color: var(--color-muted);
+}
+
+.mark {
+  display: inline-block;
+  width: 1.2em;
+  color: var(--color-accent);
+}
+
+.next {
+  margin-top: calc(var(--space) * 2);
+  color: var(--color-muted);
+}
+
+.footer {
+  padding: var(--space);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0.2rem 0;
+}
