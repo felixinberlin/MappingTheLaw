@@ -8,4 +8,5 @@ export * from "./standards/eli.js";
 export * from "./trust/index.js";
 export * from "./voting/expertVoting.js";
 export * from "./voting/relationDigest.js";
+export * from "./voting/store.js";
 export * from "./wording/index.js";

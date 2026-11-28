@@ -243,7 +243,7 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 **Ziel:** Fachleute können einzelne Verbindungen prüfen. Der Status wird deterministisch aus Stimmen-Dateien berechnet. Details: [expert-voting.md](expert-voting.md).
 
-**Stand:** Der Kern prüft und zählt Fachstimmen mit eingespeister Historienreihenfolge. Tests behandeln Korrekturen von Fundstelle und Quellenstand, Einzelstimmen, Einwände, Enthaltungen und die vorgeschlagene Rollenregel. Die Parameter bilden den Entwurf E5 ab. Das Lesen von Stimmen-Dateien und Register, die Enthaltungsregel für Anwendungen und die verbindlichen Entscheidungen stehen aus.
+**Stand:** Der Kern prüft und zählt Fachstimmen mit eingespeister Historienreihenfolge. Der Entwurf des Dateispeichers prüft einen übergebenen Satz von Dateien und Referenzen. Ein Git-Adapter ermittelt die Folge auf dem First-Parent-Pfad, auch für Stimmen aus gemergten Zweigen. Tests behandeln Korrekturen von Fundstelle und Quellenstand, Einzelstimmen, Einwände, Enthaltungen und die vorgeschlagene Rollenregel. Die Parameter bilden den Entwurf E5 ab. Der Projektbefehl mit eingebundener Schema-Validierung, die Enthaltungsregel für Anwendungen und die verbindlichen Entscheidungen stehen aus.
 
 **Umfang**
 
