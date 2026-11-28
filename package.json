@@ -20,7 +20,9 @@
     "export:prov": "node scripts/export-prov.mjs",
     "scan": "node scripts/scan-publish.mjs",
     "validate": "node scripts/validate.mjs",
-    "votes:check": "npm run build -w @mappingthelaw/core --silent && node scripts/votes-check.mjs"
+    "votes:check": "npm run build -w @mappingthelaw/core --silent && node scripts/votes-check.mjs",
+    "pretypecheck": "npm run build -w @mappingthelaw/core --silent",
+    "pretest": "npm run build -w @mappingthelaw/core --silent"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
