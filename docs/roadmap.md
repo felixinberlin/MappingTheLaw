@@ -275,20 +275,22 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 **Ziel:** Normverweise sind maschinenlesbar mit amtlichen Kennungen verknüpft, und das Prüfprotokoll lässt sich in einem gängigen Vokabular exportieren.
 
+**Stand 28.11.2026:** Die [Standardsrecherche](notes/a4-standards.md) belegt das Kennungsmuster an § 59 SGB II. Der Kern unterscheidet Work-ELI, Fassungs-ELI und den Paragraphenverweis. Die neun Normschlüssel des Mitwirkungspakets sind als `unresolved` erfasst. Der PROV-O-Export steht aus.
+
 **Umfang**
 
 - Abbildung von Normschlüsseln auf **ELI** (European Legislation Identifier) und **LegalDocML.de**, das deutsche Profil von Akoma Ntoso, wie es das Rechtsinformationsportal des Bundes verwendet. Ausgangspunkt ist die ELI/Akoma-Ntoso-Bibliothek aus der AI-Studio-Remix-Version (`src/lib/akoma`, laut `package.json` MIT), mit ihren Tests. Die Aufgabe A4 prüft zuerst, welche Form das Portal tatsächlich verwendet.
 - Export des Prüfprotokolls nach **W3C PROV-O** (wer hat wann auf welcher Quelle was bewertet).
 - Optional: Export als Neo4j-CSV oder OpenAPI-Beschreibung für Nachnutzer.
 
-**Beispiel: Normverweis mit Kennungen** (Form vor der Übernahme gegen das Portal prüfen)
+**Beispiel: Normverweis im Mitwirkungspaket**
 
 ```json
 {
   "key": "sgb1_66",
   "fundstelle": "§ 66 SGB I",
-  "eli": "https://…/eli/bund/…/sgb-1/…/para-66",
-  "source": "rechtsinformationen.bund.de",
+  "eli": "unresolved",
+  "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
   "quellenstand": "2026-11-23"
 }
 ```

@@ -1,0 +1,16 @@
+{
+  "checkedOn": "2026-11-28",
+  "mitwirkungKeys": [
+    "sgb1_60", "sgb1_61", "sgb1_62", "sgb1_63", "sgb1_64",
+    "sgb1_65", "sgb1_65a", "sgb1_66", "sgb1_67"
+  ],
+  "verified": {
+    "sgb2_59": {
+      "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+      "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+      "paragraphId": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu#art-z59",
+      "elementId": "art-z59",
+      "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1/art-z59.html"
+    }
+  }
+}
