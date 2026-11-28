@@ -513,6 +513,8 @@ Zwei Rechtefragen sind zu trennen: die Freigabe durch den Rechteinhaber von `kno
 
 Ohne Freiwillige bleibt jede Verbindung „offen“, auch wenn die Modelle sich einig sind. Dieser Strang läuft ab M3 neben den Meilensteinen her. Er braucht weniger Code als Zeit und Vertrauen.
 
+Der [Leitfaden für die erste Prüfung](reviewer-guide.md) ist als Entwurf verfügbar. Er enthält drei Übungen zur Mitwirkung mit amtlichen Belegen.
+
 **Ausgangspunkt:** Fachleute beginnen nicht bei null. Die Modellrunden haben einen weit entwickelten Entwurf geliefert: Bei 600 von 668 Verbindungen stimmen alle antwortenden Modelle zu, bei 580 davon haben mindestens drei Modelle geantwortet (Stand 23.11.2026; Zustimmung aus einer Nachbarfrage mitgezählt, siehe [Methode](model-method.md#2-die-gewichtete-fassung)). Das ist ein Hinweis, kein Beweis, und es sagt nichts darüber, wie oft der Entwurf stimmt. Das zeigt erst die Trefferquote (siehe Messgrößen). Die Prüfpakete nutzen die Vorarbeit trotzdem: zuerst die 89 Verbindungen, bei denen Modelle uneinig sind (68) oder `knowledge` selbst Uneinigkeit markiert (29, davon 8 unter den 68), dann eine Zufallsstichprobe der übrigen.
 
 **Rechenbeispiel: Wie viel Prüfzeit braucht der Graph?** Annahmen: 10 Fachleute, je 10 Prüfungen im Monat, 15 Minuten je Prüfung, 3 Stimmen je Verbindung (Quorum nach Vorschlag E5). Das ergibt 100 Prüfungen im Monat und 2,5 Stunden je Person und Monat.
