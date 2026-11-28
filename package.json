@@ -17,6 +17,7 @@
     "build": "npm run build --workspaces --if-present",
     "dev": "npm run dev -w @mappingthelaw/demo",
     "check": "npm run typecheck && npm test && npm run build",
+    "export:prov": "node scripts/export-prov.mjs",
     "scan": "node scripts/scan-publish.mjs"
   },
   "devDependencies": {
