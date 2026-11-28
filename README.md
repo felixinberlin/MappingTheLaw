@@ -6,7 +6,7 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgrap
 
 *English:* Mapping the Law is open infrastructure for German social law. It is a knowledge graph in which every relation carries its source and period of validity. Experts review relations in public, and versioned releases can be reused by any application.
 
-> **Status: Projektstart.** Das Repository enthält Vision, [Roadmap](docs/roadmap.md), Entwürfe für die [Fachabstimmung](docs/expert-voting.md) und die [Oberfläche](docs/interface.md) sowie eine erste Demo, die bisher nur die Startseite zeigt: **[Demo ansehen](https://felixinberlin.github.io/MappingTheLaw/)**. Kern, Schemas und Daten folgen.
+> **Status: Projektstart.** Das Repository enthält Vision, [Roadmap](docs/roadmap.md), Entwürfe für die [Fachabstimmung](docs/expert-voting.md) und die [Oberfläche](docs/interface.md) sowie eine erste Demo mit dem Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I, nur lesend): **[Demo ansehen](https://felixinberlin.github.io/MappingTheLaw/)**. Kern, Schemas und Daten folgen.
 >
 > Den Graphen haben bisher Sprachmodelle erarbeitet; Fachleute haben ihn noch nicht geprüft.
 
@@ -35,7 +35,7 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `data/` | Versionierte Graph-Releases, nach Rechteprüfung |
 | `apps/explorer` | Oberfläche zum Erkunden, Abstimmen und Vorschlagen |
 | `apps/reference` | Kleine, statische Referenzanwendung, die nur einen Release liest |
-| `apps/demo` | Erste Demo (Vite und Preact): bisher nur die Startseite |
+| `apps/demo` | Erste Demo (Vite und Preact): Startseite und Prüfpaket „Mitwirkung“, nur lesend |
 
 Der Aufbau ist ein Plan und wird in den nächsten Commits schrittweise umgesetzt.
 

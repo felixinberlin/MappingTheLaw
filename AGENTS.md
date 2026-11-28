@@ -64,4 +64,12 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm run check` | typecheck, tests, build; run before every commit and before every merge into `future-main` |
 | `npm run dev` | start the demo (`apps/demo`) with Vite on `http://localhost:5173`; only when the task needs a running server |
 
+**Sample data.** `apps/demo/src/sample/mitwirkung.json` is generated, not edited by hand:
+
+```sh
+node scripts/sample-from-knowledge.mjs --knowledge ../knowledge
+```
+
+The script takes the path to a local `knowledge` checkout as an argument and is deterministic. Commit the regenerated file on its own, with the knowledge commit in the message. `validateSample` and `apps/demo/test/sample.test.ts` must stay green.
+
 Run checks so that a failure stops you: do not pipe them through `tail` or `grep` without keeping the exit code. Every commit passes the checks on its own. Do not install further packages or start servers unless the task needs it and Félix agreed; a new dependency gets its own commit with the reason in the message.
