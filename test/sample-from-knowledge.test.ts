@@ -33,7 +33,7 @@ const relations = {
   knownAt: "2026-11-23",
   reviewers: ["a", "b", "c"],
   relations: [
-    { id: "r2", s: "concept:C_DUTY", p: "broader_than", o: "concept:C_FACTS", rank: "reviewed", models: ["ja", "ja", null] },
+    { id: "r2", s: "concept:C_DUTY", p: "broader_than", o: "concept:C_FACTS", rank: "reviewed", models: ["ja", "anders: broader_than", null] },
     { id: "r1", s: "concept:C_REFUSAL", p: "requires", o: "concept:C_DUTY", rank: "supported", applicability: { mode: "open_ended", from: "2005-01-01" }, models: ["ja", "anders: triggers", "nein"] },
     { id: "r3", s: "concept:C_DUTY", p: "related_to", o: "concept:C_OUTSIDE", rank: "supported", models: ["ja", "ja", "ja"] },
     { id: "g1", s: "concept:C_REFUSAL", p: "governed_by", o: "norm:sgb1_66", rank: "supported", models: ["ja", "ja", "ja"] },
@@ -92,9 +92,10 @@ describe("sample-from-knowledge", () => {
   it("counts model answers and marks curation without turning it into expert review", () => {
     const sample = extract(join(root, "b.json"));
     const [r1, r2] = sample.relations;
-    expect(r1.modelAssessment).toEqual({ asked: 3, answered: 3, agree: 1, reject: 1, counterProposal: 1 });
+    expect(r1.modelAssessment).toEqual({ asked: 3, answered: 3, agree: 1, carried: 0, reject: 1, counterProposal: 1 });
     expect(r1.curation).toBeNull();
-    expect(r2.modelAssessment).toEqual({ asked: 3, answered: 2, agree: 2, reject: 0, counterProposal: 0 });
+    // "anders: broader_than" on a broader_than relation is carried-over support, not a counter-proposal.
+    expect(r2.modelAssessment).toEqual({ asked: 3, answered: 2, agree: 1, carried: 1, reject: 0, counterProposal: 0 });
     expect(r2.curation).toBe("maintainer");
     expect(r2.applicability).toEqual({ mode: "atemporal" });
   });

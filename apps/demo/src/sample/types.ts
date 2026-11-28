@@ -12,7 +12,10 @@ export interface Applicability {
 export interface ModelAssessment {
   asked: number;
   answered: number;
+  /** Answered "ja" to this relation. */
   agree: number;
+  /** Named this relation's type in a neighbouring question ("anders: <same type>"): support, carried over. */
+  carried: number;
   reject: number;
   counterProposal: number;
 }

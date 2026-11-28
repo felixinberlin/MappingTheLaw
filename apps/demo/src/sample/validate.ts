@@ -33,7 +33,7 @@ export function validateSample(input: unknown): Sample {
     if (!conceptIds.has(rel.o)) problems.push(`relation ${rel.id}: unknown object ${rel.o}`);
     if (rel.expertStatus !== "offen") problems.push(`relation ${rel.id}: expert status must be "offen" (no expert votes exist)`);
     const m = rel.modelAssessment;
-    if (m.agree + m.reject + m.counterProposal !== m.answered || m.answered > m.asked) {
+    if (m.agree + m.carried + m.reject + m.counterProposal !== m.answered || m.answered > m.asked) {
       problems.push(`relation ${rel.id}: model counts do not add up`);
     }
     for (const date of [rel.applicability.from, rel.applicability.until]) {
@@ -49,7 +49,7 @@ export function validateSample(input: unknown): Sample {
     if (!paragraphs.has(link.paragraph)) problems.push(`norm link ${link.id}: paragraph ${link.paragraph} not in the package`);
     if (link.expertStatus !== "offen") problems.push(`norm link ${link.id}: expert status must be "offen" (no expert votes exist)`);
     const m = link.modelAssessment;
-    if (m.agree + m.reject + m.counterProposal !== m.answered || m.answered > m.asked) {
+    if (m.agree + m.carried + m.reject + m.counterProposal !== m.answered || m.answered > m.asked) {
       problems.push(`norm link ${link.id}: model counts do not add up`);
     }
   }

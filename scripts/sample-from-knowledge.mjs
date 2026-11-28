@@ -63,19 +63,23 @@ const relations = relationsFile.relations
     p: rel.p,
     o: bare(rel.o),
     applicability: rel.applicability ?? { mode: "atemporal" },
-    modelAssessment: countAnswers(rel.models, relationsFile.reviewers.length),
+    modelAssessment: countAnswers(rel.models, relationsFile.reviewers.length, rel.p),
     curation: rel.rank === "reviewed" ? "maintainer" : null,
     expertStatus: "offen",
   }))
   .sort((a, b) => a.id.localeCompare(b.id));
 
-function countAnswers(answers, asked) {
-  const counts = { asked, answered: 0, agree: 0, reject: 0, counterProposal: 0 };
+// "anders: <type>" naming the relation's own type is support carried over
+// from a neighbouring question between the same concepts (knowledge's
+// carryOtherPredicate rule), not a counter-proposal.
+function countAnswers(answers, asked, predicate) {
+  const counts = { asked, answered: 0, agree: 0, carried: 0, reject: 0, counterProposal: 0 };
   for (const answer of answers) {
     if (answer === null || answer === undefined) continue;
     counts.answered += 1;
     if (answer === "ja") counts.agree += 1;
     else if (answer === "nein") counts.reject += 1;
+    else if (answer === `anders: ${predicate}`) counts.carried += 1;
     else if (String(answer).startsWith("anders")) counts.counterProposal += 1;
     else throw new Error(`Unknown model answer: ${answer}`);
   }
@@ -92,7 +96,7 @@ const normLinks = relationsFile.relations
     concept: bare(rel.s),
     paragraph: NORM_KEY.exec(rel.o)[1],
     applicability: rel.applicability ?? { mode: "atemporal" },
-    modelAssessment: countAnswers(rel.models, relationsFile.reviewers.length),
+    modelAssessment: countAnswers(rel.models, relationsFile.reviewers.length, rel.p),
     curation: rel.rank === "reviewed" ? "maintainer" : null,
     expertStatus: "offen",
   }))

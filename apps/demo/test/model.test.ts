@@ -18,7 +18,7 @@ const rel = (id: string, p: string, agree: number, answered: number, extra: Part
   p,
   o: "B",
   applicability: { mode: "atemporal" },
-  modelAssessment: { asked: 9, answered, agree, reject: 0, counterProposal: answered - agree },
+  modelAssessment: { asked: 9, answered, agree, carried: 0, reject: 0, counterProposal: answered - agree },
   curation: null,
   expertStatus: "offen",
   ...extra,
@@ -71,22 +71,29 @@ describe("dates and validity", () => {
 
 describe("model assessment", () => {
   it("summarises agreement among the models that answered", () => {
-    const m = { asked: 9, answered: 8, agree: 8, reject: 0, counterProposal: 0 };
+    const m = { asked: 9, answered: 8, agree: 8, carried: 0, reject: 0, counterProposal: 0 };
     expect(modelSummary(m)).toBe("8 von 8 antwortenden Modellen stimmen zu");
     expect(modelsDisagree(m)).toBe(false);
   });
 
   it("breaks down disagreement, including silent models", () => {
-    const m = { asked: 9, answered: 9, agree: 2, reject: 0, counterProposal: 7 };
-    expect(modelBreakdown(m)).toBe("2 stimmen zu · 7 Gegenvorschläge");
+    const m = { asked: 9, answered: 9, agree: 2, carried: 0, reject: 0, counterProposal: 7 };
+    expect(modelBreakdown(m)).toBe("2 stimmen direkt zu · 7 Gegenvorschläge");
     expect(modelsDisagree(m)).toBe(true);
-    expect(modelBreakdown({ asked: 9, answered: 8, agree: 7, reject: 1, counterProposal: 0 })).toBe(
-      "7 stimmen zu · 1 lehnt ab · 1 ohne Antwort",
+    expect(modelBreakdown({ asked: 9, answered: 8, agree: 7, carried: 0, reject: 1, counterProposal: 0 })).toBe(
+      "7 stimmen direkt zu · 1 lehnt ab · 1 ohne Antwort",
     );
   });
 
+  it("counts support carried over from a neighbouring question as agreement, not disagreement", () => {
+    const m = { asked: 9, answered: 9, agree: 2, carried: 7, reject: 0, counterProposal: 0 };
+    expect(modelSummary(m)).toBe("9 von 9 antwortenden Modellen stimmen zu");
+    expect(modelBreakdown(m)).toBe("2 stimmen direkt zu · 7 über eine Nachbarfrage");
+    expect(modelsDisagree(m)).toBe(false);
+  });
+
   it("handles a relation no model answered", () => {
-    expect(modelSummary({ asked: 9, answered: 0, agree: 0, reject: 0, counterProposal: 0 })).toBe(
+    expect(modelSummary({ asked: 9, answered: 0, agree: 0, carried: 0, reject: 0, counterProposal: 0 })).toBe(
       "Keine Antwort von 9 gefragten Modellen",
     );
   });

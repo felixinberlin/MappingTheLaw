@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { assignColumns, growthOrder, LAYOUT, layoutDiagram, normNodeId, visibleAt, wrap, type DiagramNode } from "../src/diagram/layout.js";
+import { modelsDisagree } from "../src/package/model.js";
 import { sample } from "../src/sample/index.js";
 
 const diagram = layoutDiagram(sample);
@@ -47,7 +48,7 @@ describe("layout", () => {
     const relatedTo = diagram.edges.filter((e) => e.kind === "relation" && e.label === "hängt zusammen mit");
     expect(relatedTo.length).toBeGreaterThan(0);
     expect(relatedTo.every((e) => e.symmetric)).toBe(true);
-    const disagree = sample.relations.filter((r) => r.modelAssessment.agree < r.modelAssessment.answered).length;
+    const disagree = sample.relations.filter((r) => modelsDisagree(r.modelAssessment)).length;
     expect(diagram.edges.filter((e) => e.kind === "relation" && e.disagree)).toHaveLength(disagree);
   });
 
