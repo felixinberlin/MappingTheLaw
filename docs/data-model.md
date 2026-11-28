@@ -1,6 +1,6 @@
 # Datenmodell: die Begriffe des Projekts
 
-> **Stand: 28.11.2026.** Ein Glossar, damit Fachleute, Entwicklerinnen und Coding-Agenten dieselben Wörter benutzen. Es erklärt, was die Dinge bedeuten und wo sie heute stehen. Das formale Austauschformat mit JSON-Schemas ist ein eigener Schritt ([Roadmap M1](roadmap.md#m1-werkzeug-und-austauschformat)).
+> **Stand: 28.11.2026.** Ein Glossar, damit Fachleute, Entwicklerinnen und Coding-Agenten dieselben Wörter benutzen. Es erklärt, was die Dinge bedeuten und wo sie heute stehen. Das formale Austauschformat steht als Entwurf in [`schemas/`](../schemas/README.md) ([Roadmap M1](roadmap.md#m1-werkzeug-und-austauschformat)).
 
 Jeder Eintrag sagt, wo der Begriff **heute** vorkommt: in `knowledge` (dem privaten Wissens-Repository des Maintainers, aus dem die Daten stammen), in der Demo (`apps/demo`) oder nur in der Dokumentation. Zahlen beziehen sich auf `knowledge`, Stand 23.11.2026.
 
@@ -106,19 +106,19 @@ Heute: `knowledge` (`rank: reviewed`, 210 Verbindungen), Demo („vom Projekt ge
 
 ### Fachperson (expert)
 
-Eine geprüfte Person aus Sozialberatung, Anwaltschaft, Wissenschaft oder Verwaltung, im Repository nur als Pseudonym mit Rolle und Prüfvermerk. Heute: nur in [expert-voting.md](expert-voting.md).
+Eine geprüfte Person aus Sozialberatung, Anwaltschaft, Wissenschaft oder Verwaltung, im Repository nur als Pseudonym mit Rolle und Prüfvermerk. Heute: Format als Entwurf (`schemas/expert.schema.json`), Regeln in [expert-voting.md](expert-voting.md); noch keine geprüften Fachleute.
 
 ### Fachstimme (expert vote)
 
 Die Einschätzung einer Fachperson zu einer Verbindung: stimmt so, stimmt nur eingeschränkt, stimmt nicht, andere Beziehung, Enthaltung. Jeder Einwand braucht einen Beleg. Die Stimme hält den Digest der Verbindung fest; ändert sich die Verbindung, ist die Stimme veraltet.
 
-Heute: nur in [expert-voting.md](expert-voting.md); Regeln mit Tests liegen im AI-Studio-Zweig und kommen mit Roadmap M3.
+Heute: Format als Entwurf (`schemas/expert-vote.schema.json`); Statusregeln, Digest, Speicherprüfung und Reihenfolge aus der Git-Historie im Kern (`packages/core/src/voting`, Roadmap M3, Entwurf). Es gibt noch keine echten Stimmen.
 
 ### Fachstatus (expert status)
 
 **Berechnet** aus den gültigen, aktuellen Stimmen geprüfter Fachleute: offen, strittig, fachlich bestätigt, fachlich abgelehnt, Korrektur vorgeschlagen. Nie von Hand gesetzt.
 
-Heute: Demo, immer „offen“, weil es noch keine Stimmen gibt.
+Heute: berechnet im Kern (`tallyRelation`); Anwendungen fragen `shouldAbstain` und zeigen eine Aussage nur bei einer aktuellen Bestätigung genau dieser Fassung. In der Demo immer „offen“, weil es noch keine Stimmen gibt.
 
 ### Prüfprotokoll (trust ledger)
 
@@ -130,7 +130,7 @@ Eine Auswahl von Verbindungen zu einem Thema, die Fachleute in einem Durchgang p
 
 ### Release
 
-Ein versionierter, veröffentlichter Stand aller Daten mit Prüfsummen, Änderungsprotokoll und abgeleitetem Fachstatus. Anwendungen binden einen festen Release ein. Heute: geplant ([Roadmap M5](roadmap.md#m5-erster-beispiel-release)).
+Ein versionierter, veröffentlichter Stand aller Daten mit Prüfsummen, Änderungsprotokoll und abgeleitetem Fachstatus. Anwendungen binden einen festen Release ein. Heute: Manifest als Entwurf (`schemas/release-manifest.schema.json`), Export der Herkunft nach PROV-O (`npm run export:prov`); der erste Release ist geplant ([Roadmap M5](roadmap.md#m5-erster-beispiel-release)).
 
 ## Warum es kein Feld „Wahrheit“ gibt
 
