@@ -26,10 +26,11 @@ export function formatDate(iso: string): string {
 }
 
 export function validityText(a: Applicability): string {
+  if (a.mode === "atemporal") return "ohne Zeitgrenzen im Datensatz";
   if (a.from && a.until) return `vom ${formatDate(a.from)} bis ${formatDate(a.until)}`;
   if (a.from) return `seit ${formatDate(a.from)}`;
   if (a.until) return `bis ${formatDate(a.until)}`;
-  return "ohne zeitliche Angabe in den Daten";
+  return "Zeitraum nicht erfasst";
 }
 
 /** Support: direct agreement plus agreement carried over from a neighbouring question. */

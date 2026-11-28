@@ -65,7 +65,8 @@ describe("dates and validity", () => {
   it("describes every validity shape", () => {
     expect(validityText({ mode: "open_ended", from: "2023-01-01" })).toBe("seit 01.01.2023");
     expect(validityText({ mode: "bounded", from: "2023-01-01", until: "2024-06-30" })).toBe("vom 01.01.2023 bis 30.06.2024");
-    expect(validityText({ mode: "atemporal" })).toBe("ohne zeitliche Angabe in den Daten");
+    expect(validityText({ mode: "atemporal" })).toBe("ohne Zeitgrenzen im Datensatz");
+    expect(validityText({ mode: "unspecified" })).toBe("Zeitraum nicht erfasst");
   });
 });
 

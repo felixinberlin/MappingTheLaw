@@ -1,4 +1,5 @@
-import { useState } from "preact/hooks";
+import { isIsoDate, relationsAt, type ApplicabilityAtDate } from "@mappingthelaw/core";
+import { useRef, useState } from "preact/hooks";
 import type { Sample, SampleNorm, SampleRelation } from "../sample/types.js";
 import {
   conceptLabel,
@@ -17,12 +18,26 @@ interface Props {
   sample: Sample;
   /** Relation ids shown expanded on first render (used by tests). */
   initiallyOpen?: readonly string[];
+  initialDate?: string;
 }
 
-export function PackageView({ sample, initiallyOpen = [] }: Props) {
+const dateLabels: Record<ApplicabilityAtDate, string> = {
+  applies: "Im Zeitraum",
+  does_not_apply: "Außerhalb des Zeitraums",
+  unknown: "Zeitraum unbekannt",
+};
+
+export function PackageView({ sample, initiallyOpen = [], initialDate = "" }: Props) {
   const [open, setOpen] = useState<ReadonlySet<string>>(() => new Set(initiallyOpen));
+  const [date, setDate] = useState(initialDate);
+  const dateField = useRef<HTMLInputElement>(null);
   const relations = reviewOrder(sample);
   const disagreeing = relations.filter((r) => modelsDisagree(r.modelAssessment)).length;
+  const byId = new Map(
+    isIsoDate(date) ? relationsAt(sample, date).map(({ relation, status }) => [relation.id, status]) : [],
+  );
+  const counts = { applies: 0, does_not_apply: 0, unknown: 0 };
+  for (const status of byId.values()) counts[status]++;
 
   const toggle = (id: string) =>
     setOpen((prev) => {
@@ -55,6 +70,35 @@ export function PackageView({ sample, initiallyOpen = [] }: Props) {
         Angaben zu sehen.
       </p>
 
+      <div class="date-review">
+        <label for="review-date">Stichtag</label>
+        <input
+          id="review-date"
+          ref={dateField}
+          type="date"
+          max="9999-12-31"
+          value={date}
+          aria-describedby="date-review-note"
+          onInput={(event) => setDate(event.currentTarget.value)}
+        />
+        {date && (
+          <button type="button" class="date-clear" onClick={() => {
+            setDate("");
+            dateField.current?.focus();
+          }}>
+            Datum löschen
+          </button>
+        )}
+        <p id="date-review-note" class="muted">
+          Der Stichtag wertet die Zeitangaben im Datensatz aus.
+        </p>
+        <p class="date-results" role="status">
+          {byId.size > 0 && (
+            <>{counts.applies} im Zeitraum · {counts.does_not_apply} außerhalb · {counts.unknown} unbekannt</>
+          )}
+        </p>
+      </div>
+
       <ol class="relations">
         {relations.map((rel, index) => (
           <RelationItem
@@ -63,6 +107,7 @@ export function PackageView({ sample, initiallyOpen = [] }: Props) {
             rel={rel}
             panelId={`relation-${index + 1}`}
             isOpen={open.has(rel.id)}
+            dateStatus={byId.get(rel.id)}
             onToggle={() => toggle(rel.id)}
           />
         ))}
@@ -76,10 +121,11 @@ interface ItemProps {
   rel: SampleRelation;
   panelId: string;
   isOpen: boolean;
+  dateStatus: ApplicabilityAtDate | undefined;
   onToggle: () => void;
 }
 
-function RelationItem({ sample, rel, panelId, isOpen, onToggle }: ItemProps) {
+function RelationItem({ sample, rel, panelId, isOpen, dateStatus, onToggle }: ItemProps) {
   const disagree = modelsDisagree(rel.modelAssessment);
   return (
     <li class="relation">
@@ -96,6 +142,7 @@ function RelationItem({ sample, rel, panelId, isOpen, onToggle }: ItemProps) {
             {conceptLabel(sample, rel.o)}
           </span>
           {disagree && <span class="flag">Modelle uneinig</span>}
+          {dateStatus && <span class="date-status">{dateLabels[dateStatus]}</span>}
         </button>
       </h3>
       {isOpen && <RelationDetails sample={sample} rel={rel} id={panelId} />}
@@ -140,7 +187,7 @@ function RelationDetails({ sample, rel, id }: { sample: Sample; rel: SampleRelat
           </dd>
         </div>
         <div>
-          <dt>Gilt</dt>
+          <dt>Erfasster Zeitraum</dt>
           <dd>{validityText(rel.applicability)}</dd>
         </div>
         <div>

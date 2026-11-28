@@ -176,6 +176,7 @@ a {
 
 a:focus-visible,
 button:focus-visible,
+input:focus-visible,
 h1:focus-visible {
   outline: 3px solid var(--color-focus);
   outline-offset: 2px;
@@ -232,6 +233,53 @@ h1:focus:not(:focus-visible) {
 
 .summary {
   color: var(--color-muted);
+}
+
+.date-review {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+  margin: 1rem 0;
+}
+
+.date-review label {
+  font-weight: 600;
+}
+
+.date-review input,
+.date-clear {
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+}
+
+.date-clear {
+  cursor: pointer;
+}
+
+.date-clear:hover {
+  background: var(--color-hover);
+}
+
+.date-review p {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.date-results:empty {
+  margin: 0;
+  height: 0;
+  flex-basis: 0;
+}
+
+.date-status {
+  color: var(--color-muted);
+  font-size: 0.85rem;
 }
 
 .relations {
