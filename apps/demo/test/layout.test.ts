@@ -120,3 +120,37 @@ describe("growth", () => {
     for (const node of step.nodes) expect(node).toBe(byId.get(node.id));
   });
 });
+
+describe("edges between the same pair of concepts", () => {
+  const pairKey = (from: string, to: string) => [from, to].sort().join(" ~ ");
+  const groups = new Map<string, typeof diagram.edges>();
+  for (const edge of diagram.edges.filter((e) => e.kind === "relation")) {
+    const key = pairKey(edge.from, edge.to);
+    groups.set(key, [...(groups.get(key) ?? []), edge]);
+  }
+  const shared = [...groups.values()].filter((g) => g.length > 1);
+
+  it("exist in the sample (otherwise this test proves nothing)", () => {
+    expect(shared.length).toBeGreaterThan(0);
+  });
+
+  // Same size estimate as the label background in DiagramSvg.
+  const labelBox = (e: (typeof diagram.edges)[number]) => {
+    const w = e.label.length * 6.2 + 10;
+    return { x: e.labelX - w / 2, y: e.labelY - 9, w, h: 18 };
+  };
+
+  it("get separate paths and labels whose boxes do not overlap", () => {
+    for (const group of shared) {
+      expect(new Set(group.map((e) => e.path)).size, group[0]!.id).toBe(group.length);
+      for (let i = 0; i < group.length; i++) {
+        for (let j = i + 1; j < group.length; j++) {
+          const a = labelBox(group[i]!);
+          const b = labelBox(group[j]!);
+          const overlap = a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+          expect(overlap, `${group[i]!.id} / ${group[j]!.id}`).toBe(false);
+        }
+      }
+    }
+  });
+});

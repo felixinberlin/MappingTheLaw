@@ -149,10 +149,23 @@ export function layoutDiagram(sample: Sample): Diagram {
     nextY.set(paragraph, y + h + L.conceptGap);
   }
 
+  // Several relations between the same two concepts get parallel curves,
+  // spread around the straight line, so their labels do not overlap.
+  const pairKey = (a: string, b: string) => (a < b ? `${a}\u0000${b}` : `${b}\u0000${a}`);
+  const pairSize = new Map<string, number>();
+  for (const rel of sample.relations) pairSize.set(pairKey(rel.s, rel.o), (pairSize.get(pairKey(rel.s, rel.o)) ?? 0) + 1);
+  const pairSeen = new Map<string, number>();
+  const offsetFor = (s: string, o: string) => {
+    const key = pairKey(s, o);
+    const index = pairSeen.get(key) ?? 0;
+    pairSeen.set(key, index + 1);
+    return (index - ((pairSize.get(key) ?? 1) - 1) / 2) * PAIR_SPACING;
+  };
+
   const edges: DiagramEdge[] = [
     ...sample.relations.map((rel) => {
       const info = predicateInfo(rel.p);
-      return route(nodes.get(rel.s)!, nodes.get(rel.o)!, {
+      return route(nodes.get(rel.s)!, nodes.get(rel.o)!, offsetFor(rel.s, rel.o), {
         id: rel.id,
         kind: "relation" as const,
         from: rel.s,
@@ -163,7 +176,7 @@ export function layoutDiagram(sample: Sample): Diagram {
       });
     }),
     ...sample.normLinks.map((link) =>
-      route(nodes.get(link.concept)!, nodes.get(normNodeId(link.paragraph))!, {
+      route(nodes.get(link.concept)!, nodes.get(normNodeId(link.paragraph))!, 0, {
         id: link.id,
         kind: "normLink" as const,
         from: link.concept,
@@ -187,6 +200,9 @@ export function layoutDiagram(sample: Sample): Diagram {
 
 type EdgeBase = Omit<DiagramEdge, "path" | "labelX" | "labelY">;
 
+/** Distance between parallel curves of relations that share both concepts. */
+const PAIR_SPACING = 40;
+
 /** Point where the line from the centre of `n` towards (tx, ty) leaves its box. */
 function border(n: DiagramNode, tx: number, ty: number): [number, number] {
   const cx = n.x + n.w / 2;
@@ -200,30 +216,50 @@ function border(n: DiagramNode, tx: number, ty: number): [number, number] {
 
 const round = (v: number) => Math.round(v * 10) / 10;
 
-function route(a: DiagramNode, b: DiagramNode, base: EdgeBase): DiagramEdge {
+function route(a: DiagramNode, b: DiagramNode, offset: number, base: EdgeBase): DiagramEdge {
   const sameColumn = a.x === b.x;
   if (sameColumn) {
     // Nodes stacked in one column: bend out to the right so the edge does not
-    // run through the boxes between them.
+    // run through the boxes between them. The farther apart, the wider the
+    // bend, so stacked edges fan out; parallel relations bend further.
     const x = a.x + a.w;
     const y1 = a.y + a.h / 2;
     const y2 = b.y + b.h / 2;
-    // The farther apart, the wider the bend, so stacked edges fan out.
-    const bulge = x + 18 + Math.min(LAYOUT.columnGap + 40, Math.abs(y2 - y1) * 0.18);
+    const bulge = x + 18 + Math.min(LAYOUT.columnGap + 40, Math.abs(y2 - y1) * 0.18) + Math.abs(offset) + offset / 2;
     return {
       ...base,
       path: `M ${round(x)} ${round(y1)} C ${round(bulge)} ${round(y1)}, ${round(bulge)} ${round(y2)}, ${round(x)} ${round(y2)}`,
       labelX: round(bulge - 6),
-      labelY: round((y1 + y2) / 2),
+      // Labels are wide and low: parallel relations stack them vertically.
+      labelY: round((y1 + y2) / 2 + offset * 0.75),
     };
   }
   const [x1, y1] = border(a, b.x + b.w / 2, b.y + b.h / 2);
   const [x2, y2] = border(b, a.x + a.w / 2, a.y + a.h / 2);
+  if (offset === 0) {
+    return {
+      ...base,
+      path: `M ${round(x1)} ${round(y1)} L ${round(x2)} ${round(y2)}`,
+      labelX: round((x1 + x2) / 2),
+      labelY: round((y1 + y2) / 2),
+    };
+  }
+  // Quadratic curve whose middle sits `offset` px beside the straight line.
+  // The side is fixed by the pair, not by the edge direction, so edges in
+  // opposite directions still spread apart.
+  const flip = base.from < base.to ? 1 : -1;
+  const dx = x2 - x1;
+  const dy = y2 - y1;
+  const length = Math.hypot(dx, dy) || 1;
+  const nx = (-dy / length) * flip;
+  const ny = (dx / length) * flip;
+  const cx = (x1 + x2) / 2 + nx * offset * 2;
+  const cy = (y1 + y2) / 2 + ny * offset * 2;
   return {
     ...base,
-    path: `M ${round(x1)} ${round(y1)} L ${round(x2)} ${round(y2)}`,
-    labelX: round((x1 + x2) / 2),
-    labelY: round((y1 + y2) / 2),
+    path: `M ${round(x1)} ${round(y1)} Q ${round(cx)} ${round(cy)} ${round(x2)} ${round(y2)}`,
+    labelX: round((x1 + 2 * cx + x2) / 4),
+    labelY: round((y1 + 2 * cy + y2) / 4),
   };
 }
 

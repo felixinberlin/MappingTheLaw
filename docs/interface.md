@@ -89,7 +89,7 @@ Das Prüfpaket gibt es auch als Diagramm. Es wird aus denselben Daten erzeugt wi
 
 Bildfolge und Video: `npm run frames -w @mappingthelaw/demo` schreibt jeden Schritt als SVG, ohne Browser. Vier davon stehen im README; ein Test hält sie mit den Daten gleich. Aus allen Schritten entsteht mit `ffmpeg` ein kurzes Video (Befehl in [AGENTS.md](../AGENTS.md)); das Video bleibt außerhalb von Git. Echte Zeitpunkte könnten später aus der Geschichte von `knowledge` kommen.
 
-Bekannte Schwäche: Verbinden zwei Verbindungen dasselbe Begriffspaar, überlagern sich ihre Beschriftungen.
+Verbinden mehrere Verbindungen dasselbe Begriffspaar, verlaufen sie als nebeneinanderliegende Bögen mit getrennten Beschriftungen. Bekannte Grenze: Bei vielen sich kreuzenden Linien bleibt das Diagramm dicht; die Liste ist dann die besser lesbare Ansicht.
 
 ## Später
 
