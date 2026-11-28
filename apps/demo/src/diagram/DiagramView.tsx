@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { formatDate } from "../package/model.js";
 import type { Sample } from "../sample/types.js";
+import { diagramCaption, diagramTitle } from "./caption.js";
 import { COLORS, DiagramSvg } from "./DiagramSvg.js";
 import { growthOrder, layoutDiagram, visibleAt } from "./layout.js";
 
@@ -33,8 +34,8 @@ export function DiagramView({ sample, initialStep }: Props) {
 
   const visible = visibleAt(diagram, order, step);
   const latest = step > 0 ? order.edges[step - 1]! : null;
-  const title = `Mapping the Law · Prüfpaket „${sample.package}“ (${sample.scope})`;
-  const caption = `${title} · Datenstand ${formatDate(sample.knownAt)} · Schritt ${step} von ${total} · Modellbewertung und Sichtung, keine Fachprüfung · Fachstatus aller Verbindungen: offen`;
+  const title = diagramTitle(sample);
+  const caption = diagramCaption(sample, step, total);
 
   const go = (next: number) => {
     setPlaying(false);
