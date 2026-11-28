@@ -1,0 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Entry point of @mappingthelaw/core. Modules are added as they are ported
+// from the maintainer's knowledge repository (roadmap M2).
+
+export {};
