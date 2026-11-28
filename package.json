@@ -1,0 +1,15 @@
+{
+  "name": "mapping-the-law",
+  "private": true,
+  "description": "Open infrastructure for German social law: a knowledge graph with sources, validity and public expert review.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {}
+}
