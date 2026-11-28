@@ -92,10 +92,10 @@ describe("sample-from-knowledge", () => {
   it("counts model answers and marks curation without turning it into expert review", () => {
     const sample = extract(join(root, "b.json"));
     const [r1, r2] = sample.relations;
-    expect(r1.modelAssessment).toEqual({ asked: 3, answered: 3, agree: 1, carried: 0, reject: 1, counterProposal: 1, score: null, band: null });
+    expect(r1.modelAssessment).toEqual({ asked: 3, answered: 3, agree: 1, carried: 0, reject: 1, counterProposal: 1, score: null, band: "model_none" });
     expect(r1.curation).toBeNull();
     // "anders: broader_than" on a broader_than relation is carried-over support, not a counter-proposal.
-    expect(r2.modelAssessment).toEqual({ asked: 3, answered: 2, agree: 1, carried: 1, reject: 0, counterProposal: 0, score: null, band: null });
+    expect(r2.modelAssessment).toEqual({ asked: 3, answered: 2, agree: 1, carried: 1, reject: 0, counterProposal: 0, score: null, band: "model_none" });
     expect(r2.curation).toBe("maintainer");
     expect(r2.applicability).toEqual({ mode: "atemporal" });
   });

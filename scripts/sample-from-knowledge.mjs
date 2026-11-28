@@ -101,10 +101,11 @@ function assess(rel) {
     else throw new Error(`Unknown model answer: ${answer}`);
   }
   const score = typeof rel.t === "number" ? rel.t : null;
-  const band = score === null ? null
+  // Band names as in schemas/model-assessment.schema.json; knowledge calls the top band "verified".
+  const band = score === null ? "model_none"
     : score >= (bands.verified ?? Infinity) ? "model_high"
-      : score >= (bands.supported ?? Infinity) ? "supported"
-        : score >= (bands.uncertain ?? Infinity) ? "uncertain" : "below";
+      : score >= (bands.supported ?? Infinity) ? "model_supported"
+        : score >= (bands.uncertain ?? Infinity) ? "model_uncertain" : "model_rejected";
   return { ...counts, score, band };
 }
 const common = (rel) => ({

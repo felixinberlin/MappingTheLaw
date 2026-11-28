@@ -5,7 +5,7 @@
   "knownAt": "2026-11-23",
   "source": {
     "repository": "knowledge (private)",
-    "commit": "6a38b82"
+    "commit": "ca68f6e"
   },
   "note": "Alle Bewertungen stammen aus Modellrunden oder aus der Sichtung durch das Projekt. Fachleute haben diese Verbindungen noch nicht geprüft.",
   "concepts": [
@@ -361,7 +361,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.52,
-        "band": "uncertain"
+        "band": "model_uncertain"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -383,7 +383,7 @@
         "reject": 1,
         "counterProposal": 0,
         "score": 0.75,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -404,7 +404,7 @@
         "reject": 0,
         "counterProposal": 4,
         "score": 0.51,
-        "band": "uncertain"
+        "band": "model_uncertain"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -448,7 +448,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -470,7 +470,7 @@
         "reject": 0,
         "counterProposal": 4,
         "score": 0.47,
-        "band": "uncertain"
+        "band": "model_uncertain"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -492,7 +492,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.74,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -514,7 +514,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.74,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -535,7 +535,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -556,7 +556,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -577,7 +577,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.78,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -619,7 +619,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.78,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -640,7 +640,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -661,7 +661,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -682,7 +682,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.82,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -703,7 +703,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.76,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -724,7 +724,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -745,7 +745,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -766,7 +766,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -787,7 +787,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -850,7 +850,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.67,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -870,7 +870,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -890,7 +890,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.67,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -931,7 +931,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.67,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -971,7 +971,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.67,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1011,7 +1011,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.67,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1031,7 +1031,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1051,7 +1051,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.76,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"
@@ -1071,7 +1071,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1091,7 +1091,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.81,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1111,7 +1111,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.67,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": "maintainer",
       "expertStatus": "offen"
@@ -1131,7 +1131,7 @@
         "reject": 0,
         "counterProposal": 0,
         "score": 0.78,
-        "band": "supported"
+        "band": "model_supported"
       },
       "curation": null,
       "expertStatus": "offen"

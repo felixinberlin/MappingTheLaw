@@ -26,8 +26,8 @@ export interface ModelAssessment {
   counterProposal: number;
   /** Weighted value of the model answers (not a probability, not a review); absent in older packages. */
   score?: number | null;
-  /** Band of the value: model_high, supported, uncertain or below. Never an expert status. */
-  band?: "model_high" | "supported" | "uncertain" | "below" | null;
+  /** Band of the value, named as in schemas/model-assessment.schema.json. Never an expert status. */
+  band?: "model_high" | "model_supported" | "model_uncertain" | "model_rejected" | "model_none" | null;
 }
 
 export interface PackageRelation {
@@ -106,7 +106,7 @@ function checkCounts(m: ModelAssessment | undefined, where: string, problems: st
   if (m.score !== undefined && m.score !== null && !(typeof m.score === "number" && m.score >= 0 && m.score <= 1)) {
     problems.push(`${where}: score outside 0..1`);
   }
-  if (m.band !== undefined && m.band !== null && !["model_high", "supported", "uncertain", "below"].includes(m.band)) {
+  if (m.band !== undefined && m.band !== null && !["model_high", "model_supported", "model_uncertain", "model_rejected", "model_none"].includes(m.band)) {
     problems.push(`${where}: unknown band`);
   }
 }
