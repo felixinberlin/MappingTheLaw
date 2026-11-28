@@ -3,6 +3,7 @@
 | Dokument | Inhalt |
 | --- | --- |
 | [vision.md](vision.md) | Problem, Idee, erste Domäne, Zielgruppen, Abgrenzung |
+| [data-model.md](data-model.md) | Glossar: Begriff, Norm, Verbindung, Beziehungsart, Beleg, Modellbewertung, Sichtung, Fachstimme, Fachstatus, Release; warum es kein Feld „Wahrheit“ gibt |
 | [roadmap.md](roadmap.md) | Rechte an den Quellen, Meilensteine M1–M9 (mit M2b) und Strang F mit Beispielen, offene Entscheidungen E1–E20, Definition of Done |
 | [expert-voting.md](expert-voting.md) | Fachabstimmung: Ablauf, Statusregeln, Datenformat, Datenschutz, Sicherheit (Entwurf) |
 | [interface.md](interface.md) | Oberfläche: Grundsätze und zwei Bildschirme als Skizze |
