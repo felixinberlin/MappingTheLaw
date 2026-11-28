@@ -72,7 +72,7 @@ Die Bedeutung von p. Jede Art ist genau eine Bedeutung; keine ist transitiv, und
 | `evidence_for` | kann belegen | 2 | sagt nichts darüber, ob der Nachweis genügt |
 | `exact_match` | ist gleichbedeutend mit | 1 | Dublette, symmetrisch |
 
-Zwei Beobachtungen: `related_to` macht 39 % aller Verbindungen aus. Für Fachleute sind scharfe Arten leichter zu prüfen als „hängt zusammen mit“. Und die 239 `governed_by`-Verbindungen sind die Zuordnung von Begriffen zu Paragraphen; die Demo zeigt sie bisher als „Normen zu diesen Begriffen“, nicht als eigene Verbindungen.
+Zwei Beobachtungen: `related_to` macht 39 % aller Verbindungen aus. Für Fachleute sind scharfe Arten leichter zu prüfen als „hängt zusammen mit“. Und die 239 `governed_by`-Verbindungen sind die Zuordnung von Begriffen zu Paragraphen; die Demo zeigt sie in der Liste unter „Geregelt in“ und im Diagramm als gestrichelte Linien.
 
 ### Geltung (applicability)
 
