@@ -8,6 +8,7 @@ export * from "./graphProposal.js";
 export * from "./graphSnapshot.js";
 export * from "./graphTables.js";
 export * from "./graphTuning.js";
+export * from "./relationsAt.js";
 export * from "./semanticCandidates.js";
 export * from "./semanticConcept.js";
 export * from "./semanticGraph.js";

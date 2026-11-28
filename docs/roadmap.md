@@ -127,7 +127,7 @@ npm run validate -- data/votes   # nur Stimmen
 
 **Ziel:** `packages/core` enthält die Logik aus `knowledge`, **ohne** eingebaute Daten. Daten kommen als Parameter herein.
 
-**Stand 28.11.2026:** `packages/core` (`@mappingthelaw/core`, privat) enthält den Zitationsparser, die Sprachprüfung, das Prüfprotokoll mit Drifterkennung sowie die Logik für Modellkonsens, Relationen, Editionen, Snapshots und Folgenabschätzung. Die übernommenen Module behalten ihr Verhalten. Die Demo nutzt die Sprachprüfung in ihren Tests. Zwei Tests halten das Verhalten des Parsers fest. Bereiche wie „§§ 60–67“ lassen Paragraphen mit Buchstaben (§ 65a) aus, und Artikel („Art. 13 DSGVO“) werden nicht erkannt.
+**Stand 28.11.2026:** Der Kern in `packages/core` (`@mappingthelaw/core`, privat) enthält die Graph- und Editionslogik, das Prüfprotokoll mit Drifterkennung und Weitergabe, den Zitationsparser, die Sprachprüfung und die Stichtagsabfrage. Normtabellen, Begriffs-Zusammenführungen und Zuordnungen zu Nutzungspfaden werden übergeben. Tests mit synthetischen Daten sichern das Verhalten, und ein Grenztest prüft die Abhängigkeiten des Kerns. Der Gleichheitsnachweis mit dem vollständigen Datenbestand gehört zur Umstellung in M2b. Zwei Tests halten das Verhalten des Parsers fest. Bereiche wie „§§ 60–67“ lassen Paragraphen mit Buchstaben (§ 65a) aus, und Artikel („Art. 13 DSGVO“) werden nicht erkannt.
 
 **Voraussetzung:** Freigabe der Quelle (E15, siehe [oben](#voraussetzung-rechte-an-den-quellen)).
 
