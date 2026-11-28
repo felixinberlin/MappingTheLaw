@@ -70,10 +70,20 @@ export function reviewOrder(sample: Sample): SampleRelation[] {
   );
 }
 
-/** Norms of the package that belong to either concept of the relation. */
-export function normsFor(sample: Sample, rel: SampleRelation): SampleNorm[] {
-  const paragraphs = new Set(
-    sample.concepts.filter((c) => c.id === rel.s || c.id === rel.o).flatMap((c) => c.paragraphs),
-  );
-  return sample.norms.filter((n) => paragraphs.has(n.paragraph));
+export interface RelationNorms {
+  /** Paragraphs a concept of the relation is linked to by governed_by. */
+  governing: SampleNorm[];
+  /** Other paragraphs the two concepts belong to. */
+  other: SampleNorm[];
+}
+
+/** Norms of the package for a relation, the governing ones first; each once, in package order. */
+export function normsFor(sample: Sample, rel: SampleRelation): RelationNorms {
+  const ends = new Set([rel.s, rel.o]);
+  const governed = new Set(sample.normLinks.filter((l) => ends.has(l.concept)).map((l) => l.paragraph));
+  const paragraphs = new Set(sample.concepts.filter((c) => ends.has(c.id)).flatMap((c) => c.paragraphs));
+  return {
+    governing: sample.norms.filter((n) => governed.has(n.paragraph)),
+    other: sample.norms.filter((n) => paragraphs.has(n.paragraph) && !governed.has(n.paragraph)),
+  };
 }

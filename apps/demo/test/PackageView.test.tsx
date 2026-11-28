@@ -50,7 +50,7 @@ describe("opened relation", () => {
 
   it("shows the four facts in order: norms, validity, models, expert status", () => {
     const panel = textOf(html.slice(html.indexOf('id="relation-1"')));
-    const labels = ["Normen zu diesen Begriffen", "Gilt", "Modelle", "Fachstatus"];
+    const labels = ["Normen", "Gilt", "Modelle", "Fachstatus"];
     const positions = labels.map((label) => panel.indexOf(label));
     expect(positions.every((p) => p >= 0)).toBe(true);
     expect([...positions].sort((a, b) => a - b)).toEqual(positions);

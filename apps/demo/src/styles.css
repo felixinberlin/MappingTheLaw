@@ -473,3 +473,18 @@ h1:focus:not(:focus-visible) {
 .line.dashed {
   border-top-style: dashed;
 }
+
+.sublabel {
+  margin: 0 0 0.2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.more-norms {
+  margin: 0.25rem 0 0.4rem;
+}
+
+.more-norms summary {
+  cursor: pointer;
+  color: var(--color-link);
+}

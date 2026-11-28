@@ -114,6 +114,23 @@ describe("review order", () => {
 
 describe("norms for a relation", () => {
   it("collects the paragraphs of both concepts, once each, in package order", () => {
-    expect(normsFor(sample, rel("r", "requires", 1, 1)).map((n) => n.paragraph)).toEqual(["60", "66"]);
+    const norms = normsFor(sample, rel("r", "requires", 1, 1));
+    expect(norms.governing).toEqual([]);
+    expect(norms.other.map((n) => n.paragraph)).toEqual(["60", "66"]);
+  });
+
+  it("puts paragraphs a concept is governed by first and does not repeat them", () => {
+    const link = {
+      id: "g",
+      concept: "B",
+      paragraph: "66",
+      applicability: { mode: "atemporal" },
+      modelAssessment: { asked: 9, answered: 1, agree: 1, carried: 0, reject: 0, counterProposal: 0 },
+      curation: null,
+      expertStatus: "offen" as const,
+    };
+    const norms = normsFor({ ...sample, normLinks: [link] }, rel("r", "requires", 1, 1));
+    expect(norms.governing.map((n) => n.paragraph)).toEqual(["66"]);
+    expect(norms.other.map((n) => n.paragraph)).toEqual(["60"]);
   });
 });

@@ -1,5 +1,5 @@
 import { useState } from "preact/hooks";
-import type { Sample, SampleRelation } from "../sample/types.js";
+import type { Sample, SampleNorm, SampleRelation } from "../sample/types.js";
 import {
   conceptLabel,
   formatDate,
@@ -114,22 +114,28 @@ function RelationDetails({ sample, rel, id }: { sample: Sample; rel: SampleRelat
       <p class="statement">{statement(sample, rel)}</p>
       <dl class="facts">
         <div>
-          <dt>Normen zu diesen Begriffen</dt>
+          <dt>Normen</dt>
           <dd>
-            <ul class="norms">
-              {norms.map((norm) => (
-                <li key={norm.paragraph}>
-                  <a href={norm.url} target="_blank" rel="noopener noreferrer">
-                    {norm.citation}
-                    {norm.title ? ` – ${norm.title}` : ""}
-                    <span class="visually-hidden"> (öffnet gesetze-im-internet.de in neuem Fenster)</span>
-                  </a>{" "}
-                  <span class="muted">
-                    {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
-                  </span>
-                </li>
+            {norms.governing.length > 0 && (
+              <>
+                <p class="sublabel">
+                  Geregelt in <span class="muted">(Zuordnung aus den Daten, keine Fachprüfung)</span>
+                </p>
+                <NormList norms={norms.governing} />
+              </>
+            )}
+            {norms.other.length > 0 &&
+              (norms.governing.length > 0 ? (
+                <details class="more-norms">
+                  <summary>Weitere Paragraphen zu diesen Begriffen ({norms.other.length})</summary>
+                  <NormList norms={norms.other} />
+                </details>
+              ) : (
+                <>
+                  <p class="sublabel">Paragraphen zu diesen Begriffen</p>
+                  <NormList norms={norms.other} />
+                </>
               ))}
-            </ul>
             <span class="muted">Die Daten nennen für diese Verbindung noch keinen eigenen Beleg.</span>
           </dd>
         </div>
@@ -173,5 +179,24 @@ function RelationDetails({ sample, rel, id }: { sample: Sample; rel: SampleRelat
         </dl>
       )}
     </div>
+  );
+}
+
+function NormList({ norms }: { norms: SampleNorm[] }) {
+  return (
+    <ul class="norms">
+      {norms.map((norm) => (
+        <li key={norm.paragraph}>
+          <a href={norm.url} target="_blank" rel="noopener noreferrer">
+            {norm.citation}
+            {norm.title ? ` – ${norm.title}` : ""}
+            <span class="visually-hidden"> (öffnet gesetze-im-internet.de in neuem Fenster)</span>
+          </a>{" "}
+          <span class="muted">
+            {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
+          </span>
+        </li>
+      ))}
+    </ul>
   );
 }
