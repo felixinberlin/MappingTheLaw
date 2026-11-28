@@ -6,13 +6,15 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgrap
 
 *English:* Mapping the Law is open infrastructure for German social law. It is a knowledge graph in which every relation carries its source and period of validity. Experts review relations in public, and versioned releases can be reused by any application.
 
-> **Status: Projektstart.** Dieses Repository enthält bisher nur Lizenzen, Vision und Regeln für Beiträge. Code, Schemas und Daten folgen in den nächsten Commits. Bis dahin ist nichts hier lauffähig.
+> **Status: Projektstart.** Das Repository enthält Vision, [Roadmap](docs/roadmap.md), Entwürfe für die [Fachabstimmung](docs/expert-voting.md) und die [Oberfläche](docs/interface.md) sowie eine erste Demo, die bisher nur die Startseite zeigt: **[Demo ansehen](https://felixinberlin.github.io/MappingTheLaw/)**. Kern, Schemas und Daten folgen.
+>
+> Den Graphen haben bisher Sprachmodelle erarbeitet; Fachleute haben ihn noch nicht geprüft.
 
 ## Warum
 
 Digitale Hilfen rund ums Jobcenter stützen sich auf Rechtswissen, das niemand von außen prüfen kann. Wenn eine App eine Frist oder Pflicht nennt, bleibt meist offen, worauf sie beruht und ob jemand mit Fachkenntnis sie geprüft hat. Jedes Projekt erschließt dasselbe Wissen neu, Fehler bleiben unsichtbar. Mapping the Law macht diese Grundlage offen, belegt und gemeinsam prüfbar.
 
-Mehr dazu: [Vision](docs/vision.md).
+Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 
 ## Grundsätze
 
@@ -33,6 +35,7 @@ Mehr dazu: [Vision](docs/vision.md).
 | `data/` | Versionierte Graph-Releases, nach Rechteprüfung |
 | `apps/explorer` | Oberfläche zum Erkunden, Abstimmen und Vorschlagen |
 | `apps/reference` | Kleine, statische Referenzanwendung, die nur einen Release liest |
+| `apps/demo` | Erste Demo (Vite und Preact): bisher nur die Startseite |
 
 Der Aufbau ist ein Plan und wird in den nächsten Commits schrittweise umgesetzt.
 
@@ -52,3 +55,13 @@ Der Graph enthält allgemeine Rechtsinformation. Er ersetzt keine Beratung im Ei
 ## Mitwirken
 
 Fachliche Prüfung ist genauso willkommen wie Code. Siehe [CONTRIBUTING.md](CONTRIBUTING.md) und den [Verhaltenskodex](CODE_OF_CONDUCT.md). Datenschutz- oder Sicherheitsprobleme bitte vertraulich melden: [SECURITY.md](SECURITY.md).
+
+## Lokal starten
+
+Node 24 oder neuer:
+
+```sh
+npm ci
+npm run dev     # Demo auf http://localhost:5173
+npm run check   # Typprüfung, Tests, Build
+```
