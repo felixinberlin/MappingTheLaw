@@ -234,11 +234,18 @@ function NormList({ norms }: { norms: SampleNorm[] }) {
     <ul class="norms">
       {norms.map((norm) => (
         <li key={norm.paragraph}>
-          <a href={norm.url} target="_blank" rel="noopener noreferrer">
-            {norm.citation}
-            {norm.title ? ` – ${norm.title}` : ""}
-            <span class="visually-hidden"> (öffnet gesetze-im-internet.de in neuem Fenster)</span>
-          </a>{" "}
+          {norm.url ? (
+            <a href={norm.url} target="_blank" rel="noopener noreferrer">
+              {norm.citation}
+              {norm.title ? ` – ${norm.title}` : ""}
+              <span class="visually-hidden"> (öffnet gesetze-im-internet.de in neuem Fenster)</span>
+            </a>
+          ) : (
+            <span>
+              {norm.citation}
+              {norm.title ? ` – ${norm.title}` : ""}
+            </span>
+          )}{" "}
           <span class="muted">
             {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
           </span>
