@@ -359,3 +359,117 @@ h1:focus:not(:focus-visible) {
     margin: 0;
   }
 }
+
+/* Diagram */
+
+.content.wide {
+  max-width: 100%;
+}
+
+.content.wide > :not(.diagram-scroll) {
+  max-width: 44rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.button.secondary {
+  background: transparent;
+  color: var(--color-link);
+  border: 2px solid var(--color-link);
+}
+
+.diagram-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: var(--space) auto;
+}
+
+.control {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.control:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.control[aria-pressed="true"] {
+  border-color: var(--color-link);
+}
+
+.step-slider {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1 1 14rem;
+}
+
+.step-slider span {
+  white-space: nowrap;
+}
+
+.step-slider input {
+  flex: 1;
+  accent-color: var(--color-link);
+}
+
+.diagram-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: #fbf7f0;
+}
+
+.diagram-scroll svg {
+  display: block;
+}
+
+.diagram-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  padding: 0;
+  list-style: none;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.diagram-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.swatch {
+  display: inline-block;
+  width: 1.4rem;
+  height: 0.9rem;
+  border: 1.5px solid;
+  border-radius: 3px;
+}
+
+.swatch.round {
+  border-radius: 8px;
+}
+
+.line {
+  display: inline-block;
+  width: 1.6rem;
+  border-top: 2px solid;
+}
+
+.line.thick {
+  border-top-width: 3px;
+}
+
+.line.dashed {
+  border-top-style: dashed;
+}

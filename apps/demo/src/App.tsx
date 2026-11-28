@@ -1,13 +1,16 @@
 import { useEffect, useRef, useState } from "preact/hooks";
+import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
 import { sample } from "./sample/index.js";
 import { StartPage } from "./StartPage.js";
 import "./styles.css";
 
-export type Route = "start" | "paket";
+export type Route = "start" | "paket" | "diagramm";
 
 export function routeFromHash(hash: string): Route {
-  return hash === "#paket" ? "paket" : "start";
+  if (hash === "#paket") return "paket";
+  if (hash === "#diagramm") return "diagramm";
+  return "start";
 }
 
 function useRoute(): Route {
@@ -49,8 +52,10 @@ export function App({ initialRoute }: { initialRoute?: Route }) {
         <span class="badge">Demo</span>
       </header>
 
-      <main class="content" ref={main}>
-        {route === "paket" ? <PackageView sample={sample} /> : <StartPage />}
+      <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>
+        {route === "paket" && <PackageView sample={sample} />}
+        {route === "diagramm" && <DiagramView sample={sample} />}
+        {route === "start" && <StartPage />}
       </main>
 
       <footer class="footer">

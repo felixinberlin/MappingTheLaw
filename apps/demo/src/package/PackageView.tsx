@@ -42,6 +42,11 @@ export function PackageView({ sample, initiallyOpen = [] }: Props) {
         {sample.scope} · {relations.length} Verbindungen · Datenstand {formatDate(sample.knownAt)}
       </p>
       <p class="note">{sample.note}</p>
+      <p>
+        <a class="button secondary" href="#diagramm">
+          Als Diagramm ansehen
+        </a>
+      </p>
 
       <h2>Verbindungen</h2>
       <p class="summary">
