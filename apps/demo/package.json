@@ -9,7 +9,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "typecheck": "tsc -p tsconfig.json"
+    "typecheck": "tsc -p tsconfig.json",
+    "frames": "vite build --ssr scripts/render-frames.tsx --outDir dist-frames --emptyOutDir --logLevel warn && node dist-frames/render-frames.js"
   },
   "devDependencies": {
     "preact-render-to-string": "6.7.0",

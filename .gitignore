@@ -21,3 +21,7 @@ data/*.sqlite
 
 # Local browser checks
 .playwright-mcp/
+
+# Generated diagram frames and videos (local only)
+apps/demo/frames/
+apps/demo/dist-frames/
