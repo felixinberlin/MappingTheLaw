@@ -15,12 +15,13 @@
 // A package is the result of the model rounds, not their record: concept
 // labels and the project's own definitions, relation type and validity,
 // governed_by links, counted model answers with the resulting value and band,
-// the maintainer's curation flag, and statute references with their check
-// date. The individual answers of each agent, who proposed a relation, model
-// rationales, quotes and trust-ledger records stay private.
+// the maintainer's curation flag, statute references with their check date,
+// and per relation the statutes an agent cited for it (citation, link, date
+// only). The individual answers of each agent, who proposed or cited a
+// relation, model rationales, source passages and ledger records stay private.
 
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 
@@ -46,6 +47,35 @@ const relationsFile = readJson("content/semantic/graph/relations.json");
 const norms = readJson("content/normen.json");
 const sourceCommit = execFileSync("git", ["-C", root, "rev-parse", "--short", "HEAD"], { encoding: "utf8" }).trim();
 const asked = relationsFile.reviewers.length;
+
+// Citations an agent named when it asserted a relation (trust ledger), resolved
+// through the source register to citation, official link and retrieval date.
+// Neither the agent nor the source passage is published.
+const readOptional = (path, fallback) => (existsSync(join(root, path)) ? readJson(path) : fallback);
+const registry = readOptional("content/semantic/provenance-registry.json", { sources: [] });
+const extensions = readOptional("content/semantic/provenance-extensions.json", { sources: [] });
+const sourceById = new Map([...registry.sources, ...(extensions.sources ?? [])].map((src) => [src.sourceId, src]));
+const ledgerDir = join(root, "content/trust/ledger");
+const assertions = (existsSync(ledgerDir) ? readdirSync(ledgerDir) : [])
+  .filter((f) => f.endsWith(".json") && f.includes("relation-assertion"))
+  .map((f) => JSON.parse(readFileSync(join(ledgerDir, f), "utf8")));
+const assertionById = new Map(assertions.map((a) => [a.id, a]));
+const assertionsByTriple = new Map();
+for (const a of assertions) {
+  const key = `${a.subject?.id}|${a.predicate}|${a.object?.id}`;
+  assertionsByTriple.set(key, [...(assertionsByTriple.get(key) ?? []), a]);
+}
+function citedSources(rel, s, o) {
+  const direct = rel.id.startsWith("ledger:") ? assertionById.get(rel.id.slice("ledger:".length)) : undefined;
+  const candidates = direct ? [direct] : assertionsByTriple.get(`${s}|${rel.p}|${o}`) ?? [];
+  const ids = [...new Set(candidates.flatMap((a) => (a.sources ?? []).map((pin) => pin.sourceId)))].sort();
+  return ids.map((id) => sourceById.get(id)).filter(Boolean).map((src) => ({
+    kind: "model_cited",
+    fundstelle: src.title,
+    url: typeof src.stableUrl === "string" && /^https:\/\/www\.gesetze-im-internet\.de\//.test(src.stableUrl) ? src.stableUrl : null,
+    quellenstand: /^\d{4}-\d{2}-\d{2}$/.test(src.retrievalDate ?? "") ? src.retrievalDate : null,
+  }));
+}
 const bands = relationsFile.profile?.bands ?? {};
 
 // --- Laws: paragraph keys ("SGB II § 59") ↔ norm keys ("sgb2_59") and official links.
@@ -117,7 +147,7 @@ const common = (rel) => ({
 
 const relations = relationsFile.relations
   .filter((rel) => rel.p !== "governed_by" && conceptIds.has(bare(rel.s)) && conceptIds.has(bare(rel.o)))
-  .map((rel) => ({ id: rel.id, s: bare(rel.s), p: rel.p, o: bare(rel.o), ...common(rel) }))
+  .map((rel) => ({ id: rel.id, s: bare(rel.s), p: rel.p, o: bare(rel.o), ...common(rel), cited: citedSources(rel, bare(rel.s), bare(rel.o)) }))
   .sort((a, b) => a.id.localeCompare(b.id));
 
 // governed_by links from these concepts to a norm of the package (all norms with --all).
@@ -151,6 +181,21 @@ const normsOut = normKeys.map((key) => {
     checkedAt: entry?.geprueftAm ?? null,
   };
 });
+
+// Evidence per relation: citations an agent named for it; else, as a marked
+// fallback, the norms its concepts are governed by. No relation has a citation
+// checked by the project or experts yet, so every status is "ausstehend".
+const normById = new Map(normsOut.map((n) => [n.paragraph, n]));
+const governing = new Map();
+for (const link of normLinks) governing.set(link.concept, [...(governing.get(link.concept) ?? []), link.paragraph]);
+for (const rel of relations) {
+  const fallback = [...new Set([...(governing.get(rel.s) ?? []), ...(governing.get(rel.o) ?? [])])].sort(byNumber)
+    .map((id) => normById.get(id))
+    .map((n) => ({ kind: "concept_norm", fundstelle: n.citation, url: n.url, quellenstand: n.checkedAt }));
+  rel.evidence = rel.cited.length > 0 ? rel.cited : fallback;
+  rel.evidenceStatus = "ausstehend";
+  delete rel.cited;
+}
 
 const snapshot = {
   format: "mappingthelaw-sample-v0",

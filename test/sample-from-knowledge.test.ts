@@ -179,6 +179,37 @@ describe("sample-from-knowledge", () => {
     expect(sample.normLinks.map((l: { paragraph: string }) => l.paragraph)).toEqual(["SGB II § 41a"]);
   });
 
+  it("attaches statutes an agent cited for a relation, else marks the concepts' norms, without naming the agent", () => {
+    const dir = join(root, "k3");
+    writeJson(join(dir, "content/semantic/graph/concepts.json"), concepts);
+    writeJson(join(dir, "content/semantic/graph/relations.json"), relations);
+    writeJson(join(dir, "content/normen.json"), norms);
+    writeJson(join(dir, "content/semantic/provenance-registry.json"), {
+      sources: [{ sourceId: "SRC_NORM_SGB1_66", title: "§ 66 Abs. 3 SGB I (Hinweis)", stableUrl: "https://www.gesetze-im-internet.de/sgb_1/__66.html", retrievalDate: "2026-10-16", evidenceExcerpt: "PASSAGE-MUST-NOT-LEAK" }],
+    });
+    writeJson(join(dir, "content/trust/ledger/2026-10-22-relation-assertion-aaa.json"), {
+      kind: "relation_assertion", id: "aaa", actor: { role: "automation", ref: "secret-agent" },
+      subject: { kind: "concept", id: "C_REFUSAL" }, predicate: "requires", object: { kind: "concept", id: "C_DUTY" },
+      sources: [{ sourceId: "SRC_NORM_SGB1_66", contentDigest: "0".repeat(64) }],
+    });
+    execFileSync("git", ["-C", dir, "init", "-q"]);
+    execFileSync("git", ["-C", dir, "add", "."]);
+    execFileSync("git", ["-C", dir, "-c", "user.name=T", "-c", "user.email=t@example.invalid", "commit", "-q", "-m", "x"]);
+    const result = run(["--knowledge", dir, "--out", join(root, "k3.json")]);
+    expect(result.status, result.stderr).toBe(0);
+    const text = readFileSync(join(root, "k3.json"), "utf8");
+    const sample = JSON.parse(text);
+    const r1 = sample.relations.find((r: { id: string }) => r.id === "r1");
+    expect(r1.evidence).toEqual([
+      { kind: "model_cited", fundstelle: "§ 66 Abs. 3 SGB I (Hinweis)", url: "https://www.gesetze-im-internet.de/sgb_1/__66.html", quellenstand: "2026-10-16" },
+    ]);
+    expect(r1.evidenceStatus).toBe("ausstehend");
+    const r2 = sample.relations.find((r: { id: string }) => r.id === "r2");
+    expect(r2.evidence.every((e: { kind: string }) => e.kind === "concept_norm")).toBe(true);
+    expect(text).not.toContain("secret-agent");
+    expect(text).not.toContain("PASSAGE-MUST-NOT-LEAK");
+  });
+
   it("refuses unknown model answers instead of guessing", () => {
     const broken = join(root, "broken");
     writeJson(join(broken, "content/semantic/graph/concepts.json"), concepts);

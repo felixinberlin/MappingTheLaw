@@ -279,7 +279,22 @@
         "band": "model_high"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 60 Abs. 1 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-11-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ADM_ACT_DUTY_COOP_SGBI_60|related_to|CONCEPT_MITWIRKUNGSPFLICHT",
@@ -300,7 +315,28 @@
         "band": "model_high"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 60 Abs. 1 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-11-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 65 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
+          "quellenstand": "2026-10-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ADM_ACT_DUTY_COOP_SGBI_60|related_to|DEC_REFUSAL_SGBI_66",
@@ -321,7 +357,16 @@
         "band": "model_high"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "CONCEPT_ANGABE_TATSACHEN|related_to|CONCEPT_MITWIRKUNGSPFLICHTEN",
@@ -343,7 +388,22 @@
         "band": "model_high"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 60 Abs. 1 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-11-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 65 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
+          "quellenstand": "2026-10-22"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "CONCEPT_BEZEICHNUNG_BEWEISMITTEL|related_to|CONCEPT_SGB2_KONTOAUSZUGSPFLICHT",
@@ -364,7 +424,28 @@
         "band": "model_uncertain"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 37 SGB II (Antragserfordernis)",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-10-16"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 37 Abs. 1 SGB II (Gesonderter Antrag)",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-10-19"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "CONCEPT_MITWIRKUNGSAUFFORDERUNG_HINWEIS|related_to|decision.versagung__ROW_270",
@@ -386,7 +467,16 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "CONCEPT_MITWIRKUNGSPFLICHT|related_to|CONCEPT_MITWIRKUNGSPFLICHTEN",
@@ -407,7 +497,22 @@
         "band": "model_uncertain"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 60 Abs. 1 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-11-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 65 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
+          "quellenstand": "2026-10-22"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "CONCEPT_MITWIRKUNGSPFLICHT|related_to|DEC_REFUSAL_SGBI_66",
@@ -429,7 +534,28 @@
         "band": "model_high"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 60 Abs. 1 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-11-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 65 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
+          "quellenstand": "2026-10-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "CONCEPT_MITWIRKUNGSPFLICHTEN|related_to|DEC_REFUSAL_SGBI_66",
@@ -451,7 +577,22 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 65 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
+          "quellenstand": "2026-10-22"
+        },
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "DEC_REFUSAL_SGBI_66|related_to|decision.versagung__ROW_270",
@@ -473,7 +614,16 @@
         "band": "model_uncertain"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "DEC_REFUSAL_SGBI_66|related_to|procedure.mitwirkung.request__ROW_263",
@@ -495,7 +645,16 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "concept_norm",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "decision.versagung__ROW_270|related_to|procedure.mitwirkung.request__ROW_263",
@@ -517,7 +676,22 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I (Fehlende Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:0e0b6f61fb84a318292e68287c53af858d9e53784b5ad836af89ff157d10dabc",
@@ -538,7 +712,22 @@
         "band": "model_supported"
       },
       "curation": "maintainer",
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 65 SGB I (Grenzen der Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html",
+          "quellenstand": "2026-10-22"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:189024cd87d9d16000595463d6f48b457bc9af43f074abb5ca68c1c5e14b60f6",
@@ -559,7 +748,16 @@
         "band": "model_supported"
       },
       "curation": "maintainer",
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:19e427030658576900a6a3e427e180dcc6236f8f7a758dfe27fa64842299755a",
@@ -580,7 +778,22 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I (Fehlende Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 67 SGB I (Nachholung der Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__67.html",
+          "quellenstand": "2026-10-22"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:44cbb49c27de3df6ce9f891547182b7e2602c0ec69ac817309f6974b1f7430c0",
@@ -601,7 +814,16 @@
         "band": "model_high"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:65f25080e4894ab98cfbcbc0bdb7939c0b893a6a95c1e84adbfbb8268b66637d",
@@ -622,7 +844,16 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:810fe4d5d6014c75660835204acf73008c3eba0472f6879b328728ef80f7b4d7",
@@ -643,7 +874,22 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I (Fehlende Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:815231d3e947e36168638834ea464b8c34118661ecbdb050c5d79c811f95bae2",
@@ -664,7 +910,16 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:bb63c3c42b7a4889bec3a687f2b891da26ddbb5ddf235938a48500b67feb8c04",
@@ -685,7 +940,16 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:c84c0db5563fa1598b26b7904cf84de93ce08bf32678591e08c003083768048e",
@@ -706,7 +970,16 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:e85e10d7c40e3b6fda03bafbd203c966e57c8d553bd9ac09686d9d5241d6fcc4",
@@ -727,7 +1000,16 @@
         "band": "model_supported"
       },
       "curation": "maintainer",
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:f0d8500711532891c875218ac1c465e99b419301e2fb6c779d12e9b92527a6c9",
@@ -748,7 +1030,16 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I (Fehlende Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:f32dc10aacbf01671ab657ce4102b05c02e17a08e3be026f7476837a046fa07c",
@@ -769,7 +1060,22 @@
         "band": "model_supported"
       },
       "curation": null,
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 66 Abs. 1, 3 SGB I (Fehlende Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "quellenstand": "2026-10-16"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     },
     {
       "id": "ledger:fd9da7d56523a168668fb36210e60720fca431da8869fc7f5520a837d9df8f7f",
@@ -790,7 +1096,28 @@
         "band": "model_supported"
       },
       "curation": "maintainer",
-      "expertStatus": "offen"
+      "expertStatus": "offen",
+      "evidence": [
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 60 Abs. 1 SGB I (Mitwirkung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "quellenstand": "2026-10-11"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 37 SGB II (Antragserfordernis)",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-10-16"
+        },
+        {
+          "kind": "model_cited",
+          "fundstelle": "§ 37 Abs. 1 SGB II (Gesonderter Antrag)",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-10-19"
+        }
+      ],
+      "evidenceStatus": "ausstehend"
     }
   ],
   "normLinks": [
