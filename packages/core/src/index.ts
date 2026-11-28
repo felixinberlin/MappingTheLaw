@@ -3,4 +3,5 @@
 // from the maintainer's knowledge repository (roadmap M2).
 
 export * from "./citations/index.js";
+export * from "./trust/index.js";
 export * from "./wording/index.js";
