@@ -78,8 +78,11 @@ ffmpeg -framerate 2 -i apps/demo/frames/growth-%02d.svg -vf "scale=1920:-2,forma
 **Sample data.** `apps/demo/src/sample/mitwirkung.json` is generated, not edited by hand:
 
 ```sh
-node scripts/sample-from-knowledge.mjs --knowledge ../knowledge
+node scripts/sample-from-knowledge.mjs --knowledge ../knowledge          # small example, §§ 60–67 SGB I
+node scripts/sample-from-knowledge.mjs --knowledge ../knowledge --all --out graph.json   # whole graph, for "Graph laden"
 ```
+
+A package is the result of the model rounds: counts, value and band per relation. Each agent's answers stay private.
 
 The script takes the path to a local `knowledge` checkout as an argument and is deterministic. Commit the regenerated file on its own, with the knowledge commit in the message. `validateSample` and `apps/demo/test/sample.test.ts` must stay green.
 
