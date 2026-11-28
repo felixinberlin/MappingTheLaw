@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/relation.schema.json",
+  "title": "Typed graph relation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "s",
+    "p",
+    "o",
+    "origin",
+    "applicability",
+    "evidence"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "legacyId": {
+      "type": "string",
+      "pattern": "^ledger:[0-9a-f]{64}$"
+    },
+    "s": {
+      "$ref": "#/$defs/endpoint"
+    },
+    "p": {
+      "$ref": "#/$defs/predicate"
+    },
+    "o": {
+      "$ref": "#/$defs/endpoint"
+    },
+    "origin": {
+      "enum": [
+        "imported",
+        "authored"
+      ]
+    },
+    "applicability": {
+      "$ref": "#/$defs/applicability"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "evidence.schema.json"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S",
+      "description": "Proposed field for a described scope, pending roadmap decision E13."
+    },
+    "curation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "by"
+      ],
+      "properties": {
+        "by": {
+          "const": "maintainer"
+        },
+        "on": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^rel:sha256:[0-9a-f]{64}$"
+    },
+    "endpoint": {
+      "type": "string",
+      "pattern": "^(concept:[A-Za-z0-9][A-Za-z0-9_-]*|norm:[a-z0-9_]+)$"
+    },
+    "predicate": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "applicability": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode"
+          ],
+          "properties": {
+            "mode": {
+              "const": "atemporal"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode"
+          ],
+          "properties": {
+            "mode": {
+              "const": "unspecified"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode",
+            "from"
+          ],
+          "properties": {
+            "mode": {
+              "const": "open_ended"
+            },
+            "from": {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode",
+            "from",
+            "until"
+          ],
+          "properties": {
+            "mode": {
+              "const": "bounded"
+            },
+            "from": {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "until": {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

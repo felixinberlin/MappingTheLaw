@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/model-assessment.schema.json",
+  "title": "Aggregate language-model assessment of a graph relation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "relationId",
+    "asked",
+    "answered",
+    "agree",
+    "carried",
+    "reject",
+    "counterProposal"
+  ],
+  "properties": {
+    "relationId": {
+      "$ref": "relation.schema.json#/$defs/id"
+    },
+    "profile": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "round": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "asked": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "answered": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "agree": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "carried": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reject": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "counterProposal": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "agreement": {
+      "enum": [
+        "agreed",
+        "disputed",
+        "unknown"
+      ]
+    },
+    "band": {
+      "enum": [
+        "model_high",
+        "model_supported",
+        "model_uncertain",
+        "model_rejected",
+        "model_none"
+      ]
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "proposedBy": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  }
+}

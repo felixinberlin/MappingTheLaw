@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/evidence.schema.json",
+  "title": "Source citation for an abstract graph statement",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "fundstelle",
+    "quellenstand"
+  ],
+  "properties": {
+    "normKey": {
+      "$ref": "norm.schema.json#/$defs/key"
+    },
+    "fundstelle": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "quellenstand": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  }
+}

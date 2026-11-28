@@ -1,0 +1,11 @@
+{
+  "id": "exp-0001",
+  "role": "sozialberatung",
+  "verified": true,
+  "verification": {
+    "method": "institution-confirmation",
+    "by": "maintainer-1",
+    "on": "2026-11-23"
+  },
+  "conflictsOfInterest": "keine_angegeben"
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/release-manifest.schema.json",
+  "title": "Manifest of a self-contained graph release",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "release",
+    "domain",
+    "knownAt",
+    "license",
+    "counts",
+    "files",
+    "derived",
+    "changes",
+    "diff"
+  ],
+  "properties": {
+    "format": {
+      "const": "mapping-the-law-release-v1"
+    },
+    "release": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "domain": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "knownAt": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "concepts",
+        "norms",
+        "relations",
+        "expertVotes"
+      ],
+      "properties": {
+        "concepts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "norms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "relations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "expertVotes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "required": [
+        "concepts.json",
+        "norms.json",
+        "relations.json",
+        "model-assessments.json",
+        "experts.json",
+        "expert-votes.json",
+        "expert-status.json",
+        "CHANGELOG.md",
+        "RIGHTS.md"
+      ],
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*\\.(json|md)$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/fileDigest"
+      },
+      "properties": {
+        "concepts.json": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "norms.json": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "relations.json": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "model-assessments.json": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "experts.json": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "expert-votes.json": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "expert-status.json": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "CHANGELOG.md": {
+          "$ref": "#/$defs/fileDigest"
+        },
+        "RIGHTS.md": {
+          "$ref": "#/$defs/fileDigest"
+        }
+      }
+    },
+    "derived": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.json$"
+      },
+      "contains": {
+        "const": "expert-status.json"
+      }
+    },
+    "changes": {
+      "const": "CHANGELOG.md"
+    },
+    "diff": {
+      "type": "string",
+      "pattern": "^diff-from-(?:none|[0-9]+\\.[0-9]+\\.[0-9]+)\\.json$"
+    }
+  },
+  "$defs": {
+    "fileDigest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    }
+  }
+}

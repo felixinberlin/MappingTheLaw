@@ -1,0 +1,10 @@
+{
+  "id": "vote-example-01",
+  "relationId": "rel:sha256:907c4641ddf58ba6bce1af9ceae849bdb8781cd1bc4e518e6f2b7ce036abe617",
+  "relationDigest": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "expertId": "exp-0001",
+  "choice": "eingrenzen",
+  "scopeNote": "Beispiel einer engeren Einordnung.",
+  "confidence": "hoch",
+  "statement": "allgemeine-einschaetzung-v1"
+}

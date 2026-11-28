@@ -1,0 +1,11 @@
+{
+  "relationId": "rel:sha256:907c4641ddf58ba6bce1af9ceae849bdb8781cd1bc4e518e6f2b7ce036abe617",
+  "asked": 4,
+  "answered": 3,
+  "agree": 2,
+  "carried": 1,
+  "reject": 0,
+  "counterProposal": 0,
+  "agreement": "agreed",
+  "band": "model_high"
+}

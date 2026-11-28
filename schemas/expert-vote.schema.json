@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/expert-vote.schema.json",
+  "title": "Pseudonymous human expert vote",
+  "type": "object",
+  "$ref": "#/$defs/vote",
+  "unevaluatedProperties": false,
+  "$defs": {
+    "vote": {
+      "type": "object",
+      "required": [
+        "id",
+        "relationId",
+        "relationDigest",
+        "expertId",
+        "choice",
+        "statement"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^vote-[A-Za-z0-9][A-Za-z0-9-]*$"
+        },
+        "relationId": {
+          "$ref": "relation.schema.json#/$defs/id"
+        },
+        "relationDigest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "expertId": {
+          "$ref": "expert.schema.json#/$defs/id"
+        },
+        "choice": {
+          "enum": [
+            "zustimmen",
+            "ablehnen",
+            "alternative",
+            "eingrenzen",
+            "enthalten"
+          ]
+        },
+        "citation": {
+          "$ref": "evidence.schema.json"
+        },
+        "alternativePredicate": {
+          "$ref": "relation.schema.json#/$defs/predicate"
+        },
+        "scopeNote": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "confidence": {
+          "enum": [
+            "hoch",
+            "mittel",
+            "niedrig"
+          ]
+        },
+        "statement": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "choice": {
+                "enum": [
+                  "ablehnen",
+                  "alternative",
+                  "eingrenzen"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "citation"
+            ],
+            "properties": {
+              "citation": true
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "choice": {
+                "const": "alternative"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "alternativePredicate"
+            ],
+            "properties": {
+              "alternativePredicate": true
+            }
+          },
+          "else": {
+            "not": {
+              "required": [
+                "alternativePredicate"
+              ],
+              "properties": {
+                "alternativePredicate": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "choice": {
+                "const": "eingrenzen"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "scopeNote"
+            ],
+            "properties": {
+              "scopeNote": true
+            }
+          },
+          "else": {
+            "not": {
+              "required": [
+                "scopeNote"
+              ],
+              "properties": {
+                "scopeNote": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "releaseEntry": {
+      "type": "object",
+      "$ref": "#/$defs/vote",
+      "required": [
+        "sequence"
+      ],
+      "properties": {
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "unevaluatedProperties": false
+    }
+  }
+}

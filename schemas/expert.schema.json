@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/expert.schema.json",
+  "title": "Pseudonymous expert register entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "role",
+    "verified",
+    "conflictsOfInterest"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "displayName": {
+      "$ref": "#/$defs/id"
+    },
+    "role": {
+      "enum": [
+        "sozialberatung",
+        "anwaltschaft",
+        "wissenschaft",
+        "verwaltung"
+      ]
+    },
+    "verified": {
+      "type": "boolean"
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "by",
+        "on"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "professional-register",
+            "institution-confirmation",
+            "publication-list"
+          ]
+        },
+        "by": {
+          "type": "string",
+          "pattern": "^maintainer-[a-z0-9-]+$"
+        },
+        "on": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "conflictsOfInterest": {
+      "enum": [
+        "keine_angegeben",
+        "angegeben"
+      ]
+    }
+  },
+  "if": {
+    "properties": {
+      "verified": {
+        "const": true
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "verification"
+    ],
+    "properties": {
+      "verification": true
+    }
+  },
+  "else": {
+    "not": {
+      "required": [
+        "verification"
+      ],
+      "properties": {
+        "verification": true
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^exp-[a-z0-9][a-z0-9-]*$"
+    }
+  }
+}

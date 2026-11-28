@@ -47,6 +47,8 @@ Die Freigabe wird in `NOTICE` und im jeweiligen Commit-Text festgehalten. Dateik
 
 **Ziel:** Ein leeres, aber geprüftes Gerüst und ein dokumentiertes Austauschformat, gegen das alles Weitere validiert wird.
 
+**Stand:** Der [Schemaentwurf](../schemas/README.md) enthält alle acht Formate und je ein gültiges und ein ungültiges Beispiel. Die Validierung als Projektbefehl und die Entscheidung E13 stehen aus.
+
 **Umfang**
 
 - `package.json` als npm-Workspace (`packages/*`, `apps/*`), `package-lock.json` im Repository, `.nvmrc` (E2).
@@ -81,7 +83,7 @@ Die Freigabe wird in `NOTICE` und im jeweiligen Commit-Text festgehalten. Dateik
 
 **IDs.** Die `id` einer Verbindung leitet sich aus `s`, `p` und `o` ab, nicht aus Geltungszeitraum, Geltungsbereich oder Belegen. Ändern sich Letztere, bleibt es dieselbe Verbindung, und Stimmen darauf werden **veraltet** (Digest) statt verwaist. Bestehende `ledger:`-IDs aus `knowledge` bleiben als `legacyId` erhalten, damit Verweise zurückverfolgbar sind.
 
-**Beispiel: eine Verbindung im Austauschformat** (Beleg neu aus dem Gesetzestext, Bewertung getrennt)
+**Beispiel: eine Verbindung im Austauschformat** (Beleg neu aus dem Gesetzestext)
 
 ```json
 {
@@ -90,6 +92,7 @@ Die Freigabe wird in `NOTICE` und im jeweiligen Commit-Text festgehalten. Dateik
   "s": "concept:CONCEPT_SGB2_VERSAGUNG_ENTZIEHUNG_MITWIRKUNG",
   "p": "requires",
   "o": "concept:CONCEPT_SGB2_HINWEIS_VERSAGUNG_FOLGEN",
+  "origin": "imported",
   "applicability": { "mode": "open_ended", "from": "2005-01-01" },
   "evidence": [
     {
@@ -97,13 +100,11 @@ Die Freigabe wird in `NOTICE` und im jeweiligen Commit-Text festgehalten. Dateik
       "quellenstand": "2026-11-23",
       "note": "Versagung oder Entziehung erst nach schriftlichem Hinweis und angemessener Frist."
     }
-  ],
-  "modelAssessment": { "answered": 8, "agree": 8, "asked": 9, "agreement": "agreed", "band": "model_high" },
-  "expertStatus": "offen"
+  ]
 }
 ```
 
-`expertStatus` steht in einem Release als abgeleitete Datei, nie als von Hand gepflegtes Feld (siehe M5). Eine Verbindung mit `rank: reviewed` in `knowledge` trüge zusätzlich `curation` (nur Sichtung, keine Fachprüfung). Das Beispiel zeigt die Form; die Beleg-Fundstelle ist von Hand aus dem Gesetzestext verfasst, weil Verbindungen in `knowledge` heute keine Belege tragen. Die IDs in diesem Dokument sind Beispiele. Verbindliche IDs entstehen beim Import aus `knowledge`.
+Eine [Modellbewertung](../schemas/examples/model-assessment.valid.json) verweist über `relationId` auf die Verbindung. Der Fachstatus steht im Release in einer abgeleiteten Datei (siehe M5). Eine Verbindung mit `rank: reviewed` in `knowledge` trüge zusätzlich `curation` (nur Sichtung, keine Fachprüfung). Das Beispiel zeigt die Form; die Beleg-Fundstelle ist von Hand aus dem Gesetzestext verfasst, weil Verbindungen in `knowledge` heute keine Belege tragen. Die IDs in diesem Dokument sind Beispiele. Verbindliche IDs entstehen beim Import aus `knowledge`.
 
 **Beispiel: Validierung auf der Kommandozeile** (geplante Befehle)
 
@@ -364,7 +365,11 @@ data/releases/0.1.0/
     "relations.json": "sha256:…",
     "model-assessments.json": "sha256:…",
     "experts.json": "sha256:…",
-    "expert-votes.json": "sha256:…"
+    "expert-votes.json": "sha256:…",
+    "expert-status.json": "sha256:…",
+    "CHANGELOG.md": "sha256:…",
+    "RIGHTS.md": "sha256:…",
+    "diff-from-none.json": "sha256:…"
   },
   "derived": ["expert-status.json"],
   "changes": "CHANGELOG.md",

@@ -1,0 +1,18 @@
+{
+  "id": "rel:sha256:907c4641ddf58ba6bce1af9ceae849bdb8781cd1bc4e518e6f2b7ce036abe617",
+  "s": "concept:schriftlicher-hinweis",
+  "p": "part_of",
+  "o": "concept:mitwirkungsverfahren",
+  "origin": "authored",
+  "applicability": {
+    "mode": "unspecified"
+  },
+  "evidence": [
+    {
+      "normKey": "sgb1_66",
+      "fundstelle": "§ 66 Abs. 3 SGB I",
+      "quellenstand": "2026-11-23",
+      "note": "Beispielbezug zum schriftlichen Hinweis."
+    }
+  ]
+}
