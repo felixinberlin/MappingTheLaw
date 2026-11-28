@@ -11,7 +11,8 @@
 // running the script twice yields the same file.
 //
 // Only these fields are published: concept labels and the project's own
-// definitions, relation type and validity, counted model answers, the
+// definitions, relation type and validity, governed_by links to the package's
+// paragraphs, counted model answers, the
 // maintainer's curation flag, and statute references with their check date.
 // No model texts, no quotes, no trust-ledger records.
 
@@ -81,7 +82,23 @@ function countAnswers(answers, asked) {
   return counts;
 }
 
-const usedConcepts = [...new Set(relations.flatMap((rel) => [rel.s, rel.o]))].sort();
+// governed_by links from these concepts to a paragraph of the package. Their
+// object is a norm, not a concept, so they are listed separately.
+const NORM_KEY = /^norm:sgb1_(6[0-7]a?)(?:_|$)/;
+const normLinks = relationsFile.relations
+  .filter((rel) => rel.p === "governed_by" && conceptIds.has(bare(rel.s)) && NORM_KEY.test(rel.o))
+  .map((rel) => ({
+    id: rel.id,
+    concept: bare(rel.s),
+    paragraph: NORM_KEY.exec(rel.o)[1],
+    applicability: rel.applicability ?? { mode: "atemporal" },
+    modelAssessment: countAnswers(rel.models, relationsFile.reviewers.length),
+    curation: rel.rank === "reviewed" ? "maintainer" : null,
+    expertStatus: "offen",
+  }))
+  .sort((a, b) => a.id.localeCompare(b.id));
+
+const usedConcepts = [...new Set([...relations.flatMap((rel) => [rel.s, rel.o]), ...normLinks.map((l) => l.concept)])].sort();
 const concepts = usedConcepts.map((id) => {
   const concept = conceptsFile.concepts[id];
   if (!concept) throw new Error(`Concept missing in knowledge: ${id}`);
@@ -115,9 +132,10 @@ const snapshot = {
   concepts,
   norms: normsOut,
   relations,
+  normLinks,
 };
 
 writeFileSync(resolve(values.out), `${JSON.stringify(snapshot, null, 2)}\n`);
 console.log(
-  `Wrote ${values.out}: ${relations.length} relations, ${concepts.length} concepts, ${normsOut.length} norms (knowledge ${sourceCommit}, knownAt ${snapshot.knownAt}).`,
+  `Wrote ${values.out}: ${relations.length} relations, ${normLinks.length} norm links, ${concepts.length} concepts, ${normsOut.length} norms (knowledge ${sourceCommit}, knownAt ${snapshot.knownAt}).`,
 );
