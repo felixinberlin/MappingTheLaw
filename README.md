@@ -10,6 +10,18 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgrap
 >
 > Den Graphen haben bisher Sprachmodelle erarbeitet; Fachleute haben ihn noch nicht geprüft.
 
+## So wächst der Graph
+
+Das Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I) als Diagramm, erzeugt aus den Daten: Jede Linie ist genau eine Verbindung aus dem Graphen. Er wächst vom am stärksten verbundenen Begriff aus, eine Verbindung pro Schritt. Alle Bewertungen stammen bisher aus Modellrunden und der Sichtung durch das Projekt, nicht von Fachleuten.
+
+| Schritt 0 | Schritt 6 |
+| --- | --- |
+| ![Schritt 0: ein einzelner Begriff vor der Zeile der Paragraphen](docs/images/growth-00.svg) | ![Schritt 6: erste Verbindungen um „Mitwirkungspflichten“](docs/images/growth-06.svg) |
+| **Schritt 18** | **Schritt 43: alle Verbindungen** |
+| ![Schritt 18: der Graph erreicht §§ 65 und 66](docs/images/growth-18.svg) | ![Schritt 43: das ganze Prüfpaket](docs/images/growth-43.svg) |
+
+In der [Demo](https://felixinberlin.github.io/MappingTheLaw/#diagramm) lässt sich der Aufbau abspielen.
+
 ## Warum
 
 Digitale Hilfen rund ums Jobcenter stützen sich auf Rechtswissen, das niemand von außen prüfen kann. Wenn eine App eine Frist oder Pflicht nennt, bleibt meist offen, worauf sie beruht und ob jemand mit Fachkenntnis sie geprüft hat. Jedes Projekt erschließt dasselbe Wissen neu, Fehler bleiben unsichtbar. Mapping the Law macht diese Grundlage offen, belegt und gemeinsam prüfbar.

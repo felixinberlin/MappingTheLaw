@@ -64,6 +64,13 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm run check` | typecheck, tests, build; run before every commit and before every merge into `future-main` |
 | `npm run dev` | start the demo (`apps/demo`) with Vite on `http://localhost:5173`; only when the task needs a running server |
 
+**Diagram frames.** `npm run frames -w @mappingthelaw/demo` writes every growth step as SVG into `apps/demo/frames/` (not tracked). The images in `docs/images/` are generated too and a test keeps them in sync with the data; after changing the data or the diagram, regenerate them:
+
+```sh
+npm run frames -w @mappingthelaw/demo -- --steps 0,6,18,last --out ../../docs/images
+ffmpeg -framerate 2 -i apps/demo/frames/growth-%02d.svg -vf "scale=1920:-2,format=yuv420p" -c:v libx264 apps/demo/frames/growth.mp4   # optional video, never committed
+```
+
 **Sample data.** `apps/demo/src/sample/mitwirkung.json` is generated, not edited by hand:
 
 ```sh

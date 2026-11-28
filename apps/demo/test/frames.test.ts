@@ -1,9 +1,11 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { diagramCaption } from "../src/diagram/caption.js";
 import { frameCount, frameFileName, renderFrame } from "../src/diagram/frames.js";
 import { sample } from "../src/sample/index.js";
 
 const total = frameCount(sample);
+const imagesDir = new URL("../../../docs/images/", import.meta.url);
 
 describe("frames", () => {
   it("has one frame per growth step plus the start", () => {
@@ -27,5 +29,16 @@ describe("frames", () => {
   it("names files so they sort in step order", () => {
     expect(frameFileName(0)).toBe("growth-00.svg");
     expect(frameFileName(43)).toBe("growth-43.svg");
+  });
+
+  it("keeps the images in docs/images in sync with the data", () => {
+    const files = readdirSync(imagesDir).filter((f) => /^growth-\d{2}\.svg$/.test(f));
+    expect(files.length).toBeGreaterThan(0);
+    for (const file of files) {
+      const step = Number(file.slice(7, 9));
+      expect(readFileSync(new URL(file, imagesDir), "utf8"), `${file} is stale: regenerate with npm run frames`).toBe(
+        renderFrame(sample, step),
+      );
+    }
   });
 });

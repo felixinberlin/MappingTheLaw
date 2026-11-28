@@ -87,7 +87,7 @@ Das Prüfpaket gibt es auch als Diagramm. Es wird aus denselben Daten erzeugt wi
 - **Bildunterschrift im Bild:** Paket, Datenstand, Schritt und „keine Fachprüfung“ stehen in jedem Bild, damit jeder Screenshot für sich verständlich bleibt.
 - **Export:** „Als SVG herunterladen“ speichert den aktuellen Schritt mit festen Farben.
 
-Ideen für die Dokumentation: eine Bildfolge „wie der Graph wächst“ für das README, und daraus ein kurzes Video. Die Bilder lassen sich später automatisch erzeugen (ein Skript ruft jeden Schritt auf und speichert ihn), echte Zeitpunkte könnten aus der Geschichte von `knowledge` kommen.
+Bildfolge und Video: `npm run frames -w @mappingthelaw/demo` schreibt jeden Schritt als SVG, ohne Browser. Vier davon stehen im README; ein Test hält sie mit den Daten gleich. Aus allen Schritten entsteht mit `ffmpeg` ein kurzes Video (Befehl in [AGENTS.md](../AGENTS.md)); das Video bleibt außerhalb von Git. Echte Zeitpunkte könnten später aus der Geschichte von `knowledge` kommen.
 
 Bekannte Schwäche: Verbinden zwei Verbindungen dasselbe Begriffspaar, überlagern sich ihre Beschriftungen.
 
