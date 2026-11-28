@@ -88,6 +88,22 @@ describe("opened relation", () => {
   it("links norms to the official source and says that no own citation exists yet", () => {
     expect(html).toMatch(/href="https:\/\/www\.gesetze-im-internet\.de\/sgb_1\/__6[0-7]a?\.html"/);
     expect(html).toContain('rel="noopener noreferrer"');
-    expect(text).toContain("noch keinen eigenen Beleg");
+    expect(text).toContain("Kein geprüfter Beleg; die Prüfung steht aus.");
+  });
+});
+
+describe("citations of a relation", () => {
+  const cited = sample.relations.find((r) => r.evidence?.some((e) => e.kind === "model_cited"))!;
+  const uncited = sample.relations.find((r) => !r.evidence?.some((e) => e.kind === "model_cited"))!;
+
+  it("lists statutes models named for the relation, marked as not reviewed", () => {
+    const text = textOf(renderToString(<PackageView sample={sample} initiallyOpen={[cited.id]} />));
+    expect(text).toContain("Von Modellen für diese Verbindung genannt (keine Fachprüfung)");
+    expect(text).toContain(cited.evidence!.find((e) => e.kind === "model_cited")!.fundstelle);
+  });
+
+  it("says plainly when no statute was named for the relation", () => {
+    const text = textOf(renderToString(<PackageView sample={sample} initiallyOpen={[uncited.id]} />));
+    expect(text).toContain("Für diese Verbindung ist keine Fundstelle genannt");
   });
 });

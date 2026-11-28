@@ -161,6 +161,12 @@ function RelationDetails({ sample, rel, id }: { sample: Sample; rel: SampleRelat
       <p class="statement">{statement(sample, rel)}</p>
       <dl class="facts">
         <div>
+          <dt>Belege</dt>
+          <dd>
+            <EvidenceFact rel={rel} />
+          </dd>
+        </div>
+        <div>
           <dt>Normen</dt>
           <dd>
             {norms.governing.length > 0 && (
@@ -183,7 +189,6 @@ function RelationDetails({ sample, rel, id }: { sample: Sample; rel: SampleRelat
                   <NormList norms={norms.other} />
                 </>
               ))}
-            <span class="muted">Die Daten nennen für diese Verbindung noch keinen eigenen Beleg.</span>
           </dd>
         </div>
         <div>
@@ -249,6 +254,56 @@ function NormList({ norms }: { norms: SampleNorm[] }) {
           <span class="muted">
             {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
           </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Citations for the relation, with how far each can be trusted. */
+function EvidenceFact({ rel }: { rel: SampleRelation }) {
+  const cited = (rel.evidence ?? []).filter((e) => e.kind === "model_cited");
+  const authored = (rel.evidence ?? []).filter((e) => e.kind === "authored");
+  const status = rel.evidenceStatus === "geprueft"
+    ? "Geprüfter Beleg vorhanden."
+    : "Kein geprüfter Beleg; die Prüfung steht aus.";
+  return (
+    <>
+      {authored.length > 0 && (
+        <>
+          <p class="sublabel">Geprüft</p>
+          <EvidenceList items={authored} />
+        </>
+      )}
+      {cited.length > 0 ? (
+        <>
+          <p class="sublabel">
+            Von Modellen für diese Verbindung genannt <span class="muted">(keine Fachprüfung)</span>
+          </p>
+          <EvidenceList items={cited} />
+        </>
+      ) : (
+        authored.length === 0 && <p class="muted">Für diese Verbindung ist keine Fundstelle genannt; siehe die Normen zu den Begriffen.</p>
+      )}
+      <span class="muted">{status}</span>
+    </>
+  );
+}
+
+function EvidenceList({ items }: { items: NonNullable<SampleRelation["evidence"]> }) {
+  return (
+    <ul class="norms">
+      {items.map((item) => (
+        <li key={item.fundstelle}>
+          {item.url ? (
+            <a href={item.url} target="_blank" rel="noopener noreferrer">
+              {item.fundstelle}
+              <span class="visually-hidden"> (öffnet gesetze-im-internet.de in neuem Fenster)</span>
+            </a>
+          ) : (
+            <span>{item.fundstelle}</span>
+          )}{" "}
+          <span class="muted">{item.quellenstand ? `Quellenstand ${formatDate(item.quellenstand)}` : "Quellenstand nicht erfasst"}</span>
         </li>
       ))}
     </ul>
