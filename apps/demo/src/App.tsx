@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "preact/hooks";
+import { GraphLoader } from "./GraphLoader.js";
+import { exampleSource, type GraphSource } from "./graphSource.js";
 import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
 import { sample } from "./sample/index.js";
@@ -25,8 +27,10 @@ function useRoute(): Route {
   return route;
 }
 
-export function App({ initialRoute }: { initialRoute?: Route }) {
+export function App({ initialRoute, initialSource }: { initialRoute?: Route; initialSource?: GraphSource }) {
   const hashRoute = useRoute();
+  const [source, setSource] = useState<GraphSource>(() => initialSource ?? exampleSource(sample));
+  const reset = () => setSource(exampleSource(sample));
   const route = initialRoute ?? hashRoute;
   const main = useRef<HTMLElement>(null);
   const firstRender = useRef(true);
@@ -53,9 +57,15 @@ export function App({ initialRoute }: { initialRoute?: Route }) {
       </header>
 
       <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>
-        {route === "paket" && <PackageView sample={sample} />}
-        {route === "diagramm" && <DiagramView sample={sample} />}
-        {route === "start" && <StartPage />}
+        {route !== "start" && <GraphLoader source={source} onLoad={setSource} onReset={reset} compact />}
+        {route === "paket" && <PackageView key={describeKey(source)} sample={source.graph} />}
+        {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
+        {route === "start" && (
+          <>
+            <StartPage />
+            <GraphLoader source={source} onLoad={setSource} onReset={reset} />
+          </>
+        )}
       </main>
 
       <footer class="footer">
@@ -64,4 +74,9 @@ export function App({ initialRoute }: { initialRoute?: Route }) {
       </footer>
     </div>
   );
+}
+
+/** A new graph remounts list and diagram, so open panels and growth steps start fresh. */
+function describeKey(source: GraphSource): string {
+  return `${source.kind}:${source.fileName ?? ""}:${source.graph.package}:${source.graph.relations.length}`;
 }

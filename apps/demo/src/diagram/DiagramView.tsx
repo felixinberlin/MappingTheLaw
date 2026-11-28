@@ -13,7 +13,35 @@ interface Props {
   initialStep?: number;
 }
 
-export function DiagramView({ sample, initialStep }: Props) {
+/** Above this many lines the column layout gets too dense to read; the list is the better view. */
+export const DIAGRAM_LIMIT = 150;
+
+export function DiagramView(props: Props) {
+  const size = props.sample.relations.length + props.sample.normLinks.length;
+  const [showAnyway, setShowAnyway] = useState(false);
+  if (size > DIAGRAM_LIMIT && !showAnyway) {
+    return (
+      <>
+        <p class="back">
+          <a href="#paket">← Als Liste ansehen</a>
+        </p>
+        <h1 tabIndex={-1}>Diagramm „{props.sample.package}“</h1>
+        <div class="note" role="status">
+          <p>
+            Dieser Graph hat {size} Verbindungen und Zuordnungen. Ab {DIAGRAM_LIMIT} wird das Diagramm sehr dicht und
+            schwer lesbar; die Liste ist dafür die bessere Ansicht.
+          </p>
+          <button type="button" class="control" onClick={() => setShowAnyway(true)}>
+            Trotzdem anzeigen
+          </button>
+        </div>
+      </>
+    );
+  }
+  return <DiagramCanvas {...props} />;
+}
+
+function DiagramCanvas({ sample, initialStep }: Props) {
   const diagram = useMemo(() => layoutDiagram(sample), [sample]);
   const order = useMemo(() => growthOrder(diagram), [diagram]);
   const total = order.edges.length;
