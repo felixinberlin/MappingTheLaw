@@ -1,0 +1,225 @@
+#!/usr/bin/env node
+// Builds a release (data/releases/<version>/) from a graph package, in the
+// exchange format of schemas/. Deterministic: the same package gives the same
+// bytes, so checksums and diffs are reproducible.
+//
+//   node scripts/sample-from-knowledge.mjs --knowledge ../knowledge --all --out /tmp/graph.json
+//   node scripts/build-release.mjs --package /tmp/graph.json --release 0.1.0
+//
+// The release is self-contained: the expert status is derived with the core
+// from the release's own (here: empty) expert and vote files.
+
+import { createHash } from "node:crypto";
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { parseArgs } from "node:util";
+import { DRAFT_VOTING_POLICY, jcsJson, readGraphPackage, tallyRelation } from "../packages/core/dist/index.js";
+
+const { values } = parseArgs({
+  options: {
+    package: { type: "string" },
+    release: { type: "string" },
+    domain: { type: "string", default: "sgb2-grundsicherung" },
+    out: { type: "string" },
+    previous: { type: "string" },
+  },
+});
+if (!values.package || !/^\d+\.\d+\.\d+$/.test(values.release ?? "")) {
+  console.error("Usage: node scripts/build-release.mjs --package <graph.json> --release <x.y.z> [--domain <slug>] [--out <dir>]");
+  process.exit(2);
+}
+
+const pkg = readGraphPackage(JSON.parse(readFileSync(resolve(values.package), "utf8")));
+const outDir = resolve(values.out ?? join("data", "releases", values.release));
+const sha256 = (text) => createHash("sha256").update(text).digest("hex");
+const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
+
+// --- Norm keys: "SGB II § 59" → "sgb2_59", "SGG § 66" → "sgg_66".
+const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"];
+function normKey(paragraph) {
+  const match = /^(.+?) § (\d+[a-z]?)$/.exec(paragraph);
+  if (!match) throw new Error(`Cannot derive a norm key from ${paragraph}`);
+  const [, law, number] = match;
+  const sgb = /^SGB ([IVX]+)$/.exec(law);
+  const prefix = sgb ? `sgb${ROMAN.indexOf(sgb[1])}` : law.toLowerCase().replace(/[^a-z0-9]/g, "");
+  return `${prefix}_${number}`;
+}
+
+function applicability(a) {
+  if (a.mode === "open_ended" && a.from) return { mode: "open_ended", from: a.from };
+  if (a.mode === "bounded" && a.from && a.until) return { mode: "bounded", from: a.from, until: a.until };
+  if (a.mode === "atemporal") return { mode: "atemporal" };
+  return { mode: "unspecified" };
+}
+
+const relationId = (s, p, o) => `rel:sha256:${sha256(jcsJson({ s, p, o }))}`;
+const evidenceOut = (items = []) =>
+  items.map((e) => ({ kind: e.kind, fundstelle: e.fundstelle, url: e.url, quellenstand: e.quellenstand }));
+
+const concepts = pkg.concepts
+  .map((c) => ({ id: c.id, label: c.label, definition: c.definition, validity: null }))
+  .sort((a, b) => a.id.localeCompare(b.id));
+
+const keyOf = new Map(pkg.norms.map((n) => [n.paragraph, normKey(n.paragraph)]));
+const paragraphNorms = pkg.norms.map((n) => ({
+  key: keyOf.get(n.paragraph),
+  fundstelle: n.citation,
+  ...(n.title ? { title: n.title } : {}),
+  url: n.url,
+  quellenstand: n.checkedAt,
+  eli: "unresolved",
+}));
+// Exact norms that links point to (e.g. § 41a Abs. 3), with the paragraph's link and date.
+const byParagraph = new Map(pkg.norms.map((n) => [n.paragraph, n]));
+const exactNorms = new Map();
+for (const l of pkg.normLinks) {
+  if (!l.normKey || l.normKey === keyOf.get(l.paragraph) || exactNorms.has(l.normKey)) continue;
+  const parent = byParagraph.get(l.paragraph);
+  exactNorms.set(l.normKey, {
+    key: l.normKey,
+    fundstelle: l.normCitation ?? parent.citation,
+    url: parent.url,
+    quellenstand: parent.checkedAt,
+    eli: "unresolved",
+  });
+}
+const known = new Set(paragraphNorms.map((n) => n.key));
+const norms = [...paragraphNorms, ...[...exactNorms.values()].filter((n) => !known.has(n.key))]
+  .sort((a, b) => a.key.localeCompare(b.key));
+
+const statements = [
+  ...pkg.relations.map((r) => ({
+    legacyId: r.id,
+    s: `concept:${r.s}`,
+    p: r.p,
+    o: `concept:${r.o}`,
+    applicability: applicability(r.applicability),
+    evidence: evidenceOut(r.evidence),
+    evidenceStatus: r.evidenceStatus ?? "ausstehend",
+    curation: r.curation,
+    assessment: r.modelAssessment,
+  })),
+  ...pkg.normLinks.map((l) => ({
+    legacyId: l.id,
+    s: `concept:${l.concept}`,
+    p: "governed_by",
+    o: `norm:${l.normKey ?? keyOf.get(l.paragraph)}`,
+    applicability: applicability(l.applicability),
+    evidence: [],
+    evidenceStatus: "ausstehend",
+    curation: l.curation,
+    assessment: l.modelAssessment,
+  })),
+].map((st) => ({ ...st, id: relationId(st.s, st.p, st.o) }));
+
+const seen = new Set();
+for (const st of statements) {
+  if (seen.has(st.id)) throw new Error(`Two statements share subject, type and object: ${st.s} ${st.p} ${st.o}`);
+  seen.add(st.id);
+}
+statements.sort((a, b) => a.id.localeCompare(b.id));
+
+const relations = statements.map((st) => ({
+  id: st.id,
+  legacyId: st.legacyId,
+  s: st.s,
+  p: st.p,
+  o: st.o,
+  origin: "imported",
+  applicability: st.applicability,
+  evidence: st.evidence,
+  evidenceStatus: st.evidenceStatus,
+  ...(st.curation === "maintainer" ? { curation: { by: "maintainer" } } : {}),
+}));
+
+const modelAssessments = statements.map(({ id, assessment: m }) => ({
+  relationId: id,
+  asked: m.asked,
+  answered: m.answered,
+  agree: m.agree,
+  carried: m.carried,
+  reject: m.reject,
+  counterProposal: m.counterProposal,
+  ...(typeof m.score === "number" ? { score: m.score } : {}),
+  ...(m.band ? { band: m.band } : {}),
+}));
+
+// Derived: the expert status of every relation from the release's own votes.
+const experts = [];
+const votes = [];
+const expertStatus = relations.map((r) => {
+  const tally = tallyRelation(
+    {
+      id: r.id,
+      s: r.s,
+      p: r.p,
+      o: r.o,
+      applicability: r.applicability,
+      evidence: r.evidence.map((e) => ({ fundstelle: e.fundstelle, quellenstand: e.quellenstand ?? "" })),
+    },
+    [],
+    {},
+    DRAFT_VOTING_POLICY,
+  );
+  return { relationId: r.id, relationDigest: tally.relationDigest, status: tally.status };
+});
+
+const diff = {
+  from: values.previous ?? null,
+  to: values.release,
+  added: relations.map((r) => r.id),
+  removed: [],
+  changed: [],
+};
+const diffName = `diff-from-${values.previous ?? "none"}.json`;
+
+const cited = relations.filter((r) => r.evidence.some((e) => e.kind === "model_cited")).length;
+const changelog = `# Release ${values.release}
+
+Datenstand ${pkg.knownAt} · Quelle: ${pkg.source.repository}, Commit ${pkg.source.commit}
+
+- ${concepts.length} Begriffe, ${norms.length} Normen, ${relations.length} Verbindungen (davon ${pkg.normLinks.length} Zuordnungen „ist geregelt in“).
+- Alle Bewertungen stammen aus Modellrunden oder aus der Sichtung durch das Projekt. Fachleute haben noch keine Verbindung geprüft; der Fachstatus aller Verbindungen ist „offen“.
+- Belege: ${cited} Verbindungen mit Fundstellen, die Modelle für sie genannt haben (keine Fachprüfung); die übrigen mit den Normen ihrer Begriffe als Hinweis oder ohne Fundstelle. Kein Beleg ist bisher geprüft (\`evidenceStatus: ausstehend\`).
+- ELI-Kennungen sind noch nicht aufgelöst (\`eli: unresolved\`).
+`;
+
+const rights = `# Rechte
+
+- Daten unter Creative Commons Attribution 4.0 International (CC BY 4.0), soweit die Rechte beim Projekt liegen. Der Rechteinhaber der Quelle (das Wissens-Repository des Maintainers) hat sie dafür freigegeben (Entscheidung E15).
+- Gesetzestexte und Fundstellen sind amtliche Werke (§ 5 UrhG). Links führen zu gesetze-im-internet.de.
+- Begriffsbeschreibungen sind eigene Formulierungen des Projekts; die Vorprüfung fand keine Zitate aus Kommentaren oder Weisungen.
+- Nicht enthalten: die einzelnen Antworten der Modelle, wer eine Verbindung vorgeschlagen oder belegt hat, Begründungen der Modelle, Quellenpassagen und Datensätze des Prüfprotokolls.
+- Keine Personen- oder Falldaten.
+`;
+
+const files = {
+  "concepts.json": json(concepts),
+  "norms.json": json(norms),
+  "relations.json": json(relations),
+  "model-assessments.json": json(modelAssessments),
+  "experts.json": json(experts),
+  "expert-votes.json": json(votes),
+  "expert-status.json": json(expertStatus),
+  [diffName]: json(diff),
+  "CHANGELOG.md": changelog,
+  "RIGHTS.md": rights,
+};
+const manifest = {
+  format: "mapping-the-law-release-v1",
+  release: values.release,
+  domain: values.domain,
+  knownAt: pkg.knownAt,
+  license: "CC-BY-4.0",
+  counts: { concepts: concepts.length, norms: norms.length, relations: relations.length, expertVotes: votes.length },
+  files: Object.fromEntries(Object.keys(files).sort().map((name) => [name, `sha256:${sha256(files[name])}`])),
+  derived: ["expert-status.json"],
+  changes: "CHANGELOG.md",
+  diff: diffName,
+};
+
+rmSync(outDir, { recursive: true, force: true });
+mkdirSync(outDir, { recursive: true });
+for (const [name, text] of Object.entries(files)) writeFileSync(join(outDir, name), text);
+writeFileSync(join(outDir, "manifest.json"), json(manifest));
+console.log(`Release ${values.release}: ${concepts.length} concepts, ${norms.length} norms, ${relations.length} relations (${cited} with cited statutes) → ${outDir}`);
