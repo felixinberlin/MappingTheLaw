@@ -1,0 +1,35 @@
+{
+  "name": "@mappingthelaw/graph-viewer",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Controls around the graph canvas: filters, stepper, legend, accessible list and a details frame with slots. German by default, texts replaceable.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./viewer.css": "./src/viewer.css"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/fullscreen": "0.0.0",
+    "@mappingthelaw/graph-canvas": "0.0.0",
+    "@mappingthelaw/graph-layout": "0.0.0",
+    "@mappingthelaw/graph-model": "0.0.0"
+  },
+  "peerDependencies": {
+    "preact": "10.29.8"
+  }
+}
