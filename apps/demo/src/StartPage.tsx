@@ -77,7 +77,7 @@ export function StartPage() {
           Prüfpaket „Mitwirkung“ ansehen
         </a>
       </p>
-      <p class="next">Das erste Prüfpaket können Sie schon lesen. Abstimmen lässt sich in dieser Demo noch nicht.</p>
+      <p class="next">Das erste Prüfpaket können Sie schon lesen. Das Formular für Einschätzungen lässt sich ausprobieren; echte Stimmen nimmt das Projekt noch nicht an.</p>
     </>
   );
 }

@@ -1,6 +1,7 @@
 import { isIsoDate, relationsAt, type ApplicabilityAtDate } from "@mappingthelaw/core";
 import { useRef, useState } from "preact/hooks";
 import type { Sample, SampleNorm, SampleRelation } from "../sample/types.js";
+import { VotePanel } from "../vote/VotePanel.js";
 import {
   conceptLabel,
   formatDate,
@@ -230,6 +231,7 @@ function RelationDetails({ sample, rel, id }: { sample: Sample; rel: SampleRelat
           ))}
         </dl>
       )}
+      <VotePanel rel={rel} idPrefix={`${id}-vote`} />
     </div>
   );
 }
