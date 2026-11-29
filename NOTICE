@@ -6,6 +6,9 @@ The rights holder released code imported from sozialrecht-knowledge under
 Apache-2.0 (roadmap decision E15). Import commits identify the source revision.
 The same applies to the graph viewer imported from jobcenter-hilfe
 (packages graph-model, graph-layout, graph-canvas, graph-viewer, fullscreen).
+The same applies to the field bindings in packages/fim, moved from
+sozialrecht-knowledge, and to the limits of its catalogue reader, which follow an
+importer written for jobcenter-hilfe.
 Third-party libraries in the built explorer (cytoscape, cytoscape-fcose,
 cose-base, layout-base, preact, all MIT) are listed with their licences in
 apps/explorer/src/third-party-licenses.txt.
