@@ -1,0 +1,47 @@
+# Standards und mögliche Anbindungen
+
+Die Standards helfen, Fundstellen genauer zu bezeichnen, Graphdaten auszutauschen und ihre Herkunft zu prüfen. Jeder Schritt soll mit einem kleinen, nachvollziehbaren Beispiel beginnen.
+
+## Why each standard is in the plan
+
+| Standard | Why it helps the graph | Why we chose it and where we stand |
+| --- | --- | --- |
+| **S1 FIM / XDatenfelder** | Connects an administrative service or form field to the norms the graph already cites. A user can start from the service or from the law. | Reuse stable administrative identifiers and shared legal references. Three public service examples demonstrate the link. Broader data use still needs a rights decision, and field suggestions need review. |
+| **S2 SSSOM** | Records why two terms were linked, who reviewed the link and which vocabulary versions were used. | Use an explicit mapping record so a proposed match can remain distinct from a reviewed equivalence. Wait for reviewed mappings before publishing a real dataset. |
+| **S3 schema.org** | Helps search tools discover the dataset, its concepts and its legislation pages. | Use a small discovery vocabulary with familiar types such as Dataset. Keep the release as the canonical source for evidence and review. Planned. |
+| **S4 ELI and LegalDocML.de / Akoma Ntoso** | ELI identifies legislation and versions. The XML structure helps locate the cited provision within an official document. Together they support source-change warnings. | Prefer official identifiers and structural references over locally guessed identifiers. Start with one saved file and leave uncertain matches unresolved. Access, rights and XML profile validation are separate gates. |
+| **S5 JSON-LD** | Lets consumers read identifiers and relationships as linked data while keeping a JSON-shaped release exchange. | It is the shortest path from the current release to an interchange format other graph tools can read. The proposed public export should be checked with an independent reader. |
+| **S6 RDF / OWL** | Gives independent graph tools a common model for nodes, statements and vocabulary. | Use RDF for exchange and a small OWL vocabulary for explicit meaning. Preserve the original statement and review status through the projection. Planned. |
+| **S7 SHACL** | Checks properties that should survive an export, such as a relation's endpoints and source reference. | Publish portable shape checks alongside the RDF so another tool can reproduce them. A passing check demonstrates structural conformity. Planned. |
+| **S8 SPARQL** | Lets consumers ask reproducible questions, for example which relations cite a given norm and still await review. | Use standard queries over the validated RDF fixture first. Consider a hosted endpoint when a consumer needs one. Planned. |
+| **S9 PROV-O** | Carries the trail from a released statement or assessment back to its recorded source and version. | Use a shared provenance vocabulary so consumers can check origin independently. The exporter is implemented. Provenance and substantive expert review remain distinct in the graph. |
+| **S10 CPSV-AP and CCCEV** | CPSV-AP describes public services. CCCEV describes criteria and the evidence that may satisfy them. Together they can connect a service journey to reviewed requirements. | Start with a checked FIM service and an invented evidence requirement. Real criteria depend on reviewed mappings and rights clearance. Planned. |
+| **S11 Neo4j / Cypher** | Gives property-graph users a practical way to import and explore a release. | Treat Cypher as a target-specific export because consumers may already use Neo4j. Before publishing the export, confirm an import preserves the release's review fields. |
+| **S12 DCAT-AP.de** | Makes a versioned release findable in data catalogues with rights, distribution links and checksums. | Use a catalogue profile for discovery outside the application. The catalogue points to the actual release. Draft, pending release publication decisions and an external check. |
+| **S13 OpenAPI** | Gives a consumer a machine-readable contract for a service that exposes graph data. | Publish a contract when a concrete consumer needs a stable interface. The versioned files support offline consumers today. Planned on demand. |
+| **S14 LegalRuleML** | Can represent the conditions and exceptions of a reviewed legal rule for exchange with another rule-aware system. | Start with a synthetic example to learn what is preserved. Real rules require confirmed relations, explicit scope and specialist review. Planned. |
+
+### Work after submission
+
+| Workstream | Next step | Acceptance criterion |
+| --- | --- | --- |
+| Sources and identifiers | Use the § 59 SGB II ELI example, then check an official version history before expanding. | Keep law, expression and element identifiers distinct. Resolve a dated reference only when its applicability is documented. |
+| Data exchange | Verify one JSON-LD fixture before extending to RDF, SHACL, SPARQL and Cypher. | An independent reader preserves identity, evidence, validity and expert status. |
+| Discovery | Verify PROV-O and prepare a DCAT-AP.de catalogue record for a versioned release. | The record points to the distribution, rights notice and checksums. |
+| Reviewed mappings and rules | Exercise SSSOM with synthetic entries and assess service and rule formats after review. | A round-trip preserves mapping type, rationale, vocabulary versions and review status. |
+
+### First exchange proposals
+
+| Candidate | Smallest useful exchange | Pass condition |
+| --- | --- | --- |
+| Jobcenter-Hilfe | Read one relation with its citation and expert status. | The consumer reproduces the same abstention. |
+| Graph Studio | Round-trip a relation as linked data. | Identifiers, validity, evidence and review survive. |
+| FörderFunke (P7) | Try an invented condition with an upstream example and a graph citation. | Missing input remains distinguishable. Check the interface and data rights before using real criteria. |
+
+## ELI example and open tasks
+
+The official XML inspected offline identifies the SGB II work, the expression dated 2026-04-16 and § 59 as `art-z59`. The provision's temporal metadata does not supply a usable validity interval. The graph links to the inspected version as an additional source. Release 0.1.0 retains its existing ELI values.
+
+- [x] Confirm the identifiers of the one inspected example.
+- [ ] Obtain official version history for the source date and establish publication rights for any additional metadata.
+- [ ] Test an independent SSSOM reader with a synthetic fixture before publishing reviewed mappings.
