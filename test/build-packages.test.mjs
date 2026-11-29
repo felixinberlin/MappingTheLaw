@@ -1,4 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
 import { describe, expect, it } from "vitest";
 import { buildOrder, readPackages } from "../scripts/build-packages.mjs";
 
@@ -8,6 +12,17 @@ describe("package build order", () => {
   });
   it("refuses a cycle", () => {
     expect(() => buildOrder(new Map([["a", ["b"]], ["b", ["a"]]]))).toThrow("a → b → a");
+  });
+  it("skips the folder a package leaves behind after switching branches", () => {
+    const root = mkdtempSync(join(tmpdir(), "mtl-packages-"));
+    try {
+      mkdirSync(join(root, "packages/left-behind/dist"), { recursive: true });
+      mkdirSync(join(root, "packages/real"));
+      writeFileSync(join(root, "packages/real/package.json"), JSON.stringify({ name: "real" }));
+      expect([...readPackages(pathToFileURL(`${root}/`)).keys()]).toEqual(["real"]);
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
   });
   it("builds every real package after the packages it depends on", () => {
     const packages = readPackages(new URL("../", import.meta.url));

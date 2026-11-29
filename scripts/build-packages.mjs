@@ -4,7 +4,7 @@
 // dependencies already built. The order comes from the package.json files; a
 // cycle between packages stops the build.
 import { execFileSync } from "node:child_process";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 /** Package names, dependencies first. `packages`: name → names it depends on. */
@@ -20,8 +20,14 @@ export function buildOrder(packages) {
   return order;
 }
 
+/**
+ * The packages under packages/. A folder without package.json is skipped: after a switch to a branch without a
+ * package, its ignored files (dist, node_modules) keep the folder in place.
+ */
 export function readPackages(root) {
-  return new Map(readdirSync(new URL("packages/", root), { withFileTypes: true }).filter((entry) => entry.isDirectory()).map((entry) => {
+  const folders = readdirSync(new URL("packages/", root), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && existsSync(new URL(`packages/${entry.name}/package.json`, root)));
+  return new Map(folders.map((entry) => {
     const pkg = JSON.parse(readFileSync(new URL(`packages/${entry.name}/package.json`, root), "utf8"));
     return [pkg.name, Object.keys({ ...pkg.dependencies, ...pkg.devDependencies, ...pkg.peerDependencies })];
   }));
