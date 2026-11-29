@@ -36,14 +36,20 @@
   .explorer .mtl-graph-workspace {
     grid-template-columns: minmax(0, 1fr) 26rem;
   }
+
+  /* The panel grows with the form; the map stays in view beside it. */
+  .explorer .mtl-graph-workspace:not(.mtl-graph-fullscreen) .mtl-graph-inspector {
+    max-height: none;
+  }
+
+  .explorer .mtl-graph-workspace:not(.mtl-graph-fullscreen) .mtl-graph-map {
+    position: sticky;
+    top: 0.5rem;
+  }
 }
 
 .explorer .mtl-graph-filters {
   grid-template-columns: minmax(0, 1fr);
-}
-
-.explorer .vote-citation {
-  grid-template-columns: 1fr;
 }
 
 .see-in-app {

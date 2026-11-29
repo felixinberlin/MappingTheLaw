@@ -1,0 +1,14 @@
+{
+  "id": "vote-x",
+  "relationId": "rel:sha256:28be1cc9c63d6966c9911b30427902f2e118bb3bf09f32458ee893db4e94edcd",
+  "relationDigest": "sha256:b9e6058a7cecb2624de6e12800ebd3ef4ad82de583b082794391eeed8433f85d",
+  "expertId": "exp-test",
+  "choice": "eingrenzen",
+  "citation": {
+    "fundstelle": "§ 66 Abs. 3 SGB I",
+    "quellenstand": "2026-11-23"
+  },
+  "scopeNote": "Nur nach Hinweis.",
+  "confidence": "hoch",
+  "statement": "allgemeine-einschaetzung-v1"
+}

@@ -38,11 +38,11 @@ export function PackageView({ sample, initiallyOpen = [], initialDate = "", targ
   const list = useRef<HTMLDivElement>(null);
   const notice = useRef<HTMLParagraphElement>(null);
   useEffect(() => {
-    if (!target) return;
+    // The form brings itself into view and takes the focus.
+    if (!target || "form" in target) return;
     const element = list.current?.querySelector<HTMLElement>("[data-target] .relation-toggle") ?? notice.current;
     element?.scrollIntoView({ block: "start" });
-    // The form moves the focus to its own heading.
-    if (!("form" in target)) element?.focus({ preventScroll: true });
+    element?.focus({ preventScroll: true });
   }, []);
   const [date, setDate] = useState(initialDate);
   const dateField = useRef<HTMLInputElement>(null);

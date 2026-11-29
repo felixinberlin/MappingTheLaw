@@ -89,7 +89,8 @@ function hasStreetAddress(value: string): boolean {
   return false;
 }
 
-const looksLikeCaseData = (value: string) => casePatterns.some((pattern) => pattern.test(value)) || hasStreetAddress(value);
+/** The check behind `case_data_suspected`, for forms that show which field is meant. */
+export const looksLikeCaseData = (value: string) => casePatterns.some((pattern) => pattern.test(value)) || hasStreetAddress(value);
 
 /** Semantic checks after schema validation. A match in free text requires review. */
 export function validateVote(

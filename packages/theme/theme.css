@@ -13,6 +13,8 @@
   --color-hover: #f6efe3;
   --color-accent-strong: #8a5200;
   --color-on-accent: #ffffff;
+  --color-error: #a32222;
+  --color-field: #7d8496;
   --radius: 12px;
   --space: 1rem;
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
@@ -34,6 +36,8 @@
     --color-hover: #242c3b;
     --color-accent-strong: #f0a73a;
     --color-on-accent: #151a24;
+    --color-error: #ff9c94;
+    --color-field: #8b94a8;
   }
 }
 
