@@ -20,7 +20,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | **M4** Offene Standards | 🟡 PROV-O-Export, [FIM](integrations/fim.md) mit drei Beispielen in der Demo und im Graphen, Grundlagen für ELI | ELI-Kennungen auflösen, Abbildung auf LegalDocML.de, weitere FIM-Verknüpfungen (E25) |
 | **M5** Release 0.1.0 | 🟡 veröffentlicht, ganzer Graph | ELI (186 von 186 Normen `unresolved`), geprüfte Belege (0 von 668), dokumentierte Teilprüfung der Rechte (E8), Tag (E7) |
 | **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
-| **M7** Referenzanwendung | ⬜ | alles; mit synthetischen Stimmen sofort möglich |
+| **M7** Referenzanwendung | ✅ im Repository, läuft offline | – |
 | **M8** Rechteprüfung | 🟡 Vorprüfung | Sichtung der markierten Einträge, Freigaben (E8) |
 | **M9** Externe Fachprüfung | ⬜ | M6, M7 und Strang F |
 | **Strang F** Freiwillige | 🟡 Leitfaden und Entwurf des ersten Prüfpakets | Ansprache und Aufnahme; echte Stimmen erst nach den Entscheidungen unten |
@@ -32,8 +32,7 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei) und für Barrierefreiheit (die Größe beim Seitenstart prüft bereits ein Test), dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
 2. **Blind-Modus (M6):** Das Modellergebnis bleibt bis zur Abgabe verborgen. Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute).
 3. **Formular für Zuordnungen zu Normen (M6):** Die 239 Verbindungen zu Normen haben noch keines.
-4. **Referenzanwendung (M7):** Sie zeigt, dass eine Anwendung nur beantwortet, was fachlich bestätigt ist.
-5. **Fundstellen (M2, M4, M5):** ELI-Kennungen auflösen, soweit amtliche Quellen sie belegen; den Zitationsparser verbessern.
+4. **Fundstellen (M2, M4, M5):** ELI-Kennungen auflösen, soweit amtliche Quellen sie belegen; den Zitationsparser verbessern.
 
 ### Entscheidungen, die etwas aufhalten
 
@@ -491,13 +490,23 @@ Fachleute:    Strittig
 
 ## M7 Referenzanwendung
 
-**Stand 29.11.2026:** nicht begonnen. Die Enthaltungsregel `shouldAbstain` ist im Kern vorhanden.
+Die Referenzanwendung lässt sich als einzelne HTML-Datei offline öffnen. Sie zeigt zwei Verbindungen aus Release 0.1.0 und enthält sich bei der Mitwirkungsfrage. Das gekennzeichnete Beispiel „Testdaten“ zeigt eine fiktive Regel zur Abgabe eines Übungsnachweises im Jobcenter, die mit synthetischen Stimmen bestätigt wurde.
 
 **Ziel:** Zeigen, dass ein Release ohne Server, ohne Konto und ohne KI nutzbar ist.
 
-**Umfang:** Statische Seite, die einen Release-Ordner liest und eine Frage wie „Was muss vor einer Versagung wegen fehlender Mitwirkung passieren?“ mit Verbindungen, Belegen und Fachstatus beantwortet. Sie beantwortet nur, was `fachlich_bestaetigt` ist. Bei jedem anderen Status enthält sie sich sichtbar und verweist auf Beratungsstellen. Solange alle Verbindungen „offen“ sind (so in 0.1.0), enthält sie sich also durchgehend; der bestätigte Fall wird mit synthetischen Stimmen in Testdaten geprüft.
+**Umfang:** Die Seite zeigt Verbindungen, Fundstellen und Fachstatus zur Frage „Was muss vor einer Versagung wegen fehlender Mitwirkung passieren?“ Der Kern prüft mit `shouldAbstain`, ob eine fachliche Bestätigung zur Fassung passt. Wenn die Norm im Release unter derselben URL einen neueren Quellenstand führt, zeigt die Seite beide Daten an und hält die Antwort zu dieser Verbindung zurück. Bei Enthaltung verweist die Seite auf Beratungsstellen.
 
-**Fertig, wenn:** Die Anwendung läuft offline. Dafür wird der Release beim Build in die Seite eingebettet, weil Browser `fetch` von `file://` blockieren; alternativ liest sie die Dateien von einem einfachen lokalen Webserver. Ihr Test prüft die Enthaltung bei allen vier Status außer „bestätigt“ und die Antwort im bestätigten Fall.
+Nach `npm ci` lässt sich die Seite mit diesem Befehl bauen.
+
+```sh
+npm run build -w @mappingthelaw/core -w @mappingthelaw/package-text -w @mappingthelaw/reference
+```
+
+Dann `apps/reference/dist/index.html` direkt im Browser öffnen. Der Build liest die benötigten Dateien aus dem Release-Ordner und bettet den Auszug und die Gestaltung in die HTML-Datei ein. Die Seite läuft per `file://`; zum Aufrufen der verlinkten amtlichen Texte ist Internet erforderlich.
+
+In der gemeinsamen Website führt die Navigation aus Demo und Graph zur Referenzanwendung unter `/reference/` und von dort zurück. `npm run dev` stellt alle drei Seiten bereit.
+
+Die Tests prüfen alle fünf Fachstatus, fehlenden Fachstatus, geänderte Verbindungen und Quellenstände sowie das fiktive Beispiel mit synthetischen Stimmen.
 
 ---
 

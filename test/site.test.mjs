@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Demo and explorer are one site. Builds it as it is published and checks the
+// Demo, explorer and reference are one site. Builds it and checks the
 // files: working addresses below any path, map code only where it is needed.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
@@ -46,6 +46,24 @@ describe("built site", () => {
     }
     // The check would find it: the map code is in the build, in another file.
     expect(readdirSync(join(out, "assets")).map((f) => join(out, "assets", f)).some(cytoscape)).toBe(true);
+  });
+  it("includes the static reference page and links back under any site path", () => {
+    const reference = page("reference/index.html");
+    const location = "https://example.invalid/MappingTheLaw/reference/";
+    const navigation = reference.match(/<nav[\s\S]*?<\/nav>/)?.[0] ?? "";
+    const links = Array.from(navigation.matchAll(/href="([^"]+)"/g), ([, href]) => {
+      const target = new URL(href, location);
+      return target.pathname + target.hash;
+    });
+    expect(links).toEqual([
+      "/MappingTheLaw/#paket",
+      "/MappingTheLaw/#diagramm",
+      "/MappingTheLaw/explorer/",
+      "/MappingTheLaw/#fim",
+      "/MappingTheLaw/reference/",
+    ]);
+    expect(reference).toContain("Antwort bleibt offen");
+    expect(reference).not.toMatch(/<(script|link|iframe)\b/i);
   });
   it("ships the licences of the bundled libraries", () => {
     const file = readdirSync(join(out, "assets")).find((f) => f.startsWith("third-party-licenses"));

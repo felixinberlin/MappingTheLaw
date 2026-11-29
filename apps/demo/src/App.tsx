@@ -72,6 +72,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
           <a href="#diagramm" aria-current={route === "diagramm" ? "page" : undefined}>Diagramm</a>
           <a href={EXPLORER_URL}>Graph</a>
           <a href="#fim" aria-current={route === "fim" ? "page" : undefined}>FIM</a>
+          <a href="./reference/">Referenzanwendung</a>
         </nav>
         <span class="badge">Demo</span>
       </header>

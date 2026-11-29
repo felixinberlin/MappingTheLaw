@@ -18,13 +18,15 @@ const sourceKey = ({ kind, fileName, graph }: GraphSource) => `${kind}:${fileNam
 export interface AppProps {
   /** Address of the demo, when both run as one site; without it there is no link to it. */
   demoUrl?: string;
+  /** Address of the reference app when it is served alongside the explorer. */
+  referenceUrl?: string;
   /** Loads the addresses back into the demo. */
   loadApp?: () => Promise<AppHrefs>;
 }
 
 export type { AppHrefs };
 
-export function App({ demoUrl, loadApp }: AppProps) {
+export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
   const [source, setSource] = useState<GraphSource>();
   const [View, setView] = useState<ExplorerView>();
   const [app, setApp] = useState<AppHrefs>();
@@ -57,6 +59,7 @@ export function App({ demoUrl, loadApp }: AppProps) {
             <a href={`${demoUrl}#diagramm`}>Diagramm</a>
             <a href="#" aria-current="page">Graph</a>
             <a href={`${demoUrl}#fim`}>FIM</a>
+            {referenceUrl && <a href={referenceUrl}>Referenzanwendung</a>}
           </nav>
         ) : (
           <span class="badge">Explorer</span>

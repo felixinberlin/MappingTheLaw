@@ -53,10 +53,8 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, aus Jobcenter-Hilfe übernommen und freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
 | weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung |
 | `apps/explorer` | Graph erkunden, Angaben lesen, Formular für Einschätzungen ausprobieren (`npm run dev:explorer`) |
-| `apps/reference` | Kleine, statische Referenzanwendung, die nur einen Release liest |
+| `apps/reference` | Statische [Referenzanwendung](docs/roadmap.md#m7-referenzanwendung) mit Enthaltung und Quellenangaben |
 | `apps/demo` | Erste Demo (Vite und Preact): Startseite, Prüfpaket „Mitwirkung“ als Liste und als Diagramm, eigene Graphen laden, Formular für Einschätzungen zum Ausprobieren |
-
-`apps/reference` ist noch nicht begonnen.
 
 ## Verwandte Projekte
 
@@ -86,4 +84,4 @@ npm run dev:explorer   # nur der Explorer
 npm run check          # Typprüfung, Tests, Prüfung der Daten, Build
 ```
 
-Die Adresse steht in der Ausgabe: normalerweise `http://localhost:5173`, sonst der nächste freie Port.
+Vite gibt die lokale Adresse aus. Die Navigation führt zum Graphen unter `/explorer/` und zur Referenzanwendung unter `/reference/`.

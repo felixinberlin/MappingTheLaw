@@ -97,7 +97,29 @@ function example() {
   </aside>`;
 }
 
-export function renderReference(release: ReferenceRelease, css: string) {
+function header(siteNavigation: boolean) {
+  return siteNavigation ? `<header class="topbar">
+    <a class="brand" href="../">Mapping the Law</a>
+    <nav class="site-nav" aria-label="Bereiche">
+      <a href="../#paket">Verbindungen</a>
+      <a href="../#diagramm">Diagramm</a>
+      <a href="../explorer/">Graph</a>
+      <a href="../#fim">FIM</a>
+      <a href="./" aria-current="page">Referenzanwendung</a>
+    </nav>
+  </header>` : `<header class="reference-header">
+    <div class="wrap header-inner">
+      <span class="brand">Mapping the Law</span>
+      <span class="meta">Referenzanwendung</span>
+    </div>
+  </header>`;
+}
+
+export interface ReferencePageOptions {
+  siteNavigation?: boolean;
+}
+
+export function renderReference(release: ReferenceRelease, css: string, { siteNavigation = false }: ReferencePageOptions = {}) {
   const entries = mitwirkungQuestion(release);
   const { release: version, knownAt } = release.manifest;
   return `<!doctype html>
@@ -110,12 +132,7 @@ export function renderReference(release: ReferenceRelease, css: string) {
   <style>${css}</style>
 </head>
 <body>
-  <header class="reference-header">
-    <div class="wrap header-inner">
-      <span class="brand">Mapping the Law</span>
-      <span class="meta">Referenzanwendung</span>
-    </div>
-  </header>
+  ${header(siteNavigation)}
   <main class="wrap page-grid">
     <section class="question" aria-labelledby="question-title">
       <div class="release-meta">

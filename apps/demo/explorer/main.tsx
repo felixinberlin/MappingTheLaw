@@ -12,4 +12,4 @@ async function loadApp(): Promise<AppHrefs> {
 }
 
 const root = document.getElementById("app");
-if (root) render(<App demoUrl={DEMO} loadApp={loadApp} />, root);
+if (root) render(<App demoUrl={DEMO} referenceUrl={`${DEMO}reference/`} loadApp={loadApp} />, root);
