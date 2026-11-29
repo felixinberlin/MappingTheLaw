@@ -13,7 +13,7 @@
 7. **Keine Versprechen.** Keine Wörter wie „rechtssicher“, „garantiert“ oder „verifiziert“ für Daten, die keine Fachleute geprüft haben. Im Fuß jeder Seite: „Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.“
 8. **Wenig Rahmen.** Eine obere Leiste statt Seitenleiste. Fortschrittsanzeigen, Community-Bereiche und Graph-Ansichten kommen später.
 
-## Bildschirm 1: Prüfpaket (auch die erste, nur lesende Demo)
+## Bildschirm 1: Prüfpaket (in der Demo)
 
 ```text
 ┌ Mapping the Law · Demo ───────────── Prüfpaket · Suche · Über ┐
@@ -94,9 +94,9 @@ Verbinden mehrere Verbindungen dasselbe Begriffspaar, verlaufen sie als nebenein
 ## Später
 
 - **Teilweise umgesetzt: Graph laden.** Die Demo lädt eine Graph-Datei aus dem eigenen Rechner („Graph laden“): ein Graph-Paket ersetzt das Beispiel, eine Fassung (Snapshot, wie Jobcenter-Hilfe sie für ganze Graphen nutzt) wählt Aussagen aus dem geladenen Graphen aus. Gelesen und geprüft wird mit dem Kern (`readGraphFile`). Die Datei bleibt im Browser; nach einem Neuladen der Seite erscheint wieder das Beispiel. Ab 150 Verbindungen fragt das Diagramm nach, die Liste bleibt die lesbare Ansicht. Ein eigenes Paket erzeugt `node scripts/sample-from-knowledge.mjs --knowledge ../knowledge --all` (oder `--paragraphs`).
-- **Vielleicht: Startzustand wählen.** Beim Öffnen der Demo oder des Explorers wählen, womit man beginnt: (1) mit einem **leeren Graphen**, um selbst Begriffe und Verbindungen anzulegen oder einen eigenen Rechtsbereich zu beginnen; (2) mit dem **kleinen Beispielgraphen** (heute: Prüfpaket „Mitwirkung“, 25 Verbindungen), gut zum Lernen und für Tutorials; (3) mit dem **vollständigen Beispielgraphen** (alle veröffentlichten Verbindungen eines Releases). Offene Fragen: Wo liegt ein selbst angelegter Graph (nur im Browser, als Datei zum Herunterladen, später als Vorschlag per Pull Request)? Wie bleibt erkennbar, dass ein eigener Graph keine Modellbewertung und keinen Fachstatus hat? Zusammenhang mit dem Wachstums-Diagramm: Der leere Start und das Abspielen ab Schritt 0 erzählen dieselbe Geschichte. Voraussetzung für (3): ein erster Release (Roadmap M5) und Daten für mehr als ein Paket.
+- **Startzustand wählen (teilweise umgesetzt):** Die Demo beginnt mit dem Beispiel und lädt auf Wunsch den ganzen Graphen; der Explorer beginnt mit dem ganzen Graphen. Ein leerer Start ist noch eine Idee. Die ursprüngliche Überlegung: Beim Öffnen der Demo oder des Explorers wählen, womit man beginnt: (1) mit einem **leeren Graphen**, um selbst Begriffe und Verbindungen anzulegen oder einen eigenen Rechtsbereich zu beginnen; (2) mit dem **kleinen Beispielgraphen** (heute: Prüfpaket „Mitwirkung“, 25 Verbindungen), gut zum Lernen und für Tutorials; (3) mit dem **vollständigen Beispielgraphen** (alle veröffentlichten Verbindungen eines Releases). Offene Fragen: Wo liegt ein selbst angelegter Graph (nur im Browser, als Datei zum Herunterladen, später als Vorschlag per Pull Request)? Wie bleibt erkennbar, dass ein eigener Graph keine Modellbewertung und keinen Fachstatus hat? Zusammenhang mit dem Wachstums-Diagramm: Der leere Start und das Abspielen ab Schritt 0 erzählen dieselbe Geschichte.
 
 - Fortschritt je Person („Meine Beiträge“), sobald es Freiwillige gibt.
 - Bildschirm „Änderungen“: Eine Norm ändert sich, nur die betroffenen Verbindungen werden erneut geprüft; sobald Drift und Release-Diff im Kern sind.
 - Graph-Ansicht: im Explorer umgesetzt, immer zusammen mit der Liste.
-- Englische Oberfläche über Sprachdateien.
+- Weitere Sprachen: Übersetzungen liegen in den Anwendungen, nicht hier (Roadmap, E21).
