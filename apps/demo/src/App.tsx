@@ -5,6 +5,7 @@ import { PackageView } from "./package/PackageView.js";
 import { release } from "./releaseSource.js";
 import { sample } from "./sample/index.js";
 import { StartPage } from "./StartPage.js";
+import "@mappingthelaw/theme/theme.css";
 import "./styles.css";
 import "@mappingthelaw/graph-loader/graph-loader.css";
 import "@mappingthelaw/relation-details/relation-details.css";

@@ -30,5 +30,5 @@ export function readPackages(root) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const root = new URL("../", import.meta.url);
   for (const name of buildOrder(readPackages(root)))
-    execFileSync("npm", ["run", "build", "-w", name, "--silent"], { cwd: fileURLToPath(root), stdio: "inherit" });
+    execFileSync("npm", ["run", "build", "-w", name, "--if-present", "--silent"], { cwd: fileURLToPath(root), stdio: "inherit" });
 }

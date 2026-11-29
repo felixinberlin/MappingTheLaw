@@ -1,0 +1,17 @@
+{
+  "name": "@mappingthelaw/theme",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Colours, page frame and basic controls shared by the applications, for light and dark.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    "./theme.css": "./theme.css"
+  },
+  "files": [
+    "theme.css"
+  ]
+}
