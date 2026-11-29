@@ -3,7 +3,7 @@ import { renderToString } from "preact-render-to-string";
 import { describe, expect, it } from "vitest";
 import { PackageView } from "../src/package/PackageView.js";
 import { sample } from "../src/sample/index.js";
-import { GUIDE_URL, VotePanel } from "../src/vote/VotePanel.js";
+import { GUIDE_URL, VotePanel } from "@mappingthelaw/vote-form";
 
 const rel = sample.relations[0]!;
 const textOf = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");

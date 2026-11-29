@@ -1,0 +1,33 @@
+{
+  "name": "@mappingthelaw/vote-form",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Form for an expert vote on one relation. Builds and checks a vote file; sends and stores nothing.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./vote-form.css": "./src/vote-form.css"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0",
+    "@mappingthelaw/package-text": "0.0.0"
+  },
+  "peerDependencies": {
+    "preact": "10.29.8"
+  }
+}

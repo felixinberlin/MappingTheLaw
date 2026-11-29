@@ -6,6 +6,7 @@ import { PackageView } from "./package/PackageView.js";
 import { sample } from "./sample/index.js";
 import { StartPage } from "./StartPage.js";
 import "./styles.css";
+import "@mappingthelaw/vote-form/vote-form.css";
 
 export type Route = "start" | "paket" | "diagramm";
 

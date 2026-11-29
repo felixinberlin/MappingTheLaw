@@ -1,8 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { sample } from "../src/sample/index.js";
-import { draftVote, EMPTY_FORM, PROBLEM_LABELS, releaseForm, type VoteForm } from "../src/vote/draft.js";
+import type { PackageRelation } from "@mappingthelaw/core";
+import { draftVote, EMPTY_FORM, PROBLEM_LABELS, releaseForm, type VoteForm } from "../src/index.js";
 
-const rel = sample.relations[0]!;
+const rel: PackageRelation = {
+  id: "A|requires|B", s: "A", p: "requires", o: "B", applicability: { mode: "atemporal" },
+  modelAssessment: { asked: 9, answered: 8, agree: 8, carried: 0, reject: 0, counterProposal: 0 },
+  curation: null, expertStatus: "offen",
+};
 const base: VoteForm = { ...EMPTY_FORM, expertId: "exp-0b9d", statementAccepted: true };
 const problems = (form: Partial<VoteForm>) => {
   const result = draftVote({ ...base, ...form }, rel, "vote-x");

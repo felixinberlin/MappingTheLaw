@@ -1,7 +1,7 @@
 import { isIsoDate, relationsAt, type ApplicabilityAtDate } from "@mappingthelaw/core";
 import { useRef, useState } from "preact/hooks";
 import type { Sample, SampleNorm, SampleRelation } from "../sample/types.js";
-import { VotePanel } from "../vote/VotePanel.js";
+import { VotePanel } from "@mappingthelaw/vote-form";
 import {
   conceptLabel,
   formatDate,

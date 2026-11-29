@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 // The vote an expert drafts in the demo: built and checked with the core's
 // rules, in the release's form of the relation, so votes:check and the
 // release compute the same relation id and digest. Pure: no DOM, no clock.
@@ -10,7 +11,7 @@ import {
   type VoteProblem,
   type VoteRelation,
 } from "@mappingthelaw/core";
-import type { SampleRelation } from "../sample/types.js";
+import type { PackageRelation } from "@mappingthelaw/core";
 
 export const STATEMENT_ID = "allgemeine-einschaetzung-v1";
 
@@ -59,7 +60,7 @@ export const PROBLEM_LABELS: Record<DraftProblem, string> = {
 };
 
 /** The applicability as a release writes it (see scripts/build-release.mjs). */
-function releaseApplicability(a: SampleRelation["applicability"]): VoteRelation["applicability"] {
+function releaseApplicability(a: PackageRelation["applicability"]): VoteRelation["applicability"] {
   if (a.mode === "open_ended" && a.from) return { mode: "open_ended", from: a.from };
   if (a.mode === "bounded" && a.from && a.until) return { mode: "bounded", from: a.from, until: a.until };
   if (a.mode === "atemporal") return { mode: "atemporal" };
@@ -67,7 +68,7 @@ function releaseApplicability(a: SampleRelation["applicability"]): VoteRelation[
 }
 
 /** The relation in its release form: endpoints "concept:…", citations as the release keeps them. */
-export function releaseForm(rel: SampleRelation): VoteRelation {
+export function releaseForm(rel: PackageRelation): VoteRelation {
   const s = rel.s.includes(":") ? rel.s : `concept:${rel.s}`;
   const o = rel.o.includes(":") ? rel.o : `concept:${rel.o}`;
   return {
@@ -85,7 +86,7 @@ const EXPERT_ID = /^exp-[a-z0-9][a-z0-9-]*$/;
 /** Builds the vote file content, or lists every problem in German. */
 export function draftVote(
   form: VoteForm,
-  rel: SampleRelation,
+  rel: PackageRelation,
   voteId: string,
 ): { ok: true; vote: ExpertVote & Record<string, unknown> } | { ok: false; problems: DraftProblem[] } {
   const problems: DraftProblem[] = [];

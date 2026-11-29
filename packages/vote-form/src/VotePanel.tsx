@@ -1,7 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
 import { useState } from "preact/hooks";
 import { predicateLabel } from "@mappingthelaw/package-text";
 import { PREDICATES } from "@mappingthelaw/package-text";
-import type { SampleRelation } from "../sample/types.js";
+import type { PackageRelation } from "@mappingthelaw/core";
 import { draftVote, EMPTY_FORM, PROBLEM_LABELS, STATEMENT_TEXT, type Choice, type DraftProblem, type VoteForm } from "./draft.js";
 
 const CHOICES: { value: Choice; label: string; hint: string }[] = [
@@ -22,7 +23,7 @@ function newVoteId(): string {
 }
 
 interface Props {
-  rel: SampleRelation;
+  rel: PackageRelation;
   /** Prefix for element ids, unique per relation on the page. */
   idPrefix: string;
   /** Start with the form open (used by tests). */
