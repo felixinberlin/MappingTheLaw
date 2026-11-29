@@ -12,8 +12,8 @@ const isVote = createValidators(new URL("../schemas", import.meta.url).pathname)
 
 beforeAll(async () => {
   execFileSync("npm", ["run", "build", "-w", "@mappingthelaw/core", "--silent"], { cwd: new URL("../", import.meta.url).pathname, stdio: "ignore" });
-  ({ draftVote, EMPTY_FORM, releaseForm } = await import("../packages/vote-form/src/draft.ts"));
-  ({ releaseToPackage, relationDigest } = await import("../packages/core/src/index.ts"));
+  ({ draftVote, EMPTY_FORM } = await import("../packages/vote-form/src/draft.ts"));
+  ({ releaseToPackage, relationDigest, releaseForm } = await import("../packages/core/src/index.ts"));
 });
 
 describe("vote drafts against release 0.1.0", () => {

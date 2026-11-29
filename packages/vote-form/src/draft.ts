@@ -5,11 +5,10 @@
 
 import {
   relationDigest,
-  releaseRelationId,
+  releaseForm,
   validateVote,
   type ExpertVote,
   type VoteProblem,
-  type VoteRelation,
 } from "@mappingthelaw/core";
 import type { PackageRelation } from "@mappingthelaw/core";
 
@@ -58,28 +57,6 @@ export const PROBLEM_LABELS: Record<DraftProblem, string> = {
   case_data_suspected: "Der Text sieht nach Angaben aus einem Einzelfall aus (Nummer, Anschrift, Geburtsdatum, Telefon …). Bitte nur allgemein formulieren.",
   unknown_expert: "Das Pseudonym ist nicht im Register.",
 };
-
-/** The applicability as a release writes it (see scripts/build-release.mjs). */
-function releaseApplicability(a: PackageRelation["applicability"]): VoteRelation["applicability"] {
-  if (a.mode === "open_ended" && a.from) return { mode: "open_ended", from: a.from };
-  if (a.mode === "bounded" && a.from && a.until) return { mode: "bounded", from: a.from, until: a.until };
-  if (a.mode === "atemporal") return { mode: "atemporal" };
-  return { mode: "unspecified" };
-}
-
-/** The relation in its release form: endpoints "concept:…", citations as the release keeps them. */
-export function releaseForm(rel: PackageRelation): VoteRelation {
-  const s = rel.s.includes(":") ? rel.s : `concept:${rel.s}`;
-  const o = rel.o.includes(":") ? rel.o : `concept:${rel.o}`;
-  return {
-    id: rel.id.startsWith("rel:sha256:") ? rel.id : releaseRelationId(s, rel.p, o),
-    s,
-    p: rel.p,
-    o,
-    applicability: releaseApplicability(rel.applicability),
-    evidence: (rel.evidence ?? []).map((e) => ({ fundstelle: e.fundstelle, quellenstand: e.quellenstand ?? "" })),
-  };
-}
 
 const EXPERT_ID = /^exp-[a-z0-9][a-z0-9-]*$/;
 

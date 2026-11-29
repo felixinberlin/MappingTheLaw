@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import type { PackageRelation } from "@mappingthelaw/core";
-import { draftVote, EMPTY_FORM, PROBLEM_LABELS, releaseForm, type VoteForm } from "../src/index.js";
+import { releaseForm, type PackageRelation } from "@mappingthelaw/core";
+import { draftVote, EMPTY_FORM, PROBLEM_LABELS, type VoteForm } from "../src/index.js";
 
 const rel: PackageRelation = {
   id: "A|requires|B", s: "A", p: "requires", o: "B", applicability: { mode: "atemporal" },
