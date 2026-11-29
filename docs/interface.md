@@ -30,7 +30,7 @@
 └───────────────────────────────────────────────────────────────┘
 ```
 
-Die Demo zeigt nur diesen Bildschirm, ohne Abstimmen. Ein Klick auf eine Verbindung öffnet ihre Angaben (Beleg, Geltung, Modelle, Fachstatus) ohne Formular.
+Ein Klick auf eine Verbindung öffnet ihre Angaben (Beleg, Geltung, Modelle, Fachstatus). In der Demo öffnet „Diese Verbindung einschätzen“ dort das Formular aus Bildschirm 2, zum Ausprobieren. Einen eigenen Bildschirm je Verbindung gibt es noch nicht.
 
 ## Bildschirm 2: Eine Verbindung prüfen
 
@@ -63,7 +63,7 @@ Die Demo zeigt nur diesen Bildschirm, ohne Abstimmen. Ein Klick auf eine Verbind
 - Die Aussage steht als Satz oben; die Verbindung `s → p → o` darunter, klein.
 - Felder mit `*` erscheinen erst, wenn die Wahl sie verlangt, und sind dann Pflicht.
 - „Nicht mein Fachgebiet“ ist **keine** Stimme und keine Enthaltung: Die Verbindung wird übersprungen und nicht gezählt.
-- „Stimme speichern“ erzeugt die Stimmen-Datei als Vorschau und Download für einen Maintainer (Entscheidungen E4 und E14). Kein Konto, kein Server.
+- „Stimme speichern“ (in der Demo „Stimme erzeugen“) erzeugt die Stimmen-Datei als Vorschau und Download für einen Maintainer (Entscheidungen E4 und E14). Kein Konto, kein Server.
 - Vor der ersten Stimme erscheint die Erklärung aus [expert-voting.md](expert-voting.md#erklärung-zur-stimme-entwurf-wird-fachlich-geprüft).
 
 ### Wahl in der Oberfläche und im Datenformat

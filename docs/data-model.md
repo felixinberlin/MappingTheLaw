@@ -112,7 +112,7 @@ Eine geprüfte Person aus Sozialberatung, Anwaltschaft, Wissenschaft oder Verwal
 
 Die Einschätzung einer Fachperson zu einer Verbindung: stimmt so, stimmt nur eingeschränkt, stimmt nicht, andere Beziehung, Enthaltung. Jeder Einwand braucht einen Beleg. Die Stimme hält den Digest der Verbindung fest; ändert sich die Verbindung, ist die Stimme veraltet.
 
-Heute: Format als Entwurf (`schemas/expert-vote.schema.json`); Statusregeln, Digest, Speicherprüfung und Reihenfolge aus der Git-Historie im Kern (`packages/core/src/voting`, Roadmap M3, Entwurf). Es gibt noch keine echten Stimmen.
+Heute: Format als Entwurf (`schemas/expert-vote.schema.json`); Statusregeln, Digest, Speicherprüfung und Reihenfolge aus der Git-Historie im Kern (`packages/core/src/voting`, Roadmap M3, Entwurf); Formular in der Demo, das eine Stimmen-Datei zum Ausprobieren erzeugt. Es gibt noch keine echten Stimmen.
 
 ### Fachstatus (expert status)
 

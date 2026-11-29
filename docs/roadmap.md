@@ -47,7 +47,7 @@ Die Freigabe wird in `NOTICE` und im jeweiligen Commit-Text festgehalten. Dateik
 
 **Ziel:** Ein leeres, aber geprüftes Gerüst und ein dokumentiertes Austauschformat, gegen das alles Weitere validiert wird.
 
-**Stand:** Der [Schemaentwurf](../schemas/README.md) enthält alle acht Formate und je ein gültiges und ein ungültiges Beispiel. Die Validierung als Projektbefehl und die Entscheidung E13 stehen aus.
+**Stand:** Der [Schemaentwurf](../schemas/README.md) enthält alle acht Formate und je ein gültiges und ein ungültiges Beispiel. `npm run validate` prüft Beispiele und Daten. Die Entscheidung E13 steht aus.
 
 **Umfang**
 
@@ -243,7 +243,7 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 **Ziel:** Fachleute können einzelne Verbindungen prüfen. Der Status wird deterministisch aus Stimmen-Dateien berechnet. Details: [expert-voting.md](expert-voting.md).
 
-**Stand:** Der Kern prüft und zählt Fachstimmen mit eingespeister Historienreihenfolge. Der Entwurf des Dateispeichers prüft einen übergebenen Satz von Dateien und Referenzen. Ein Git-Adapter ermittelt die Folge auf dem First-Parent-Pfad, auch für Stimmen aus gemergten Zweigen. `shouldAbstain` prüft Fachstatus und Digest der aktuellen Fassung. Tests behandeln Korrekturen von Fundstelle und Quellenstand, Einwände, Enthaltungen und die vorgeschlagene Rollenregel. Die Parameter bilden den Entwurf E5 ab. Der Projektbefehl mit eingebundener Schema-Validierung und die verbindlichen Entscheidungen stehen aus.
+**Stand:** Der Kern prüft und zählt Fachstimmen mit eingespeister Historienreihenfolge. Der Entwurf des Dateispeichers prüft einen übergebenen Satz von Dateien und Referenzen. Ein Git-Adapter ermittelt die Folge auf dem First-Parent-Pfad, auch für Stimmen aus gemergten Zweigen. `shouldAbstain` prüft Fachstatus und Digest der aktuellen Fassung. Tests behandeln Korrekturen von Fundstelle und Quellenstand, Einwände, Enthaltungen und die vorgeschlagene Rollenregel. Die Parameter bilden den Entwurf E5 ab. `npm run votes:check` prüft den Dateispeicher samt Schemas. Die verbindlichen Entscheidungen stehen aus.
 
 **Umfang**
 
@@ -417,6 +417,8 @@ return { show: true, relation };
 ## M6 Explorer
 
 **Ziel:** Fachleute und Entwicklerteams können den Graphen erkunden, Belege lesen und abstimmen.
+
+**Stand 29.11.2026:** Das Formular ist in `apps/demo` vorhanden: Pflichtangaben je Wahl, Erklärung, Vorschau und Download der Stimmen-Datei, Link zum [Leitfaden](reviewer-guide.md). Der Kern prüft die Angaben. Tests zeigen, dass Verbindungs-ID und Digest mit Release 0.1.0 übereinstimmen (429 Verbindungen zwischen Begriffen; `governed_by`-Verbindungen zu Normen haben noch kein Formular). Das Formular dient zum Ausprobieren. Vor echten Stimmen fehlen der Übergabekanal (E14), die Prüfung des Einwilligungstexts (E6) und die Entscheidungen E4 und E5. Offen sind außerdem der Blind-Modus, die englische Oberfläche, die Barrierefreiheits- und Budgetprüfung und ein automatisierter End-to-End-Test.
 
 **Grundlage:** die Graph-Oberfläche aus Jobcenter-Hilfe (`app/src/routes/wissenGraph`, Preact und Signals, Design-Tokens), nicht die AI-Studio-Oberfläche. Voraussetzung ist die Freigabe nach E15; die Quelle ist heute „all rights reserved“. Übernommen werden die Praktiken: Code-Splitting mit Budgetprüfung (`check:budget`), Sprachdateien, End-to-End- und Barrierefreiheitsprüfungen, statische Seiten für reines Lesen. Alles, was Briefe, Fälle oder Formulare betrifft, bleibt draußen.
 

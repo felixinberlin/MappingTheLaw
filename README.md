@@ -6,7 +6,7 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgrap
 
 *English:* Mapping the Law is open infrastructure for German social law. It is a knowledge graph in which every relation carries its source and period of validity. Experts review relations in public, and versioned releases can be reused by any application.
 
-> **Status: Projektstart.** Das Repository enthält Vision, [Roadmap](docs/roadmap.md), Entwürfe für die [Fachabstimmung](docs/expert-voting.md) und die [Oberfläche](docs/interface.md) sowie eine erste Demo mit dem Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I, nur lesend, als Liste und als wachsendes Diagramm): **[Demo ansehen](https://felixinberlin.github.io/MappingTheLaw/)**. Kern, Schemas und Daten folgen.
+> **Status: Projektstart.** Das Repository enthält Vision, [Roadmap](docs/roadmap.md), Entwürfe für die [Fachabstimmung](docs/expert-voting.md) und die [Oberfläche](docs/interface.md) sowie eine erste Demo mit dem Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I, als Liste und als wachsendes Diagramm): **[Demo ansehen](https://felixinberlin.github.io/MappingTheLaw/)**. Der Kern, der Schemaentwurf und der erste Daten-Release sind vorhanden. Das Formular für Einschätzungen lässt sich ausprobieren; echte Stimmen nimmt das Projekt noch nicht an.
 >
 > Den Graphen haben bisher Sprachmodelle erarbeitet; Fachleute haben ihn noch nicht geprüft.
 
@@ -46,12 +46,12 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 
 | Teil | Inhalt |
 | --- | --- |
-| `packages/core` | Graphmodell, Prüfprotokoll (Trust Ledger), Zitationsparser, Statusregeln der Fachabstimmung. Begonnen: Zitationsparser und Prüfung auf Versprechenswörter |
+| `packages/core` | Graphmodell, Prüfprotokoll (Trust Ledger), Zitationsparser, Stichtagsabfrage, Statusregeln der Fachabstimmung (vorhanden, Parameter noch offen) |
 | `schemas/` | Offenes Austauschformat (JSON Schema) |
 | `data/` | Versionierte Graph-Releases, nach Rechteprüfung |
 | `apps/explorer` | Oberfläche zum Erkunden, Abstimmen und Vorschlagen |
 | `apps/reference` | Kleine, statische Referenzanwendung, die nur einen Release liest |
-| `apps/demo` | Erste Demo (Vite und Preact): Startseite, Prüfpaket „Mitwirkung“ als Liste und als Diagramm, nur lesend |
+| `apps/demo` | Erste Demo (Vite und Preact): Startseite, Prüfpaket „Mitwirkung“ als Liste und als Diagramm, eigene Graphen laden, Formular für Einschätzungen zum Ausprobieren |
 
 Der Aufbau ist ein Plan und wird in den nächsten Commits schrittweise umgesetzt.
 
