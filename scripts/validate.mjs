@@ -3,7 +3,7 @@
 // npm run validate: every schema example must behave as named (*.valid.json
 // passes, *.invalid.json fails), and every data file must match its schema:
 // data/votes/**.json (expert-vote), data/experts/*.json (expert),
-// data/releases/*/manifest.json (release-manifest).
+// data/releases/*/manifest.json (release-manifest), data/links/*.json (fim-links).
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname, join, relative } from "node:path";
@@ -51,9 +51,33 @@ for (const path of walk(join(root, "schemas", "examples")).filter((p) => p.endsW
 }
 for (const path of walk(join(root, "data", "votes")).filter((p) => p.endsWith(".json"))) check(path, "expert-vote");
 for (const path of walk(join(root, "data", "experts")).filter((p) => p.endsWith(".json"))) check(path, "expert");
+for (const path of walk(join(root, "data", "links")).filter((p) => p.endsWith(".json"))) {
+  check(path, "fim-links");
+  checkFimLinks(path);
+}
 for (const path of walk(join(root, "data", "releases")).filter((p) => p.endsWith("/manifest.json"))) {
   check(path, "release-manifest");
   checkRelease(dirname(path));
+}
+
+/** Links must point to norms of their release and agree with their own counts. */
+function checkFimLinks(path) {
+  const shown = relative(root, path);
+  let file;
+  let norms;
+  try {
+    file = JSON.parse(readFileSync(path, "utf8"));
+    norms = new Set(JSON.parse(readFileSync(join(root, "data", "releases", file.release, "norms.json"), "utf8")).map((n) => n.key));
+  } catch {
+    problems.push(`${shown}: the file or the norms of its release cannot be read`);
+    return;
+  }
+  const links = Array.isArray(file.links) ? file.links : [];
+  const linked = new Set(links.flatMap((l) => l.norms ?? []).map((n) => n.normKey));
+  for (const key of linked) if (!norms.has(key)) problems.push(`${shown}: unknown norm ${key}`);
+  for (const l of links) if (!String(l.url).endsWith(`/${l.key}`)) problems.push(`${shown}: the address of ${l.key} belongs to another service`);
+  if (new Set(links.map((l) => l.key)).size !== links.length) problems.push(`${shown}: duplicate services`);
+  if (file.counts?.linkedServices !== links.length || file.counts?.linkedNorms !== linked.size) problems.push(`${shown}: counts differ from the links`);
 }
 
 /** A release must match its manifest and be internally consistent. */

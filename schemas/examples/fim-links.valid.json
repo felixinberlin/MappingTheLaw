@@ -1,0 +1,27 @@
+{
+  "format": "mapping-the-law-fim-links-v1",
+  "release": "0.1.0",
+  "source": "https://fimportal.de/api/v1/leistung-steckbriefe",
+  "retrievedAt": "2026-11-29",
+  "note": "Synthetisches Beispiel.",
+  "counts": {
+    "services": 1,
+    "linkedServices": 1,
+    "linkedNorms": 1,
+    "unreadLines": 0
+  },
+  "links": [
+    {
+      "key": "99000000000000",
+      "name": "Beispielleistung",
+      "url": "https://fimportal.de/leistung-steckbriefe/99000000000000",
+      "releaseStatus": null,
+      "norms": [
+        {
+          "normKey": "sgb1_60",
+          "inRange": false
+        }
+      ]
+    }
+  ]
+}

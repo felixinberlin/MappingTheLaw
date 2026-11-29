@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/fim-links.schema.json",
+  "title": "Links from FIM services to norms",
+  "description": "FIM services (Leistungssteckbriefe) whose legal basis names the law and paragraph of a norm in a release. Keys, names and links only; no FIM texts. A link is no expert review.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "release",
+    "source",
+    "retrievedAt",
+    "note",
+    "counts",
+    "links"
+  ],
+  "properties": {
+    "format": {
+      "const": "mapping-the-law-fim-links-v1"
+    },
+    "release": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "source": {
+      "const": "https://fimportal.de/api/v1/leistung-steckbriefe"
+    },
+    "retrievedAt": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "services",
+        "linkedServices",
+        "linkedNorms",
+        "unreadLines"
+      ],
+      "properties": {
+        "services": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "linkedServices": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "linkedNorms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unreadLines": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "name",
+          "url",
+          "norms"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^99\\d{12}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://fimportal\\.de/leistung-steckbriefe/99\\d{12}$"
+          },
+          "releaseStatus": {
+            "type": ["integer", "null"],
+            "minimum": 1,
+            "maximum": 8,
+            "description": "Status code of the FIM catalogue, which also holds drafts. 6: gold. null or missing: unknown."
+          },
+          "norms": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "normKey",
+                "inRange"
+              ],
+              "properties": {
+                "normKey": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "inRange": {
+                  "type": "boolean",
+                  "description": "true: inside a named range such as \"§§ 19-23\", not named on its own."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
