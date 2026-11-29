@@ -62,7 +62,7 @@ export function loadGraphText(text: string, fileName: string, current: GraphSour
 /** One line that says what is on screen. */
 export function describeSource(source: GraphSource): string {
   const { graph } = source;
-  const size = `${graph.relations.length} Verbindungen, ${graph.concepts.length} Begriffe, Datenstand ${formatDate(graph.knownAt)}`;
+  const size = `${graph.relations.length} Verbindungen, ${graph.normLinks.length} Zuordnungen zu Normen, ${graph.concepts.length} Begriffe, Datenstand ${formatDate(graph.knownAt)}`;
   if (source.kind === "example") return `Beispiel „${graph.package}“ (${graph.scope}) · ${size}`;
   if (source.kind === "release") return `Gesamter Graph, ${graph.package} · ${size}`;
   if (source.kind === "edition") {
