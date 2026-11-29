@@ -2,6 +2,7 @@ import { graphLinks, listTarget, pageOfHash } from "@mappingthelaw/graph-links";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { release } from "@mappingthelaw/release-data";
 import { exampleSource, GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
+import { FimPage } from "./fim/FimPage.js";
 import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
 import { sample } from "./sample/index.js";
@@ -16,11 +17,11 @@ import "@mappingthelaw/vote-form/vote-form.css";
 /** The explorer page of the same site. */
 export const EXPLORER_URL = "./explorer/";
 
-export type Route = "start" | "paket" | "diagramm";
+export type Route = "start" | "paket" | "diagramm" | "fim";
 
 export function routeFromHash(hash: string): Route {
   const page = pageOfHash(hash);
-  return page === "paket" || page === "diagramm" ? page : "start";
+  return page === "paket" || page === "diagramm" || page === "fim" ? page : "start";
 }
 
 function useHash(): string {
@@ -70,14 +71,16 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
           <a href="#paket" aria-current={route === "paket" ? "page" : undefined}>Verbindungen</a>
           <a href="#diagramm" aria-current={route === "diagramm" ? "page" : undefined}>Diagramm</a>
           <a href={EXPLORER_URL}>Graph</a>
+          <a href="#fim" aria-current={route === "fim" ? "page" : undefined}>FIM</a>
         </nav>
         <span class="badge">Demo</span>
       </header>
 
       <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>
-        {route !== "start" && <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} compact />}
+        {(route === "paket" || route === "diagramm") && <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} compact />}
         {route === "paket" && <PackageView key={`${describeKey(source)}${hash}`} sample={source.graph} target={target} links={links} explorerUrl={EXPLORER_URL} />}
         {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
+        {route === "fim" && <FimPage explorerUrl={EXPLORER_URL} />}
         {route === "start" && (
           <>
             <StartPage explorerUrl={EXPLORER_URL} />
@@ -88,7 +91,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
 
       <footer class="footer">
         <p>Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.</p>
-        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0 · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
+        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0, ausgenommen Angaben aus FIM · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
       </footer>
     </div>
   );

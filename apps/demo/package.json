@@ -19,8 +19,11 @@
   },
   "dependencies": {
     "@mappingthelaw/explorer": "0.0.0",
+    "@mappingthelaw/fim": "0.0.0",
+    "@mappingthelaw/fim-examples": "0.0.0",
     "@mappingthelaw/graph-links": "0.0.0",
     "@mappingthelaw/graph-loader": "0.0.0",
+    "@mappingthelaw/graph-model": "0.0.0",
     "@mappingthelaw/package-text": "0.0.0",
     "@mappingthelaw/relation-details": "0.0.0",
     "@mappingthelaw/release-data": "0.0.0",

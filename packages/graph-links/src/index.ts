@@ -36,6 +36,16 @@ export function graphLinks(graph: GraphPackage, source: "example" | "release"): 
   };
 }
 
+/** The graph at a norm, opened so that its FIM services can be seen. */
+export const graphFimHash = (normKey: string): string => `${node("norm", normKey)}&fim=1`;
+
+/** The norm whose FIM services an address asks for. */
+export function fimNormOfHash(hash: string): string | null {
+  const values = new URLSearchParams(hash.replace(/^#/, ""));
+  const norm = values.get("norm");
+  return values.get("fim") === "1" && norm && norm.length <= 1000 ? norm : null;
+}
+
 /** What the list should show: one relation, the relations of one norm, or the form to try out. */
 export type ListTarget = { relation: string } | { norm: string } | { form: true };
 

@@ -1,0 +1,15 @@
+{
+  "name": "@mappingthelaw/fim-examples",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The three published FIM examples, shared by the demo and the graph.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  }
+}

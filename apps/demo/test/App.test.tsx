@@ -49,7 +49,7 @@ describe("start page", () => {
 });
 
 describe("every page", () => {
-  for (const route of ["start", "paket"] as const) {
+  for (const route of ["start", "paket", "fim"] as const) {
     it(`carries the notice and no promise words (${route})`, () => {
       const text = textOf(renderToString(<App initialRoute={route} />));
       expect(text).toContain("keine Rechtsberatung im Einzelfall");

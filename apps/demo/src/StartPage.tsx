@@ -63,6 +63,14 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
         </ol>
       </section>
 
+      <section aria-labelledby="start-fim">
+        <h2 id="start-fim">Vom Gesetz zur Verwaltung</h2>
+        <p>
+          Über gemeinsame Paragraphen lässt sich der Graph mit Leistungen der Verwaltung verbinden, die im
+          Katalog FIM beschrieben sind. <a href="#fim">Beispiele und Erklärung ansehen</a>
+        </p>
+      </section>
+
       <section aria-labelledby="legend">
         <h2 id="legend">Was die Zeichen bedeuten</h2>
         <dl class="legend">
