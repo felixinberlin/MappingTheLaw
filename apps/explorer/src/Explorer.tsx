@@ -14,6 +14,7 @@ import "@mappingthelaw/relation-details/relation-details.css";
 import { VotePanel } from "@mappingthelaw/vote-form";
 import "@mappingthelaw/vote-form/vote-form.css";
 import { useMemo } from "preact/hooks";
+import lookup from "../../../docs/notes/federal-norm-lookup.json" with { type: "json" };
 import { FimServices } from "./FimServices.js";
 
 /** What differs from the viewer's own words: lines show a recorded period, boxes show laws. */
@@ -46,6 +47,9 @@ function NodeDetails({ node, app, fim }: { node: ViewNode; app: AppHrefs | undef
         </p>
       )}
       {node.kind === "norm" && <SeeInApp href={app?.norm(node.id)}>Verbindungen zu dieser Norm in der Liste ansehen</SeeInApp>}
+      {node.kind === "norm" && node.id === "sgb2_59" && fim && (
+        <p><a href={lookup.verified.sgb2_59.paragraphHtml}>§ 59 in der eingesehenen amtlichen Fassung</a>. Die Geltung am Quellenstichtag ist offen.</p>
+      )}
       {node.kind === "norm" && fim && <FimServices normKey={node.id} pageUrl={fim.pageUrl} arrive={fim.norm === node.id} />}
     </>
   );

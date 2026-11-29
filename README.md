@@ -56,6 +56,8 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `apps/reference` | Statische [Referenzanwendung](docs/roadmap.md#m7-referenzanwendung) mit Enthaltung und Quellenangaben |
 | `apps/demo` | Erste Demo (Vite und Preact): Startseite, Prüfpaket „Mitwirkung“ als Liste und als Diagramm, eigene Graphen laden, Formular für Einschätzungen zum Ausprobieren |
 
+Der [Standardsplan](docs/standards-plan.md) erklärt die Auswahl und mögliche Anbindungen. Im lokalen Demo-Menü führt **Standards** zu den Beispielen.
+
 ## Verwandte Projekte
 
 Mapping the Law ergänzt bestehende offene Projekte, statt sie zu ersetzen: [OpenFisca](https://openfisca.org/) und [GETTSIM](https://gettsim.readthedocs.io/) bilden Rechtsregeln für Berechnungen ab, [Law in Progress](https://www.prototypefund.de/projects/law-in-progress) zeigt Gesetzesänderungen als Synopse. Mapping the Law konzentriert sich auf die Verbindungen zwischen Normen, Dokumenten und Verfahrensschritten und auf ihre fachliche Prüfung.

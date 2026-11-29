@@ -60,6 +60,7 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
             <a href="#" aria-current="page">Graph</a>
             <a href={`${demoUrl}#fim`}>FIM</a>
             {referenceUrl && <a href={referenceUrl}>Referenzanwendung</a>}
+            <a href={`${demoUrl}#standards`}>Standards</a>
           </nav>
         ) : (
           <span class="badge">Explorer</span>

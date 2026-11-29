@@ -32,7 +32,7 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei) und für Barrierefreiheit (die Größe beim Seitenstart prüft bereits ein Test), dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
 2. **Blind-Modus (M6):** Das Modellergebnis bleibt bis zur Abgabe verborgen. Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute).
 3. **Formular für Zuordnungen zu Normen (M6):** Die 239 Verbindungen zu Normen haben noch keines.
-4. **Fundstellen (M2, M4, M5):** ELI-Kennungen auflösen, soweit amtliche Quellen sie belegen; den Zitationsparser verbessern.
+4. **Fundstellen (M2, M4, M5):** Nach dem XML-Beispiel zu § 59 SGB II amtliche Fassungsverläufe prüfen und den Zitationsparser verbessern. Die nächsten Schritte für ELI und SSSOM stehen im [Standardsplan](standards-plan.md).
 
 ### Entscheidungen, die etwas aufhalten
 
@@ -316,6 +316,8 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 ---
 
 ## M4 Offene Standards
+
+Der [Standardsplan](standards-plan.md) begründet die Auswahl. Für § 59 SGB II wurden Gesetz, Fassung und Elementkennung `art-z59` an der gespeicherten amtlichen XML-Datei geprüft. Die Demo zeigt diesen ergänzenden Quellenlink. Die Geltung am Quellenstichtag bleibt offen.
 
 **Ziel:** Normverweise sind maschinenlesbar mit amtlichen Kennungen verknüpft, und das Prüfprotokoll lässt sich in einem gängigen Vokabular exportieren.
 

@@ -1,5 +1,6 @@
 import { graphLinks, listTarget, pageOfHash } from "@mappingthelaw/graph-links";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import type { ComponentType } from "preact";
 import { release } from "@mappingthelaw/release-data";
 import { exampleSource, GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
 import { FimPage } from "./fim/FimPage.js";
@@ -16,10 +17,26 @@ import "@mappingthelaw/vote-form/vote-form.css";
 
 /** The explorer page of the same site. */
 export const EXPLORER_URL = "./explorer/";
+function StandardsRoute() {
+  const [Page, setPage] = useState<ComponentType>();
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let active = true;
+    import("./StandardsPage.js").then(
+      ({ StandardsPage }) => { if (active) setPage(() => StandardsPage); },
+      () => { if (active) setFailed(true); },
+    );
+    return () => { active = false; };
+  }, []);
+  return Page ? <Page /> : (
+    <p role="status">{failed ? "Der Standardsplan konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Der Standardsplan wird geladen …"}</p>
+  );
+}
 
-export type Route = "start" | "paket" | "diagramm" | "fim";
+export type Route = "start" | "paket" | "diagramm" | "fim" | "standards";
 
 export function routeFromHash(hash: string): Route {
+  if (hash === "#standards") return "standards";
   const page = pageOfHash(hash);
   return page === "paket" || page === "diagramm" || page === "fim" ? page : "start";
 }
@@ -73,6 +90,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
           <a href={EXPLORER_URL}>Graph</a>
           <a href="#fim" aria-current={route === "fim" ? "page" : undefined}>FIM</a>
           <a href="./reference/">Referenzanwendung</a>
+          <a href="#standards" aria-current={route === "standards" ? "page" : undefined}>Standards</a>
         </nav>
         <span class="badge">Demo</span>
       </header>
@@ -82,6 +100,12 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
         {route === "paket" && <PackageView key={`${describeKey(source)}${hash}`} sample={source.graph} target={target} links={links} explorerUrl={EXPLORER_URL} />}
         {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
         {route === "fim" && <FimPage explorerUrl={EXPLORER_URL} />}
+        {route === "standards" && (
+          <>
+            <h1 tabIndex={-1}>Standards und Anbindungen</h1>
+            <StandardsRoute />
+          </>
+        )}
         {route === "start" && (
           <>
             <StartPage explorerUrl={EXPLORER_URL} />
