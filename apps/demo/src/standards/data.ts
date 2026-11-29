@@ -266,7 +266,6 @@ export const ECOSYSTEM_GROUPS: EcosystemGroup[] = [
       },
       {
         name: "Graph Studio",
-        url: "https://github.com/felixinberlin/graph-studio",
         standard: "S5 (JSON-LD), S6 (RDF)",
         role: "Wechselseitiger Austausch von Relations-Paketen für die Fachprüfung.",
         note: "IDs, Belegdaten, zeitliche Gültigkeit und Fachstatus müssen beim Round-Trip vollständig erhalten bleiben.",
