@@ -1,0 +1,33 @@
+{
+  "name": "@mappingthelaw/graph-loader",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Choose the graph on screen: an example, a release or a file that never leaves the browser.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./graph-loader.css": "./src/graph-loader.css"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0",
+    "@mappingthelaw/package-text": "0.0.0"
+  },
+  "peerDependencies": {
+    "preact": "10.29.8"
+  }
+}

@@ -1,0 +1,56 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* Graph loader */
+
+.graph-loader {
+  margin: calc(var(--space) * 2) 0 var(--space);
+  padding: var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.graph-loader.compact {
+  margin: 0 0 var(--space);
+  padding: 0.6rem var(--space);
+}
+
+.graph-loader h2 {
+  margin-top: 0;
+}
+
+.graph-source {
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+}
+
+.graph-loader.compact .graph-source {
+  font-size: 0.9rem;
+}
+
+.graph-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.file-control {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.file-control:focus-within {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.graph-problems {
+  margin-top: 0.75rem;
+  padding: 0.6rem var(--space);
+  border-left: 4px solid var(--color-accent-strong);
+  background: var(--color-note);
+}
+
+.graph-problems p {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+}

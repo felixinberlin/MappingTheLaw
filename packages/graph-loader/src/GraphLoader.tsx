@@ -1,8 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
 import { useRef, useState } from "preact/hooks";
 import { describeSource, loadGraphText, type GraphSource } from "./graphSource.js";
-import { loadRelease, RELEASE_VERSION } from "./releaseSource.js";
 
-interface Props {
+/** A published release the application can open. */
+export interface ReleaseOption {
+  version: string;
+  load: () => Promise<GraphSource>;
+}
+
+export interface GraphLoaderProps {
+  release: ReleaseOption;
   source: GraphSource;
   onLoad: (next: GraphSource) => void;
   onReset: () => void;
@@ -10,7 +17,7 @@ interface Props {
   compact?: boolean;
 }
 
-export function GraphLoader({ source, onLoad, onReset, compact = false }: Props) {
+export function GraphLoader({ release, source, onLoad, onReset, compact = false }: GraphLoaderProps) {
   const input = useRef<HTMLInputElement>(null);
   const [problems, setProblems] = useState<string[]>([]);
   const [loadingRelease, setLoadingRelease] = useState(false);
@@ -18,7 +25,7 @@ export function GraphLoader({ source, onLoad, onReset, compact = false }: Props)
   const openRelease = async () => {
     setLoadingRelease(true);
     try {
-      onLoad(await loadRelease());
+      onLoad(await release.load());
       setProblems([]);
     } catch (error) {
       setProblems([`Der Release konnte nicht geladen werden: ${error instanceof Error ? error.message : String(error)}`]);
@@ -58,7 +65,7 @@ export function GraphLoader({ source, onLoad, onReset, compact = false }: Props)
         </label>
         {source.kind !== "release" && (
           <button type="button" class="control" onClick={openRelease} disabled={loadingRelease}>
-            {loadingRelease ? "Lädt …" : `Gesamten Graphen laden (Release ${RELEASE_VERSION})`}
+            {loadingRelease ? "Lädt …" : `Gesamten Graphen laden (Release ${release.version})`}
           </button>
         )}
         {source.kind !== "example" && (

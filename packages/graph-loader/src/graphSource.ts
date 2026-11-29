@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 // Which graph the demo shows: the small example, a graph file loaded from the
 // viewer's own computer, or an edition (snapshot) applied to it. Reading and
 // checking are the core's job (readGraphFile), the same code private

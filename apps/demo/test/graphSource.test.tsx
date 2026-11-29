@@ -2,7 +2,7 @@ import { renderToString } from "preact-render-to-string";
 import { describe, expect, it } from "vitest";
 import { App } from "../src/App.js";
 import { DIAGRAM_LIMIT, DiagramView } from "../src/diagram/DiagramView.js";
-import { describeSource, exampleSource, loadGraphText, type GraphSource } from "../src/graphSource.js";
+import { describeSource, exampleSource, loadGraphText, type GraphSource } from "@mappingthelaw/graph-loader";
 import { sample } from "../src/sample/index.js";
 import type { Sample } from "../src/sample/types.js";
 

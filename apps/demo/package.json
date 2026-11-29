@@ -18,6 +18,7 @@
     "vite": "8.3.4"
   },
   "dependencies": {
+    "@mappingthelaw/graph-loader": "0.0.0",
     "@mappingthelaw/package-text": "0.0.0",
     "@mappingthelaw/relation-details": "0.0.0",
     "@mappingthelaw/vote-form": "0.0.0",

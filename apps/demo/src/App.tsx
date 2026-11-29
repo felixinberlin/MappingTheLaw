@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "preact/hooks";
-import { GraphLoader } from "./GraphLoader.js";
-import { exampleSource, type GraphSource } from "./graphSource.js";
+import { exampleSource, GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
 import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
+import { release } from "./releaseSource.js";
 import { sample } from "./sample/index.js";
 import { StartPage } from "./StartPage.js";
 import "./styles.css";
+import "@mappingthelaw/graph-loader/graph-loader.css";
 import "@mappingthelaw/relation-details/relation-details.css";
 import "@mappingthelaw/vote-form/vote-form.css";
 
@@ -59,13 +60,13 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
       </header>
 
       <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>
-        {route !== "start" && <GraphLoader source={source} onLoad={setSource} onReset={reset} compact />}
+        {route !== "start" && <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} compact />}
         {route === "paket" && <PackageView key={describeKey(source)} sample={source.graph} />}
         {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
         {route === "start" && (
           <>
             <StartPage />
-            <GraphLoader source={source} onLoad={setSource} onReset={reset} />
+            <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} />
           </>
         )}
       </main>

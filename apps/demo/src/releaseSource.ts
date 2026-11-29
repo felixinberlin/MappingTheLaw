@@ -1,7 +1,7 @@
 // The whole graph as published in release 0.1.0, loaded only when asked for
 // (its own chunk), read with the core's releaseToPackage.
 import { releaseToPackage, type ReleaseFiles } from "@mappingthelaw/core";
-import type { GraphSource } from "./graphSource.js";
+import type { GraphSource, ReleaseOption } from "@mappingthelaw/graph-loader";
 
 export const RELEASE_VERSION = "0.1.0";
 
@@ -22,3 +22,5 @@ export async function loadRelease(): Promise<GraphSource> {
   } as unknown as ReleaseFiles);
   return { graph, base: graph, kind: "release", fileName: `Release ${RELEASE_VERSION}` };
 }
+
+export const release: ReleaseOption = { version: RELEASE_VERSION, load: loadRelease };
