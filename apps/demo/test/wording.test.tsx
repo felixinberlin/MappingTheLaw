@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import { App } from "../src/App.js";
 import { DiagramView } from "../src/diagram/DiagramView.js";
 import { PackageView } from "../src/package/PackageView.js";
+import { StandardsPage } from "../src/StandardsPage.js";
 import { sample } from "../src/sample/index.js";
 
 const textOf = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
@@ -16,6 +17,7 @@ describe("demo wording", () => {
       <PackageView sample={sample} initiallyOpen={sample.relations.map((r) => r.id)} />,
     ),
     diagram: renderToString(<DiagramView sample={sample} />),
+    standards: renderToString(<StandardsPage />),
   };
 
   for (const [name, html] of Object.entries(pages)) {

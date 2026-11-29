@@ -407,3 +407,115 @@ h1 {
     border-left: 3px dashed var(--color-accent-strong);
   }
 }
+
+/* Standards page */
+
+.standards-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.standards-card {
+  padding: 0.85rem var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.standards-card p {
+  margin: 0.45rem 0 0;
+}
+
+.standards-card-link {
+  font-size: 0.95rem;
+}
+
+.standards-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+}
+
+.standards-badge {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.standards-badge-published {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+}
+
+.standards-badge-tested {
+  background: var(--color-hover);
+  color: var(--color-text);
+}
+
+.standards-badge-draft,
+.standards-badge-planned {
+  background: var(--color-bg);
+  color: var(--color-muted);
+}
+
+.standards-layer {
+  margin-top: 1.5rem;
+}
+
+.standards-layer h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.standards-layer > .summary {
+  margin: 0 0 0.65rem;
+}
+
+.standards-meta {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.55rem 0 0;
+}
+
+.standards-meta div {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 8.5rem) minmax(0, 1fr);
+  gap: 0.25rem 0.75rem;
+  align-items: baseline;
+}
+
+.standards-meta dt {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.standards-meta dd {
+  margin: 0;
+}
+
+.standards-inline-tag {
+  margin-left: 0.35rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: var(--color-hover);
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+@media (max-width: 34rem) {
+  .standards-meta div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
