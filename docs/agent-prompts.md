@@ -23,7 +23,7 @@
 | B (core) | B1 graph engine, B2 trust ledger, B3 citations and wording, B4 vote store and register, B5 date queries and abstention (abstention part after B4) | B0 accepted; B1–B3 also need the permission for the source code (E15) |
 | B+ (switch) | B6 switch knowledge to this core | B1–B5, A10; Félix's go for changes in the private repo |
 | C (releases and standards) | C1 sample release, C2 ELI/LegalDocML.de mapping, C3 PROV-O export | B1–B4 (C2 and C3 do not depend on C1; C1 uses C2's mapping if accepted, otherwise marks norms `unresolved`) |
-| D (apps) | D1 explorer read view, D2 voting panel, D3 reference app, D4 manual CI workflow | C1; D1 also needs E15 |
+| D (apps) | D1 explorer read view and D2 voting panel (both built, remaining parts below), D3 reference app, D4 manual CI workflow | C1 |
 | Any time | R1 pre-push review | before every push |
 
 ---
@@ -556,6 +556,10 @@ fixed sha256 of the output for the fixtures from B4.
 
 ### D1 Explorer read view
 
+> **Built on 29.11.2026** (`apps/explorer`, `packages/graph-*`). Do not run this prompt again. Still missing: blind
+> mode, size budget, accessibility checks and an end-to-end test. Texts are German only (E21), so the language line
+> below no longer applies. See the [roadmap](roadmap.md#als-nächstes).
+
 ```text
 Task D1: create apps/explorer from the Jobcenter-Hilfe graph UI
 (~/felixinberlin/jobcenter-hilfe/app/src/routes/wissenGraph). Read that
@@ -575,6 +579,9 @@ reserved": copy only after the maintainer recorded the permission (E15).
 ```
 
 ### D2 Voting panel
+
+> **Built on 29.11.2026** (`packages/vote-form`) as a trial. Do not run this prompt again. Still missing: a form for
+> links to norms and an end-to-end test. The case-data check runs when the vote file is created, not while typing.
 
 ```text
 Task D2: add the voting panel to apps/explorer.

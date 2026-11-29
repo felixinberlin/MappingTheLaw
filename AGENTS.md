@@ -56,8 +56,8 @@ main                                      the published story
 Small packages with one job each, dependencies in one direction only (a cycle stops the build). Texts are German;
 translations belong to the applications that need them. What comes from Jobcenter-Hilfe is moved, not copied: released
 here, then removed there, with the same behaviour proven before and after. Jobcenter-Hilfe and `knowledge` link these
-packages, so keep this checkout on a branch that contains them (`future-main` until they are on `main`). To work on
-`main`, use a worktree.
+packages, so keep this checkout on a branch that contains them (`future-main` or `main`) and rebuild them after
+switching. Prepare commits for `main` in a worktree.
 
 ## Checks
 

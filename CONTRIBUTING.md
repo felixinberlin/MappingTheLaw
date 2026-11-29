@@ -2,7 +2,7 @@
 
 Willkommen sind zwei Arten von Beiträgen: **fachliche Prüfung** (Sozialberatung, Sozialrecht) und **technische Weiterentwicklung** (Code, Schemas, Validierung, Dokumentation).
 
-Das Projekt steht am Anfang. Code und Daten folgen in den nächsten Commits. Bis dahin helfen Issues mit Hinweisen, Fragen und Fundstellen am meisten.
+Code und der erste Daten-Release sind da, eine Fachprüfung steht noch aus. Am meisten helfen Issues mit Hinweisen, Fragen und Fundstellen. Was als Nächstes kommt, steht in der [Roadmap](docs/roadmap.md#stand-und-nächste-schritte-29112026).
 
 Bitte beachte den [Verhaltenskodex](CODE_OF_CONDUCT.md).
 
@@ -23,7 +23,7 @@ Du musst keinen Code schreiben. Öffne ein Issue mit:
 - der Fundstelle mit Stand,
 - optional deiner Rolle (z. B. Sozialberatung, Anwaltschaft) und möglichen Interessenkonflikten.
 
-Sobald die Abstimmungsoberfläche im Repository ist, beschreibt dieses Dokument auch den Weg dorthin.
+Hinweise in Issues sind öffentlich und zählen nicht als Fachstimme. Das Formular in der [Demo](https://felixinberlin.github.io/MappingTheLaw/#paket) (eine Verbindung öffnen, dann „Diese Verbindung einschätzen“) ist zum Ausprobieren: Echte Stimmen nimmt das Projekt noch nicht an. Bitte reiche die erzeugte Datei nicht öffentlich ein. Den vertraulichen Weg beschreibt dieses Dokument, sobald er feststeht. Wie eine Prüfung abläuft, zeigt der [Leitfaden](docs/reviewer-guide.md).
 
 ## Technische Beiträge
 

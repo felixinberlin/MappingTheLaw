@@ -6,7 +6,7 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgrap
 
 *English:* Mapping the Law is open infrastructure for German social law. It is a knowledge graph in which every relation carries its source and period of validity. Experts review relations in public, and versioned releases can be reused by any application.
 
-> **Status: Projektstart.** Das Repository enthält Vision, [Roadmap](docs/roadmap.md), Entwürfe für die [Fachabstimmung](docs/expert-voting.md) und die [Oberfläche](docs/interface.md) sowie eine erste Demo mit dem Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I, als Liste und als wachsendes Diagramm): **[Demo ansehen](https://felixinberlin.github.io/MappingTheLaw/)**. Der Kern, der Schemaentwurf und der erste Daten-Release sind vorhanden. Das Formular für Einschätzungen lässt sich ausprobieren; echte Stimmen nimmt das Projekt noch nicht an.
+> **Status (29.11.2026):** Der Kern, der Schemaentwurf und [Release 0.1.0](data/releases/0.1.0/) mit dem ganzen Graphen sind da. Die **[Demo](https://felixinberlin.github.io/MappingTheLaw/)** zeigt das Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I) und auf Wunsch den ganzen Graphen. Der Explorer mit der interaktiven Karte läuft bisher nur lokal. Das Formular für Einschätzungen lässt sich ausprobieren; echte Stimmen nimmt das Projekt noch nicht an. Was als Nächstes kommt: [Stand und nächste Schritte](docs/roadmap.md#stand-und-nächste-schritte-29112026).
 >
 > Den Graphen haben bisher Sprachmodelle erarbeitet; Fachleute haben ihn noch nicht geprüft.
 
@@ -42,7 +42,7 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 - **Keine echten Falldaten.** Beispiele und Tests sind synthetisch.
 - **Gleicher Zugang.** Jede Anwendung kann die Releases nutzen, auch kommerzielle. Jobcenter-Hilfe ist ein Demonstrator unter mehreren, kein Sonderfall.
 
-## Geplanter Aufbau
+## Aufbau
 
 | Teil | Inhalt |
 | --- | --- |
@@ -55,7 +55,7 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `apps/reference` | Kleine, statische Referenzanwendung, die nur einen Release liest |
 | `apps/demo` | Erste Demo (Vite und Preact): Startseite, Prüfpaket „Mitwirkung“ als Liste und als Diagramm, eigene Graphen laden, Formular für Einschätzungen zum Ausprobieren |
 
-Der Aufbau ist ein Plan und wird in den nächsten Commits schrittweise umgesetzt.
+`apps/reference` ist noch nicht begonnen.
 
 ## Verwandte Projekte
 
@@ -80,6 +80,9 @@ Node 24 oder neuer:
 
 ```sh
 npm ci
-npm run dev     # Demo auf http://localhost:5173
-npm run check   # Typprüfung, Tests, Build
+npm run dev            # Demo
+npm run dev:explorer   # Explorer mit der interaktiven Karte
+npm run check          # Typprüfung, Tests, Prüfung der Daten, Build
 ```
+
+Die Adresse steht in der Ausgabe: normalerweise `http://localhost:5173`, sonst der nächste freie Port.
