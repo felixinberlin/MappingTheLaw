@@ -363,51 +363,6 @@ h1:focus:not(:focus-visible) {
   border-top: 1px solid var(--color-border);
 }
 
-.statement {
-  font-size: 1.1rem;
-  font-weight: 600;
-}
-
-.facts,
-.concepts {
-  display: grid;
-  gap: 0.6rem;
-  margin: 0;
-}
-
-.facts dt,
-.concepts dt {
-  font-weight: 600;
-}
-
-.facts dd,
-.concepts dd {
-  margin: 0.1rem 0 0;
-}
-
-.concepts {
-  margin-top: var(--space);
-  padding-top: var(--space);
-  border-top: 1px dashed var(--color-border);
-}
-
-.norms {
-  margin: 0 0 0.25rem;
-  padding-left: 1.1rem;
-}
-
-@media (min-width: 40rem) {
-  .facts > div {
-    display: grid;
-    grid-template-columns: 11rem 1fr;
-    gap: 1rem;
-  }
-
-  .facts dd {
-    margin: 0;
-  }
-}
-
 /* Diagram */
 
 .content.wide {
@@ -520,21 +475,6 @@ h1:focus:not(:focus-visible) {
 
 .line.dashed {
   border-top-style: dashed;
-}
-
-.sublabel {
-  margin: 0 0 0.2rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
-.more-norms {
-  margin: 0.25rem 0 0.4rem;
-}
-
-.more-norms summary {
-  cursor: pointer;
-  color: var(--color-link);
 }
 
 /* Date review in the package list */
