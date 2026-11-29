@@ -6,8 +6,8 @@
 // Layout: one column per paragraph of the package, the norm on top, the
 // concepts below the paragraph they belong to.
 
-import { predicateInfo } from "../package/predicates.js";
-import { modelsDisagree } from "../package/model.js";
+import { predicateInfo } from "@mappingthelaw/package-text";
+import { modelsDisagree } from "@mappingthelaw/package-text";
 import type { Sample } from "../sample/types.js";
 
 export const LAYOUT = {

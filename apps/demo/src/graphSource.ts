@@ -5,7 +5,7 @@
 // browser.
 
 import { readGraphFile, type GraphPackage } from "@mappingthelaw/core";
-import { formatDate } from "./package/model.js";
+import { formatDate } from "@mappingthelaw/package-text";
 
 export interface GraphSource {
   /** The graph on screen. */

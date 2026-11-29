@@ -1,0 +1,26 @@
+{
+  "name": "@mappingthelaw/package-text",
+  "version": "0.0.0",
+  "private": true,
+  "description": "German wording for a graph package: relation types, statements, periods and model results.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0"
+  }
+}

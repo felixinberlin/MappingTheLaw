@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { PREDICATES, predicateInfo } from "../src/package/predicates.js";
+import { PREDICATES, predicateInfo } from "@mappingthelaw/package-text";
 import { sample } from "../src/sample/index.js";
 
 // The vocabulary of knowledge as of 28.11.2026 (predicates.json 2.0.0 and

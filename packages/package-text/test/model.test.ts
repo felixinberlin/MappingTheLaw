@@ -9,8 +9,8 @@ import {
   reviewOrder,
   statement,
   validityText,
-} from "../src/package/model.js";
-import type { Sample, SampleRelation } from "../src/sample/types.js";
+} from "../src/index.js";
+import type { GraphPackage as Sample, PackageRelation as SampleRelation } from "@mappingthelaw/core";
 
 const rel = (id: string, p: string, agree: number, answered: number, extra: Partial<SampleRelation> = {}): SampleRelation => ({
   id,

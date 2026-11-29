@@ -1,11 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
 // The relation types (predicates) of the graph, in German, in one place.
 //
 // Source: the predicate vocabulary of the maintainer's knowledge repository
 // (predicates.json 2.0.0 and predicates-reviewer.json 1.2.0, as of
 // 28.11.2026), described here in the project's own words. Each type is one
 // meaning; none is transitive and nothing is inferred from it.
-//
-// This list belongs in packages/core once the core exists (roadmap M2).
 
 export interface PredicateInfo {
   /** Short label for lists, e.g. "setzt voraus". */

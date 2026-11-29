@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { assignColumns, growthOrder, LAYOUT, layoutDiagram, normNodeId, visibleAt, wrap, type DiagramNode } from "../src/diagram/layout.js";
-import { modelsDisagree } from "../src/package/model.js";
+import { modelsDisagree } from "@mappingthelaw/package-text";
 import { sample } from "../src/sample/index.js";
 
 const diagram = layoutDiagram(sample);

@@ -1,4 +1,4 @@
-import { formatDate } from "../package/model.js";
+import { formatDate } from "@mappingthelaw/package-text";
 import type { Sample } from "../sample/types.js";
 
 /** Title of the diagram, used on screen, in downloads and in frame files. */

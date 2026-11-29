@@ -1,6 +1,6 @@
 import { useState } from "preact/hooks";
-import { predicateLabel } from "../package/model.js";
-import { PREDICATES } from "../package/predicates.js";
+import { predicateLabel } from "@mappingthelaw/package-text";
+import { PREDICATES } from "@mappingthelaw/package-text";
 import type { SampleRelation } from "../sample/types.js";
 import { draftVote, EMPTY_FORM, PROBLEM_LABELS, STATEMENT_TEXT, type Choice, type DraftProblem, type VoteForm } from "./draft.js";
 

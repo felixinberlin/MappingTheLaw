@@ -1,19 +1,20 @@
+// SPDX-License-Identifier: Apache-2.0
 // Pure presentation logic for the review package. No DOM, no state: every
 // function here is unit-tested in test/model.test.ts.
 
-import type { Applicability, ModelAssessment, Sample, SampleNorm, SampleRelation } from "../sample/types.js";
+import type { Applicability, GraphPackage, ModelAssessment, PackageNorm, PackageRelation } from "@mappingthelaw/core";
 import { predicateInfo } from "./predicates.js";
 
 export function predicateLabel(p: string): string {
   return predicateInfo(p)?.short ?? p;
 }
 
-export function conceptLabel(sample: Sample, id: string): string {
+export function conceptLabel(sample: GraphPackage, id: string): string {
   return sample.concepts.find((c) => c.id === id)?.label ?? id;
 }
 
 /** The statement experts judge, as one German sentence with quoted labels. */
-export function statement(sample: Sample, rel: SampleRelation): string {
+export function statement(sample: GraphPackage, rel: PackageRelation): string {
   const s = `„${conceptLabel(sample, rel.s)}“`;
   const o = `„${conceptLabel(sample, rel.o)}“`;
   const template = predicateInfo(rel.p)?.sentence ?? `{s} – ${rel.p} – {o}.`;
@@ -63,8 +64,8 @@ export function modelBreakdown(m: ModelAssessment): string {
  * Review order: relations the models disagree on first (lowest share of
  * agreement first), then the rest; ties by statement, so the order is stable.
  */
-export function reviewOrder(sample: Sample): SampleRelation[] {
-  const share = (r: SampleRelation) =>
+export function reviewOrder(sample: GraphPackage): PackageRelation[] {
+  const share = (r: PackageRelation) =>
     r.modelAssessment.answered === 0 ? 0 : modelSupport(r.modelAssessment) / r.modelAssessment.answered;
   return [...sample.relations].sort(
     (a, b) => share(a) - share(b) || statement(sample, a).localeCompare(statement(sample, b), "de"),
@@ -73,13 +74,13 @@ export function reviewOrder(sample: Sample): SampleRelation[] {
 
 export interface RelationNorms {
   /** Paragraphs a concept of the relation is linked to by governed_by. */
-  governing: SampleNorm[];
+  governing: PackageNorm[];
   /** Other paragraphs the two concepts belong to. */
-  other: SampleNorm[];
+  other: PackageNorm[];
 }
 
 /** Norms of the package for a relation, the governing ones first; each once, in package order. */
-export function normsFor(sample: Sample, rel: SampleRelation): RelationNorms {
+export function normsFor(sample: GraphPackage, rel: PackageRelation): RelationNorms {
   const ends = new Set([rel.s, rel.o]);
   const governed = new Set(sample.normLinks.filter((l) => ends.has(l.concept)).map((l) => l.paragraph));
   const paragraphs = new Set(sample.concepts.filter((c) => ends.has(c.id)).flatMap((c) => c.paragraphs));

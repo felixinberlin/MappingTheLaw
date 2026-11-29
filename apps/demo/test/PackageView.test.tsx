@@ -1,6 +1,6 @@
 import { renderToString } from "preact-render-to-string";
 import { describe, expect, it } from "vitest";
-import { modelsDisagree, reviewOrder } from "../src/package/model.js";
+import { modelsDisagree, reviewOrder } from "@mappingthelaw/package-text";
 import { PackageView } from "../src/package/PackageView.js";
 import { sample } from "../src/sample/index.js";
 

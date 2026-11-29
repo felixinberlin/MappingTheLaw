@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import { formatDate } from "../package/model.js";
+import { formatDate } from "@mappingthelaw/package-text";
 import type { Sample } from "../sample/types.js";
 import { diagramCaption, diagramTitle } from "./caption.js";
 import { COLORS, DiagramSvg } from "./DiagramSvg.js";

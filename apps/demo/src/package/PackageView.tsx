@@ -13,7 +13,7 @@ import {
   reviewOrder,
   statement,
   validityText,
-} from "./model.js";
+} from "@mappingthelaw/package-text";
 
 interface Props {
   sample: Sample;
