@@ -9,6 +9,8 @@ The same applies to the graph viewer imported from jobcenter-hilfe
 The same applies to the field bindings in packages/fim, moved from
 sozialrecht-knowledge, and to the limits of its catalogue reader, which follow an
 importer written for jobcenter-hilfe.
+The same applies to the vocabulary term links in packages/term-links, moved from
+sozialrecht-knowledge (fimSchemaOrgAdapter.ts) and rebuilt for SSSOM 1.0.
 Third-party libraries in the built explorer (cytoscape, cytoscape-fcose,
 cose-base, layout-base, preact, all MIT) are listed with their licences in
 apps/explorer/src/third-party-licenses.txt.

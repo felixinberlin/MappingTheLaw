@@ -1,0 +1,26 @@
+{
+  "name": "@mappingthelaw/term-links",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Reviewed and proposed links from graph concepts to external vocabularies, with SSSOM 1.0 TSV export and parsing.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0"
+  }
+}
