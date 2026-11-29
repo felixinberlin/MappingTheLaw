@@ -1,0 +1,14 @@
+{
+  "name": "@mappingthelaw/reference",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Offline reference application for expert-reviewed graph releases.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0"
+  }
+}
