@@ -1,0 +1,31 @@
+{
+  "name": "@mappingthelaw/graph-links",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Addresses between the list of relations and the graph, in both directions. Only published ids.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0",
+    "@mappingthelaw/graph-model": "0.0.0",
+    "@mappingthelaw/package-text": "0.0.0"
+  },
+  "devDependencies": {
+    "@mappingthelaw/package-view": "0.0.0"
+  }
+}
