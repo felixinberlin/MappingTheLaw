@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Referenzanwendung · Mapping the Law</title>
+  <style>/* SPDX-License-Identifier: Apache-2.0 */
+:root {
+  --color-bg: #fbf7f0;
+  --color-surface: #ffffff;
+  --color-text: #1d2a44;
+  --color-muted: #55607a;
+  --color-border: #e6dfd2;
+  --color-accent: #b86e00;
+  --color-accent-soft: #fbe9c8;
+  --color-note: #fff4e0;
+  --color-link: #1f5fa8;
+  --color-focus: #1f5fa8;
+  --color-hover: #f6efe3;
+  --color-accent-strong: #8a5200;
+  --color-on-accent: #ffffff;
+  --color-error: #a32222;
+  --color-field: #7d8496;
+  --radius: 12px;
+  --space: 1rem;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #151a24;
+    --color-surface: #1d2431;
+    --color-text: #eef1f6;
+    --color-muted: #a9b2c3;
+    --color-border: #2f3849;
+    --color-accent: #f0a73a;
+    --color-accent-soft: #3a2c14;
+    --color-note: #2a2316;
+    --color-link: #8ec0ff;
+    --color-focus: #8ec0ff;
+    --color-hover: #242c3b;
+    --color-accent-strong: #f0a73a;
+    --color-on-accent: #151a24;
+    --color-error: #ff9c94;
+    --color-field: #8b94a8;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font);
+  line-height: 1.55;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem var(--space);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-inline: auto 0.75rem;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border-radius: 8px;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  background: var(--color-hover);
+}
+
+.site-nav a[aria-current="page"] {
+  background: var(--color-accent-soft);
+  font-weight: 700;
+}
+
+@media (max-width: 40rem) {
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .site-nav {
+    order: 3;
+    width: 100%;
+    margin: 0.25rem 0 0;
+  }
+
+  .site-nav a {
+    flex: 1;
+    justify-content: center;
+    padding: 0 0.25rem;
+  }
+}
+
+.brand {
+  font-weight: 700;
+}
+
+.badge {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.content {
+  flex: 1;
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: calc(var(--space) * 2) var(--space);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.15;
+}
+
+.lead {
+  margin-top: 0.4rem;
+  color: var(--color-muted);
+  font-size: 1.15rem;
+}
+
+h2 {
+  margin-top: calc(var(--space) * 2);
+  font-size: 1.2rem;
+}
+
+.note {
+  padding: 0.75rem var(--space);
+  border-left: 4px solid var(--color-accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--color-note);
+}
+
+.steps {
+  display: grid;
+  gap: 0.75rem;
+  padding-left: 1.4rem;
+}
+
+.steps li {
+  padding-left: 0.25rem;
+}
+
+.steps strong,
+.steps span {
+  display: block;
+}
+
+.legend {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.legend div {
+  padding: 0.6rem var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.legend dt {
+  font-weight: 600;
+}
+
+.legend dd {
+  margin: 0.15rem 0 0;
+  color: var(--color-muted);
+}
+
+.mark {
+  display: inline-block;
+  width: 1.2em;
+  color: var(--color-accent);
+}
+
+.next {
+  margin-top: calc(var(--space) * 2);
+  color: var(--color-muted);
+}
+
+.footer {
+  padding: var(--space);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0.2rem 0;
+}
+
+/* Links, buttons and focus */
+
+a {
+  color: var(--color-link);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+h1:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+h1:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.brand {
+  color: inherit;
+  text-decoration: none;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.65rem 1.1rem;
+  border-radius: var(--radius);
+  background: var(--color-accent-strong);
+  color: var(--color-on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  filter: brightness(1.08);
+}
+
+.cta {
+  margin-top: calc(var(--space) * 2);
+}
+
+.back {
+  margin: 0 0 var(--space);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.muted {
+  color: var(--color-muted);
+}
+
+.button.secondary {
+  background: transparent;
+  color: var(--color-link);
+  border: 2px solid var(--color-link);
+}
+
+.control {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.control:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.control[aria-pressed="true"] {
+  border-color: var(--color-link);
+}
+
+/* SPDX-License-Identifier: Apache-2.0 */
+.wrap {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
+
+.reference-header {
+  background: var(--color-surface);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.header-inner,
+.release-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
+
+.header-inner {
+  justify-content: space-between;
+  padding-block: 0.9rem;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-block: clamp(1.75rem, 6vw, 4.5rem) 2.5rem;
+}
+
+.question h1 {
+  max-width: 24ch;
+  font-size: clamp(1.75rem, 4.6vw, 3.15rem);
+  text-wrap: balance;
+  hyphens: auto;
+}
+
+.release-meta {
+  margin-block-end: 0.8rem;
+}
+
+.meta {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.answer,
+.example {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.answer {
+  margin-block: 1.5rem;
+  border-inline-start: 4px solid var(--color-accent);
+  background: var(--color-note);
+}
+
+.answer h2,
+.example h2 {
+  margin: 0;
+}
+
+.answer p,
+.example p {
+  margin: 0.5rem 0 0;
+}
+
+.connections h2 {
+  margin-block: 0 0.5rem;
+}
+
+.connection {
+  border-block-start: 1px solid var(--color-border);
+}
+
+.connection:last-child {
+  border-block-end: 1px solid var(--color-border);
+}
+
+.connection summary {
+  position: relative;
+  display: block;
+  padding: 0.65rem 2rem 0.65rem 0.25rem;
+  cursor: pointer;
+}
+
+.connection summary::-webkit-details-marker {
+  display: none;
+}
+
+.connection summary::after {
+  content: "+" / "";
+  position: absolute;
+  inset: 0.65rem 0.35rem auto auto;
+  font-size: 1.2rem;
+}
+
+.connection[open] summary::after {
+  content: "−" / "";
+}
+
+.connection summary:hover {
+  background: var(--color-hover);
+}
+
+.connection summary:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.connection-label {
+  display: block;
+  font-weight: 650;
+}
+
+.warning {
+  color: var(--color-accent-strong);
+}
+
+.connection-body {
+  padding: 0 0.25rem 0.85rem;
+}
+
+.connection-body p {
+  margin: 0.45rem 0;
+}
+
+.citations {
+  margin: 0.7rem 0 0;
+  padding-inline-start: 1.25rem;
+}
+
+.citations li + li {
+  margin-block-start: 0.65rem;
+}
+
+.citations span {
+  display: block;
+}
+
+.example {
+  background: var(--color-surface);
+  border-block-start: 4px solid var(--color-field);
+}
+
+.example .test-data {
+  margin: 0 0 0.4rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.example-result {
+  margin-block: 1.25rem;
+  padding-block: 0.6rem 1rem;
+  border-block: 1px solid var(--color-border);
+}
+
+.confirmed {
+  font-weight: 700;
+}
+
+.example-answer {
+  font-size: 1.15rem;
+}
+
+.reference-footer {
+  border-block-start: 1px solid var(--color-border);
+  padding-block: 1rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 48rem) {
+  .page-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../">Mapping the Law</a>
+    <nav class="site-nav" aria-label="Bereiche">
+      <a href="../#paket">Verbindungen</a>
+      <a href="../#diagramm">Diagramm</a>
+      <a href="../explorer/">Graph</a>
+      <a href="../#fim">FIM</a>
+      <a href="./" aria-current="page">Referenzanwendung</a>
+    </nav>
+  </header>
+  <main class="wrap page-grid">
+    <section class="question" aria-labelledby="question-title">
+      <div class="release-meta">
+        <strong>Release 0.1.0</strong>
+        <span class="meta">Datenstand <time datetime="2026-11-23">23.11.2026</time></span>
+      </div>
+      <h1 id="question-title">Was muss vor einer Versagung wegen fehlender Mitwirkung passieren?</h1>
+      <section class="answer" aria-labelledby="answer-title">
+    <h2 id="answer-title">Antwort bleibt offen</h2>
+    
+    
+      <p>Für eine Antwort fehlt eine fachliche Bestätigung mit aktuellem Quellenstand.</p>
+      <p>Bei Fragen zu deinem Bescheid hilft eine unabhängige Sozialberatungsstelle oder Erwerbslosenberatung vor Ort.</p>
+  </section>
+      <section class="connections" aria-labelledby="connections-title">
+        <h2 id="connections-title">Verbindungen im Release</h2>
+        <details class="connection">
+    <summary>
+      <span class="connection-label">Aufforderung zur Mitwirkung</span>
+      <span class="meta">Fachprüfung offen · <span class="warning">Älterer Quellenstand</span></span>
+    </summary>
+    <div class="connection-body">
+      <p><strong>Verbindung im Graphen</strong><br>„Versagungsbescheid wegen fehlender Mitwirkung“ setzt „Aufforderung zur Mitwirkung“ voraus.</p>
+      <p>Die fachliche Prüfung dieser Verbindung ist noch offen.</p>
+      <p class="meta">Geltung seit 01.01.2023</p>
+      <p class="meta">Belegprüfung offen</p>
+      <ul class="citations"><li>
+    <span><a href="https://www.gesetze-im-internet.de/sgb_1/__60.html">§ 60 Abs. 1 SGB I (Mitwirkung)</a></span>
+    <span class="meta">Von Sprachmodellen genannte Fundstelle</span>
+    <span class="meta">Quellenstand <time datetime="2026-10-11">11.10.2026</time></span>
+    <span class="warning"><strong>Neuerer Quellenstand im Release</strong> <time datetime="2026-11-22">22.11.2026</time></span>
+  </li><li>
+    <span><a href="https://www.gesetze-im-internet.de/sgb_1/__66.html">§ 66 Abs. 1, 3 SGB I (Fehlende Mitwirkung)</a></span>
+    <span class="meta">Von Sprachmodellen genannte Fundstelle</span>
+    <span class="meta">Quellenstand <time datetime="2026-10-16">16.10.2026</time></span>
+    
+  </li></ul>
+    </div>
+  </details><details class="connection">
+    <summary>
+      <span class="connection-label">Rechtsfolgenbelehrung</span>
+      <span class="meta">Fachprüfung offen</span>
+    </summary>
+    <div class="connection-body">
+      <p><strong>Verbindung im Graphen</strong><br>„Versagung oder Entziehung von Sozialleistungen wegen fehlender Mitwirkung“ setzt „Rechtsfolgenbelehrung“ voraus.</p>
+      <p>Die fachliche Prüfung dieser Verbindung ist noch offen.</p>
+      <p class="meta">Geltung ohne Zeitgrenzen im Datensatz</p>
+      <p class="meta">Belegprüfung offen</p>
+      <ul class="citations"><li>
+    <span><a href="https://www.gesetze-im-internet.de/sgb_1/__2.html">§ 2 Abs. 2 SGB I (Soziale Rechte verwirklichen)</a></span>
+    <span class="meta">Von Sprachmodellen genannte Fundstelle</span>
+    <span class="meta">Quellenstand <time datetime="2026-10-16">16.10.2026</time></span>
+    
+  </li><li>
+    <span><a href="https://www.gesetze-im-internet.de/sgb_1/__66.html">§ 66 Abs. 1, 3 SGB I (Fehlende Mitwirkung)</a></span>
+    <span class="meta">Von Sprachmodellen genannte Fundstelle</span>
+    <span class="meta">Quellenstand <time datetime="2026-10-16">16.10.2026</time></span>
+    
+  </li></ul>
+    </div>
+  </details>
+      </section>
+    </section>
+    <aside class="example" aria-labelledby="example-title">
+    <p class="test-data">Testdaten</p>
+    <h2 id="example-title">Übungsfall im Jobcenter</h2>
+    <p class="meta">Fiktives Jobcenter · 3 simulierte Zustimmungen</p>
+    <div class="example-result">
+    <p class="confirmed">Fachlich bestätigt</p>
+    <p class="example-answer">Die Abgabe eines Übungsnachweises setzt ein Deckblatt mit der Aufschrift „Nur Übung“ voraus.</p></div>
+    <ul class="citations"><li>
+    <span>Fiktiver Übungsablauf, Schritt 1</span>
+    
+    <span class="meta">Quellenstand <time datetime="2026-11-20">20.11.2026</time></span>
+    
+  </li></ul>
+  </aside>
+  </main>
+  <footer class="wrap reference-footer">
+    Auszug aus Mapping the Law, Release 0.1.0 ·
+    <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>
+  </footer>
+</body>
+</html>
