@@ -23,11 +23,19 @@ const statuses = [
   { mark: "✓", label: "fachlich bestätigt", text: "mehrere geprüfte Fachleute aus verschiedenen Rollen stimmen zu" },
 ] as const;
 
-export function StartPage() {
+export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: string }) {
   return (
     <>
       <h1 tabIndex={-1}>Mapping the Law</h1>
       <p class="lead">Offenes Rechtswissen zum Sozialrecht, gemeinsam geprüft.</p>
+      <p class="cta start-actions">
+        <a class="button" href={explorerUrl}>
+          Graph ansehen
+        </a>
+        <a class="button secondary" href="#paket&formular">
+          Formular ausprobieren
+        </a>
+      </p>
 
       <section aria-labelledby="about">
         <h2 id="about">Worum es geht</h2>

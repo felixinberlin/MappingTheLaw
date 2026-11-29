@@ -4,8 +4,14 @@
 import type { GraphPackage, PackageNorm, PackageRelation } from "@mappingthelaw/core";
 import { formatDate, modelBreakdown, modelSummary, normsFor, statement, validityText } from "@mappingthelaw/package-text";
 
+/** Addresses for "Im Graph ansehen"; left out where there is no graph to open. */
+export interface GraphHrefs {
+  concept: (id: string) => string;
+  norms: (norm: PackageNorm) => { label: string; href: string }[];
+}
+
 /** The statement and its facts. Model result, curation and expert status stay separate rows. */
-export function RelationFacts({ graph: sample, relation: rel }: { graph: GraphPackage; relation: PackageRelation }) {
+export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: GraphPackage; relation: PackageRelation; hrefs?: GraphHrefs | undefined }) {
   const norms = normsFor(sample, rel);
   const concepts = [rel.s, rel.o]
     .map((cid) => sample.concepts.find((c) => c.id === cid))
@@ -29,19 +35,19 @@ export function RelationFacts({ graph: sample, relation: rel }: { graph: GraphPa
                 <p class="sublabel">
                   Geregelt in <span class="muted">(Zuordnung aus den Daten, keine Fachprüfung)</span>
                 </p>
-                <NormList norms={norms.governing} />
+                <NormList norms={norms.governing} hrefs={hrefs} />
               </>
             )}
             {norms.other.length > 0 &&
               (norms.governing.length > 0 ? (
                 <details class="more-norms">
                   <summary>Weitere Paragraphen zu diesen Begriffen ({norms.other.length})</summary>
-                  <NormList norms={norms.other} />
+                  <NormList norms={norms.other} hrefs={hrefs} />
                 </details>
               ) : (
                 <>
                   <p class="sublabel">Paragraphen zu diesen Begriffen</p>
-                  <NormList norms={norms.other} />
+                  <NormList norms={norms.other} hrefs={hrefs} />
                 </>
               ))}
           </dd>
@@ -79,7 +85,10 @@ export function RelationFacts({ graph: sample, relation: rel }: { graph: GraphPa
         <dl class="concepts">
           {concepts.map((concept) => (
             <div key={concept.id}>
-              <dt>{concept.label}</dt>
+              <dt>
+                {concept.label}
+                {hrefs && <SeeInGraph href={hrefs.concept(concept.id)} name={concept.label} />}
+              </dt>
               <dd>{concept.definition ?? "Keine Beschreibung in den Daten."}</dd>
             </div>
           ))}
@@ -89,7 +98,7 @@ export function RelationFacts({ graph: sample, relation: rel }: { graph: GraphPa
   );
 }
 
-function NormList({ norms }: { norms: PackageNorm[] }) {
+function NormList({ norms, hrefs }: { norms: PackageNorm[]; hrefs?: GraphHrefs | undefined }) {
   return (
     <ul class="norms">
       {norms.map((norm) => (
@@ -109,6 +118,7 @@ function NormList({ norms }: { norms: PackageNorm[] }) {
           <span class="muted">
             {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
           </span>
+          {hrefs?.norms(norm).map(({ label, href }) => <SeeInGraph key={href} href={href} name={label} />)}
         </li>
       ))}
     </ul>
@@ -162,5 +172,18 @@ function EvidenceList({ items }: { items: NonNullable<PackageRelation["evidence"
         </li>
       ))}
     </ul>
+  );
+}
+
+/** A link into the graph. The name is part of its accessible text, because several of them stand on one page. */
+export function SeeInGraph({ href, name }: { href: string; name: string }) {
+  return (
+    <a class="see-in-graph" href={href}>
+      <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="m5 5 6 1.5M4.5 6l3 5.5M11.5 8 9 11.5" />
+        <circle cx="3.5" cy="4" r="1.8" /><circle cx="12.5" cy="6.5" r="1.8" /><circle cx="8" cy="13" r="1.8" />
+      </svg>
+      Im Graph ansehen<span class="visually-hidden">: {name}</span>
+    </a>
   );
 }

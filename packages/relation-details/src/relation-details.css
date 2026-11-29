@@ -58,3 +58,23 @@
   cursor: pointer;
   color: var(--color-link);
 }
+
+.see-in-graph {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 1.75rem;
+  margin-inline-start: 0.5rem;
+  padding: 0 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.see-in-graph:hover {
+  background: var(--color-accent-soft);
+}

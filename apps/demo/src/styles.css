@@ -262,3 +262,26 @@
   display: none;
 }
 
+
+/* Start page and links into the graph */
+
+.start-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.relation-actions {
+  margin: 0 0 0.5rem;
+}
+
+.relation-actions .see-in-graph {
+  margin: 0;
+  min-height: 2.5rem;
+  padding: 0 1rem;
+  font-size: 0.95rem;
+}
+
+.relation[data-target] {
+  border-color: var(--color-accent);
+}

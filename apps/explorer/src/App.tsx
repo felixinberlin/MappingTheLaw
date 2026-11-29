@@ -5,7 +5,7 @@ import { release } from "@mappingthelaw/release-data";
 import "@mappingthelaw/theme/theme.css";
 import type { ComponentType } from "preact";
 import { useEffect, useState } from "preact/hooks";
-import type { ExplorerProps } from "./Explorer.js";
+import type { AppHrefs, ExplorerProps } from "./Explorer.js";
 import licensesUrl from "./third-party-licenses.txt?url&no-inline";
 import "./styles.css";
 
@@ -17,19 +17,25 @@ const sourceKey = ({ kind, fileName, graph }: GraphSource) => `${kind}:${fileNam
 export interface AppProps {
   /** Address of the demo, when both run as one site; without it there is no link to it. */
   demoUrl?: string;
+  /** Loads the addresses back into the demo. */
+  loadApp?: () => Promise<AppHrefs>;
 }
 
-export function App({ demoUrl }: AppProps) {
+export type { AppHrefs };
+
+export function App({ demoUrl, loadApp }: AppProps) {
   const [source, setSource] = useState<GraphSource>();
   const [View, setView] = useState<ExplorerView>();
+  const [app, setApp] = useState<AppHrefs>();
   const [failed, setFailed] = useState(false);
 
   // The viewer brings Cytoscape along, so it and the release load after the page frame.
   useEffect(() => {
     let current = true;
-    Promise.all([release.load(), import("./Explorer.js")]).then(
-      ([loaded, view]) => {
+    Promise.all([release.load(), import("./Explorer.js"), loadApp?.()]).then(
+      ([loaded, view, hrefs]) => {
         if (!current) return;
+        setApp(hrefs);
         setSource(loaded);
         setView(() => view.Explorer);
       },
@@ -61,7 +67,7 @@ export function App({ demoUrl }: AppProps) {
         {source && View ? (
           <>
             <GraphLoader release={release} source={source} onLoad={setSource} compact />
-            <View key={sourceKey(source)} graph={source.graph} />
+            <View key={sourceKey(source)} graph={source.graph} app={source.kind === "release" ? app : undefined} />
           </>
         ) : (
           <p role="status">{failed ? "Der Graph konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Der Graph wird geladen …"}</p>

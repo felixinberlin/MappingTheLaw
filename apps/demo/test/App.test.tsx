@@ -9,6 +9,8 @@ describe("routing", () => {
     expect(routeFromHash("#paket")).toBe("paket");
     expect(routeFromHash("")).toBe("start");
     expect(routeFromHash("#unbekannt")).toBe("start");
+    expect(routeFromHash("#paket&norm=x")).toBe("paket");
+    expect(routeFromHash("#paketx")).toBe("start");
   });
 });
 
@@ -30,6 +32,11 @@ describe("start page", () => {
 
   it("says that no expert has reviewed the graph yet", () => {
     expect(text).toContain("Fachleute haben ihn noch nicht geprüft");
+  });
+
+  it("offers the graph and the form first", () => {
+    expect(html).toMatch(/href="\.\/explorer\/"[^>]*>\s*Graph ansehen/);
+    expect(html).toMatch(/href="#paket&(amp;)?formular"[^>]*>\s*Formular ausprobieren/);
   });
 
   it("links to the review package", () => {

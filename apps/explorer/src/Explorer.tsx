@@ -25,7 +25,17 @@ const OWN_TEXT: Readonly<Record<string, string>> = {
 };
 export const explorerText: GraphText = (key, params) => (Object.hasOwn(OWN_TEXT, key) ? OWN_TEXT[key]! : germanText(key, params));
 
-function NodeDetails({ node }: { node: ViewNode }) {
+/** Addresses back into the list of the demo; null where it does not show the relation or norm. */
+export interface AppHrefs {
+  relation: (releaseId: string) => string | null;
+  norm: (normKey: string) => string | null;
+}
+
+function SeeInApp({ href, children }: { href: string | null | undefined; children: string }) {
+  return href ? <p><a class="see-in-app" href={href}>{children}</a></p> : null;
+}
+
+function NodeDetails({ node, app }: { node: ViewNode; app: AppHrefs | undefined }) {
   return (
     <>
       <p>{node.definition ?? (node.kind === "norm" ? "" : "Keine Beschreibung in den Daten.")}</p>
@@ -34,14 +44,16 @@ function NodeDetails({ node }: { node: ViewNode }) {
           <a href={node.url} target="_blank" rel="noopener noreferrer">Amtlicher Text (gesetze-im-internet.de, neuer Tab)</a>
         </p>
       )}
+      {node.kind === "norm" && <SeeInApp href={app?.norm(node.id)}>Verbindungen zu dieser Norm in der Liste ansehen</SeeInApp>}
     </>
   );
 }
 
-function EdgeDetails({ graph, edge }: { graph: GraphPackage; edge: PackageEdge }) {
+function EdgeDetails({ graph, edge, app }: { graph: GraphPackage; edge: PackageEdge; app: AppHrefs | undefined }) {
   if (edge.relation) {
     return (
       <>
+        <SeeInApp href={app?.relation(edge.relation.id)}>In der Liste ansehen</SeeInApp>
         <RelationFacts graph={graph} relation={edge.relation} />
         <h3>Einschätzung</h3>
         {/* The key empties the form for another relation, so no answer moves to the wrong one. */}
@@ -76,9 +88,11 @@ function EdgeDetails({ graph, edge }: { graph: GraphPackage; edge: PackageEdge }
 
 export interface ExplorerProps {
   graph: GraphPackage;
+  /** Only for the release: the ids of a loaded file could mean something else. */
+  app?: AppHrefs | undefined;
 }
 
-export function Explorer({ graph }: ExplorerProps) {
+export function Explorer({ graph, app }: ExplorerProps) {
   const view = useMemo(() => packageView(graph), [graph]);
   const state = useGraphView<PackageEdge>({ edges: view.edges, allNodes: view.nodes, predicates: view.predicates, holdsAt: appliesAt });
   const unknown = state.validAt ? unknownAt(view.edges, state.validAt) : 0;
@@ -99,8 +113,8 @@ export function Explorer({ graph }: ExplorerProps) {
           state={state}
           grouping={view.grouping}
           hint="Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader."
-          nodeDetails={(node) => <NodeDetails node={node} />}
-          edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} />}
+          nodeDetails={(node) => <NodeDetails node={node} app={app} />}
+          edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} app={app} />}
         />
         <p class="mtl-graph-note">Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.</p>
         <GraphAccessibleList state={state} />

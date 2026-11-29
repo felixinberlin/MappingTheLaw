@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from "preact/hooks";
+import { graphLinks, listTarget, pageOfHash } from "@mappingthelaw/graph-links";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { release } from "@mappingthelaw/release-data";
 import { exampleSource, GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
 import { DiagramView } from "./diagram/DiagramView.js";
@@ -18,28 +19,31 @@ export const EXPLORER_URL = "./explorer/";
 export type Route = "start" | "paket" | "diagramm";
 
 export function routeFromHash(hash: string): Route {
-  if (hash === "#paket") return "paket";
-  if (hash === "#diagramm") return "diagramm";
-  return "start";
+  const page = pageOfHash(hash);
+  return page === "paket" || page === "diagramm" ? page : "start";
 }
 
-function useRoute(): Route {
-  const [route, setRoute] = useState<Route>(() =>
-    typeof window === "undefined" ? "start" : routeFromHash(window.location.hash),
-  );
+function useHash(): string {
+  const [hash, setHash] = useState(() => (typeof window === "undefined" ? "" : window.location.hash));
   useEffect(() => {
-    const onChange = () => setRoute(routeFromHash(window.location.hash));
+    const onChange = () => setHash(window.location.hash);
     window.addEventListener("hashchange", onChange);
     return () => window.removeEventListener("hashchange", onChange);
   }, []);
-  return route;
+  return hash;
 }
 
 export function App({ initialRoute, initialSource }: { initialRoute?: Route; initialSource?: GraphSource }) {
-  const hashRoute = useRoute();
+  const hash = useHash();
   const [source, setSource] = useState<GraphSource>(() => initialSource ?? exampleSource(sample));
   const reset = () => setSource(exampleSource(sample));
-  const route = initialRoute ?? hashRoute;
+  const route = initialRoute ?? routeFromHash(hash);
+  const target = useMemo(() => listTarget(hash), [hash]);
+  // Only the example and the release are in the graph; a loaded file or edition gets no links.
+  const links = useMemo(
+    () => (source.kind === "example" || source.kind === "release" ? graphLinks(source.graph, source.kind) : undefined),
+    [source],
+  );
   const main = useRef<HTMLElement>(null);
   const firstRender = useRef(true);
 
@@ -51,6 +55,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
       firstRender.current = false;
       return;
     }
+    if (target) return; // The list moves the focus to what the address names.
     window.scrollTo(0, 0);
     main.current?.querySelector<HTMLElement>("h1")?.focus();
   }, [route]);
@@ -71,11 +76,11 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
 
       <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>
         {route !== "start" && <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} compact />}
-        {route === "paket" && <PackageView key={describeKey(source)} sample={source.graph} />}
+        {route === "paket" && <PackageView key={`${describeKey(source)}${hash}`} sample={source.graph} target={target} links={links} explorerUrl={EXPLORER_URL} />}
         {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
         {route === "start" && (
           <>
-            <StartPage />
+            <StartPage explorerUrl={EXPLORER_URL} />
             <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} />
           </>
         )}
