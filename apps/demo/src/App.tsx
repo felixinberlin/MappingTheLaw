@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "preact/hooks";
+import { release } from "@mappingthelaw/release-data";
 import { exampleSource, GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
 import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
-import { release } from "./releaseSource.js";
 import { sample } from "./sample/index.js";
 import { StartPage } from "./StartPage.js";
 import "@mappingthelaw/theme/theme.css";

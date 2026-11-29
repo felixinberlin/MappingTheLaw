@@ -12,7 +12,8 @@ export interface GraphLoaderProps {
   release: ReleaseOption;
   source: GraphSource;
   onLoad: (next: GraphSource) => void;
-  onReset: () => void;
+  /** Back to the example; without it the button is left out. */
+  onReset?: () => void;
   /** Short form for the bar above list and diagram. */
   compact?: boolean;
 }
@@ -68,7 +69,7 @@ export function GraphLoader({ release, source, onLoad, onReset, compact = false 
             {loadingRelease ? "Lädt …" : `Gesamten Graphen laden (Release ${release.version})`}
           </button>
         )}
-        {source.kind !== "example" && (
+        {onReset && source.kind !== "example" && (
           <button type="button" class="control" onClick={() => { setProblems([]); onReset(); }}>
             Beispiel wiederherstellen
           </button>

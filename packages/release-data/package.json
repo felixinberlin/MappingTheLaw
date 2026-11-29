@@ -1,0 +1,19 @@
+{
+  "name": "@mappingthelaw/release-data",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Loads the published data release on demand, in its own chunk.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0",
+    "@mappingthelaw/graph-loader": "0.0.0"
+  }
+}
