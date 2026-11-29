@@ -49,7 +49,9 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `packages/core` | Graphmodell, Prüfprotokoll (Trust Ledger), Zitationsparser, Stichtagsabfrage, Statusregeln der Fachabstimmung (vorhanden, Parameter noch offen) |
 | `schemas/` | Offenes Austauschformat (JSON Schema) |
 | `data/` | Versionierte Graph-Releases, nach Rechteprüfung |
-| `apps/explorer` | Oberfläche zum Erkunden, Abstimmen und Vorschlagen |
+| `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, aus Jobcenter-Hilfe übernommen und freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
+| weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung |
+| `apps/explorer` | Graph erkunden, Angaben lesen, Formular für Einschätzungen ausprobieren (`npm run dev:explorer`) |
 | `apps/reference` | Kleine, statische Referenzanwendung, die nur einen Release liest |
 | `apps/demo` | Erste Demo (Vite und Preact): Startseite, Prüfpaket „Mitwirkung“ als Liste und als Diagramm, eigene Graphen laden, Formular für Einschätzungen zum Ausprobieren |
 

@@ -51,6 +51,14 @@ main                                      the published story
 - The core runs offline, deterministic, without proprietary services. Optional AI goes through an OpenAI-compatible endpoint.
 - General legal information only; no individual legal advice (RDG). No "rechtssicher", "garantiert" or similar promises in user-facing text.
 
+## Packages
+
+Small packages with one job each, dependencies in one direction only (a cycle stops the build). Texts are German;
+translations belong to the applications that need them. What comes from Jobcenter-Hilfe is moved, not copied: released
+here, then removed there, with the same behaviour proven before and after. Jobcenter-Hilfe and `knowledge` link these
+packages, so keep this checkout on a branch that contains them (`future-main` until they are on `main`). To work on
+`main`, use a worktree.
+
 ## Checks
 
 Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmrc`: `save-exact`).
@@ -66,6 +74,8 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm run votes:check` | check the vote store (schemas, core rules, Git order) and print the expert status of relations with votes |
 | `npm run scan -- --range <a>..<b>` | pre-push scan of the commits in the range; exit code 1 on any blocking finding |
 | `npm run export:prov -- <release-folder> [--repo <path>] [--ref <rev>]` | PROV-O (Turtle) of a release's expert votes and trust records, checked against the manifest and the Git history of `data/votes/` |
+| `npm run build:packages` | build all packages, dependencies first; run it before testing applications that link them |
+| `npm run dev:explorer` | build the packages and start the explorer (`apps/explorer`) with Vite |
 | `npm run dev` | start the demo (`apps/demo`) with Vite on `http://localhost:5173`; only when the task needs a running server |
 
 **Diagram frames.** `npm run frames -w @mappingthelaw/demo` writes every growth step as SVG into `apps/demo/frames/` (not tracked). The images in `docs/images/` are generated too and a test keeps them in sync with the data; after changing the data or the diagram, regenerate them:

@@ -98,5 +98,5 @@ Verbinden mehrere Verbindungen dasselbe Begriffspaar, verlaufen sie als nebenein
 
 - Fortschritt je Person („Meine Beiträge“), sobald es Freiwillige gibt.
 - Bildschirm „Änderungen“: Eine Norm ändert sich, nur die betroffenen Verbindungen werden erneut geprüft; sobald Drift und Release-Diff im Kern sind.
-- Graph-Ansicht als Ergänzung zur Liste, nicht als Hauptansicht.
+- Graph-Ansicht: im Explorer umgesetzt, immer zusammen mit der Liste.
 - Englische Oberfläche über Sprachdateien.
