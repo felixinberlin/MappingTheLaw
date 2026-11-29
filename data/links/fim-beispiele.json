@@ -1,0 +1,55 @@
+{
+  "format": "mapping-the-law-fim-links-v1",
+  "release": "0.1.0",
+  "source": "https://fimportal.de/api/v1/leistung-steckbriefe",
+  "retrievedAt": "2026-11-29",
+  "note": "FIM-Leistungen, die Gesetz und Paragraph einer Norm als Rechtsgrundlage nennen. Nur eindeutige Angaben; Absätze werden über ihren Paragraphen zugeordnet. Keine FIM-Texte, keine Fachprüfung. Auswahl einzelner Beispiele, nicht der ganze Katalog.",
+  "counts": {
+    "services": 3,
+    "linkedServices": 3,
+    "linkedNorms": 4,
+    "unreadLines": 2
+  },
+  "links": [
+    {
+      "key": "99007030000000",
+      "name": "Einstiegsgeld zur Eingliederung in Arbeit",
+      "url": "https://fimportal.de/leistung-steckbriefe/99007030000000",
+      "releaseStatus": 6,
+      "norms": [
+        {
+          "normKey": "sgb2_16b",
+          "inRange": false
+        }
+      ]
+    },
+    {
+      "key": "99107066017000",
+      "name": "Leistungen zur Sicherung des Lebensunterhalts - Einmalige Leistungen",
+      "url": "https://fimportal.de/leistung-steckbriefe/99107066017000",
+      "releaseStatus": 6,
+      "norms": [
+        {
+          "normKey": "sgb2_24",
+          "inRange": false
+        },
+        {
+          "normKey": "sgb2_24_3",
+          "inRange": false
+        }
+      ]
+    },
+    {
+      "key": "99107108011000",
+      "name": "Grundsicherungsgeld Änderung",
+      "url": "https://fimportal.de/leistung-steckbriefe/99107108011000",
+      "releaseStatus": 6,
+      "norms": [
+        {
+          "normKey": "sgb1_60",
+          "inRange": false
+        }
+      ]
+    }
+  ]
+}

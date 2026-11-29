@@ -17,4 +17,6 @@ Versionierte Releases des Graphen im offenen Austauschformat (`schemas/`). Lizen
 | `expert-status.json` | abgeleitet: Fachstatus und Digest je Verbindung |
 | `CHANGELOG.md`, `RIGHTS.md`, `diff-from-none.json` | Änderungen, Rechte, maschinenlesbarer Diff |
 
+**Verknüpfungen:** [links/fim-beispiele.json](links/fim-beispiele.json) zeigt an drei FIM-Leistungen, wie FIM und Graph über einen gemeinsamen Paragraphen zusammenhängen. Enthalten sind Schlüssel, Name, Freigabestatus, Link und zugeordnete Normen. Die Lizenz der Releases gilt für diese Angaben aus dem FIM-Portal nicht. Alle Links sind nicht enthalten, solange die Rechte ungeklärt sind (E25). Wie man lokal weitere Links erzeugt, steht in der [Anleitung](../docs/integrations/fim.md#auf-dem-eigenen-rechner-arbeiten).
+
 Prüfen: `npm run validate` (Schemas, Prüfsummen, Verweise). Neu bauen: `node scripts/build-release.mjs --package <graph.json> --release <x.y.z>` aus einem Paket von `scripts/sample-from-knowledge.mjs --all`.
