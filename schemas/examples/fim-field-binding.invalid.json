@@ -1,0 +1,19 @@
+{
+  "format": "mapping-the-law-fim-field-binding-v1",
+  "conceptId": "BEISPIEL_BEGRIFF",
+  "field": {
+    "kind": "field",
+    "namespace": "beispiel",
+    "id": "BEISPIEL-1",
+    "version": "1.0",
+    "name": "Beginn der Änderung",
+    "releaseStatus": null,
+    "source": {
+      "url": "https://example.invalid/fields",
+      "retrievedAt": "2026-11-29",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "reason": "Synthetisches Beispiel.",
+  "status": "reviewed"
+}

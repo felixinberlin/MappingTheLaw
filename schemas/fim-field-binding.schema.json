@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/fim-field-binding.schema.json",
+  "title": "Proposed FIM field for a concept",
+  "description": "A proposal for human review: this FIM form field asks for what the concept means. It is no relation, no expert review and no way to submit a form.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "conceptId",
+    "field",
+    "reason",
+    "status"
+  ],
+  "properties": {
+    "format": {
+      "const": "mapping-the-law-fim-field-binding-v1"
+    },
+    "conceptId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "namespace",
+        "id",
+        "version",
+        "name",
+        "releaseStatus",
+        "source"
+      ],
+      "properties": {
+        "kind": {
+          "const": "field"
+        },
+        "namespace": {
+          "type": "string",
+          "minLength": 1
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "releaseStatus": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 8,
+          "description": "Status code of the FIM catalogue, which also holds drafts. 6: gold. null: unknown."
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "retrievedAt",
+            "sha256"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "retrievedAt": {
+              "type": "string",
+              "format": "date"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$",
+              "description": "Digest of the saved answer."
+            }
+          }
+        }
+      }
+    },
+    "reason": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "status": {
+      "const": "proposed"
+    }
+  }
+}
