@@ -48,7 +48,8 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | --- | --- |
 | `packages/core` | Graphmodell, Prüfprotokoll (Trust Ledger), Zitationsparser, Stichtagsabfrage, Statusregeln der Fachabstimmung (vorhanden, Parameter noch offen) |
 | `schemas/` | Offenes Austauschformat (JSON Schema) |
-| `data/` | Versionierte Graph-Releases, nach Rechteprüfung |
+| `data/` | Versionierte Graph-Releases, nach Rechteprüfung, und drei Beispiele für Verknüpfungen mit FIM |
+| `packages/fim`, `packages/fim-examples` | Verbindung zu FIM, dem Katalog der Verwaltungsleistungen, über gemeinsame Paragraphen ([Anleitung](docs/integrations/fim.md)) |
 | `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, aus Jobcenter-Hilfe übernommen und freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
 | weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung |
 | `apps/explorer` | Graph erkunden, Angaben lesen, Formular für Einschätzungen ausprobieren (`npm run dev:explorer`) |

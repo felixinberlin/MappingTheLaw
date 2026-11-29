@@ -17,7 +17,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | **M2** Kern | 🟡 alle geplanten Teile vorhanden | Zitationsparser: „i. V. m.“ erfassen und Unbekanntes melden; Sprachprüfung: „immer“ |
 | **M2b** Gemeinsamer Kern | 🟡 `knowledge` nutzt den Kern; Jobcenter-Hilfe und Graph-Studio nutzen dieselbe Graph-Ansicht | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
-| **M4** Offene Standards | 🟡 PROV-O-Export, Grundlagen für ELI | ELI-Kennungen auflösen, Abbildung auf LegalDocML.de |
+| **M4** Offene Standards | 🟡 PROV-O-Export, [FIM](integrations/fim.md) mit drei Beispielen in der Demo und im Graphen, Grundlagen für ELI | ELI-Kennungen auflösen, Abbildung auf LegalDocML.de, weitere FIM-Verknüpfungen (E25) |
 | **M5** Release 0.1.0 | 🟡 veröffentlicht, ganzer Graph | ELI (186 von 186 Normen `unresolved`), geprüfte Belege (0 von 668), dokumentierte Teilprüfung der Rechte (E8), Tag (E7) |
 | **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
 | **M7** Referenzanwendung | ⬜ | alles; mit synthetischen Stimmen sofort möglich |
@@ -41,6 +41,7 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 | --- | --- |
 | **Echte Stimmen** | Übergabe der Datei (E14), geprüfter Einwilligungstext (E6), Identität der Fachleute (E4), Ablage und Reihenfolge der Stimmen (E3), Quorum (E5), Eingrenzungen (E13) |
 | **Release 0.1.0 abschließen** | Signatur und Tag (E7), Teilprüfung der Rechte (E8) |
+| **Mehr als drei FIM-Beispiele veröffentlichen** | Rechte an den Angaben aus dem FIM-Portal (E25) |
 
 Alle Einzelheiten stehen unter [Offene Entscheidungen](#offene-entscheidungen).
 
@@ -670,6 +671,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | E20 | Was enthält ein archivierter Release (Zenodo)? | Abgeleiteten Fachstatus und Zählungen je Rolle, keine einzelnen Stimmen-Dateien; so bleibt ein Widerruf im Repository umsetzbar | erster DOI | offen |
 | E21 | Sprachen | Mapping the Law enthält nur deutsche Texte. Übersetzungen gehören zu den Anwendungen, die sie brauchen; sie können eigene Texte übergeben. | M6 | **entschieden** (29.11.2026) |
 | E22 | Wo wird der Explorer veröffentlicht? | Neben der Demo auf GitHub Pages, unter `/explorer/` | Explorer online | **entschieden** (29.11.2026) |
+| E25 | Dürfen weitere FIM-Verknüpfungen veröffentlicht werden? | Die Demo zeigt drei Beispiele mit Schlüssel, Name, Status, Link, Rechtsgrundlage und zugeordneten Normen. Für die Daten im FIM-Portal haben wir keine Lizenz gefunden, und das Portal schließt bestimmte KI-Agenten in seiner `robots.txt` aus. Alles Weitere bleibt außerhalb des Repositorys, bis die Rechte geklärt sind, am besten mit der FITKO ([Einzelheiten](integrations/fim.md#warum-nur-beispiele)). | weitere FIM-Verknüpfungen | offen |
 
 ## Definition of Done (für jeden Meilenstein)
 
