@@ -1,3 +1,4 @@
+import { fimNormOfHash } from "@mappingthelaw/graph-links";
 import { GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
 import "@mappingthelaw/graph-loader/graph-loader.css";
 import { formatDate } from "@mappingthelaw/package-text";
@@ -28,6 +29,8 @@ export function App({ demoUrl, loadApp }: AppProps) {
   const [View, setView] = useState<ExplorerView>();
   const [app, setApp] = useState<AppHrefs>();
   const [failed, setFailed] = useState(false);
+  // Read before the viewer loads: it keeps only its own parts of the address.
+  const [fimNorm] = useState(() => (typeof window === "undefined" ? null : fimNormOfHash(window.location.hash)));
 
   // The viewer brings Cytoscape along, so it and the release load after the page frame.
   useEffect(() => {
@@ -53,6 +56,7 @@ export function App({ demoUrl, loadApp }: AppProps) {
             <a href={`${demoUrl}#paket`}>Verbindungen</a>
             <a href={`${demoUrl}#diagramm`}>Diagramm</a>
             <a href="#" aria-current="page">Graph</a>
+            <a href={`${demoUrl}#fim`}>FIM</a>
           </nav>
         ) : (
           <span class="badge">Explorer</span>
@@ -67,7 +71,7 @@ export function App({ demoUrl, loadApp }: AppProps) {
         {source && View ? (
           <>
             <GraphLoader release={release} source={source} onLoad={setSource} compact />
-            <View key={sourceKey(source)} graph={source.graph} app={source.kind === "release" ? app : undefined} />
+            <View key={sourceKey(source)} graph={source.graph} app={source.kind === "release" ? app : undefined} fim={source.kind === "release" ? { pageUrl: demoUrl && `${demoUrl}#fim`, norm: fimNorm } : undefined} />
           </>
         ) : (
           <p role="status">{failed ? "Der Graph konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Der Graph wird geladen …"}</p>
@@ -75,7 +79,7 @@ export function App({ demoUrl, loadApp }: AppProps) {
       </main>
       <footer class="footer">
         <p>Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.</p>
-        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0 · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
+        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0, ausgenommen Angaben aus FIM · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
       </footer>
     </div>
   );

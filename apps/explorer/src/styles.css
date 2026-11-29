@@ -66,3 +66,20 @@
 .see-in-app:hover {
   background: var(--color-accent-soft);
 }
+
+/* Statements by FIM are dashed, as on the FIM page: they are no relations. */
+.fim-services {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 2px dashed var(--color-accent-strong);
+  border-radius: var(--radius);
+}
+
+.fim-services:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.fim-services h3 {
+  margin: 0;
+}

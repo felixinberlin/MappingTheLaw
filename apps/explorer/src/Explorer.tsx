@@ -14,6 +14,7 @@ import "@mappingthelaw/relation-details/relation-details.css";
 import { VotePanel } from "@mappingthelaw/vote-form";
 import "@mappingthelaw/vote-form/vote-form.css";
 import { useMemo } from "preact/hooks";
+import { FimServices } from "./FimServices.js";
 
 /** What differs from the viewer's own words: lines show a recorded period, boxes show laws. */
 const OWN_TEXT: Readonly<Record<string, string>> = {
@@ -35,7 +36,7 @@ function SeeInApp({ href, children }: { href: string | null | undefined; childre
   return href ? <p><a class="see-in-app" href={href}>{children}</a></p> : null;
 }
 
-function NodeDetails({ node, app }: { node: ViewNode; app: AppHrefs | undefined }) {
+function NodeDetails({ node, app, fim }: { node: ViewNode; app: AppHrefs | undefined; fim: ExplorerProps["fim"] }) {
   return (
     <>
       <p>{node.definition ?? (node.kind === "norm" ? "" : "Keine Beschreibung in den Daten.")}</p>
@@ -45,6 +46,7 @@ function NodeDetails({ node, app }: { node: ViewNode; app: AppHrefs | undefined 
         </p>
       )}
       {node.kind === "norm" && <SeeInApp href={app?.norm(node.id)}>Verbindungen zu dieser Norm in der Liste ansehen</SeeInApp>}
+      {node.kind === "norm" && fim && <FimServices normKey={node.id} pageUrl={fim.pageUrl} arrive={fim.norm === node.id} />}
     </>
   );
 }
@@ -90,9 +92,11 @@ export interface ExplorerProps {
   graph: GraphPackage;
   /** Only for the release: the ids of a loaded file could mean something else. */
   app?: AppHrefs | undefined;
+  /** FIM examples at their norms, also only for the release. `pageUrl`: where they are explained; `norm`: the address asks for its services. */
+  fim?: { pageUrl?: string | undefined; norm?: string | null } | undefined;
 }
 
-export function Explorer({ graph, app }: ExplorerProps) {
+export function Explorer({ graph, app, fim }: ExplorerProps) {
   const view = useMemo(() => packageView(graph), [graph]);
   const state = useGraphView<PackageEdge>({ edges: view.edges, allNodes: view.nodes, predicates: view.predicates, holdsAt: appliesAt });
   const unknown = state.validAt ? unknownAt(view.edges, state.validAt) : 0;
@@ -113,7 +117,7 @@ export function Explorer({ graph, app }: ExplorerProps) {
           state={state}
           grouping={view.grouping}
           hint="Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader."
-          nodeDetails={(node) => <NodeDetails node={node} app={app} />}
+          nodeDetails={(node) => <NodeDetails node={node} app={app} fim={fim} />}
           edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} app={app} />}
         />
         <p class="mtl-graph-note">Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.</p>
