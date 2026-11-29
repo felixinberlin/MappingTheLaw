@@ -5,11 +5,15 @@ import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
 import { sample } from "./sample/index.js";
 import { StartPage } from "./StartPage.js";
+import licensesUrl from "@mappingthelaw/explorer/third-party-licenses.txt?url&no-inline";
 import "@mappingthelaw/theme/theme.css";
 import "./styles.css";
 import "@mappingthelaw/graph-loader/graph-loader.css";
 import "@mappingthelaw/relation-details/relation-details.css";
 import "@mappingthelaw/vote-form/vote-form.css";
+
+/** The explorer page of the same site. */
+export const EXPLORER_URL = "./explorer/";
 
 export type Route = "start" | "paket" | "diagramm";
 
@@ -57,6 +61,11 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
         <a class="brand" href="#">
           Mapping the Law
         </a>
+        <nav class="site-nav" aria-label="Bereiche">
+          <a href="#paket" aria-current={route === "paket" ? "page" : undefined}>Verbindungen</a>
+          <a href="#diagramm" aria-current={route === "diagramm" ? "page" : undefined}>Diagramm</a>
+          <a href={EXPLORER_URL}>Graph</a>
+        </nav>
         <span class="badge">Demo</span>
       </header>
 
@@ -74,7 +83,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
 
       <footer class="footer">
         <p>Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.</p>
-        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0</p>
+        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0 · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
       </footer>
     </div>
   );

@@ -8,7 +8,7 @@ The same applies to the graph viewer imported from jobcenter-hilfe
 (packages graph-model, graph-layout, graph-canvas, graph-viewer, fullscreen).
 Third-party libraries in the built explorer (cytoscape, cytoscape-fcose,
 cose-base, layout-base, preact, all MIT) are listed with their licences in
-apps/explorer/public/third-party-licenses.txt.
+apps/explorer/src/third-party-licenses.txt.
 Data and documentation are licensed under Creative Commons Attribution 4.0
 International (see DATA_LICENSE), to the extent the project holds the rights.
 Statutory texts are official works (§ 5 UrhG). Third-party material keeps its

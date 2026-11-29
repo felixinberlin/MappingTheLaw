@@ -6,6 +6,7 @@ import "@mappingthelaw/theme/theme.css";
 import type { ComponentType } from "preact";
 import { useEffect, useState } from "preact/hooks";
 import type { ExplorerProps } from "./Explorer.js";
+import licensesUrl from "./third-party-licenses.txt?url&no-inline";
 import "./styles.css";
 
 type ExplorerView = ComponentType<ExplorerProps>;
@@ -13,7 +14,12 @@ type ExplorerView = ComponentType<ExplorerProps>;
 /** A new graph starts a new view, so no state of the previous graph remains. */
 const sourceKey = ({ kind, fileName, graph }: GraphSource) => `${kind}:${fileName ?? ""}:${graph.package}:${graph.relations.length}:${graph.normLinks.length}`;
 
-export function App() {
+export interface AppProps {
+  /** Address of the demo, when both run as one site; without it there is no link to it. */
+  demoUrl?: string;
+}
+
+export function App({ demoUrl }: AppProps) {
   const [source, setSource] = useState<GraphSource>();
   const [View, setView] = useState<ExplorerView>();
   const [failed, setFailed] = useState(false);
@@ -35,8 +41,16 @@ export function App() {
   return (
     <div class="page">
       <header class="topbar">
-        <a class="brand" href="#">Mapping the Law</a>
-        <span class="badge">Explorer</span>
+        <a class="brand" href={demoUrl ?? "#"}>Mapping the Law</a>
+        {demoUrl ? (
+          <nav class="site-nav" aria-label="Bereiche">
+            <a href={`${demoUrl}#paket`}>Verbindungen</a>
+            <a href={`${demoUrl}#diagramm`}>Diagramm</a>
+            <a href="#" aria-current="page">Graph</a>
+          </nav>
+        ) : (
+          <span class="badge">Explorer</span>
+        )}
       </header>
       <main class="content explorer">
         <h1>Graph erkunden</h1>
@@ -55,7 +69,7 @@ export function App() {
       </main>
       <footer class="footer">
         <p>Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.</p>
-        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0 · <a href="./third-party-licenses.txt">Lizenzen der Bibliotheken</a></p>
+        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0 · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
       </footer>
     </div>
   );

@@ -5,6 +5,10 @@
   "description": "Explore the graph, read evidence and draft an expert vote.",
   "license": "Apache-2.0",
   "type": "module",
+  "exports": {
+    ".": "./src/App.tsx",
+    "./third-party-licenses.txt": "./src/third-party-licenses.txt"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
