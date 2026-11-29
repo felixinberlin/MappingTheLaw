@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Map and details side by side, on request on the whole screen.
 import { useFullscreen } from "@mappingthelaw/fullscreen";
+import type { CanvasHook } from "@mappingthelaw/graph-canvas";
 import type { GraphGrouping } from "@mappingthelaw/graph-layout";
 import type { ViewEdge } from "@mappingthelaw/graph-model";
 import { useEffect, useRef } from "preact/hooks";
@@ -11,9 +12,11 @@ import type { GraphViewState } from "./useGraphView.js";
 export interface GraphWorkspaceProps<E extends ViewEdge> extends GraphInspectorProps<E> {
   /** Keep the same object between renders. */
   grouping?: GraphGrouping;
+  /** Attaches a tool of the application to the canvas; see GraphCanvas. */
+  onCanvas?: CanvasHook | undefined;
 }
 
-export function GraphWorkspace<E extends ViewEdge>({ grouping, ...inspector }: GraphWorkspaceProps<E>) {
+export function GraphWorkspace<E extends ViewEdge>({ grouping, onCanvas, ...inspector }: GraphWorkspaceProps<E>) {
   const { state } = inspector;
   const fullscreen = useFullscreen<HTMLDivElement>();
   // The canvas changes size when full screen opens or closes; fit the graph to the new area once it has settled.
@@ -32,7 +35,7 @@ export function GraphWorkspace<E extends ViewEdge>({ grouping, ...inspector }: G
   return (
     <div ref={fullscreen.ref} class={`mtl-graph-workspace${fullscreen.active ? " mtl-graph-fullscreen" : ""}`}>
       {/* The map never calls back with statements of its own, so the wider type is safe here. */}
-      <GraphMap state={state as unknown as GraphViewState} grouping={grouping} fullscreen={fullscreen} />
+      <GraphMap state={state as unknown as GraphViewState} grouping={grouping} onCanvas={onCanvas} fullscreen={fullscreen} />
       <GraphInspector {...inspector} />
     </div>
   );

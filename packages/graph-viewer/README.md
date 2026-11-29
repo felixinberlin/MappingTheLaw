@@ -36,6 +36,8 @@ function Screen({ edges, predicates }) {
   `resolve.dedupe: ["preact"]` in Vite and Vitest.
 - **Texts** are German. An application with other languages keeps its own translations and passes a function through
   `GraphTextContext`. `GRAPH_TEXT_KEYS` lists the keys, so a test can check that a translation is complete.
+- **Tools** of an application, such as drawing in an editor, attach to the canvas through `onCanvas`. The packages
+  themselves only read. A Cytoscape extension needs the viewer's copy of Cytoscape: also add `cytoscape` to `dedupe`.
 - **Colours** come from CSS custom properties of the application, for its light and dark theme: `--ink`, `--ink-2`,
   `--surface`, `--line`, `--field-line`, `--accent`, `--accent-soft`, `--law`, `--info`, `--good`, `--warn`, `--crit`.
 - **Lines:** solid where `validity` is `agreed`, otherwise dashed; change the legend texts where this means something

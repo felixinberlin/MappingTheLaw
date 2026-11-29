@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 // The canvas with its toolbar and legend.
-import { GraphCanvas, LineSample } from "@mappingthelaw/graph-canvas";
+import { GraphCanvas, LineSample, type CanvasHook } from "@mappingthelaw/graph-canvas";
 import type { GraphGrouping } from "@mappingthelaw/graph-layout";
 import { useGraphText } from "./text.js";
 import type { GraphViewState } from "./useGraphView.js";
@@ -9,6 +9,8 @@ import { ViewerIcon } from "./ViewerIcon.js";
 export interface GraphMapProps {
   state: GraphViewState;
   grouping?: GraphGrouping | undefined;
+  /** Attaches a tool of the application to the canvas; see GraphCanvas. */
+  onCanvas?: CanvasHook | undefined;
   fullscreen?: { active: boolean; toggle: () => void };
 }
 
@@ -50,7 +52,7 @@ function GraphLegend({ predicates }: { predicates: readonly string[] }) {
   );
 }
 
-export function GraphMap({ state, grouping, fullscreen }: GraphMapProps) {
+export function GraphMap({ state, grouping, onCanvas, fullscreen }: GraphMapProps) {
   const text = useGraphText();
   const labels = {
     canvas: text("canvas"),
@@ -70,6 +72,7 @@ export function GraphMap({ state, grouping, fullscreen }: GraphMapProps) {
         arrangement={state.arrangement}
         {...(grouping ? { grouping } : {})}
         focus={state.focus}
+        {...(onCanvas ? { onCanvas } : {})}
         onFocus={(key) => {
           state.setFocus(key);
           state.select(key ? { kind: "node", id: key } : null);

@@ -20,6 +20,9 @@ const isNode = (value: unknown): value is NodeSingular => isElement(value) && ha
 const elementId = (event: EventObject): string => { const target: unknown = event.target; return isElement(target) ? target.id() : ''; };
 const withIncidentEdges = (event: EventObject, action: (edges: ReturnType<NodeSingular['connectedEdges']>) => void) => { const target: unknown = event.target; if (isNode(target)) action(target.connectedEdges()); };
 
+/** Attaches a tool to the canvas and returns how to detach it. */
+export type CanvasHook = (cy: Core) => () => void;
+
 export interface GraphCanvasProps {
   nodes: ViewNode[];
   edges: ViewEdge[];
@@ -33,14 +36,20 @@ export interface GraphCanvasProps {
   /** The concept in the middle; a double click on a node puts it there, on the empty canvas returns to the whole graph. */
   focus?: string;
   onFocus?: (focus: string) => void;
+  /**
+   * Called once with the canvas when it exists, for tools of the application (e.g. drawing). The returned function runs
+   * before the canvas is removed. Cytoscape extensions must be registered on the same copy of Cytoscape.
+   */
+  onCanvas?: CanvasHook;
 }
 
 /** Canvas is a pointer interface; an application must also offer the same nodes and edges as keyboard controls. */
-export function GraphCanvas({ nodes, edges, selection, onSelect, command, labels, arrangement = 'groups', grouping, focus = '', onFocus }: GraphCanvasProps) {
+export function GraphCanvas({ nodes, edges, selection, onSelect, command, labels, arrangement = 'groups', grouping, focus = '', onFocus, onCanvas }: GraphCanvasProps) {
   const container = useRef<HTMLDivElement>(null);
   const graph = useRef<Core | undefined>(undefined);
   const select = useRef(onSelect); select.current = onSelect;
   const refocus = useRef(onFocus); refocus.current = onFocus;
+  const attach = useRef(onCanvas); attach.current = onCanvas;
   useEffect(() => {
     if (!container.current) return;
     const cy = cytoscape({ container: container.current, elements: [], style: graphStyle(), layout: { name: 'preset' },
@@ -57,7 +66,8 @@ export function GraphCanvas({ nodes, edges, selection, onSelect, command, labels
     const recolor = () => cy.style(graphStyle());
     const scheme = matchMedia('(prefers-color-scheme: dark)'); scheme.addEventListener('change', recolor);
     const theme = new MutationObserver(recolor); theme.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-    return () => { resize.disconnect(); theme.disconnect(); scheme.removeEventListener('change', recolor); cy.destroy(); graph.current = undefined; };
+    const detach = attach.current?.(cy);
+    return () => { detach?.(); resize.disconnect(); theme.disconnect(); scheme.removeEventListener('change', recolor); cy.destroy(); graph.current = undefined; };
   }, []);
   // A new arrangement, focus or grouping is drawn afresh (moving elements never changes a node's box); any other change (a weight, a filter) moves what is already there.
   const drawn = useRef<{ view: string; grouping: GraphGrouping | undefined }>({ view: '', grouping: undefined });
