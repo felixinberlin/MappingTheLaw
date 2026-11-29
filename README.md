@@ -6,7 +6,7 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen: ein Wissensgrap
 
 *English:* Mapping the Law is open infrastructure for German social law. It is a knowledge graph in which every relation carries its source and period of validity. Experts review relations in public, and versioned releases can be reused by any application.
 
-> **Status (29.11.2026):** Der Kern, der Schemaentwurf und [Release 0.1.0](data/releases/0.1.0/) mit dem ganzen Graphen sind da. Die **[Demo](https://felixinberlin.github.io/MappingTheLaw/)** zeigt das Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I) und auf Wunsch den ganzen Graphen. Der Explorer mit der interaktiven Karte läuft bisher nur lokal. Das Formular für Einschätzungen lässt sich ausprobieren; echte Stimmen nimmt das Projekt noch nicht an. Was als Nächstes kommt: [Stand und nächste Schritte](docs/roadmap.md#stand-und-nächste-schritte-29112026).
+> **Status (29.11.2026):** Der Kern, der Schemaentwurf und [Release 0.1.0](data/releases/0.1.0/) mit dem ganzen Graphen sind da. Die **[Demo](https://felixinberlin.github.io/MappingTheLaw/)** zeigt das Prüfpaket „Mitwirkung“ (§§ 60–67 SGB I) und auf Wunsch den ganzen Graphen. Der **[Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/)** zeigt den ganzen Graphen als interaktive Karte. Beide verweisen aufeinander. Das Formular für Einschätzungen lässt sich ausprobieren; echte Stimmen nimmt das Projekt noch nicht an. Was als Nächstes kommt: [Stand und nächste Schritte](docs/roadmap.md#stand-und-nächste-schritte-29112026).
 >
 > Den Graphen haben bisher Sprachmodelle erarbeitet; Fachleute haben ihn noch nicht geprüft.
 
@@ -80,8 +80,8 @@ Node 24 oder neuer:
 
 ```sh
 npm ci
-npm run dev            # Demo
-npm run dev:explorer   # Explorer mit der interaktiven Karte
+npm run dev            # Demo, und unter /explorer/ der Graph
+npm run dev:explorer   # nur der Explorer
 npm run check          # Typprüfung, Tests, Prüfung der Daten, Build
 ```
 

@@ -6,7 +6,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 
 ## Stand und nächste Schritte (29.11.2026)
 
-**Kurz:** Kern, Schemaentwurf, Abstimmungsregeln und Release 0.1.0 sind da. Den Graphen kann man im Explorer erkunden, bisher nur lokal. Das Formular für Einschätzungen lässt sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft**, und echte Stimmen nimmt das Projekt noch nicht an.
+**Kurz:** Kern, Schemaentwurf, Abstimmungsregeln und Release 0.1.0 sind da. Demo und [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) sind eine Website und verweisen aufeinander. Das Formular für Einschätzungen lässt sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft**, und echte Stimmen nimmt das Projekt noch nicht an.
 
 ✅ fertig · 🟡 teilweise · ⬜ nicht begonnen
 
@@ -19,7 +19,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
 | **M4** Offene Standards | 🟡 PROV-O-Export, Grundlagen für ELI | ELI-Kennungen auflösen, Abbildung auf LegalDocML.de |
 | **M5** Release 0.1.0 | 🟡 veröffentlicht, ganzer Graph | ELI (186 von 186 Normen `unresolved`), geprüfte Belege (0 von 668), dokumentierte Teilprüfung der Rechte (E8), Tag (E7) |
-| **M6** Explorer | 🟡 erkunden, Angaben lesen, Formular ausprobieren | siehe unten; Veröffentlichung (E22) |
+| **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
 | **M7** Referenzanwendung | ⬜ | alles; mit synthetischen Stimmen sofort möglich |
 | **M8** Rechteprüfung | 🟡 Vorprüfung | Sichtung der markierten Einträge, Freigaben (E8) |
 | **M9** Externe Fachprüfung | ⬜ | M6, M7 und Strang F |
@@ -29,13 +29,11 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 
 Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein Vorschlag.
 
-1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei), für Barrierefreiheit und Dateigröße, dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
+1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei) und für Barrierefreiheit (die Größe beim Seitenstart prüft bereits ein Test), dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
 2. **Blind-Modus (M6):** Das Modellergebnis bleibt bis zur Abgabe verborgen. Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute).
 3. **Formular für Zuordnungen zu Normen (M6):** Die 239 Verbindungen zu Normen haben noch keines.
 4. **Referenzanwendung (M7):** Sie zeigt, dass eine Anwendung nur beantwortet, was fachlich bestätigt ist.
 5. **Fundstellen (M2, M4, M5):** ELI-Kennungen auflösen, soweit amtliche Quellen sie belegen; den Zitationsparser verbessern.
-
-**Idee, noch nicht beschlossen:** eine Schaltfläche „Formular ausprobieren“ auf der Startseite der Demo. Heute ist das Formular erst in einer geöffneten Verbindung zu finden.
 
 ### Entscheidungen, die etwas aufhalten
 
@@ -43,7 +41,6 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 | --- | --- |
 | **Echte Stimmen** | Übergabe der Datei (E14), geprüfter Einwilligungstext (E6), Identität der Fachleute (E4), Ablage und Reihenfolge der Stimmen (E3), Quorum (E5), Eingrenzungen (E13) |
 | **Release 0.1.0 abschließen** | Signatur und Tag (E7), Teilprüfung der Rechte (E8) |
-| **Explorer online** | Ort der Veröffentlichung (E22) |
 
 Alle Einzelheiten stehen unter [Offene Entscheidungen](#offene-entscheidungen).
 
@@ -463,7 +460,7 @@ return { show: true, relation };
 
 **Ziel:** Fachleute und Entwicklerteams können den Graphen erkunden, Belege lesen und abstimmen.
 
-**Stand 29.11.2026:** Die Graph-Ansicht ist aus Jobcenter-Hilfe übernommen, dort entfernt und hier als kleine Pakete frei verfügbar; Jobcenter-Hilfe nutzt jetzt diese Pakete. `apps/explorer` zeigt damit Release 0.1.0 (alle 668 Verbindungen, auch die zu Normen): Suche, Beziehungsart, Stichtag, Einzelansicht, Liste für Tastatur und Screenreader, Belege, Modellergebnis und Fachstatus in getrennten Zeilen. Die Pakete enthalten nur deutsche Texte; Anwendungen können eigene Übersetzungen übergeben. Cytoscape wird erst mit der Graph-Ansicht geladen. Das Formular gibt es in `apps/demo` und `apps/explorer`: Pflichtangaben je Wahl, Erklärung, Vorschau und Download der Stimmen-Datei, Link zum [Leitfaden](reviewer-guide.md). Der Kern prüft die Angaben. Tests zeigen, dass Verbindungs-ID und Digest mit Release 0.1.0 übereinstimmen (429 Verbindungen zwischen Begriffen; `governed_by`-Verbindungen zu Normen haben noch kein Formular). Das Formular dient zum Ausprobieren. Vor echten Stimmen fehlen der Übergabekanal (E14), die Prüfung des Einwilligungstexts (E6) und die Entscheidungen E4 und E5. Offen sind außerdem der Blind-Modus, die Barrierefreiheits- und Budgetprüfung und ein automatisierter End-to-End-Test.
+**Stand 29.11.2026:** Die Graph-Ansicht ist aus Jobcenter-Hilfe übernommen, dort entfernt und hier als kleine Pakete frei verfügbar; Jobcenter-Hilfe nutzt jetzt diese Pakete. `apps/explorer` zeigt damit Release 0.1.0 (alle 668 Verbindungen, auch die zu Normen): Suche, Beziehungsart, Stichtag, Einzelansicht, Liste für Tastatur und Screenreader, Belege, Modellergebnis und Fachstatus in getrennten Zeilen. Die Pakete enthalten nur deutsche Texte; Anwendungen können eigene Übersetzungen übergeben. Cytoscape wird erst mit der Graph-Ansicht geladen. Das Formular gibt es in `apps/demo` und `apps/explorer`: Pflichtangaben je Wahl, Erklärung, lesbare Zusammenfassung und Download der Stimmen-Datei, Link zum [Leitfaden](reviewer-guide.md). Fehler stehen direkt am Feld und in einer verlinkten Übersicht. Demo und Explorer sind eine Website: Verbindungen, Begriffe und Normen führen in den Graphen, Verbindungen und Normen aus dem Graphen zurück in die Liste. Ein Test folgt jedem dieser Links. Der Kern prüft die Angaben. Tests zeigen, dass Verbindungs-ID und Digest mit Release 0.1.0 übereinstimmen (429 Verbindungen zwischen Begriffen; `governed_by`-Verbindungen zu Normen haben noch kein Formular). Das Formular dient zum Ausprobieren. Vor echten Stimmen fehlen der Übergabekanal (E14), die Prüfung des Einwilligungstexts (E6) und die Entscheidungen E4 und E5. Offen sind außerdem der Blind-Modus, die Barrierefreiheits- und Budgetprüfung und ein automatisierter End-to-End-Test.
 
 **Grundlage:** die Graph-Oberfläche aus Jobcenter-Hilfe (Preact, Design-Tokens), nicht die AI-Studio-Oberfläche. Sie ist nach E15 übernommen. Cytoscape wird erst mit der Graph-Ansicht geladen, und es gibt immer eine Liste zur Karte. Prüfungen nach dem Vorbild von Jobcenter-Hilfe (Dateigröße, End-to-End, Barrierefreiheit) fehlen noch. Alles, was Briefe, Fälle oder Formulare betrifft, bleibt draußen.
 
@@ -672,7 +669,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | E19 | Rechtswerte (`rechtswerte` in `knowledge`) | Vorerst privat; späterer Kandidat für den Kern | – | offen |
 | E20 | Was enthält ein archivierter Release (Zenodo)? | Abgeleiteten Fachstatus und Zählungen je Rolle, keine einzelnen Stimmen-Dateien; so bleibt ein Widerruf im Repository umsetzbar | erster DOI | offen |
 | E21 | Sprachen | Mapping the Law enthält nur deutsche Texte. Übersetzungen gehören zu den Anwendungen, die sie brauchen; sie können eigene Texte übergeben. | M6 | **entschieden** (29.11.2026) |
-| E22 | Wo wird der Explorer veröffentlicht? | Neben der Demo auf GitHub Pages, unter `/explorer/` | Explorer online | offen |
+| E22 | Wo wird der Explorer veröffentlicht? | Neben der Demo auf GitHub Pages, unter `/explorer/` | Explorer online | **entschieden** (29.11.2026) |
 
 ## Definition of Done (für jeden Meilenstein)
 

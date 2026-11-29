@@ -30,7 +30,7 @@
 └───────────────────────────────────────────────────────────────┘
 ```
 
-Ein Klick auf eine Verbindung öffnet ihre Angaben (Beleg, Geltung, Modelle, Fachstatus). In der Demo öffnet „Diese Verbindung einschätzen“ dort das Formular aus Bildschirm 2, zum Ausprobieren. Einen eigenen Bildschirm je Verbindung gibt es noch nicht.
+Ein Klick auf eine Verbindung öffnet ihre Angaben (Beleg, Geltung, Modelle, Fachstatus). In der Demo öffnet „Diese Verbindung einschätzen“ dort das Formular aus Bildschirm 2, zum Ausprobieren. „Im Graph ansehen“ führt von der Verbindung, ihren Begriffen und Normen an die passende Stelle im Graphen; von dort geht es für Verbindungen und Normen zurück in die Liste. Selbst geladene Graphen und Fassungen haben keine solchen Links, weil der Graph den Release zeigt. Adressen: `#paket&relation=…`, `#paket&norm=…` und `#paket&formular`. Einen eigenen Bildschirm je Verbindung gibt es noch nicht.
 
 ## Bildschirm 2: Eine Verbindung prüfen
 
@@ -63,6 +63,7 @@ Ein Klick auf eine Verbindung öffnet ihre Angaben (Beleg, Geltung, Modelle, Fac
 - Die Aussage steht als Satz oben; die Verbindung `s → p → o` darunter, klein.
 - Felder mit `*` erscheinen erst, wenn die Wahl sie verlangt, und sind dann Pflicht.
 - „Nicht mein Fachgebiet“ ist **keine** Stimme und keine Enthaltung: Die Verbindung wird übersprungen und nicht gezählt.
+- Die Wahl besteht aus vier Karten mit Symbol und Text (Radio-Knöpfe). Fehler stehen am Feld und in einer verlinkten Übersicht in der Reihenfolge der Felder. Formular, Fehler und Ergebnis kommen beim Öffnen ins Bild und erhalten den Fokus.
 - „Stimme speichern“ (in der Demo „Stimme erzeugen“) erzeugt die Stimmen-Datei als Vorschau und Download für einen Maintainer (Entscheidungen E4 und E14). Kein Konto, kein Server.
 - Vor der ersten Stimme erscheint die Erklärung aus [expert-voting.md](expert-voting.md#erklärung-zur-stimme-entwurf-wird-fachlich-geprüft).
 
