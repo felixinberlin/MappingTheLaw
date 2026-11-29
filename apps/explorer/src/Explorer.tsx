@@ -1,0 +1,110 @@
+// The graph screen: the viewer with this project's details. It loads lazily,
+// because the viewer brings Cytoscape along.
+import type { GraphPackage } from "@mappingthelaw/core";
+import type { ViewNode } from "@mappingthelaw/graph-model";
+import {
+  germanText, GraphAccessibleList, GraphFilters, GraphStatusBar, GraphStepper, GraphTextContext, GraphWorkspace,
+  useGraphView, type GraphText,
+} from "@mappingthelaw/graph-viewer";
+import "@mappingthelaw/graph-viewer/viewer.css";
+import { modelBreakdown, modelSummary, validityText } from "@mappingthelaw/package-text";
+import { appliesAt, packageView, unknownAt, type PackageEdge } from "@mappingthelaw/package-view";
+import { RelationFacts } from "@mappingthelaw/relation-details";
+import "@mappingthelaw/relation-details/relation-details.css";
+import { VotePanel } from "@mappingthelaw/vote-form";
+import "@mappingthelaw/vote-form/vote-form.css";
+import { useMemo } from "preact/hooks";
+
+/** What differs from the viewer's own words: lines show a recorded period, boxes show laws. */
+const OWN_TEXT: Readonly<Record<string, string>> = {
+  agreed: "Zeitraum erfasst",
+  unsettled: "Zeitraum nicht erfasst",
+  arrangeGroups: "Nach Gesetzen ordnen",
+  legalDate: "Stichtag (optional)",
+  "groups.OTHER": "Ohne zugeordnete Norm",
+};
+export const explorerText: GraphText = (key, params) => (Object.hasOwn(OWN_TEXT, key) ? OWN_TEXT[key]! : germanText(key, params));
+
+function NodeDetails({ node }: { node: ViewNode }) {
+  return (
+    <>
+      <p>{node.definition ?? (node.kind === "norm" ? "" : "Keine Beschreibung in den Daten.")}</p>
+      {node.url && (
+        <p>
+          <a href={node.url} target="_blank" rel="noopener noreferrer">Amtlicher Text (gesetze-im-internet.de, neuer Tab)</a>
+        </p>
+      )}
+    </>
+  );
+}
+
+function EdgeDetails({ graph, edge }: { graph: GraphPackage; edge: PackageEdge }) {
+  if (edge.relation) {
+    return (
+      <>
+        <RelationFacts graph={graph} relation={edge.relation} />
+        <h3>Einschätzung</h3>
+        {/* The key empties the form for another relation, so no answer moves to the wrong one. */}
+        <VotePanel key={edge.taskKey} rel={edge.relation} idPrefix="explorer-vote" />
+      </>
+    );
+  }
+  const link = edge.normLink;
+  return (
+    <>
+      <dl class="facts">
+        {link.normCitation && <div><dt>Genaue Norm</dt><dd>{link.normCitation}</dd></div>}
+        <div><dt>Erfasster Zeitraum</dt><dd>{validityText(link.applicability)}</dd></div>
+        <div>
+          <dt>Modelle</dt>
+          <dd>
+            {modelSummary(link.modelAssessment)} <span class="muted">(keine Fachprüfung)</span>
+            <br />
+            <span class="muted">{modelBreakdown(link.modelAssessment)}</span>
+          </dd>
+        </div>
+        <div>
+          <dt>Sichtung</dt>
+          <dd>{link.curation === "maintainer" ? "vom Projekt gesichtet" : "noch nicht gesichtet"} <span class="muted">(keine Fachprüfung)</span></dd>
+        </div>
+        <div><dt>Fachstatus</dt><dd>offen · noch keine Stimmen von Fachleuten</dd></div>
+      </dl>
+      <p class="muted">Für Zuordnungen zu Normen gibt es noch kein Formular.</p>
+    </>
+  );
+}
+
+export interface ExplorerProps {
+  graph: GraphPackage;
+}
+
+export function Explorer({ graph }: ExplorerProps) {
+  const view = useMemo(() => packageView(graph), [graph]);
+  const state = useGraphView<PackageEdge>({ edges: view.edges, allNodes: view.nodes, predicates: view.predicates, holdsAt: appliesAt });
+  const unknown = state.validAt ? unknownAt(view.edges, state.validAt) : 0;
+  return (
+    <GraphTextContext.Provider value={explorerText}>
+      <section class="mtl-graph" aria-label="Graph">
+        <GraphFilters state={state}>
+          {state.validAt && (
+            <p class="mtl-graph-note" role="status">
+              Gezeigt wird nur, was laut den Daten am Stichtag gilt. Bei {unknown} Verbindungen des Graphen ist der
+              Zeitraum unbekannt; sie fehlen in dieser Ansicht.
+            </p>
+          )}
+        </GraphFilters>
+        <GraphStatusBar state={state} />
+        <GraphStepper state={state} />
+        <GraphWorkspace
+          state={state}
+          grouping={view.grouping}
+          hint="Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader."
+          nodeDetails={(node) => <NodeDetails node={node} />}
+          edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} />}
+        />
+        <p class="mtl-graph-note">Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.</p>
+        <GraphAccessibleList state={state} />
+      </section>
+    </GraphTextContext.Provider>
+  );
+}

@@ -14,8 +14,9 @@
   "scripts": {
     "typecheck": "tsc -p tsconfig.json && npm run typecheck --workspaces --if-present",
     "test": "vitest run",
-    "build": "npm run build:packages && npm run build -w @mappingthelaw/demo",
+    "build": "npm run build:packages && npm run build -w @mappingthelaw/demo && npm run build -w @mappingthelaw/explorer",
     "dev": "npm run dev -w @mappingthelaw/demo",
+    "dev:explorer": "npm run build:packages --silent && npm run dev -w @mappingthelaw/explorer",
     "check": "npm run typecheck && npm test && npm run validate && npm run build",
     "export:prov": "node scripts/export-prov.mjs",
     "scan": "node scripts/scan-publish.mjs",

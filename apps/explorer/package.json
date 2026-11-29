@@ -1,0 +1,32 @@
+{
+  "name": "@mappingthelaw/explorer",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Explore the graph, read evidence and draft an expert vote.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0",
+    "@mappingthelaw/graph-layout": "0.0.0",
+    "@mappingthelaw/graph-loader": "0.0.0",
+    "@mappingthelaw/graph-model": "0.0.0",
+    "@mappingthelaw/graph-viewer": "0.0.0",
+    "@mappingthelaw/package-text": "0.0.0",
+    "@mappingthelaw/package-view": "0.0.0",
+    "@mappingthelaw/relation-details": "0.0.0",
+    "@mappingthelaw/release-data": "0.0.0",
+    "@mappingthelaw/theme": "0.0.0",
+    "@mappingthelaw/vote-form": "0.0.0",
+    "preact": "10.29.8"
+  },
+  "devDependencies": {
+    "preact-render-to-string": "6.7.0",
+    "vite": "8.3.4"
+  }
+}

@@ -1,0 +1,47 @@
+/* The viewer's colours, for both themes; the page itself uses the shared theme. */
+:root {
+  --ink: var(--color-text);
+  --ink-2: var(--color-muted);
+  --surface: var(--color-surface);
+  --bg: var(--color-bg);
+  --line: var(--color-border);
+  --field-line: #7d8496;
+  --accent: #8a5200;
+  --accent-soft: var(--color-accent-soft);
+  --law: #4a3fa0;
+  --info: #1f5fa8;
+  --good: #1d6b3a;
+  --warn: #8a5a00;
+  --crit: #a32222;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --field-line: #8b94a8;
+    --accent: #f0a73a;
+    --law: #b3a9ff;
+    --info: #8ec0ff;
+    --good: #7ad19a;
+    --warn: #f2c46b;
+    --crit: #ff9c94;
+  }
+}
+
+.content.explorer {
+  max-width: 90rem;
+}
+
+/* Room for the facts and the form beside the map. */
+@media (min-width: 1051px) {
+  .explorer .mtl-graph-workspace {
+    grid-template-columns: minmax(0, 1fr) 26rem;
+  }
+}
+
+.explorer .mtl-graph-filters {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.explorer .vote-citation {
+  grid-template-columns: 1fr;
+}

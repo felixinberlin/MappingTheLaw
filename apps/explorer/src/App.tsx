@@ -1,0 +1,62 @@
+import { GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
+import "@mappingthelaw/graph-loader/graph-loader.css";
+import { formatDate } from "@mappingthelaw/package-text";
+import { release } from "@mappingthelaw/release-data";
+import "@mappingthelaw/theme/theme.css";
+import type { ComponentType } from "preact";
+import { useEffect, useState } from "preact/hooks";
+import type { ExplorerProps } from "./Explorer.js";
+import "./styles.css";
+
+type ExplorerView = ComponentType<ExplorerProps>;
+
+/** A new graph starts a new view, so no state of the previous graph remains. */
+const sourceKey = ({ kind, fileName, graph }: GraphSource) => `${kind}:${fileName ?? ""}:${graph.package}:${graph.relations.length}:${graph.normLinks.length}`;
+
+export function App() {
+  const [source, setSource] = useState<GraphSource>();
+  const [View, setView] = useState<ExplorerView>();
+  const [failed, setFailed] = useState(false);
+
+  // The viewer brings Cytoscape along, so it and the release load after the page frame.
+  useEffect(() => {
+    let current = true;
+    Promise.all([release.load(), import("./Explorer.js")]).then(
+      ([loaded, view]) => {
+        if (!current) return;
+        setSource(loaded);
+        setView(() => view.Explorer);
+      },
+      () => { if (current) setFailed(true); },
+    );
+    return () => { current = false; };
+  }, []);
+
+  return (
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="#">Mapping the Law</a>
+        <span class="badge">Explorer</span>
+      </header>
+      <main class="content explorer">
+        <h1>Graph erkunden</h1>
+        <p class="note">
+          Den Graphen haben Sprachmodelle erarbeitet, das Projekt hat Teile davon gesichtet. Fachleute haben ihn noch
+          nicht geprüft{source ? <> (Datenstand {formatDate(source.graph.knownAt)})</> : null}.
+        </p>
+        {source && View ? (
+          <>
+            <GraphLoader release={release} source={source} onLoad={setSource} compact />
+            <View key={sourceKey(source)} graph={source.graph} />
+          </>
+        ) : (
+          <p role="status">{failed ? "Der Graph konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Der Graph wird geladen …"}</p>
+        )}
+      </main>
+      <footer class="footer">
+        <p>Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.</p>
+        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0 · <a href="./third-party-licenses.txt">Lizenzen der Bibliotheken</a></p>
+      </footer>
+    </div>
+  );
+}
