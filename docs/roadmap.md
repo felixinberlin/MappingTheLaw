@@ -17,10 +17,10 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | **M2** Kern | 🟡 alle geplanten Teile vorhanden | Zitationsparser: „i. V. m.“ erfassen und Unbekanntes melden; Sprachprüfung: „immer“ |
 | **M2b** Gemeinsamer Kern | 🟡 `knowledge` nutzt den Kern; Jobcenter-Hilfe und Graph-Studio nutzen dieselbe Graph-Ansicht | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
-| **M4** Offene Standards | 🟡 PROV-O-Export, [FIM](integrations/fim.md) mit drei Beispielen in der Demo und im Graphen, Grundlagen für ELI | ELI-Kennungen auflösen, Abbildung auf LegalDocML.de, weitere FIM-Verknüpfungen (E25) |
+| **M4** Offene Standards | 🟡 PROV-O-Export, [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI & LegalDocML.de (Offline-SGB-II-Pilot, 71/186 Normen), `#standards`-Übersicht | weitere Gesetze (SGB I/X), Fassungszeiträume, DCAT-AP.de, externe Werkzeuge, weitere FIM-Verknüpfungen (E25) |
 | **M5** Release 0.1.0 | 🟡 veröffentlicht, ganzer Graph | ELI (186 von 186 Normen `unresolved`), geprüfte Belege (0 von 668), dokumentierte Teilprüfung der Rechte (E8), Tag (E7) |
 | **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
-| **M7** Referenzanwendung | ✅ im Repository, läuft offline | – |
+| **M7** Referenzanwendung | ✅ veröffentlicht in Demo und offline | – |
 | **M8** Rechteprüfung | 🟡 Vorprüfung | Sichtung der markierten Einträge, Freigaben (E8) |
 | **M9** Externe Fachprüfung | ⬜ | M6, M7 und Strang F |
 | **Strang F** Freiwillige | 🟡 Leitfaden und Entwurf des ersten Prüfpakets | Ansprache und Aufnahme; echte Stimmen erst nach den Entscheidungen unten |
