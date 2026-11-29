@@ -57,8 +57,8 @@ export function StandardsPage() {
             <dd>Prüfstand offen. Eine Zuordnung als <code>skos:exactMatch</code> erfordert eine menschliche Prüfung.</dd>
           </div>
           <div>
-            <dt>Nächster Prüfschritt</dt>
-            <dd>Den Testdatensatz als SSSOM-TSV ausgeben und mit einem unabhängigen Werkzeug wieder einlesen. Zuordnungstyp, Begründung, Fassungen und Prüfstand müssen erhalten bleiben. Echte geprüfte Zuordnungen stehen noch aus.</dd>
+            <dt>Aktueller Stand und nächster Prüfschritt</dt>
+            <dd>Das Paket <code>@mappingthelaw/term-links</code> schreibt und liest diesen Beispieldatensatz bereits als SSSOM-1.0-TSV und prüft dabei Zuordnungstyp, Begründung, Fassungen und Prüfstand. Als nächster Schritt stehen eine unabhängige Prüfung mit einem externen SSSOM-Werkzeug (<code>sssom-py</code>) sowie echte geprüfte Zuordnungen aus.</dd>
           </div>
         </dl>
       </section>
