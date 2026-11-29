@@ -1,0 +1,23 @@
+{
+  "name": "@mappingthelaw/legaldocml",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Offline parser for official German LegalDocML.de 1.9 / RIS XML files.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ]
+}

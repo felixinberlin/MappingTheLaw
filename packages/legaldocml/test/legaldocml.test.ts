@@ -1,0 +1,111 @@
+// SPDX-License-Identifier: Apache-2.0
+import { describe, expect, it } from "vitest";
+import { LEGALDOCML_RIS_NAMESPACE, MAX_LEGALDOCML_BYTES, parseLegalDocMl } from "../src/parser.js";
+
+const SAMPLE_XML = `<?xml version="1.0" encoding="UTF-8"?>
+<akn:akomaNtoso xmlns:akn="${LEGALDOCML_RIS_NAMESPACE}">
+  <akn:act name="/akn/ontology/de/concept/documenttype/bund/regelungstext">
+    <akn:meta eId="meta-n1">
+      <akn:identification eId="meta-n1_ident-n1" source="attributsemantik-noch-undefiniert">
+        <akn:FRBRWork eId="meta-n1_ident-n1_frbrwork-n1">
+          <akn:FRBRuri eId="w1" value="https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955"/>
+          <akn:FRBRdate date="2003-12-24" eId="w2" name="verkuendungsdatum"/>
+        </akn:FRBRWork>
+        <akn:FRBRExpression eId="meta-n1_ident-n1_frbrexpression-n1">
+          <akn:FRBRuri eId="e1" value="https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu"/>
+          <akn:FRBRdate date="2026-04-16" eId="e2" name="ausfertigung-aenderung"/>
+          <akn:FRBRlanguage eId="e3" language="deu"/>
+          <akn:FRBRversionNumber eId="e4" value="2"/>
+        </akn:FRBRExpression>
+        <akn:FRBRManifestation eId="meta-n1_ident-n1_frbrmanifestation-n1">
+          <akn:FRBRuri eId="m1" value="https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml"/>
+          <akn:FRBRdate date="2026-07-14" eId="m2" name="generierung"/>
+        </akn:FRBRManifestation>
+      </akn:identification>
+      <akn:proprietary eId="meta-n1_proprietary-n1">
+        <ris:legalDocML.de_metadaten xmlns:ris="http://rechtsinformationen.bund.de/schema/norm-metadata/0.1">
+          <ris:abkuerzung>SGB 2</ris:abkuerzung>
+          <ris:abkuerzung>SGB II</ris:abkuerzung>
+        </ris:legalDocML.de_metadaten>
+      </akn:proprietary>
+    </akn:meta>
+    <akn:preface eId="einleitung-n1">
+      <akn:longTitle eId="l1"><akn:p eId="p1"><akn:docTitle eId="d1">Sozialgesetzbuch (SGB) Zweites Buch (II)</akn:docTitle></akn:p></akn:longTitle>
+    </akn:preface>
+    <akn:body eId="hauptteil-n1">
+      <akn:article eId="art-z16b">
+        <akn:num eId="art-z16b_bezeichnung-n1">§ 16b</akn:num>
+        <akn:heading eId="art-z16b_ueberschrift-n1">Einstiegsgeld</akn:heading>
+        <akn:paragraph eId="art-z16b_abs-z1"><akn:num eId="p1n">(1)</akn:num><akn:content eId="p1c"><akn:p eId="p1t">Text 1</akn:p></akn:content></akn:paragraph>
+        <akn:paragraph eId="art-z16b_abs-z2"><akn:num eId="p2n">(2)</akn:num><akn:content eId="p2c"><akn:p eId="p2t">Text 2</akn:p></akn:content></akn:paragraph>
+      </akn:article>
+      <akn:article eId="art-z22">
+        <akn:num eId="art-z22_bezeichnung-n1">§ 22</akn:num>
+        <akn:heading eId="art-z22_ueberschrift-n1">Bedarfe für Unterkunft &amp; Heizung</akn:heading>
+        <akn:paragraph eId="art-z22_abs-z1"><akn:num eId="a22p1n">(1)</akn:num><akn:content eId="a22p1c"><akn:p eId="a22p1t">Text</akn:p></akn:content></akn:paragraph>
+        <akn:paragraph eId="art-z22_abs-z1a"><akn:num eId="a22p1an">(1a)</akn:num><akn:content eId="a22p1ac"><akn:p eId="a22p1at">Text</akn:p></akn:content></akn:paragraph>
+      </akn:article>
+      <akn:article eId="art-z59">
+        <akn:num eId="art-z59_bezeichnung-n1">§ 59</akn:num>
+        <akn:heading eId="art-z59_ueberschrift-n1">Meldepflicht</akn:heading>
+        <akn:paragraph eId="art-z59_abs-z"><akn:num eId="a59pn"/><akn:content eId="a59pc"><akn:p eId="a59pt">Text</akn:p></akn:content></akn:paragraph>
+      </akn:article>
+      <akn:article eId="art-z84">
+        <akn:num eId="art-z84_bezeichnung-n1">§ 84</akn:num>
+        <akn:heading eId="art-z84_ueberschrift-n1">(weggefallen)</akn:heading>
+        <akn:paragraph eId="art-z84_abs-z"><akn:num eId="a84pn"/><akn:content eId="a84pc"><akn:p eId="a84pt"/></akn:content></akn:paragraph>
+      </akn:article>
+    </akn:body>
+  </akn:act>
+</akn:akomaNtoso>`;
+
+describe("parseLegalDocMl", () => {
+  it("extracts Work/Expression/Manifestation ELIs, abbreviations, articles, and paragraphs", () => {
+    const doc = parseLegalDocMl(SAMPLE_XML);
+    expect(doc.workEli).toBe("https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955");
+    expect(doc.expressionEli).toBe("https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu");
+    expect(doc.expressionDate).toBe("2026-04-16");
+    expect(doc.expressionVersion).toBe("2");
+    expect(doc.manifestationEli).toBe(
+      "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml",
+    );
+    expect(doc.abbreviations).toEqual(["SGB 2", "SGB II"]);
+    expect(doc.articles).toHaveLength(4);
+    expect(doc.articles[0]).toEqual({
+      eId: "art-z16b",
+      numText: "§ 16b",
+      number: "16b",
+      heading: "Einstiegsgeld",
+      repealed: false,
+      paragraphs: [
+        { eId: "art-z16b_abs-z1", numText: "(1)", number: "1" },
+        { eId: "art-z16b_abs-z2", numText: "(2)", number: "2" },
+      ],
+    });
+    expect(doc.articles[1]!.heading).toBe("Bedarfe für Unterkunft & Heizung");
+    expect(doc.articles[1]!.paragraphs.map((p) => p.number)).toEqual(["1", "1a"]);
+    expect(doc.articles[2]!.paragraphs).toEqual([{ eId: "art-z59_abs-z", numText: "", number: null }]);
+    expect(doc.articles[3]!.repealed).toBe(true);
+  });
+
+  it("rejects empty, oversized, DTD/ENTITY, prototype 1.7 namespaces, and missing FRBR metadata without echoing XML", () => {
+    expect(() => parseLegalDocMl("   ")).toThrow(/must not be empty/);
+    expect(() => parseLegalDocMl("x".repeat(MAX_LEGALDOCML_BYTES + 1))).toThrow(/maximum size limit/);
+
+    const xxe = `<!DOCTYPE foo [<!ENTITY secret "SECRET_TOKEN_XYZ">]>${SAMPLE_XML}`;
+    let xxeMessage = "";
+    try {
+      parseLegalDocMl(xxe);
+    } catch (error) {
+      xxeMessage = (error as Error).message;
+    }
+    expect(xxeMessage).toMatch(/DTD or entity/);
+    expect(xxeMessage).not.toContain("SECRET_TOKEN_XYZ");
+
+    const proto17 = SAMPLE_XML.replace(LEGALDOCML_RIS_NAMESPACE, "http://Inhalt.LegalDocML.de/1.7/");
+    expect(() => parseLegalDocMl(proto17)).toThrow(/Unsupported LegalDocML namespace/);
+
+    const missingExpr = SAMPLE_XML.replace(/<akn:FRBRExpression[\s\S]*?<\/akn:FRBRExpression>/, "");
+    expect(() => parseLegalDocMl(missingExpr)).toThrow(/Missing FRBRWork or FRBRExpression/);
+  });
+});

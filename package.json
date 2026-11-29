@@ -19,6 +19,7 @@
     "dev:explorer": "npm run build:packages --silent && npm run dev -w @mappingthelaw/explorer",
     "check": "npm run typecheck && npm test && npm run validate && npm run build",
     "fim": "npm run build -w @mappingthelaw/core -w @mappingthelaw/fim --silent && node scripts/fim.mjs",
+    "eli:pilot": "npm run build -w @mappingthelaw/core -w @mappingthelaw/legaldocml -w @mappingthelaw/eli --silent && node scripts/eli-pilot.mjs",
     "export:prov": "node scripts/export-prov.mjs",
     "scan": "node scripts/scan-publish.mjs",
     "validate": "node scripts/validate.mjs",
