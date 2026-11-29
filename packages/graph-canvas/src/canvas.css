@@ -1,0 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+.mtl-graph-canvas { height: clamp(420px, 64vh, 680px); width: 100%; background-image: radial-gradient(var(--line) .7px, transparent .7px); background-size: 18px 18px; touch-action: none; }
+.mtl-graph-line-sample { flex: none; }
+@media (max-width: 599px) { .mtl-graph-canvas { height: 460px; } }

@@ -1,0 +1,36 @@
+{
+  "name": "@mappingthelaw/graph-canvas",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Cytoscape canvas for a legal knowledge graph: drawing, motion and selection.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./canvas.css": "./src/canvas.css"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0",
+    "@mappingthelaw/graph-layout": "0.0.0",
+    "@mappingthelaw/graph-model": "0.0.0",
+    "cytoscape": "3.34.4",
+    "cytoscape-fcose": "2.2.0"
+  },
+  "peerDependencies": {
+    "preact": "10.29.8"
+  }
+}
