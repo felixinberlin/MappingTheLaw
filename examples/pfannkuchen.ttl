@@ -1,0 +1,29 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://example.invalid/pfannkuchen/>
+  a skos:ConceptScheme ;
+  dcterms:title "Der große Pfannkuchen-Streit (erfundenes Beispiel)"@de ;
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/> .
+
+<https://example.invalid/pfannkuchen/flach>
+  a skos:Concept ;
+  skos:inScheme <https://example.invalid/pfannkuchen/> ;
+  skos:notation "P1" ;
+  skos:prefLabel "Pfannkuchen"@de ;
+  skos:prefLabel "Palatschinke"@de-at ;
+  skos:altLabel "Eierkuchen"@de ;
+  skos:hiddenLabel "Pfankuchen"@de ;
+  skos:definition "Flach und in der Pfanne gebacken."@de .
+
+<https://example.invalid/pfannkuchen/rund>
+  a skos:Concept ;
+  skos:inScheme <https://example.invalid/pfannkuchen/> ;
+  skos:notation "P2" ;
+  skos:prefLabel "Pfannkuchen"@de ;
+  skos:prefLabel "Krapfen"@de-at ;
+  skos:altLabel "Berliner"@de ;
+  skos:hiddenLabel "Pfankuchen"@de ;
+  skos:hiddenLabel "Balliner"@de ;
+  skos:definition "Rund, gefüllt und in Fett gebacken."@de .

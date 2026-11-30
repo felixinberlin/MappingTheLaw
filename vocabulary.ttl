@@ -1,0 +1,251 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix mtl: <https://mappingthelaw.org/ns#> .
+
+<https://mappingthelaw.org/ns>
+  a owl:Ontology ;
+  dcterms:title "Vokabular von Mapping the Law"@de ;
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
+  rdfs:comment "Erklärt die eigenen Begriffe der Exporte. Es enthält keine Regeln für rechtliche Schlüsse. Die Adressen sind vorläufig."@de .
+
+mtl:Norm
+  a owl:Class ;
+  rdfs:label "Norm"@de ;
+  rdfs:comment "Eine gesetzliche Vorschrift oder ein Teil davon, auf die der Graph verweist."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:agree
+  a owl:DatatypeProperty ;
+  rdfs:label "zugestimmt"@de ;
+  rdfs:comment "Anzahl der zustimmenden Antworten."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:answered
+  a owl:DatatypeProperty ;
+  rdfs:label "geantwortet"@de ;
+  rdfs:comment "Anzahl der Modelle, die geantwortet haben."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:asked
+  a owl:DatatypeProperty ;
+  rdfs:label "gefragt"@de ;
+  rdfs:comment "Anzahl der gefragten Modelle."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:broader_than
+  a owl:ObjectProperty ;
+  rdfs:label "ist Oberbegriff zu"@de ;
+  rdfs:comment "Ein Begriff ist allgemeiner als ein anderer. Nur ausdrücklich festgestellt, keine abgeleitete Hierarchie. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:carried
+  a owl:DatatypeProperty ;
+  rdfs:label "übernommen"@de ;
+  rdfs:comment "Anzahl der Antworten, die aus einer verwandten Frage zu denselben Begriffen übernommen wurden."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:choice
+  a owl:DatatypeProperty ;
+  rdfs:label "Auswahl"@de ;
+  rdfs:comment "Auswahl in einer Fachstimme."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:close_match
+  a owl:ObjectProperty ;
+  rdfs:label "entspricht weitgehend"@de ;
+  rdfs:comment "Ähnliche Bedeutung, aber keine genaue Gleichheit. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:counterProposal
+  a owl:DatatypeProperty ;
+  rdfs:label "Gegenvorschlag"@de ;
+  rdfs:comment "Anzahl der Antworten mit einer anderen Beziehungsart."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:curatedByProject
+  a owl:DatatypeProperty ;
+  rdfs:label "vom Projekt gesichtet"@de ;
+  rdfs:comment "Das Projekt hat die Verbindung gesichtet. Das ist keine Fachprüfung."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:evidence
+  a owl:ObjectProperty ;
+  rdfs:label "Beleg"@de ;
+  rdfs:comment "Für die Verbindung erfasste Fundstelle. Ihre Art steht in mtl:kind."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:evidenceStatus
+  a owl:DatatypeProperty ;
+  rdfs:label "Prüfstand der Belege"@de ;
+  rdfs:comment "Gibt an, ob die Belege der Verbindung geprüft sind."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:evidence_for
+  a owl:ObjectProperty ;
+  rdfs:label "kann belegen"@de ;
+  rdfs:comment "Ein Dokument oder Nachweis zeigt, dass etwas vorliegt. Ob der Nachweis im Einzelfall genügt, sagt die Verbindung nicht. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:exact_match
+  a owl:ObjectProperty ;
+  rdfs:label "ist gleichbedeutend mit"@de ;
+  rdfs:comment "Beide Einträge bezeichnen denselben Begriff (eine Dublette). Nichts wird zusammengeführt. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:exception_to
+  a owl:ObjectProperty ;
+  rdfs:label "ist Ausnahme zu"@de ;
+  rdfs:comment "Steht das eine fest, wird das andere nicht angewendet oder entschuldigt. Ob die Ausnahme im Einzelfall greift, sagt die Verbindung nicht. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:expertStatus
+  a owl:DatatypeProperty ;
+  rdfs:label "Fachstatus"@de ;
+  rdfs:comment "Aus den Stimmen von Fachleuten abgeleiteter Status. Ergebnisse von Modellen ändern ihn nicht."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:gitCommit
+  a owl:DatatypeProperty ;
+  rdfs:label "Git-Commit"@de ;
+  rdfs:comment "Commit, mit dem die Stimme aufgenommen wurde."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:governed_by
+  a owl:ObjectProperty ;
+  rdfs:label "ist geregelt in"@de ;
+  rdfs:comment "Ein Begriff wird durch eine bestimmte Norm geregelt. Die Auslegung ist gesondert zu prüfen. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:identifies
+  a owl:ObjectProperty ;
+  rdfs:label "kennzeichnet"@de ;
+  rdfs:comment "Eine Nummer oder ein Aktenzeichen benennt genau eine Person, einen Haushalt oder einen Fall. Über Rechte und Pflichten sagt das nichts. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:kind
+  a owl:DatatypeProperty ;
+  rdfs:label "Art des Belegs"@de ;
+  rdfs:comment "„model_cited“: von einem Sprachmodell genannt. „concept_norm“: Norm eines verbundenen Begriffs als Hinweis. „authored“: am Gesetzestext geprüft. Keine dieser Arten ist ein Fachstatus."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:knownAt
+  a owl:DatatypeProperty ;
+  rdfs:label "Datenstand"@de ;
+  rdfs:comment "Datenstand des Releases."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:modelResult
+  a owl:ObjectProperty ;
+  rdfs:label "Modellergebnis"@de ;
+  rdfs:comment "Gezählte Antworten von Sprachmodellen. Keine Fachprüfung und keine Wahrscheinlichkeit."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:normKey
+  a owl:DatatypeProperty ;
+  rdfs:label "Normschlüssel"@de ;
+  rdfs:comment "Schlüssel der zitierten Norm im Graphen."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:part_of
+  a owl:ObjectProperty ;
+  rdfs:label "ist Teil von"@de ;
+  rdfs:comment "Ein Begriff ist in einem bestimmten Zusammenhang Bestandteil eines anderen. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:recordKind
+  a owl:DatatypeProperty ;
+  rdfs:label "Art des Eintrags"@de ;
+  rdfs:comment "Art eines Eintrags im Prüfprotokoll."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:recordedOn
+  a owl:DatatypeProperty ;
+  rdfs:label "eingetragen am"@de ;
+  rdfs:comment "Tag, an dem der Eintrag im Prüfprotokoll erfasst wurde."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:reject
+  a owl:DatatypeProperty ;
+  rdfs:label "abgelehnt"@de ;
+  rdfs:comment "Anzahl der ablehnenden Antworten."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:related_to
+  a owl:ObjectProperty ;
+  rdfs:label "hängt zusammen mit"@de ;
+  rdfs:comment "Schwache Verbindung ohne Abhängigkeit, ohne Gleichheit und ohne rechtliche Folgerung. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:requires
+  a owl:ObjectProperty ;
+  rdfs:label "setzt voraus"@de ;
+  rdfs:comment "Ein Verfahren oder eine Regel hängt ausdrücklich von etwas anderem ab. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:revokes
+  a owl:ObjectProperty ;
+  rdfs:label "widerruft"@de ;
+  rdfs:comment "Verweist auf den widerrufenen Eintrag im Prüfprotokoll."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:sequence
+  a owl:DatatypeProperty ;
+  rdfs:label "Reihenfolge"@de ;
+  rdfs:comment "Platz der Stimme in der Reihenfolge des Releases."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:sourceCheckedOn
+  a owl:DatatypeProperty ;
+  rdfs:label "Quellenstand"@de ;
+  rdfs:comment "Erfasster Quellenstand. Das Datum belegt keine Fachprüfung."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:supersedes
+  a owl:ObjectProperty ;
+  rdfs:label "ersetzt"@de ;
+  rdfs:comment "Eine Fassung löst eine frühere ausdrücklich ab. Das ist nicht automatisch eine Aufhebung des Gesetzes. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:synthetic
+  a owl:DatatypeProperty ;
+  rdfs:label "erfunden"@de ;
+  rdfs:comment "Kennzeichnet erfundene Testdaten. Sie sind keine echte Prüfung."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:timeSource
+  a owl:DatatypeProperty ;
+  rdfs:label "Herkunft der Zeitangabe"@de ;
+  rdfs:comment "Gibt an, woher der Zeitpunkt stammt, etwa aus einem Git-Commit oder aus Testdaten."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:triggers
+  a owl:ObjectProperty ;
+  rdfs:label "kann auslösen"@de ;
+  rdfs:comment "Ein Ereignis kann unter bestimmten Bedingungen ein Verfahren in Gang setzen. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:validFrom
+  a owl:DatatypeProperty ;
+  rdfs:label "gilt ab"@de ;
+  rdfs:comment "Erster Tag der erfassten Geltung."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:validUntil
+  a owl:DatatypeProperty ;
+  rdfs:label "gilt bis"@de ;
+  rdfs:comment "Ende der erfassten Geltung."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:validityMode
+  a owl:DatatypeProperty ;
+  rdfs:label "Art der Geltung"@de ;
+  rdfs:comment "Form der erfassten zeitlichen Geltung. „unspecified“ heißt: nicht festgelegt."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
+mtl:verdict
+  a owl:DatatypeProperty ;
+  rdfs:label "Ergebnis"@de ;
+  rdfs:comment "Im Prüfprotokoll erfasstes Ergebnis. Es ist kein Fachstatus."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
