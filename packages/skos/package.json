@@ -1,0 +1,26 @@
+{
+  "name": "@mappingthelaw/skos",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Your own concepts and labels as SKOS, checked against the label rules.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/rdf": "0.0.0"
+  }
+}

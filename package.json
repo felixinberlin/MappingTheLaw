@@ -27,7 +27,8 @@
     "pretypecheck": "npm run build:packages --silent",
     "build:packages": "node scripts/build-packages.mjs",
     "export:jsonld": "node scripts/export-jsonld.mjs",
-    "export:rdf": "node scripts/export-rdf.mjs"
+    "export:rdf": "node scripts/export-rdf.mjs",
+    "example:skos": "node fixtures/pfannkuchen/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
