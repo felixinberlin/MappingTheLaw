@@ -8,6 +8,8 @@ import { MODEL_NOTE, statements, type ExportRelease } from "./release.js";
 
 /** Placeholder until the project has its own domain, as in the schemas. */
 export const BASE = "https://mappingthelaw.org/";
+/** The project's own terms, in every RDF format. */
+export const NAMESPACE = `${BASE}ns#`;
 
 const iri = (kind: string, id: string) => `${BASE}id/${kind}/${encodeURIComponent(id)}`;
 const endIri = (end: string) => iri(end.slice(0, end.indexOf(":")), end.slice(end.indexOf(":") + 1));
@@ -22,7 +24,7 @@ export function releaseToJsonLd(release: ExportRelease): object {
       dcterms: "http://purl.org/dc/terms/",
       rdfs: "http://www.w3.org/2000/01/rdf-schema#",
       xsd: "http://www.w3.org/2001/XMLSchema#",
-      mtl: `${BASE}ns#`,
+      mtl: NAMESPACE,
     },
     "@graph": [
       {

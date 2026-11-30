@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 const prefixes = [
   "@prefix prov: <http://www.w3.org/ns/prov#> .",
   "@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .",
-  "@prefix mtl: <https://mappingthelaw.org/vocab/> .",
+  "@prefix mtl: <https://mappingthelaw.org/ns#> .",
 ];
 const entity = (...segments) => "<https://mappingthelaw.org/id/" + segments.map(encodeURIComponent).join("/") + ">";
 const choiceNames = new Set(["zustimmen", "ablehnen", "alternative", "eingrenzen", "enthalten"]);

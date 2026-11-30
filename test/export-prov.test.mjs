@@ -62,7 +62,10 @@ describe("renderProvenance", () => {
     expect(renderProvenance([{ ...vote, sequence: 1 }], [record], origins)).toBe(turtle);
     expect(sha(turtle)).toBe(sha(renderProvenance([{ ...vote, sequence: 1 }], [{ ...record }], new Map(origins))));
     // Changes only when the export format changes on purpose.
-    expect(sha(turtle)).toBe("997825f0f3732510823fb765804efaee863e82438e5689d42fea7a7f7a8c4b20");
+    expect(sha(turtle)).toBe("c593845294e9368ed9c9bbfe97b6dd128c649eb3f84676064962147186390948");
+    // 30.11.2026: only the address of the project's own terms changed, so that PROV and JSON-LD share them.
+    const before = turtle.replace("https://mappingthelaw.org/ns#", "https://mappingthelaw.org/vocab/");
+    expect(sha(before)).toBe("997825f0f3732510823fb765804efaee863e82438e5689d42fea7a7f7a8c4b20");
   });
 
   it.each([

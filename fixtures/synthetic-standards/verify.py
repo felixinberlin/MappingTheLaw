@@ -29,7 +29,7 @@ payload = json.loads(subprocess.check_output(
     """],
     cwd=ROOT,
 ))
-mtl = Namespace("https://mappingthelaw.org/vocab/")
+mtl = Namespace("https://mappingthelaw.org/ns#")
 graph = Graph().parse(data=payload["provenance"], format="turtle")
 simulated = Literal(True)
 assert len(set(graph.subjects(mtl.synthetic, simulated))) == len(payload["votes"])
