@@ -1,0 +1,26 @@
+{
+  "name": "@mappingthelaw/open-data",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A release as JSON-LD. Every statement keeps its status.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/core": "0.0.0"
+  }
+}
