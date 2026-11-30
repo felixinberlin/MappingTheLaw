@@ -7,3 +7,6 @@ export const releaseFiles = {
   dataset: `${releasePath}/dataset.json`,
   contract: "openapi.json",
 } as const;
+
+/** Name for a downloaded file. A bare `download` in Preact saves the file as "true". */
+export const downloadName = (path: string) => path.slice(path.lastIndexOf("/") + 1);

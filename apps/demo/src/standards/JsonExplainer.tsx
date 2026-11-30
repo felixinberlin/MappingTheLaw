@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import { jsonExample } from "./jsonExample.js";
-import { releaseFiles, releasePath, releaseVersion } from "./releaseLinks.js";
+import { downloadName, releaseFiles, releasePath, releaseVersion } from "./releaseLinks.js";
 
 export function JsonExplainer() {
   return (
@@ -27,7 +27,7 @@ export function JsonExplainer() {
       <p>Eine gültige Datei hat die erwartete Form. Ob die Aussage fachlich stimmt, prüft keiner dieser Standards.</p>
       <ul>
         <li><a href={`./${releasePath}/`}>Datenseite für Release {releaseVersion}</a></li>
-        <li><a href={`./${releaseFiles.contract}`} download>OpenAPI-Beschreibung herunterladen</a></li>
+        <li><a href={`./${releaseFiles.contract}`} download={downloadName(releaseFiles.contract)}>OpenAPI-Beschreibung herunterladen</a></li>
       </ul>
     </>
   );

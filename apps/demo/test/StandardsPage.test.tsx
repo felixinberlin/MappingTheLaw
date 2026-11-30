@@ -80,6 +80,20 @@ describe("standards pages", () => {
     expect(textOf(html)).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
   });
 
+  it("gives every download its own file name", () => {
+    const found: string[] = [];
+    for (const page of ["s3", "s5", "s13", "json"]) {
+      const html = renderToString(<StandardsPage page={page} />);
+      // Preact turns a bare `download` into the file name "true" in the browser.
+      expect(html).not.toMatch(/\sdownload(?=[\s>])|download="(?:true)?"/);
+      for (const [, href, name] of html.matchAll(/href="([^"]+)" download="([^"]+)"/g)) {
+        expect(href!.endsWith(`/${name}`), href).toBe(true);
+        found.push(name!);
+      }
+    }
+    expect(found.sort()).toEqual(["dataset.json", "graph.json", "openapi.json", "openapi.json"]);
+  });
+
   it("puts the real XML case and the three FIM examples on their own pages", () => {
     const eli = renderToString(<StandardsPage page="s4" />);
     expect(eli).toContain('href="./explorer/#norm=sgb2_59"');

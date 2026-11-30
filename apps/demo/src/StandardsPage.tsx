@@ -5,7 +5,7 @@ import planUrl from "../../../docs/standards-plan.md?url&no-inline";
 import { JsonExplainer } from "./standards/JsonExplainer.js";
 import { SyntheticExample } from "./standards/SyntheticExample.js";
 import { ECOSYSTEM_GROUPS, STANDARD_LAYERS, STATUS_LABELS, WHAT_IS_MISSING, WHAT_WE_HAVE, type StatusKey } from "./standards/data.js";
-import { releaseFiles, releasePath, releaseVersion } from "./standards/releaseLinks.js";
+import { downloadName, releaseFiles, releasePath, releaseVersion } from "./standards/releaseLinks.js";
 import { lessons } from "./standards/lessons.js";
 import { tradeoffs } from "./standards/tradeoffs.js";
 
@@ -48,7 +48,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
             <h2>Ein Beispiel</h2>
             <p>{lesson.example}</p>
             {releaseExample && <p>
-              <a href={`./${releaseExample.path}`} download>{releaseExample.label}</a>{" · "}
+              <a href={`./${releaseExample.path}`} download={downloadName(releaseExample.path)}>{releaseExample.label}</a>{" · "}
               <a href={`./${releasePath}/`}>Zur Datenseite für Release {releaseVersion}</a>{" · "}
               <a href="#standards/json">So spielen die JSON-Standards zusammen</a>
             </p>}
