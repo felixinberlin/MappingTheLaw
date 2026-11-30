@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "preact/hooks";
 import lookup from "../../../docs/notes/federal-norm-lookup.json";
 import planUrl from "../../../docs/standards-plan.md?url&no-inline";
+import { JsonExplainer } from "./standards/JsonExplainer.js";
 import { SyntheticExample } from "./standards/SyntheticExample.js";
 import { ECOSYSTEM_GROUPS, STANDARD_LAYERS, STATUS_LABELS, WHAT_IS_MISSING, WHAT_WE_HAVE, type StatusKey } from "./standards/data.js";
 import { releaseFiles, releasePath, releaseVersion } from "./standards/releaseLinks.js";
@@ -26,7 +27,8 @@ export function StandardsPage({ page = "" }: { page?: string }) {
   const releaseExample = item && releaseExamples[item.id];
   const comparison = item && tradeoffs[item.id];
   const capability = item && WHAT_WE_HAVE.find(entry => entry.id === capabilityById[item.id]);
-  const title = item?.name ?? (page === "projekte" ? "Projekte und offene Fragen" : "Standards und Anbindungen");
+  const title = item?.name ?? (page === "projekte" ? "Projekte und offene Fragen"
+    : page === "json" ? "Wie die JSON-Standards zusammenspielen" : "Standards und Anbindungen");
   const heading = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
@@ -47,7 +49,8 @@ export function StandardsPage({ page = "" }: { page?: string }) {
             <p>{lesson.example}</p>
             {releaseExample && <p>
               <a href={`./${releaseExample.path}`} download>{releaseExample.label}</a>{" · "}
-              <a href={`./${releasePath}/`}>Zur Datenseite für Release {releaseVersion}</a>
+              <a href={`./${releasePath}/`}>Zur Datenseite für Release {releaseVersion}</a>{" · "}
+              <a href="#standards/json">So spielen die JSON-Standards zusammen</a>
             </p>}
             {item.id === "S2" && <SyntheticExample kind="mappings" />}
             {item.id === "S9" && <SyntheticExample kind="provenance" />}
@@ -86,6 +89,8 @@ export function StandardsPage({ page = "" }: { page?: string }) {
         </>
       ) : page === "projekte" ? (
         <Projects />
+      ) : page === "json" ? (
+        <JsonExplainer />
       ) : (
         <>
           <p class="lead">Wie wir Gesetze identifizieren, Graphdaten austauschen und ihre Herkunft nachvollziehbar machen.</p>

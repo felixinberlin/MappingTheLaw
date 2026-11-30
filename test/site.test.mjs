@@ -86,6 +86,7 @@ describe("built site", () => {
       const base = new URL(contract.servers[0].url, contractUrl);
       expect(Object.keys(contract.paths)).toEqual(["/" + release + "graph.json", "/" + release + "dataset.json"]);
       const documents = new Map();
+      const ajv = new Ajv2020();
       for (const [path, operation] of Object.entries(contract.paths)) {
         const response = await fetch(new URL(path.slice(1), base));
         expect(response.status, path).toBe(200);
@@ -93,7 +94,7 @@ describe("built site", () => {
         expect(Object.keys(operation.get.responses["200"].content)).toContain(contentType);
         const schema = operation.get.responses["200"].content[contentType].schema;
         const data = await response.json();
-        const validate = new Ajv2020().compile(schema);
+        const validate = ajv.compile(schema);
         expect(validate(data), JSON.stringify(validate.errors)).toBe(true);
         documents.set(path, data);
       }
@@ -107,6 +108,8 @@ describe("built site", () => {
       expect(dataset["@graph"].find(node => node["@type"] === "Dataset").distribution.contentUrl)
         .toBe("https://felixinberlin.github.io" + subpath + release + "graph.json");
       const html = page(release + "index.html");
+      const explainer = html.match(/href="([^"]*#standards\/json)"/)[1];
+      expect(new URL(explainer, new URL(release, base)).pathname).toBe(subpath);
       const embedded = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1];
       expect(JSON.parse(embedded)).toEqual(dataset);
       expect((await fetch(new URL(release + "unknown.json", base))).status).toBe(404);

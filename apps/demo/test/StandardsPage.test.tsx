@@ -2,9 +2,13 @@
 import { renderToString } from "preact-render-to-string";
 import { describe, expect, it } from "vitest";
 import { App, routeFromHash } from "../src/App.js";
+import { releaseToJsonLd } from "@mappingthelaw/open-data";
+import { readExportRelease } from "../../../scripts/read-export-release.ts";
 import { StandardsPage } from "../src/StandardsPage.js";
 import { standardsExports } from "../../../fixtures/synthetic-standards/exports.ts";
 import { STANDARD_LAYERS } from "../src/standards/data.js";
+import { jsonExample } from "../src/standards/jsonExample.js";
+import { releasePath } from "../src/standards/releaseLinks.js";
 import { standardsPageFromHash } from "../src/standards/routes.js";
 
 const textOf = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
@@ -56,9 +60,24 @@ describe("standards pages", () => {
     ]) {
       const html = renderToString(<StandardsPage page={page} />);
       expect(html).toContain('href="./data/releases/0.1.0/"');
+      expect(html).toContain('href="#standards/json"');
       expect(html).toContain(`href="./${file}"`);
       expect(textOf(html)).toContain("Vorschau unabhängig geprüft");
     }
+  });
+
+  it("explains the JSON standards with an unchanged excerpt of one exported relation", () => {
+    const directory = new URL(`../../../${releasePath}/`, import.meta.url).pathname;
+    const graph = releaseToJsonLd(readExportRelease(directory)) as { "@graph": Record<string, unknown>[] };
+    const exported = graph["@graph"].find(node => node["@id"] === jsonExample["@id"]);
+    for (const [key, value] of Object.entries(jsonExample)) expect(exported?.[key], key).toEqual(value);
+    expect(routeFromHash("#standards/json")).toBe("standards");
+    expect(standardsPageFromHash("#standards/json")).toBe("json");
+    const html = renderToString(<StandardsPage page="json" />);
+    for (const id of ["s3", "s5", "s13"]) expect(html).toContain(`href="#standards/${id}"`);
+    expect(textOf(html)).toContain("Der Fachstatus ist offen.");
+    expect(textOf(html)).toContain("eine Prüfung steht aus");
+    expect(textOf(html)).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
   });
 
   it("puts the real XML case and the three FIM examples on their own pages", () => {

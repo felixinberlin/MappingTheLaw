@@ -40,6 +40,7 @@ function landingPage(metadata: string): string {
       <li><a href="./dataset.json" download>Datensatzbeschreibung mit schema.org</a> im JSON-LD-Format</li>
       <li><a href="../../../openapi.json" download>OpenAPI-Beschreibung</a> der beiden Download-Adressen</li>
     </ul>
+    <p><a href="../../../#standards/json">So spielen die JSON-Standards zusammen</a></p>
     <p>Die Daten sind unter <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> verfügbar.</p>
   </main>
 </body>
