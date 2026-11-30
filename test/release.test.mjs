@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Builds a release from the small example package and checks it with
 // npm run validate, including tampered copies.
-import { execFileSync, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -17,7 +17,6 @@ const validate = () => spawnSync(process.execPath, [join(repoRoot, "scripts/vali
 const read = (name) => JSON.parse(readFileSync(join(releaseDir(), name), "utf8"));
 
 beforeAll(() => {
-  execFileSync("npm", ["run", "build", "-w", "@mappingthelaw/core", "--silent"], { cwd: repoRoot, stdio: "ignore" });
   root = mkdtempSync(join(tmpdir(), "mtl-release-"));
   cpSync(join(repoRoot, "schemas"), join(root, "schemas"), { recursive: true });
   const result = build(releaseDir());

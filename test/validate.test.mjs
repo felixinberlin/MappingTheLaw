@@ -6,7 +6,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { afterEach, beforeAll, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { relationDigest } from "../packages/core/src/index.js";
 
 const repoRoot = new URL("../", import.meta.url).pathname;
@@ -88,10 +88,6 @@ describe("npm run votes:check", () => {
     git("commit", "-qm", message);
   };
   const check = () => run(votesScript, ["--repo", dir, "--relations", join(dir, "relations.json")]);
-
-  beforeAll(() => {
-    execFileSync("npm", ["run", "build", "-w", "@mappingthelaw/core", "--silent"], { cwd: repoRoot, stdio: "ignore" });
-  });
 
   beforeEach(() => {
     git("init", "-q", "-b", "main");

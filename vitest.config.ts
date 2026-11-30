@@ -11,5 +11,6 @@ export default defineConfig({
       "test/**/*.test.{ts,mjs}",
     ],
     environment: "node",
+    globalSetup: "./test/build-packages.setup.mjs",
   },
 });

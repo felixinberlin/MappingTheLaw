@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 // The demo's vote draft must produce files that the vote schema accepts and
 // whose relation id and digest equal those of release 0.1.0.
-import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { beforeAll, describe, expect, it } from "vitest";
 import { createValidators } from "../scripts/schema-validator.mjs";
@@ -11,7 +10,6 @@ const read = (name) => JSON.parse(readFileSync(new URL(`../data/releases/0.1.0/$
 const isVote = createValidators(new URL("../schemas", import.meta.url).pathname)("expert-vote");
 
 beforeAll(async () => {
-  execFileSync("npm", ["run", "build", "-w", "@mappingthelaw/core", "--silent"], { cwd: new URL("../", import.meta.url).pathname, stdio: "ignore" });
   ({ draftVote, EMPTY_FORM } = await import("../packages/vote-form/src/draft.ts"));
   ({ releaseToPackage, relationDigest, releaseForm } = await import("../packages/core/src/index.ts"));
 });
