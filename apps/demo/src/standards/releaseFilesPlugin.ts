@@ -1,0 +1,94 @@
+// SPDX-License-Identifier: Apache-2.0
+import { fileURLToPath } from "node:url";
+import type { Plugin } from "vite";
+import { releaseToJsonLd } from "@mappingthelaw/open-data";
+import { releaseToSchemaOrg } from "@mappingthelaw/schema-org";
+import contract from "../../../../schemas/openapi/release.openapi.json" with { type: "json" };
+import { readExportRelease } from "../../../../scripts/read-export-release.ts";
+import { releaseFiles, releasePath, releaseVersion } from "./releaseLinks.js";
+
+const site = "https://felixinberlin.github.io/MappingTheLaw/";
+const json = (value: object) => JSON.stringify(value, null, 2) + "\n";
+
+function landingPage(metadata: string): string {
+  const embedded = metadata.replaceAll("<", "\\u003c");
+  return `<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Release ${releaseVersion} · Mapping the Law</title>
+  <link rel="canonical" href="${site}${releasePath}/">
+  <script type="application/ld+json">${embedded}</script>
+  <style>
+    :root { color-scheme: light dark; font: 1.0625rem/1.65 system-ui, sans-serif; }
+    body { margin: 0 auto; max-width: 42rem; padding: 2rem 1.25rem; }
+    h1 { line-height: 1.2; }
+    h2 { margin-top: 2rem; }
+    li + li { margin-top: .65rem; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Bereiche"><a href="../../../#standards">← Standards und Anbindungen</a></nav>
+  <main>
+    <h1>Mapping the Law · Release ${releaseVersion}</h1>
+    <p>Der Graph verbindet Begriffe und Normen des Sozialrechts. Jede Verbindung behält ihre Richtung, ihre
+    Belege und ihren Fachstatus. Die Ergebnisse der Sprachmodelle stehen separat.</p>
+    <h2>Downloads</h2>
+    <ul>
+      <li><a href="./graph.json" download>Graph als JSON-LD</a> mit Begriffen, Normen und Verbindungen</li>
+      <li><a href="./dataset.json" download>Datensatzbeschreibung mit schema.org</a> im JSON-LD-Format</li>
+      <li><a href="../../../openapi.json" download>OpenAPI-Beschreibung</a> der beiden Download-Adressen</li>
+    </ul>
+    <p>Die Daten sind unter <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> verfügbar.</p>
+  </main>
+</body>
+</html>
+`;
+}
+
+export function releaseFilesPlugin(): Plugin {
+  function documents(): Record<string, string> {
+    const directory = fileURLToPath(new URL(`../../../../${releasePath}/`, import.meta.url));
+    const release = readExportRelease(directory);
+    if (release.manifest.release !== releaseVersion) throw new Error("Release download version differs from the manifest.");
+    const dataset = json(releaseToSchemaOrg(release, {
+      releaseUrl: site + releasePath + "/",
+      downloadUrl: site + releaseFiles.graph,
+    }));
+    return {
+      [releaseFiles.landing]: landingPage(dataset),
+      [releaseFiles.graph]: json(releaseToJsonLd(release)),
+      [releaseFiles.dataset]: dataset,
+      [releaseFiles.contract]: json(contract),
+    };
+  }
+
+  return {
+    name: "mappingthelaw-release-downloads",
+    apply: (_, { isSsrBuild }) => !isSsrBuild,
+    configureServer(server) {
+      const files = documents();
+      const base = server.config.base;
+      server.middlewares.use((request, response, next) => {
+        if (request.method !== "GET" && request.method !== "HEAD") return next();
+        const [url = "", query = ""] = (request.url ?? "").split(/\?(.*)/s, 2);
+        if (url === base + releasePath) {
+          response.writeHead(302, { Location: url + "/" + (query ? "?" + query : "") }).end();
+          return;
+        }
+        if (!url.startsWith(base)) return next();
+        const file = url === base + releasePath + "/" ? releaseFiles.landing : url.slice(base.length);
+        if (!Object.hasOwn(files, file)) return next();
+        const type = file.endsWith(".html") ? "text/html" : "application/json";
+        response.setHeader("Content-Type", type + "; charset=utf-8");
+        response.end(request.method === "HEAD" ? undefined : files[file]);
+      });
+    },
+    generateBundle() {
+      for (const [fileName, source] of Object.entries(documents())) {
+        this.emitFile({ type: "asset", fileName, source });
+      }
+    },
+  };
+}

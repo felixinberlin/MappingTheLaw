@@ -36,7 +36,7 @@ describe("standards pages", () => {
     expect(routeFromHash("#standards/s15")).toBe("start");
   });
 
-  it("limits positive badges to published examples and completed example or pilot checks", () => {
+  it("labels published examples and completed example or pilot checks", () => {
     for (const [page, label] of [
       ["s1", "Beispiele veröffentlicht"],
       ["s2", "Beispiel unabhängig geprüft"],
@@ -45,6 +45,19 @@ describe("standards pages", () => {
       ["s7", "Geplant"],
     ]) {
       expect(textOf(renderToString(<StandardsPage page={page} />))).toContain(label);
+    }
+  });
+
+  it("links the three related standards to the same release and their own downloads", () => {
+    for (const [page, file] of [
+      ["s3", "data/releases/0.1.0/dataset.json"],
+      ["s5", "data/releases/0.1.0/graph.json"],
+      ["s13", "openapi.json"],
+    ]) {
+      const html = renderToString(<StandardsPage page={page} />);
+      expect(html).toContain('href="./data/releases/0.1.0/"');
+      expect(html).toContain(`href="./${file}"`);
+      expect(textOf(html)).toContain("Vorschau unabhängig geprüft");
     }
   });
 

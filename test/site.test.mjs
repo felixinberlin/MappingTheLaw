@@ -3,6 +3,8 @@
 // files: working addresses below any path, map code only where it is needed.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { createServer } from "node:http";
+import Ajv2020 from "ajv/dist/2020.js";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { gzipSync } from "node:zlib";
@@ -64,6 +66,53 @@ describe("built site", () => {
     ]);
     expect(reference).toContain("Antwort bleibt offen");
     expect(reference).not.toMatch(/<(script|link|iframe)\b/i);
+  });
+  it("serves both OpenAPI downloads under a site subpath with schema-valid responses", async () => {
+    const subpath = "/MappingTheLaw/";
+    const version = "0.1.0";
+    const release = `data/releases/${version}/`;
+    const files = new Map(["openapi.json", release + "graph.json", release + "dataset.json", release + "index.html"]
+      .map(path => [subpath + path, page(path)]));
+    const server = createServer((request, response) => {
+      if (!files.has(request.url)) return response.writeHead(404).end();
+      const type = request.url.endsWith(".html") ? "text/html" : "application/json";
+      response.writeHead(200, { "Content-Type": type }).end(files.get(request.url));
+    });
+    await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+    try {
+      const origin = `http://127.0.0.1:${server.address().port}`;
+      const contractUrl = new URL(subpath + "openapi.json", origin);
+      const contract = await (await fetch(contractUrl)).json();
+      const base = new URL(contract.servers[0].url, contractUrl);
+      expect(Object.keys(contract.paths)).toEqual(["/" + release + "graph.json", "/" + release + "dataset.json"]);
+      const documents = new Map();
+      for (const [path, operation] of Object.entries(contract.paths)) {
+        const response = await fetch(new URL(path.slice(1), base));
+        expect(response.status, path).toBe(200);
+        const contentType = response.headers.get("content-type");
+        expect(Object.keys(operation.get.responses["200"].content)).toContain(contentType);
+        const schema = operation.get.responses["200"].content[contentType].schema;
+        const data = await response.json();
+        const validate = new Ajv2020().compile(schema);
+        expect(validate(data), JSON.stringify(validate.errors)).toBe(true);
+        documents.set(path, data);
+      }
+      const graph = documents.get("/" + release + "graph.json");
+      expect(graph["@graph"].filter(node => node["@type"] === "rdf:Statement")).toHaveLength(668);
+      const cliGraph = execFileSync(process.execPath, ["scripts/export-jsonld.mjs", release], {
+        cwd: new URL("..", import.meta.url), encoding: "utf8", maxBuffer: 8 * 1024 * 1024,
+      });
+      expect(files.get(subpath + release + "graph.json")).toBe(cliGraph);
+      const dataset = documents.get("/" + release + "dataset.json");
+      expect(dataset["@graph"].find(node => node["@type"] === "Dataset").distribution.contentUrl)
+        .toBe("https://felixinberlin.github.io" + subpath + release + "graph.json");
+      const html = page(release + "index.html");
+      const embedded = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1];
+      expect(JSON.parse(embedded)).toEqual(dataset);
+      expect((await fetch(new URL(release + "unknown.json", base))).status).toBe(404);
+    } finally {
+      await new Promise((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
+    }
   });
   it("ships the licences of the bundled libraries", () => {
     const file = readdirSync(join(out, "assets")).find((f) => f.startsWith("third-party-licenses"));

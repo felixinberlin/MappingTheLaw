@@ -4,6 +4,7 @@ import lookup from "../../../docs/notes/federal-norm-lookup.json";
 import planUrl from "../../../docs/standards-plan.md?url&no-inline";
 import { SyntheticExample } from "./standards/SyntheticExample.js";
 import { ECOSYSTEM_GROUPS, STANDARD_LAYERS, STATUS_LABELS, WHAT_IS_MISSING, WHAT_WE_HAVE, type StatusKey } from "./standards/data.js";
+import { releaseFiles, releasePath, releaseVersion } from "./standards/releaseLinks.js";
 import { lessons } from "./standards/lessons.js";
 import { tradeoffs } from "./standards/tradeoffs.js";
 
@@ -11,12 +12,18 @@ function StatusBadge({ status }: { status: StatusKey }) {
   return <span class={`standards-badge standards-badge-${status}`}>{STATUS_LABELS[status]}</span>;
 }
 
+const releaseExamples: Record<string, { path: string; label: string }> = {
+  S3: { path: releaseFiles.dataset, label: "schema.org-Metadaten herunterladen" },
+  S5: { path: releaseFiles.graph, label: "Graph als JSON-LD herunterladen" },
+  S13: { path: releaseFiles.contract, label: "OpenAPI-Beschreibung herunterladen" },
+};
 const standards = STANDARD_LAYERS.flatMap(layer => layer.items);
 const capabilityById: Record<string, string> = { S1: "cap-fim", S2: "cap-sssom", S4: "cap-eli", S9: "cap-exports" };
 
 export function StandardsPage({ page = "" }: { page?: string }) {
   const item = standards.find(entry => entry.id.toLowerCase() === page);
   const lesson = item && lessons[item.id];
+  const releaseExample = item && releaseExamples[item.id];
   const comparison = item && tradeoffs[item.id];
   const capability = item && WHAT_WE_HAVE.find(entry => entry.id === capabilityById[item.id]);
   const title = item?.name ?? (page === "projekte" ? "Projekte und offene Fragen" : "Standards und Anbindungen");
@@ -38,6 +45,10 @@ export function StandardsPage({ page = "" }: { page?: string }) {
           <section>
             <h2>Ein Beispiel</h2>
             <p>{lesson.example}</p>
+            {releaseExample && <p>
+              <a href={`./${releaseExample.path}`} download>{releaseExample.label}</a>{" · "}
+              <a href={`./${releasePath}/`}>Zur Datenseite für Release {releaseVersion}</a>
+            </p>}
             {item.id === "S2" && <SyntheticExample kind="mappings" />}
             {item.id === "S9" && <SyntheticExample kind="provenance" />}
             {item.id === "S4" && <p>

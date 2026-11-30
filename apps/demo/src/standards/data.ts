@@ -1,12 +1,13 @@
 // SPDX-License-Identifier: Apache-2.0
 // Structured German overview data for the #standards page: current state, open gates, evolution (S1-S14), and ecosystem links.
 
-export type StatusKey = "published" | "verified-example" | "verified-pilot" | "tested" | "draft" | "planned";
+export type StatusKey = "published" | "verified-example" | "verified-pilot" | "verified-build" | "tested" | "draft" | "planned";
 
 export const STATUS_LABELS: Record<StatusKey, string> = {
   published: "Beispiele veröffentlicht",
   "verified-example": "Beispiel unabhängig geprüft",
   "verified-pilot": "Offline-Pilot geprüft",
+  "verified-build": "Vorschau unabhängig geprüft",
   tested: "Lokal getestet",
   draft: "Entwurf",
   planned: "Geplant",
@@ -108,7 +109,7 @@ export const WHAT_IS_MISSING: OpenGate[] = [
   {
     title: "Ausstehende Formate & Veröffentlichung",
     detail:
-      "RDF/OWL (packages/rdf), SHACL (packages/shapes), SPARQL (queries/), schema.org (packages/schema-org), CPSV-AP/CCCEV, OpenAPI-Dateibeschreibung, LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
+      "RDF/OWL (packages/rdf), SHACL (packages/shapes), SPARQL (queries/), CPSV-AP/CCCEV, LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
   },
 ];
 
@@ -152,9 +153,9 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S5",
         name: "JSON-LD",
-        status: "planned",
-        today: "Ein öffentlicher JSON-LD-Export ist vorgesehen.",
-        nextStep: "Offline-Test mit einem unabhängigen JSON-LD-Parser: alle 668 Relationen mit Richtung und Status ohne direkte Faktentripel.",
+        status: "verified-build",
+        today: "Der JSON-LD-Exporter gibt qualifizierte Aussagen samt Prüfstand aus. RDFLib hat alle 668 Verbindungen von Release 0.1.0 geprüft.",
+        nextStep: "Den versionierten Download nach der Veröffentlichung auf GitHub Pages prüfen.",
         evolution: "Versionierter, öffentlich erreichbarer JSON-LD-Kontext (mit eigener Domain) -> direkter Austausch mit OO-LD (P6).",
       },
       {
@@ -168,9 +169,9 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S3",
         name: "schema.org",
-        status: "planned",
-        today: "Entwurfsplanung für Dataset, DefinedTermSet und Legislation in packages/schema-org.",
-        nextStep: "Ausgabe für Suchmaschinen mit gepinnter schema.org-Version prüfen.",
+        status: "verified-build",
+        today: "Der Export beschreibt die Veröffentlichung als Dataset und ihre Begriffe als DefinedTermSet. Normen mit Link und Quellenstand erscheinen als Legislation.",
+        nextStep: "Die eingebetteten Metadaten und den Download nach der Veröffentlichung auf GitHub Pages prüfen.",
         evolution: "Datensatz-Beschreibung -> strukturierte Auszeichnung je Norm- und Begriffsseite -> geprüfte FIM-Leistungen als GovernmentService.",
       },
       {
@@ -246,9 +247,9 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S13",
         name: "OpenAPI",
-        status: "planned",
-        today: "Das Projekt betreibt keinen Server; Nutzer laden statische Release-Dateien direkt.",
-        nextStep: "Aus den vorhandenen JSON-Schemas eine maschinenlesbare OpenAPI-Beschreibung der öffentlichen Dateipfade erzeugen.",
+        status: "verified-build",
+        today: "Die OpenAPI-Beschreibung definiert zwei GET-Adressen für die statischen JSON-LD-Downloads des Releases.",
+        nextStep: "Die beschriebenen Dateien nach der Veröffentlichung auf GitHub Pages abrufen und prüfen.",
         evolution: "Generierte Client-Typen für Drittprogramme, sobald ein konkreter Abnehmer eine feste Schnittstellenbeschreibung braucht.",
       },
     ],

@@ -29,7 +29,7 @@ export const lessons: Readonly<Record<string, Lesson>> = {
   },
   S5: {
     purpose: "Graphdaten als JSON mit eindeutig benannten Begriffen austauschen.",
-    example: "Wenn ein anderes Programm eine Relation liest, fällt ihr Prüfstand oft aus einer einfachen Kantenliste heraus. Im geplanten JSON-LD-Export soll der Prüfstand mit der beschriebenen Aussage reisen.",
+    example: "Wenn ein anderes Programm eine Relation liest, fällt ihr Prüfstand oft aus einer einfachen Kantenliste heraus. Im JSON-LD-Export reist der Prüfstand mit der beschriebenen Aussage.",
     links: [{ label: "JSON-LD 1.1 beim W3C", href: "https://www.w3.org/TR/json-ld11/" }],
   },
   S6: {
@@ -69,7 +69,7 @@ export const lessons: Readonly<Record<string, Lesson>> = {
   },
   S13: {
     purpose: "Dateipfade und Datenformate für andere Programme dokumentieren.",
-    example: "Eine OpenAPI-Beschreibung könnte zeigen, unter welchem Pfad das Release-Manifest liegt und welche Felder ein Programm beim Abruf erwarten kann.",
+    example: "Die OpenAPI-Datei zeigt die Adressen für Graph und Datensatzbeschreibung und benennt die Felder in beiden Antworten.",
     links: [{ label: "OpenAPI-Spezifikation", href: "https://spec.openapis.org/oas/latest.html" }],
   },
   S14: {
