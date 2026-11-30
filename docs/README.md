@@ -10,6 +10,7 @@
 | [reviewer-guide.md](reviewer-guide.md) | Einstieg für freiwillige Fachleute mit Übungseinwänden und amtlichen Fundstellen |
 | [integrations/fim.md](integrations/fim.md) | FIM: Nutzen für den Graphen, Funktionsweise, drei Beispiele, Grenzen und Anleitung für die Kommandozeile |
 | [integrations/json-ld.md](integrations/json-ld.md), [schema-org.md](integrations/schema-org.md), [openapi.md](integrations/openapi.md) | JSON-Downloads eines Releases: Nutzen, Stand und Grenzen |
+| [integrations/rdf-owl.md](integrations/rdf-owl.md), [skos.md](integrations/skos.md) | RDF, Vokabular und SKOS für eigene Begriffe, mit einem Beispiel zum Ausprobieren |
 | [interface.md](interface.md) | Oberfläche: Grundsätze und zwei Bildschirme als Skizze |
 
 Regeln für Beiträge: [CONTRIBUTING.md](../CONTRIBUTING.md). Regeln für Coding-Agenten: [AGENTS.md](../AGENTS.md).

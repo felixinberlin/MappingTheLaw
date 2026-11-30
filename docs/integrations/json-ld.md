@@ -18,4 +18,4 @@ Jede Verbindung ist ein `rdf:Statement` mit Fachstatus, nie eine einfache Aussag
 
 ## Nächster Schritt
 
-Der Build enthält den Download unter `data/releases/0.1.0/graph.json`. Nach der Veröffentlichung wird die Live-Datei gegen den Build geprüft.
+Den Import in ein weiteres Graphwerkzeug erproben. Am 30.11.2026 stimmte die veröffentlichte Datei `data/releases/0.1.0/graph.json` mit dem Build überein.

@@ -52,6 +52,8 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `packages/fim`, `packages/fim-examples` | Verbindung zu FIM, dem Katalog der Verwaltungsleistungen, über gemeinsame Paragraphen ([Anleitung](docs/integrations/fim.md)) |
 | `packages/term-links`, `legaldocml`, `eli` | SSSOM-1.0-Begriffszuordnungen sowie Offline-Parser und -Resolver für LegalDocML.de / ELI |
 | `packages/open-data`, `packages/schema-org` | Release als [JSON-LD](docs/integrations/json-ld.md), jede Verbindung mit ihrem Fachstatus, und [schema.org-Beschreibung](docs/integrations/schema-org.md); die Downloads beschreibt [OpenAPI](docs/integrations/openapi.md) |
+| `packages/rdf`, `packages/release-rdf` | RDF schreiben, und derselbe Graph als Turtle und N-Triples mit kleinem Vokabular ([Überblick](docs/integrations/rdf-owl.md)) |
+| `packages/skos` | Eigene Begriffe als SKOS ausgeben, mit dem [Pfannkuchen-Streit](docs/integrations/skos.md) zum Ausprobieren |
 | `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, unter Apache-2.0 freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
 | weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung |
 | `apps/explorer` | Graph erkunden, Angaben lesen, Formular für Einschätzungen ausprobieren (`npm run dev:explorer`) |

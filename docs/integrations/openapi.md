@@ -29,4 +29,4 @@ Es gibt keinen Server mit einer Schnittstelle, nur Dateien. Nur diese werden bes
 
 ## Nächster Schritt
 
-Nach der Veröffentlichung die URLs und HTTP-Header auf GitHub Pages prüfen.
+Die Beschreibung mit einem weiteren Programm zum Abrufen erproben. Am 30.11.2026 lieferte GitHub Pages beide Dateien mit Status 200 als `application/json` aus.

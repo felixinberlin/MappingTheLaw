@@ -18,4 +18,4 @@ Ein Begriff ist nicht automatisch eine Verwaltungsleistung: Eine Frist oder ein 
 
 ## Nächster Schritt
 
-Die Datenseite für Release 0.1.0 bindet dieselben Metadaten ein, die im Download `dataset.json` stehen. Nach der Veröffentlichung den Verweis auf den Graph-Download prüfen.
+Prüfen, ob eine Suchmaschine die Angaben liest. Die Datenseite für Release 0.1.0 bindet dieselben Metadaten ein wie der Download `dataset.json`. Am 30.11.2026 stimmten beide veröffentlichten Dateien mit dem Build überein.
