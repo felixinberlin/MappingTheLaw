@@ -2,12 +2,19 @@
 import { fileURLToPath } from "node:url";
 import type { Plugin } from "vite";
 import { releaseToJsonLd } from "@mappingthelaw/open-data";
+import { toNTriples, toTurtle } from "@mappingthelaw/rdf";
+import { releaseToRdf, vocabularyGraph } from "@mappingthelaw/release-rdf";
+import { skosToGraph } from "@mappingthelaw/skos";
+import { pfannkuchen } from "../../../../fixtures/pfannkuchen/vocabulary.ts";
 import { releaseToSchemaOrg } from "@mappingthelaw/schema-org";
 import contract from "../../../../schemas/openapi/release.openapi.json" with { type: "json" };
 import { readExportRelease } from "../../../../scripts/read-export-release.ts";
 import { releaseFiles, releasePath, releaseVersion } from "./releaseLinks.js";
 
 const site = "https://felixinberlin.github.io/MappingTheLaw/";
+const contentTypes: Record<string, string> = {
+  html: "text/html", json: "application/json", ttl: "text/turtle", nt: "application/n-triples",
+};
 const json = (value: object) => JSON.stringify(value, null, 2) + "\n";
 
 function landingPage(metadata: string): string {
@@ -38,7 +45,10 @@ function landingPage(metadata: string): string {
     <ul>
       <li><a href="./graph.json" download>Graph als JSON-LD</a> mit Begriffen, Normen und Verbindungen</li>
       <li><a href="./dataset.json" download>Datensatzbeschreibung mit schema.org</a> im JSON-LD-Format</li>
-      <li><a href="../../../openapi.json" download>OpenAPI-Beschreibung</a> der beiden Download-Adressen</li>
+      <li><a href="../../../openapi.json" download>OpenAPI-Beschreibung</a> der beiden JSON-Downloads</li>
+      <li>Derselbe Graph als RDF: <a href="./graph.ttl" download>Turtle</a> (gut lesbar) oder
+        <a href="./graph.nt" download>N-Triples</a> (ein Tripel je Zeile)</li>
+      <li><a href="../../../vocabulary.ttl" download>Vokabular</a> mit Erklärungen der eigenen Begriffe</li>
     </ul>
     <p><a href="../../../#standards/json">So spielen die JSON-Standards zusammen</a></p>
     <p>Die Daten sind unter <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> verfügbar.</p>
@@ -57,10 +67,15 @@ export function releaseFilesPlugin(): Plugin {
       releaseUrl: site + releasePath + "/",
       downloadUrl: site + releaseFiles.graph,
     }));
+    const rdf = releaseToRdf(release);
     return {
       [releaseFiles.landing]: landingPage(dataset),
       [releaseFiles.graph]: json(releaseToJsonLd(release)),
       [releaseFiles.dataset]: dataset,
+      [releaseFiles.turtle]: toTurtle(rdf),
+      [releaseFiles.ntriples]: toNTriples(rdf),
+      [releaseFiles.vocabulary]: toTurtle(vocabularyGraph()),
+      [releaseFiles.pancakes]: toTurtle(skosToGraph(pfannkuchen)),
       [releaseFiles.contract]: json(contract),
     };
   }
@@ -81,7 +96,7 @@ export function releaseFilesPlugin(): Plugin {
         if (!url.startsWith(base)) return next();
         const file = url === base + releasePath + "/" ? releaseFiles.landing : url.slice(base.length);
         if (!Object.hasOwn(files, file)) return next();
-        const type = file.endsWith(".html") ? "text/html" : "application/json";
+        const type = contentTypes[file.slice(file.lastIndexOf(".") + 1)];
         response.setHeader("Content-Type", type + "; charset=utf-8");
         response.end(request.method === "HEAD" ? undefined : files[file]);
       });

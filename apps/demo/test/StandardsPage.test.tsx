@@ -7,6 +7,10 @@ import { readExportRelease } from "../../../scripts/read-export-release.ts";
 import { StandardsPage } from "../src/StandardsPage.js";
 import { standardsExports } from "../../../fixtures/synthetic-standards/exports.ts";
 import { STANDARD_LAYERS } from "../src/standards/data.js";
+import { toTurtle } from "@mappingthelaw/rdf";
+import { releaseToRdf } from "@mappingthelaw/release-rdf";
+import { findPancakes } from "../src/standards/pancakes.js";
+import { rdfExample } from "../src/standards/rdfExcerpt.js";
 import { jsonExample } from "../src/standards/jsonExample.js";
 import { releasePath } from "../src/standards/releaseLinks.js";
 import { standardsPageFromHash } from "../src/standards/routes.js";
@@ -62,7 +66,7 @@ describe("standards pages", () => {
       expect(html).toContain('href="./data/releases/0.1.0/"');
       expect(html).toContain('href="#standards/json"');
       expect(html).toContain(`href="./${file}"`);
-      expect(textOf(html)).toContain("Vorschau unabhängig geprüft");
+      expect(textOf(html)).toContain("Unabhängig geprüft");
     }
   });
 
@@ -80,9 +84,32 @@ describe("standards pages", () => {
     expect(textOf(html)).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
   });
 
+  it("shows an unchanged excerpt of graph.ttl and offers all RDF files", () => {
+    const directory = new URL(`../../../${releasePath}/`, import.meta.url).pathname;
+    expect(toTurtle(releaseToRdf(readExportRelease(directory)))).toContain(`\n${rdfExample}\n`);
+    expect(rdfExample).toContain(jsonExample["@id"]);
+    const html = renderToString(<StandardsPage page="s6" />);
+    for (const file of ["data/releases/0.1.0/graph.ttl", "data/releases/0.1.0/graph.nt", "vocabulary.ttl"]) expect(html).toContain(`href="./${file}"`);
+    expect(textOf(html)).toContain("offenen Fachstatus");
+    expect(textOf(html)).toContain("RDF zeigt nicht, ob eine Verbindung fachlich stimmt");
+    expect(textOf(html)).toContain("Unabhängig geprüft");
+  });
+
+  it("finds two separate pancakes for one word and never shows hidden labels", () => {
+    expect(findPancakes("Pfannkuchen").map(m => m.notation)).toEqual(["P1", "P2"]);
+    expect(findPancakes(" krapfen ").map(m => [m.notation, m.how])).toEqual([["P2", "bevorzugte Bezeichnung"]]);
+    expect(findPancakes("Eierkuchen").map(m => [m.notation, m.how])).toEqual([["P1", "andere Bezeichnung"]]);
+    expect(findPancakes("Pfankuchen").map(m => m.how)).toEqual(["verborgene Bezeichnung", "verborgene Bezeichnung"]);
+    expect(JSON.stringify(findPancakes("Balliner"))).not.toContain("Balliner");
+    for (const query of ["", "  ", "Torte"]) expect(findPancakes(query)).toEqual([]);
+    const text = textOf(renderToString(<StandardsPage page="s6" />));
+    for (const part of ["2 Treffer", "Das Beispiel ist erfunden", "Dasselbe Wort kann Verschiedenes bezeichnen", "nicht geheim"]) expect(text).toContain(part);
+    expect(text).not.toContain("Balliner");
+  });
+
   it("gives every download its own file name", () => {
     const found: string[] = [];
-    for (const page of ["s3", "s5", "s13", "json"]) {
+    for (const page of ["s3", "s5", "s6", "s13", "json"]) {
       const html = renderToString(<StandardsPage page={page} />);
       // Preact turns a bare `download` into the file name "true" in the browser.
       expect(html).not.toMatch(/\sdownload(?=[\s>])|download="(?:true)?"/);
@@ -91,7 +118,7 @@ describe("standards pages", () => {
         found.push(name!);
       }
     }
-    expect(found.sort()).toEqual(["dataset.json", "graph.json", "openapi.json", "openapi.json"]);
+    expect(found.sort()).toEqual(["dataset.json", "graph.json", "graph.nt", "graph.ttl", "openapi.json", "openapi.json", "pfannkuchen.ttl", "vocabulary.ttl"]);
   });
 
   it("puts the real XML case and the three FIM examples on their own pages", () => {

@@ -3,6 +3,8 @@ import { useEffect, useRef } from "preact/hooks";
 import lookup from "../../../docs/notes/federal-norm-lookup.json";
 import planUrl from "../../../docs/standards-plan.md?url&no-inline";
 import { JsonExplainer } from "./standards/JsonExplainer.js";
+import { PancakeDispute } from "./standards/PancakeDispute.js";
+import { RdfExample } from "./standards/RdfExample.js";
 import { SyntheticExample } from "./standards/SyntheticExample.js";
 import { ECOSYSTEM_GROUPS, STANDARD_LAYERS, STATUS_LABELS, WHAT_IS_MISSING, WHAT_WE_HAVE, type StatusKey } from "./standards/data.js";
 import { downloadName, releaseFiles, releasePath, releaseVersion } from "./standards/releaseLinks.js";
@@ -18,6 +20,12 @@ const releaseExamples: Record<string, { path: string; label: string }> = {
   S5: { path: releaseFiles.graph, label: "Graph als JSON-LD herunterladen" },
   S13: { path: releaseFiles.contract, label: "OpenAPI-Beschreibung herunterladen" },
 };
+/** The same graph as RDF, and the vocabulary that explains its terms. */
+const rdfFiles = [
+  { path: releaseFiles.turtle, label: "Graph als Turtle" },
+  { path: releaseFiles.ntriples, label: "Graph als N-Triples" },
+  { path: releaseFiles.vocabulary, label: "Vokabular" },
+];
 const standards = STANDARD_LAYERS.flatMap(layer => layer.items);
 const capabilityById: Record<string, string> = { S1: "cap-fim", S2: "cap-sssom", S4: "cap-eli", S9: "cap-exports" };
 
@@ -52,12 +60,20 @@ export function StandardsPage({ page = "" }: { page?: string }) {
               <a href={`./${releasePath}/`}>Zur Datenseite für Release {releaseVersion}</a>{" · "}
               <a href="#standards/json">So spielen die JSON-Standards zusammen</a>
             </p>}
+            {item.id === "S6" && <>
+              <RdfExample />
+              <ul>
+                {rdfFiles.map(file => <li key={file.path}><a href={`./${file.path}`} download={downloadName(file.path)}>{file.label} herunterladen</a></li>)}
+                <li><a href={`./${releasePath}/`}>Zur Datenseite für Release {releaseVersion}</a></li>
+              </ul>
+            </>}
             {item.id === "S2" && <SyntheticExample kind="mappings" />}
             {item.id === "S9" && <SyntheticExample kind="provenance" />}
             {item.id === "S4" && <p>
               Im amtlichen XML trägt der Paragraph die Kennung <code>{lookup.verified.sgb2_59.elementId}</code>.
             </p>}
           </section>
+          {item.id === "S6" && <PancakeDispute />}
           {comparison && (
             <section>
               <h2>Was ändert sich mit dem Standard?</h2>

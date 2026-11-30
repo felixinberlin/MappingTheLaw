@@ -7,7 +7,7 @@ export const STATUS_LABELS: Record<StatusKey, string> = {
   published: "Beispiele veröffentlicht",
   "verified-example": "Beispiel unabhängig geprüft",
   "verified-pilot": "Offline-Pilot geprüft",
-  "verified-build": "Vorschau unabhängig geprüft",
+  "verified-build": "Unabhängig geprüft",
   tested: "Lokal getestet",
   draft: "Entwurf",
   planned: "Geplant",
@@ -109,7 +109,7 @@ export const WHAT_IS_MISSING: OpenGate[] = [
   {
     title: "Ausstehende Formate & Veröffentlichung",
     detail:
-      "RDF/OWL (packages/rdf), SHACL (packages/shapes), SPARQL (queries/), CPSV-AP/CCCEV, LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
+      "SHACL (packages/shapes), SPARQL (queries/), CPSV-AP/CCCEV, LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
   },
 ];
 
@@ -155,15 +155,15 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         name: "JSON-LD",
         status: "verified-build",
         today: "Der JSON-LD-Exporter gibt qualifizierte Aussagen samt Prüfstand aus. RDFLib hat alle 668 Verbindungen von Release 0.1.0 geprüft.",
-        nextStep: "Den versionierten Download nach der Veröffentlichung auf GitHub Pages prüfen.",
+        nextStep: "Den Import in ein weiteres Graphwerkzeug erproben.",
         evolution: "Versionierter, öffentlich erreichbarer JSON-LD-Kontext (mit eigener Domain) -> direkter Austausch mit OO-LD (P6).",
       },
       {
         id: "S6",
         name: "RDF & OWL",
-        status: "planned",
-        today: "Geplant in packages/rdf; noch nicht als eigenständiges Paket umgesetzt.",
-        nextStep: "N-Triples- und Turtle-Writer mit kleinem mtl:-Vokabular bauen und Isomorphie-Vergleich zu JSON-LD mit RDFLib fahren.",
+        status: "verified-build",
+        today: "Turtle und N-Triples entstehen aus dem JSON-LD-Export. RDFLib findet in allen drei Formaten denselben Graphen. Das Vokabular erklärt alle eigenen Begriffe in den Exporten und enthält keine Regeln für rechtliche Schlüsse. Für eigene Begriffe gibt es einen SKOS-Export, der die Bezeichnungen prüft.",
+        nextStep: "Mit SHACL den Aufbau der RDF-Ausgabe prüfen.",
         evolution: "Gemeinsamer RDF-Writer (auch für PROV-O) -> Verknüpfung eigener Klassen mit ELI- und SKOS-Begriffen.",
       },
       {
@@ -171,7 +171,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         name: "schema.org",
         status: "verified-build",
         today: "Der Export beschreibt die Veröffentlichung als Dataset und ihre Begriffe als DefinedTermSet. Normen mit Link und Quellenstand erscheinen als Legislation.",
-        nextStep: "Die eingebetteten Metadaten und den Download nach der Veröffentlichung auf GitHub Pages prüfen.",
+        nextStep: "Prüfen, ob eine Suchmaschine die Angaben der Datenseite liest.",
         evolution: "Datensatz-Beschreibung -> strukturierte Auszeichnung je Norm- und Begriffsseite -> geprüfte FIM-Leistungen als GovernmentService.",
       },
       {
@@ -249,7 +249,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         name: "OpenAPI",
         status: "verified-build",
         today: "Die OpenAPI-Beschreibung definiert zwei GET-Adressen für die statischen JSON-LD-Downloads des Releases.",
-        nextStep: "Die beschriebenen Dateien nach der Veröffentlichung auf GitHub Pages abrufen und prüfen.",
+        nextStep: "Die Beschreibung mit einem weiteren Programm zum Abrufen erproben.",
         evolution: "Generierte Client-Typen für Drittprogramme, sobald ein konkreter Abnehmer eine feste Schnittstellenbeschreibung braucht.",
       },
     ],

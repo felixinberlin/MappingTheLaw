@@ -5,6 +5,10 @@ export const releaseFiles = {
   landing: `${releasePath}/index.html`,
   graph: `${releasePath}/graph.json`,
   dataset: `${releasePath}/dataset.json`,
+  turtle: `${releasePath}/graph.ttl`,
+  ntriples: `${releasePath}/graph.nt`,
+  vocabulary: "vocabulary.ttl",
+  pancakes: "examples/pfannkuchen.ttl",
   contract: "openapi.json",
 } as const;
 

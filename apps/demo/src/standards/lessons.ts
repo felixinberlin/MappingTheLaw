@@ -34,8 +34,8 @@ export const lessons: Readonly<Record<string, Lesson>> = {
   },
   S6: {
     purpose: "Aussagen mit gemeinsamen Kennungen beschreiben und Begriffe definieren.",
-    example: "RDF kann eine Aussage als Ressource mit Verweisen auf Begriff, Norm und Beleg darstellen. OWL kann ausdrücken, welche Typen und Eigenschaften zu diesem Vokabular gehören.",
-    links: [{ label: "Einführung in RDF beim W3C", href: "https://www.w3.org/TR/rdf11-primer/" }],
+    example: "RDF zerlegt den Graphen in kurze Aussagen aus drei Teilen. Jede Verbindung bleibt ein eigener Eintrag mit Richtung, Fundstelle und Fachstatus. Das OWL-Vokabular erklärt unsere Begriffe, etwa „Fachstatus“.",
+    links: [{ label: "Einführung in RDF beim W3C", href: "https://www.w3.org/TR/rdf11-primer/" }, { label: "SKOS-Referenz beim W3C", href: "https://www.w3.org/TR/skos-reference/" }],
   },
   S7: {
     purpose: "Prüfen, ob Graphdaten die erwartete Struktur haben.",
