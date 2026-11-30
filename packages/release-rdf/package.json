@@ -1,0 +1,28 @@
+{
+  "name": "@mappingthelaw/release-rdf",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A release as RDF, and a small vocabulary for its terms.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@mappingthelaw/open-data": "0.0.0",
+    "@mappingthelaw/package-text": "0.0.0",
+    "@mappingthelaw/rdf": "0.0.0"
+  }
+}

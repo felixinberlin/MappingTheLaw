@@ -11,6 +11,8 @@ sozialrecht-knowledge, and to the limits of its catalogue reader, which follow a
 importer written for jobcenter-hilfe.
 The same applies to the vocabulary term links in packages/term-links, moved from
 sozialrecht-knowledge (fimSchemaOrgAdapter.ts) and rebuilt for SSSOM 1.0.
+The RDF export in packages/rdf and packages/release-rdf was written anew after
+a comparison with the MIT-licensed AI Studio prototype.
 Third-party libraries in the built explorer (cytoscape, cytoscape-fcose,
 cose-base, layout-base, preact, all MIT) are listed with their licences in
 apps/explorer/src/third-party-licenses.txt.

@@ -26,7 +26,8 @@
     "votes:check": "npm run build -w @mappingthelaw/core --silent && node scripts/votes-check.mjs",
     "pretypecheck": "npm run build:packages --silent",
     "build:packages": "node scripts/build-packages.mjs",
-    "export:jsonld": "node scripts/export-jsonld.mjs"
+    "export:jsonld": "node scripts/export-jsonld.mjs",
+    "export:rdf": "node scripts/export-rdf.mjs"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
