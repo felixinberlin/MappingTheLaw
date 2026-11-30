@@ -1,0 +1,32 @@
+# OpenAPI
+
+> Stand 30.11.2026 · [Standardsplan (Englisch)](../standards-plan.md)
+
+## Was es dem Graphen bringt
+
+Beschreibt maschinenlesbar, welche Dateien eines Releases es gibt und wie sie aufgebaut sind.
+
+## Stand
+
+Der Build stellt `openapi.json` und zwei statische GET-Adressen für Release 0.1.0 bereit.
+
+| Pfad relativ zur Website | Antwort |
+| --- | --- |
+| `data/releases/0.1.0/graph.json` | Qualifizierter Graph als JSON-LD |
+| `data/releases/0.1.0/dataset.json` | schema.org-Datensatzbeschreibung als JSON-LD |
+
+Beide Dateien werden als `application/json` ausgeliefert. Die JSON-LD-Kontexte stehen in den Dateien.
+Die Datenseite unter `data/releases/0.1.0/` verlinkt die Downloads und bindet die Datensatzbeschreibung in HTML ein.
+
+Nach `npm run build` prüft `uv run schemas/openapi/verify.py` die fertige OpenAPI-Datei mit einem unabhängigen Werkzeug.
+`npm test` ruft die beiden Dateien eines lokalen Builds unter einem Website-Unterpfad ab und prüft ihre JSON-Schemas.
+
+Wie die JSON-Standards an einer Verbindung zusammenspielen, zeigt die Demo unter `#standards/json`.
+
+## Grenzen
+
+Es gibt keinen Server mit einer Schnittstelle, nur Dateien. Nur diese werden beschrieben.
+
+## Nächster Schritt
+
+Nach der Veröffentlichung die URLs und HTTP-Header auf GitHub Pages prüfen.
