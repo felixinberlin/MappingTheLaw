@@ -79,10 +79,10 @@ export const WHAT_WE_HAVE: PresentCapability[] = [
   },
   {
     id: "cap-exports",
-    title: "Herkunft, offene Exporte & Referenzanwendung (PROV-O, open-data, ./reference/)",
+    title: "Herkunft & Referenzanwendung (PROV-O, ./reference/)",
     status: "tested",
     summary:
-      "PROV-O-Turtle-Export für Quellen und Stimmen (npm run export:prov), offene Exporte (CSV, JSON-LD, Cypher in packages/open-data, lokal gegen Release 0.1.0 getestet) sowie die statische Referenzanwendung, die bei offenem Fachstatus bewusst keine Anspruchsantwort gibt.",
+      "PROV-O-Turtle-Export für Quellen und Stimmen (npm run export:prov). RDFLib prüft das synthetische Stimmenbeispiel. Die Referenzanwendung zeigt, wie sich ein offener Fachstatus bei der Nutzung des Graphen auswirkt.",
     link: { href: "./reference/", label: "Referenzanwendung öffnen" },
   },
 ];
@@ -91,7 +91,7 @@ export const WHAT_IS_MISSING: OpenGate[] = [
   {
     title: "Unabhängige Prüfung durch fremde Werkzeuge (E26)",
     detail:
-      "Läufe mit externen Werkzeugen (sssom-py, RDFLib, pySHACL, lokaler Neo4j-Import) stehen noch aus. Erst nach einem unabhängigen Gegentest gilt ein Export als extern bestätigt statt nur als lokal getestet.",
+      "sssom-py und RDFLib lesen die Downloads des synthetischen Beispiels. Prüfungen mit pySHACL und ein lokaler Neo4j-Import stehen noch aus.",
   },
   {
     title: "Rechte, Zugang & weitere Gesetze (E25 & RIS)",
@@ -137,7 +137,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         name: "SSSOM",
         status: "tested",
         today: "Deterministischer SSSOM-1.0-TSV-Export und -Parser in packages/term-links; skos:exactMatch bleibt ohne menschliche Prüfung gesperrt.",
-        nextStep: "Unabhängige Prüfung des TSV-Exports mit sssom-py (E26) und erste echte fachlich geprüfte Begriffszuordnung.",
+        nextStep: "Das synthetische Beispiel ist mit sssom-py geprüft. Als Nächstes folgt eine echte fachlich geprüfte Begriffszuordnung.",
         evolution: "Prüfschlange für Zuordnungen -> Import fremder Mappings als Vorschläge -> Warnung bei Versionswechsel verknüpfter Vokabulare.",
       },
     ],
@@ -150,8 +150,8 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S5",
         name: "JSON-LD",
-        status: "tested",
-        today: "Lokaler JSON-LD-Exporter in packages/open-data, der qualifizierte Aussagen samt Prüfstand ausgibt.",
+        status: "planned",
+        today: "Ein öffentlicher JSON-LD-Export ist vorgesehen.",
         nextStep: "Offline-Test mit einem unabhängigen JSON-LD-Parser: alle 668 Relationen mit Richtung und Status ohne direkte Faktentripel.",
         evolution: "Versionierter, öffentlich erreichbarer JSON-LD-Kontext (mit eigener Domain) -> direkter Austausch mit OO-LD (P6).",
       },
@@ -213,8 +213,8 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S11",
         name: "Neo4j / Cypher",
-        status: "tested",
-        today: "Lokaler Cypher-Exporter in packages/open-data, gegen Release 0.1.0 getestet.",
+        status: "planned",
+        today: "Ein öffentlicher Cypher-Export ist vorgesehen.",
         nextStep: "Idempotenten Doppel-Import in einer lokalen Neo4j-Testinstanz fahren (262 Begriffe, 186 Normen, 668 Relationen samt Status).",
         evolution: "Dokumentierte Beispiel-Queries für Pfadanalysen -> optionale Zusatzdatei für geprüfte FIM-Leistungsknoten.",
       },
@@ -230,7 +230,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         name: "PROV-O & Versionierung",
         status: "tested",
         today: "npm run export:prov erzeugt PROV-O-Turtle für Quellen und Stimmen; Release 0.1.0 enthält noch keine Fachstimmen.",
-        nextStep: "Exporter in packages/prov kapseln und mit einem unabhängigen RDF-Parser sowie synthetischen Streitfällen testen.",
+        nextStep: "RDFLib prüft den synthetischen Stimmenverlauf. Als Nächstes den Exporter in packages/prov kapseln.",
         evolution: "Durchgängige Herkunftskette auch für FIM, ELI und SSSOM -> signierte Releases (E7) -> optionale Zeitstempel (P9).",
       },
       {

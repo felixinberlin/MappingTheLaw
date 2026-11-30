@@ -2,6 +2,8 @@ import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import { buildReferencePage } from "../reference/src/page.ts";
 
+import { syntheticStandards } from "../../fixtures/synthetic-standards/vite-plugin.ts";
+
 function referencePage(): Plugin {
   const document = () => buildReferencePage({ siteNavigation: true });
   return {
@@ -31,7 +33,7 @@ function referencePage(): Plugin {
 // JSX like Jobcenter-Hilfe: Preact's automatic runtime, no extra plugin.
 export default defineConfig({
   oxc: { jsx: { runtime: "automatic", importSource: "preact" } },
-  plugins: [referencePage()],
+  plugins: [referencePage(), syntheticStandards()],
   // Relative asset paths, so the build works under any path, e.g. GitHub Pages /MappingTheLaw/.
   base: "./",
   build: {

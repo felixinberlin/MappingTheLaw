@@ -7,6 +7,7 @@ import { FimPage } from "./fim/FimPage.js";
 import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
 import { sample } from "./sample/index.js";
+import { standardsPageFromHash } from "./standards/routes.js";
 import { StartPage } from "./StartPage.js";
 import licensesUrl from "@mappingthelaw/explorer/third-party-licenses.txt?url&no-inline";
 import "@mappingthelaw/theme/theme.css";
@@ -17,8 +18,8 @@ import "@mappingthelaw/vote-form/vote-form.css";
 
 /** The explorer page of the same site. */
 export const EXPLORER_URL = "./explorer/";
-function StandardsRoute() {
-  const [Page, setPage] = useState<ComponentType>();
+function StandardsRoute({ page }: { page: string }) {
+  const [Page, setPage] = useState<ComponentType<{ page: string }>>();
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     let active = true;
@@ -28,15 +29,18 @@ function StandardsRoute() {
     );
     return () => { active = false; };
   }, []);
-  return Page ? <Page /> : (
-    <p role="status">{failed ? "Der Standardsplan konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Der Standardsplan wird geladen …"}</p>
+  return Page ? <Page page={page} /> : (
+    <>
+      <h1 tabIndex={-1}>Standards und Anbindungen</h1>
+      <p role="status">{failed ? "Die Standardsseite konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Die Standardsseite wird geladen …"}</p>
+    </>
   );
 }
 
 export type Route = "start" | "paket" | "diagramm" | "fim" | "standards";
 
 export function routeFromHash(hash: string): Route {
-  if (hash === "#standards") return "standards";
+  if (standardsPageFromHash(hash) !== undefined) return "standards";
   const page = pageOfHash(hash);
   return page === "paket" || page === "diagramm" || page === "fim" ? page : "start";
 }
@@ -73,7 +77,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
       firstRender.current = false;
       return;
     }
-    if (target) return; // The list moves the focus to what the address names.
+    if (target || route === "standards") return; // The list moves the focus to what the address names.
     window.scrollTo(0, 0);
     main.current?.querySelector<HTMLElement>("h1")?.focus();
   }, [route]);
@@ -100,12 +104,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
         {route === "paket" && <PackageView key={`${describeKey(source)}${hash}`} sample={source.graph} target={target} links={links} explorerUrl={EXPLORER_URL} />}
         {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
         {route === "fim" && <FimPage explorerUrl={EXPLORER_URL} />}
-        {route === "standards" && (
-          <>
-            <h1 tabIndex={-1}>Standards und Anbindungen</h1>
-            <StandardsRoute />
-          </>
-        )}
+        {route === "standards" && <StandardsRoute page={standardsPageFromHash(hash) ?? ""} />}
         {route === "start" && (
           <>
             <StartPage explorerUrl={EXPLORER_URL} />

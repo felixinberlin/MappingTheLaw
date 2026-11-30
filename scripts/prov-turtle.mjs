@@ -75,9 +75,14 @@ export function renderProvenance(votes, ledger, origins) {
     ));
     triple(voteNode, "mtl:choice", JSON.stringify(vote.choice));
     triple(voteNode, "mtl:sequence", String(sequence));
-    triple(voteNode, "mtl:gitCommit", JSON.stringify(checked(origin.commit, /^(?:[0-9a-f]{40}|[0-9a-f]{64})$/, "Git commit")));
+    if (origin.synthetic === true) {
+      triple(voteNode, "mtl:synthetic", '"true"^^xsd:boolean');
+      triple(voteNode, "mtl:timeSource", '"synthetic-fixture"');
+    } else {
+      triple(voteNode, "mtl:gitCommit", JSON.stringify(checked(origin.commit, /^(?:[0-9a-f]{40}|[0-9a-f]{64})$/, "Git commit")));
+      triple(voteNode, "mtl:timeSource", '"git-committer"');
+    }
     triple(voteNode, "prov:generatedAtTime", JSON.stringify(time) + "^^xsd:dateTime");
-    triple(voteNode, "mtl:timeSource", '"git-committer"');
     if (vote.citation !== undefined) {
       if (!object(vote.citation)) throw new Error("Invalid vote citation.");
       const { fundstelle, quellenstand, normKey } = vote.citation;

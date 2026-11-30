@@ -3,70 +3,70 @@ import { renderToString } from "preact-render-to-string";
 import { describe, expect, it } from "vitest";
 import { App, routeFromHash } from "../src/App.js";
 import { StandardsPage } from "../src/StandardsPage.js";
+import { standardsExports } from "../../../fixtures/synthetic-standards/exports.ts";
 import { STANDARD_LAYERS } from "../src/standards/data.js";
+import { standardsPageFromHash } from "../src/standards/routes.js";
 
 const textOf = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
-describe("standards page", () => {
-  const appHtml = renderToString(<App initialRoute="standards" />);
-  const html = renderToString(<StandardsPage />);
-  const text = textOf(html);
+describe("standards pages", () => {
+  const overview = renderToString(<StandardsPage />);
 
-  it("has its own route and marks Standards in the navigation", () => {
+  it("links from the overview to all 14 educational pages", () => {
+    const app = renderToString(<App initialRoute="standards" />);
+    expect(app).toMatch(/href="#standards"[^>]*aria-current="page"/);
     expect(routeFromHash("#standards")).toBe("standards");
-    expect(appHtml).toMatch(/href="#standards"[^>]*aria-current="page"/);
-    expect(appHtml).toContain("Standards und Anbindungen");
-  });
-
-  it("covers what we have, what is missing, evolution, proofs, and ecosystem connections", () => {
-    for (const heading of [
-      "Was wir heute schon haben",
-      "Was noch fehlt und welche Grenzen gelten",
-      "Ausbaupfad je Standard (4 Schichten)",
-      "Konkrete Nachweise zum Nachprüfen",
-      "Verbindungen zu anderen Systemen und Rechtsdatenbanken",
-    ]) {
-      expect(text).toContain(heading);
+    const items = STANDARD_LAYERS.flatMap(layer => layer.items);
+    expect(items).toHaveLength(14);
+    for (const { id, name } of items) {
+      const page = id.toLowerCase();
+      const hash = `#standards/${page}`;
+      expect(overview).toContain(`href="${hash}"`);
+      expect(routeFromHash(hash)).toBe("standards");
+      expect(standardsPageFromHash(hash)).toBe(page);
+      const html = renderToString(<StandardsPage page={page} />);
+      const text = textOf(html);
+      for (const heading of [name, "Ein Beispiel", "Stand im Projekt", "Weiterlesen"]) {
+        expect(text.replaceAll("&amp;", "&")).toContain(heading);
+      }
+      expect(html).toContain('href="#standards"');
+      expect(text).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
     }
+    expect(overview).not.toContain("Geänderte Relation");
+    expect(routeFromHash("#standards/s15")).toBe("start");
   });
 
-  it("lists all 14 standards with honest status labels and no promise or verified claims", () => {
-    const ids = STANDARD_LAYERS.flatMap((layer) => layer.items.map((item) => item.id));
-    expect(ids).toHaveLength(14);
-    for (let i = 1; i <= 14; i += 1) {
-      expect(ids).toContain(`S${i}`);
-      expect(html).toContain(`<code>S${i}</code>`);
+  it("puts the real XML case and the three FIM examples on their own pages", () => {
+    const eli = renderToString(<StandardsPage page="s4" />);
+    expect(eli).toContain('href="./explorer/#norm=sgb2_59"');
+    expect(eli).toContain("art-z59.html");
+    expect(eli).toContain("71 SGB-II-Normen");
+    expect(eli).toContain("156 Artikel");
+    expect(renderToString(<StandardsPage page="s1" />)).toContain('href="#fim"');
+  });
+
+  it("puts each synthetic example and download on its corresponding page", () => {
+    const { provenance, mappingsTsv } = standardsExports();
+    const prov = renderToString(<StandardsPage page="s9" />);
+    const sssom = renderToString(<StandardsPage page="s2" />);
+    expect(prov).toContain("Alle Prüfungen und Abstimmungen sind simuliert.");
+    expect(prov).toContain("Geänderte Relation");
+    expect(textOf(prov)).toMatch(/Simulierter Fachstatus:\s+Offen/);
+    expect(prov).toContain(encodeURIComponent(provenance));
+    expect(prov).not.toContain(encodeURIComponent(mappingsTsv));
+    expect(sssom).toContain("skos:closeMatch");
+    expect(sssom).toContain("simuliert geprüft");
+    expect(sssom).toContain(encodeURIComponent(mappingsTsv));
+    expect(sssom).not.toContain(encodeURIComponent(provenance));
+  });
+
+  it("keeps open questions and linked projects one click from the overview", () => {
+    expect(overview).toContain('href="#standards/projekte"');
+    expect(routeFromHash("#standards/projekte")).toBe("standards");
+    const projects = renderToString(<StandardsPage page="projekte" />);
+    for (const text of ["Offene Fragen", "Jobcenter-Hilfe", "Graph Studio", "NeuRIS", "Open Legal Data",
+      "Law in Progress", "GovData", "FörderFunke", "OO-LD", "OpenFisca", "GETTSIM", "Zeitwerk"]) {
+      expect(projects).toContain(text);
     }
-    expect(text).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
-  });
-
-  it("includes concrete ELI, SGB II pilot, SSSOM, FIM, and reference links", () => {
-    expect(html).toContain('href="./explorer/#norm=sgb2_59"');
-    expect(html).toContain("art-z59.html");
-    expect(text).toContain("71 SGB-II-Normen");
-    expect(text).toContain("156 Artikel");
-    expect(text).toContain("@mappingthelaw/term-links");
-    expect(text).toContain("skos:closeMatch");
-    expect(html).toContain('href="#fim"');
-    expect(html).toContain('href="./reference/"');
-  });
-
-  it("names connected systems and legal databases without broken in-page anchors", () => {
-    for (const target of [
-      "Jobcenter-Hilfe",
-      "Graph Studio",
-      "NeuRIS",
-      "Open Legal Data",
-      "Law in Progress",
-      "GovData",
-      "FörderFunke",
-      "OO-LD",
-      "OpenFisca",
-      "GETTSIM",
-      "Zeitwerk",
-    ]) {
-      expect(text).toContain(target);
-    }
-    expect(html).not.toMatch(/href="#standards-/);
   });
 });
