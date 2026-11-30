@@ -207,7 +207,7 @@ const snapshot = {
   package: values.package ?? (values.all ? "Gesamter Graph" : "Mitwirkung 1"),
   scope: values.scope ?? (values.all ? `${normKeys.length} Paragraphen` : "§§ 60–67 SGB I"),
   knownAt: relationsFile.knownAt,
-  source: { repository: "knowledge (private)", commit: sourceCommit },
+  source: { repository: "Mapping the Law source snapshot", commit: sourceCommit },
   note: "Alle Bewertungen stammen aus Modellrunden oder aus der Sichtung durch das Projekt. Fachleute haben diese Verbindungen noch nicht geprüft.",
   concepts,
   norms: normsOut,

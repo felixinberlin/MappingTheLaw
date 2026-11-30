@@ -448,10 +448,12 @@ h1 {
   white-space: nowrap;
 }
 
-.standards-badge-published {
-  border-color: var(--color-accent);
-  background: var(--color-accent-soft);
-  color: var(--color-accent-strong);
+.standards-badge-published,
+.standards-badge-verified-example,
+.standards-badge-verified-pilot {
+  border-color: #559466;
+  background: #dcfce7;
+  color: #14532d;
 }
 
 .standards-badge-tested {

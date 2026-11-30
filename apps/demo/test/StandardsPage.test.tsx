@@ -26,7 +26,7 @@ describe("standards pages", () => {
       expect(standardsPageFromHash(hash)).toBe(page);
       const html = renderToString(<StandardsPage page={page} />);
       const text = textOf(html);
-      for (const heading of [name, "Ein Beispiel", "Stand im Projekt", "Weiterlesen"]) {
+      for (const heading of [name, "Ein Beispiel", "Ohne Standard", "Mit Standard", "Andere Projekte", "Stand im Projekt", "Weiterlesen"]) {
         expect(text.replaceAll("&amp;", "&")).toContain(heading);
       }
       expect(html).toContain('href="#standards"');
@@ -34,6 +34,18 @@ describe("standards pages", () => {
     }
     expect(overview).not.toContain("Geänderte Relation");
     expect(routeFromHash("#standards/s15")).toBe("start");
+  });
+
+  it("limits positive badges to published examples and completed example or pilot checks", () => {
+    for (const [page, label] of [
+      ["s1", "Beispiele veröffentlicht"],
+      ["s2", "Beispiel unabhängig geprüft"],
+      ["s4", "Offline-Pilot geprüft"],
+      ["s9", "Beispiel unabhängig geprüft"],
+      ["s7", "Geplant"],
+    ]) {
+      expect(textOf(renderToString(<StandardsPage page={page} />))).toContain(label);
+    }
   });
 
   it("puts the real XML case and the three FIM examples on their own pages", () => {
@@ -64,7 +76,7 @@ describe("standards pages", () => {
     expect(overview).toContain('href="#standards/projekte"');
     expect(routeFromHash("#standards/projekte")).toBe("standards");
     const projects = renderToString(<StandardsPage page="projekte" />);
-    for (const text of ["Offene Fragen", "Jobcenter-Hilfe", "Graph Studio", "NeuRIS", "Open Legal Data",
+    for (const text of ["Offene Fragen", "NeuRIS", "Open Legal Data",
       "Law in Progress", "GovData", "FörderFunke", "OO-LD", "OpenFisca", "GETTSIM", "Zeitwerk"]) {
       expect(projects).toContain(text);
     }

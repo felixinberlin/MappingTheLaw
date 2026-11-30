@@ -5,6 +5,7 @@ import planUrl from "../../../docs/standards-plan.md?url&no-inline";
 import { SyntheticExample } from "./standards/SyntheticExample.js";
 import { ECOSYSTEM_GROUPS, STANDARD_LAYERS, STATUS_LABELS, WHAT_IS_MISSING, WHAT_WE_HAVE, type StatusKey } from "./standards/data.js";
 import { lessons } from "./standards/lessons.js";
+import { tradeoffs } from "./standards/tradeoffs.js";
 
 function StatusBadge({ status }: { status: StatusKey }) {
   return <span class={`standards-badge standards-badge-${status}`}>{STATUS_LABELS[status]}</span>;
@@ -16,6 +17,7 @@ const capabilityById: Record<string, string> = { S1: "cap-fim", S2: "cap-sssom",
 export function StandardsPage({ page = "" }: { page?: string }) {
   const item = standards.find(entry => entry.id.toLowerCase() === page);
   const lesson = item && lessons[item.id];
+  const comparison = item && tradeoffs[item.id];
   const capability = item && WHAT_WE_HAVE.find(entry => entry.id === capabilityById[item.id]);
   const title = item?.name ?? (page === "projekte" ? "Projekte und offene Fragen" : "Standards und Anbindungen");
   const heading = useRef<HTMLHeadingElement>(null);
@@ -42,6 +44,16 @@ export function StandardsPage({ page = "" }: { page?: string }) {
               Im amtlichen XML trägt der Paragraph die Kennung <code>{lookup.verified.sgb2_59.elementId}</code>.
             </p>}
           </section>
+          {comparison && (
+            <section>
+              <h2>Was ändert sich mit dem Standard?</h2>
+              <dl class="standards-meta">
+                <div><dt>Ohne Standard</dt><dd>{comparison.without}</dd></div>
+                <div><dt>Mit Standard</dt><dd>{comparison.with}</dd></div>
+                <div><dt>Andere Projekte</dt><dd>{comparison.consumers}</dd></div>
+              </dl>
+            </section>
+          )}
           <section>
             <h2>Stand im Projekt</h2>
             <p>{capability?.summary ?? item.today}</p>

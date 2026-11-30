@@ -1,8 +1,8 @@
 # Wie die Modellbewertungen entstanden sind
 
-> **Stand: 28.11.2026, Daten aus `knowledge` mit knownAt 23.11.2026.** Diese Seite beschreibt, was Fachleute vor sich haben, wenn sie eine Verbindung prüfen: einen Entwurf aus Runden mit Sprachmodell-Agenten. **Übereinstimmung von Modellen ist keine Fachprüfung.** Sie zeigt, wo eine Prüfung wahrscheinlich schnell geht und wo sie am meisten bringt.
+> **Stand: 28.11.2026, Daten aus dem Ausgangsbestand mit knownAt 23.11.2026.** Diese Seite beschreibt, was Fachleute vor sich haben, wenn sie eine Verbindung prüfen: einen Entwurf aus Runden mit Sprachmodell-Agenten. **Übereinstimmung von Modellen ist keine Fachprüfung.** Sie zeigt, wo eine Prüfung wahrscheinlich schnell geht und wo sie am meisten bringt.
 
-Quelle ist das private Wissens-Repository `knowledge` des Maintainers: das Bewertungsprofil und die Rundendaten in `content/semantic/graph/relations.json`, die Profile in `content/semantic/graph-profiles.json`, die Regeln in `src/knowledge/agentConsensus.ts` und `src/knowledge/weightedTruth.ts`. Begriffe wie „Verbindung“ und „Modellbewertung“ erklärt das [Datenmodell](data-model.md).
+Die veröffentlichten Bewertungen beruhen auf einem mit festem Stand ausgewerteten Satz von Modellrunden. Begriffe wie „Verbindung“ und „Modellbewertung“ erklärt das [Datenmodell](data-model.md).
 
 ## Kurz gesagt
 
@@ -49,18 +49,18 @@ Der Wert 0,8 für `ALMOST_TRUE` ist eine feste Marke, **keine Wahrscheinlichkeit
 
 **Veraltet (`STALE`).** Jede Stimme hält fest, wie die beiden Enden der Verbindung beim Abstimmen aussahen. Ändert sich danach der Text eines Begriffs oder einer Norm, gilt die Stimme als veraltet. Seit dem 11.11.2026 betrifft das nur Aufgaben, deren Begriff oder Norm sich wirklich geändert hat, nicht mehr alle.
 
-**Ausgeschlossen (`quarantined`).** 88 Antworten aus einem Antwortpaket von gemini-agent wurden aus der Runde herausgenommen und zählen nicht. Den Grund dokumentiert `knowledge` bei seinen Zweitmeinungen; hier ist er nicht nachgeprüft.
+**Ausgeschlossen (`quarantined`).** 88 Antworten aus einem Antwortpaket von gemini-agent wurden aus der Runde herausgenommen und zählen nicht. Der Grund für den Ausschluss wurde hier nicht unabhängig geprüft.
 
 ### 2. Die gewichtete Fassung
 
-Der Graph, den Mapping the Law zeigt, folgt dem Profil `agents-best-sharp` (eines von acht Profilen in `knowledge`). Es rechnet alle Stimmen gewichtet zusammen:
+Der Graph, den Mapping the Law zeigt, folgt dem Profil `agents-best-sharp` (eines von acht Profilen im Ausgangsbestand). Es rechnet alle Stimmen gewichtet zusammen:
 
 - **Gewicht eines Agenten** = Stärke × Aktualität × Abschlag bei gleichem Anbieter × Faktor. Stärke: Stufe 1 = 1, Stufe 2 = 1,5, Stufe 3 = 2. Aktualität: die älteste Runde zählt 0,8, die neueste 1,2. Zwei Agenten desselben Anbieters zählen nicht als zwei unabhängige Meinungen (Abschlag 0,75). Die Gewichte liegen damit zwischen 0,9 (luna-agent) und 2,29 (studio-agent).
 - **Sicherheit:** „hoch“ zählt voll, „mittel“ 0,8, „niedrig“ 0,5.
 - **Aufnahme:** Eine Verbindung kommt in den Graphen, wenn ihr gewichteter Wert mindestens **0,6** erreicht, mindestens **drei** Agenten geantwortet haben und das Gewicht der Antworten mindestens 3 beträgt.
 - **Veraltete Stimmen** zählen mit halbem Gewicht.
 - **Schärfere Beziehungsarten** (`carryOtherPredicate`): Wird ein Agent zu „A hängt zusammen mit B“ gefragt und antwortet „anders: setzt voraus“, zählt diese Antwort als Zustimmung für „A setzt B voraus“. Deshalb stehen bei manchen Verbindungen Antworten der Form „anders: <genau diese Beziehungsart>“: Das sind **Zustimmungen aus einer Nachbarfrage**, keine Gegenvorschläge.
-- **Bänder:** ab 0,85 heißt eine Verbindung in `knowledge` `verified`, ab 0,6 `supported`, ab 0,3 `uncertain`. Mapping the Law nennt das obere Band `model_high`, weil „verified“ nach einer Fachprüfung klingt.
+- **Bänder:** ab 0,85 heißt eine Verbindung im Ausgangsbestand `verified`, ab 0,6 `supported`, ab 0,3 `uncertain`. Mapping the Law nennt das obere Band `model_high`, weil „verified“ nach einer Fachprüfung klingt.
 
 Der Wert ordnet Verbindungen danach, wie viel Modellunterstützung sie haben. Er ist keine Wahrscheinlichkeit und keine Rechtsprüfung.
 
@@ -82,7 +82,7 @@ Der Wert ordnet Verbindungen danach, wie viel Modellunterstützung sie haben. Er
 
 ## Nicht nachgeprüfte Angaben
 
-Diese Angaben stehen so in `knowledge`, sind hier aber nicht unabhängig nachvollzogen:
+Diese Angaben stehen so im Ausgangsbestand, sind hier aber nicht unabhängig nachvollzogen:
 
 - der Grund für den Ausschluss der 88 gemini-Antworten;
 - die genaue Herkunft der Gewichte einzelner Agenten (die Formel ist dokumentiert; die Einzelwerte sind übernommen);

@@ -10,6 +10,5 @@
 | [reviewer-guide.md](reviewer-guide.md) | Einstieg für freiwillige Fachleute mit Übungseinwänden und amtlichen Fundstellen |
 | [integrations/fim.md](integrations/fim.md) | FIM: Nutzen für den Graphen, Funktionsweise, drei Beispiele, Grenzen und Anleitung für die Kommandozeile |
 | [interface.md](interface.md) | Oberfläche: Grundsätze und zwei Bildschirme als Skizze |
-| [agent-prompts.md](agent-prompts.md) | Arbeitsaufträge für parallel arbeitende Coding-Agenten, nach Wellen geordnet |
 
 Regeln für Beiträge: [CONTRIBUTING.md](../CONTRIBUTING.md). Regeln für Coding-Agenten: [AGENTS.md](../AGENTS.md).

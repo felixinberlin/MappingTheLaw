@@ -30,7 +30,7 @@ Die Grundsicherung für Arbeitsuchende (SGB II) mit den angrenzenden Regeln aus 
 
 - Keine Rechtsberatung im Einzelfall und kein Ersatz für Beratungsstellen.
 - Keine Fallverwaltung und kein Ort für echte Bescheide oder personenbezogene Daten.
-- Kein Produkt eines einzelnen Anbieters. Anwendungen wie Jobcenter-Hilfe sind Nutzer der Releases, getrennt finanziert und ohne Vorrecht.
+- Kein Produkt eines einzelnen Anbieters. Anwendungen erhalten gleichberechtigten Zugang zu den Releases.
 
 ## Woran wir Erfolg messen
 

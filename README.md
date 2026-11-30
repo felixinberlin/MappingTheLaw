@@ -40,7 +40,7 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 - **Offene Standards.** Normverweise sollen auf ELI-Kennungen und Akoma Ntoso abgebildet werden, die Daten auf dokumentierte JSON-Schemas.
 - **Ohne proprietäre Dienste.** Der Kern läuft lokal und deterministisch, ohne Cloud-Konto und ohne KI. KI-Unterstützung bleibt optional und austauschbar.
 - **Keine echten Falldaten.** Beispiele und Tests sind synthetisch.
-- **Gleicher Zugang.** Jede Anwendung kann die Releases nutzen, auch kommerzielle. Jobcenter-Hilfe ist ein Demonstrator unter mehreren, kein Sonderfall.
+- **Gleicher Zugang.** Jede Anwendung kann die Releases nutzen, auch kommerzielle.
 
 ## Aufbau
 
@@ -51,7 +51,7 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `data/` | Versionierte Graph-Releases, nach Rechteprüfung, und drei Beispiele für Verknüpfungen mit FIM |
 | `packages/fim`, `packages/fim-examples` | Verbindung zu FIM, dem Katalog der Verwaltungsleistungen, über gemeinsame Paragraphen ([Anleitung](docs/integrations/fim.md)) |
 | `packages/term-links`, `legaldocml`, `eli` | SSSOM-1.0-Begriffszuordnungen sowie Offline-Parser und -Resolver für LegalDocML.de / ELI |
-| `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, aus Jobcenter-Hilfe übernommen und freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
+| `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, unter Apache-2.0 freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
 | weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung |
 | `apps/explorer` | Graph erkunden, Angaben lesen, Formular für Einschätzungen ausprobieren (`npm run dev:explorer`) |
 | `apps/reference` | Statische [Referenzanwendung](docs/roadmap.md#m7-referenzanwendung) mit Enthaltung und Quellenangaben |

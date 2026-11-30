@@ -1,6 +1,6 @@
 # Vorprüfung der Datenrechte
 
-Stand 28.11.2026. Geprüft wurden 1.609 versionierte Dateien unter `content/semantic` und `content/trust` in `knowledge` bei Revision `6a38b82427c52fec512647b202b95673597425df`. Diese Vorprüfung bereitet E8 vor. Die Freigabe erfolgt je Bestand und Feld nach der Sichtung.
+Stand 28.11.2026. Geprüft wurden 1.609 versionierte Dateien des ursprünglichen Graph- und Prüfbestands. Diese Vorprüfung bereitet E8 vor. Die Freigabe erfolgt je Bestand und Feld nach der Sichtung.
 
 ## Umfang und Treffer
 

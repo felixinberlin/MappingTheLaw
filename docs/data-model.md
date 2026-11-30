@@ -2,7 +2,7 @@
 
 > **Stand: 28.11.2026.** Ein Glossar, damit Fachleute, Entwicklerinnen und Coding-Agenten dieselben Wörter benutzen. Es erklärt, was die Dinge bedeuten und wo sie heute stehen. Das formale Austauschformat steht als Entwurf in [`schemas/`](../schemas/README.md) ([Roadmap M1](roadmap.md#m1-werkzeug-und-austauschformat)).
 
-Jeder Eintrag sagt, wo der Begriff **heute** vorkommt: in `knowledge` (dem privaten Wissens-Repository des Maintainers, aus dem die Daten stammen), in der Demo (`apps/demo`) oder nur in der Dokumentation. Zahlen beziehen sich auf `knowledge`, Stand 23.11.2026.
+Jeder Eintrag sagt, wo der Begriff **heute** vorkommt: im Ausgangsbestand, in der Demo (`apps/demo`) oder nur in der Dokumentation. Zahlen beziehen sich auf den Ausgangsbestand, Stand 23.11.2026.
 
 ## Überblick
 
@@ -29,7 +29,7 @@ Ein Rechtsbegriff, ein Dokument oder ein Verfahrensschritt, z. B. „Versagung /
 { "id": "DEC_REFUSAL_SGBI_66", "label": "Versagung / Entziehung", "definition": "…", "paragraphs": ["66"] }
 ```
 
-Heute: `knowledge` (386 Begriffe), Demo (18 im Prüfpaket „Mitwirkung“).
+Heute: Ausgangsbestand (386 Begriffe), Demo (18 im Prüfpaket „Mitwirkung“).
 
 ### Norm
 
@@ -39,7 +39,7 @@ Eine gesetzliche Vorschrift mit amtlichem Link und **Quellenstand**, dem Tag, an
 { "paragraph": "66", "citation": "§ 66 Abs. 1, 3 SGB I", "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html", "checkedAt": "2026-10-16" }
 ```
 
-Heute: `knowledge` (Normen mit `geprueftAm`; 143 Paragraphen sind Begriffen zugeordnet), Demo (9).
+Heute: Ausgangsbestand (Normen mit `geprueftAm`; 143 Paragraphen sind Begriffen zugeordnet), Demo (9).
 
 ### Verbindung (relation)
 
@@ -51,7 +51,7 @@ Eine Aussage aus drei Teilen: Begriff **s** steht in **Beziehung p** zu **o**. S
 
 Als Satz: „Versagung / Entziehung“ setzt „Aufforderung zur Mitwirkung“ voraus.
 
-Heute: `knowledge` (668), Demo (25).
+Heute: Ausgangsbestand (668), Demo (25).
 
 ### Beziehungsart (predicate)
 
@@ -76,7 +76,7 @@ Zwei Beobachtungen: `related_to` macht 39 % aller Verbindungen aus. Für Fachleu
 
 ### Geltung (applicability)
 
-Seit wann und bis wann eine Verbindung gilt. Formen in `knowledge`: `atemporal` (475, ohne zeitliche Angabe), `open_ended` (148, seit einem Tag), `bounded` (13, von bis), `unspecified` (32, nicht festgelegt).
+Seit wann und bis wann eine Verbindung gilt. Formen im Ausgangsbestand: `atemporal` (475, ohne zeitliche Angabe), `open_ended` (148, seit einem Tag), `bounded` (13, von bis), `unspecified` (32, nicht festgelegt).
 
 ### Eingrenzung (scope)
 
@@ -86,7 +86,7 @@ Seit wann und bis wann eine Verbindung gilt. Formen in `knowledge`: `atemporal` 
 
 Fundstelle und Quellenstand **für genau diese Verbindung**, etwa „§ 66 Abs. 3 SGB I, Quellenstand 23.11.2026“. Jeder fachliche Einwand braucht einen Beleg.
 
-Heute: **fehlt.** `knowledge` hat keine Belege je Verbindung; die Datei `evidence.json` dort enthält Notizen der Modelle. Belege werden neu aus dem Gesetzestext verfasst ([Roadmap M5](roadmap.md#m5-erster-beispiel-release)). Das ist die größte Lücke zwischen Vision und Daten.
+Heute: **fehlt.** Der Ausgangsbestand hat keine Belege je Verbindung; die Datei `evidence.json` dort enthält Notizen der Modelle. Belege werden neu aus dem Gesetzestext verfasst ([Roadmap M5](roadmap.md#m5-erster-beispiel-release)). Das ist die größte Lücke zwischen Vision und Daten.
 
 ### Modellbewertung (model assessment)
 
@@ -96,13 +96,13 @@ Was die Sprachmodell-Agenten zu einer Verbindung geantwortet haben: zustimmen, a
 { "asked": 9, "answered": 9, "agree": 2, "reject": 0, "counterProposal": 7 }
 ```
 
-Heute: `knowledge` (Antwort je Agent, 9 Agenten, Gewichte und Runden), Demo (nur Zählungen). Modellbewertung ist **nie** eine Fachprüfung.
+Heute: Ausgangsbestand (Antwort je Agent, 9 Agenten, Gewichte und Runden), Demo (nur Zählungen). Modellbewertung ist **nie** eine Fachprüfung.
 
 ### Sichtung (curation)
 
 Der Maintainer hat eine Verbindung angesehen und einen Modellvorschlag angenommen oder verworfen. Pflege, keine Fachprüfung: Der Maintainer ist kein Rechtsexperte.
 
-Heute: `knowledge` (`rank: reviewed`, 210 Verbindungen), Demo („vom Projekt gesichtet“).
+Heute: Ausgangsbestand (`rank: reviewed`, 210 Verbindungen), Demo („vom Projekt gesichtet“).
 
 ### Fachperson (expert)
 
@@ -122,7 +122,7 @@ Heute: berechnet im Kern (`tallyRelation`); Anwendungen fragen `shouldAbstain` u
 
 ### Prüfprotokoll (trust ledger)
 
-Aufzeichnung, wer wann auf welcher Grundlage was entschieden hat, mit Prüfsummen. Heute: `knowledge` (rund 1.500 Datensätze); hier erst nach der Rechteprüfung (Roadmap M8).
+Aufzeichnung, wer wann auf welcher Grundlage was entschieden hat, mit Prüfsummen. Heute: Ausgangsbestand (rund 1.500 Datensätze); hier erst nach der Rechteprüfung (Roadmap M8).
 
 ### Prüfpaket (review package)
 
@@ -134,7 +134,7 @@ Ein versionierter, veröffentlichter Stand aller Daten mit Prüfsummen, Änderun
 
 ## Warum es kein Feld „Wahrheit“ gibt
 
-`knowledge` kennt einen gewichteten Wert `t`: Modellstimmen, gewichtet nach Stärke und Aktualität der Modelle. Er ordnet Aussagen danach, wie viel Modellunterstützung sie haben. Er ist **keine Wahrscheinlichkeit und keine Rechtsprüfung**; seine Bänder heißen dort trotzdem `verified`, `supported` und `uncertain`.
+Der Ausgangsbestand kennt einen gewichteten Wert `t`: Modellstimmen, gewichtet nach Stärke und Aktualität der Modelle. Er ordnet Aussagen danach, wie viel Modellunterstützung sie haben. Er ist **keine Wahrscheinlichkeit und keine Rechtsprüfung**; seine Bänder heißen dort trotzdem `verified`, `supported` und `uncertain`.
 
 Mapping the Law führt diesen Wert nur als Teil der Modellbewertung (`score`) und benennt das Band `verified` um (`model_high`). Ein einzelnes Feld „Wahrheit“ gibt es nicht. Stattdessen stehen drei Ebenen nebeneinander:
 
@@ -146,9 +146,9 @@ Mapping the Law führt diesen Wert nur als Teil der Modellbewertung (`score`) un
 
 Eine Anwendung entscheidet auf dieser Grundlage, etwa: Sie zeigt eine Aussage nur, wenn der Fachstatus „fachlich bestätigt“ ist, und enthält sich sonst.
 
-## Von `knowledge` zu Mapping the Law
+## Vom Ausgangsbestand zu Mapping the Law
 
-| In `knowledge` | Hier |
+| Im Ausgangsbestand | Hier |
 | --- | --- |
 | `concepts` | Begriff |
 | `paragraphs` (Paragraph → Begriffe) und `governed_by` | Zuordnung von Begriff zu Norm |

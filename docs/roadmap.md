@@ -1,6 +1,6 @@
 # Roadmap
 
-> **Entwurf, Stand 29.11.2026.** Alles hier ist ein Plan, kein Versprechen. Entscheidungen, die noch offen sind, stehen als **Vorschlag** in der Tabelle [Offene Entscheidungen](#offene-entscheidungen) und gelten erst, wenn sie dort als entschieden markiert sind. Zahlen aus `knowledge` gelten für den Stand 23.11.2026 und wurden am 28.11.2026 aus den Dateien nachgerechnet.
+> **Entwurf, Stand 29.11.2026.** Alles hier ist ein Plan, kein Versprechen. Entscheidungen, die noch offen sind, stehen als **Vorschlag** in der Tabelle [Offene Entscheidungen](#offene-entscheidungen) und gelten erst, wenn sie dort als entschieden markiert sind. Zahlen aus dem Ausgangsbestand gelten für den Stand 23.11.2026 und wurden am 28.11.2026 aus den Dateien nachgerechnet.
 
 Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein endet mit etwas, das man ausführen, testen oder lesen kann. Qualität und Pflegbarkeit gehen vor Umfang (siehe [Vision](vision.md#woran-wir-erfolg-messen)).
 
@@ -15,7 +15,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | **M0** Fundament | ✅ | – |
 | **M1** Austauschformat | 🟡 Schemas, Beispiele und `npm run validate` | Entscheidung E13 |
 | **M2** Kern | 🟡 alle geplanten Teile vorhanden | Zitationsparser: „i. V. m.“ erfassen und Unbekanntes melden; Sprachprüfung: „immer“ |
-| **M2b** Gemeinsamer Kern | 🟡 `knowledge` nutzt den Kern; Jobcenter-Hilfe und Graph-Studio nutzen dieselbe Graph-Ansicht | Daten aus Releases (nach M8), Pakete auf npm |
+| **M2b** Gemeinsamer Kern | 🟡 Gemeinsamer Kern und wiederverwendbare Graph-Ansicht verfügbar | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
 | **M4** Offene Standards | 🟡 PROV-O-Export, [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI & LegalDocML.de (Offline-SGB-II-Pilot, 71/186 Normen), `#standards`-Übersicht | weitere Gesetze (SGB I/X), Fassungszeiträume, DCAT-AP.de, externe Werkzeuge, weitere FIM-Verknüpfungen (E25) |
 | **M5** Release 0.1.0 | 🟡 veröffentlicht, ganzer Graph | ELI (186 von 186 Normen `unresolved`), geprüfte Belege (0 von 668), dokumentierte Teilprüfung der Rechte (E8), Tag (E7) |
@@ -51,7 +51,7 @@ Alle Einzelheiten stehen unter [Offene Entscheidungen](#offene-entscheidungen).
 | **M0** Fundament | Lizenzen, Vision, Beitragsregeln | – (erledigt) | – |
 | **M1** Werkzeug und Austauschformat | npm-Workspace, `schemas/` mit Validierung | M0 | E2, E13 |
 | **M2** Kern | `packages/core`: Graphmodell, Prüfprotokoll, Zitationsparser, Sprachprüfung, Stichtagsabfrage | M1 | E15 |
-| **M2b** Umstellung | Private Anwendungen nutzen den Kern aus diesem Repository; `knowledge` wird schlanker | M2 | E15, E16 |
+| **M2b** Umstellung | Weitere Anwendungen können den gemeinsam gepflegten Kern nutzen | M2 | E15, E16 |
 | **M3** Fachabstimmung | Statusregeln, Enthaltungsregel, Stimmen als Dateien, Fachleute-Register | M1, M2 (Digest) | E3, E5, E13 |
 | **M4** Offene Standards | Abbildung auf ELI und LegalDocML.de, PROV-O-Export | M2 | – |
 | **M5** Erster Release | `data/releases/0.1.0`: der ganze aktuelle Graph (ursprünglich geplant: nur Mitwirkung) | M2, M3, M4 (ELI-Teil) | E7, E8 (Teilprüfung) |
@@ -73,9 +73,9 @@ Bevor Code oder Daten aus Nachbar-Repositories hierher übernommen werden, brauc
 
 | Quelle | Stand der Rechte (geprüft am 28.11.2026) | Folge |
 | --- | --- | --- |
-| `knowledge` (Code und Daten) | `package.json`: `UNLICENSED`; `LICENSE`: „not an open-source license“; Kopfzeile jeder Quelldatei: „© 2026 Jobcenter-Hilfe, all rights reserved“ | Schriftliche Freigabe der Rechteinhaber für Apache-2.0 (Code) und CC BY 4.0 (Daten) vor dem ersten Import (E15). Ohne Freigabe: neu schreiben, nicht kopieren. |
-| Jobcenter-Hilfe (Oberfläche `wissenGraph`) | Graph-Ansicht am 29.11.2026 unter Apache-2.0 übernommen (Stand `882d1364`, E15) und dort entfernt | übrige Teile (Szenario, Gewichte, Filter je Modell, App-Verweise) bleiben dort |
-| AI-Studio-Zweig `open-source` und `remix-wissengraph.zip` | Zip-`package.json`: MIT; `snapshot/` trägt einen eigenen, restriktiven Hinweis (`snapshot/LICENSE`) | Einzelne Dateien aus `src/` nach Prüfung des Hinweises übernehmen; `snapshot/` nie übernehmen |
+| der Ausgangsbestand (Code und Daten) | `package.json`: `UNLICENSED`; `LICENSE`: „not an open-source license“; proprietäre Copyright-Kennzeichnung | Schriftliche Freigabe der Rechteinhaber für Apache-2.0 (Code) und CC BY 4.0 (Daten) vor dem ersten Import (E15). Ohne Freigabe: neu schreiben, nicht kopieren. |
+| Ursprüngliche Graph-Oberfläche | Graph-Ansicht am 29.11.2026 unter Apache-2.0 übernommen (Stand `882d1364`, E15) und dort entfernt | übrige Teile (Szenario, Gewichte, Filter je Modell, App-Verweise) bleiben dort |
+| Ursprünglicher Prototyp-Export | Zip-`package.json`: MIT; `snapshot/` trägt einen eigenen, restriktiven Hinweis (`snapshot/LICENSE`) | Einzelne Dateien aus `src/` nach Prüfung des Hinweises übernehmen; `snapshot/` nie übernehmen |
 | Gesetzestexte | amtliche Werke, frei nach § 5 UrhG | übernehmbar, mit Fundstelle und Quellenstand |
 | BA-Weisungen und weitere Texte Dritter | ungeprüft | erst nach Rechteprüfung (M8) |
 
@@ -98,30 +98,30 @@ Die Freigabe wird in `NOTICE` und im jeweiligen Commit-Text festgehalten. Dateik
 
 | Schema | Beschreibt | Herkunft |
 | --- | --- | --- |
-| `concept.schema.json` | Begriff mit ID, Bezeichnung, Definition (eigene Beschreibung), Geltungszeitraum | `knowledge/content/schemas/semantic-graph-concepts` (`label`, `definition`, `validity`); `documentType` entfällt, weil es nur für Briefarten der Anwendung gilt |
+| `concept.schema.json` | Begriff mit ID, Bezeichnung, Definition (eigene Beschreibung), Geltungszeitraum | das ursprüngliche Begriffsschema (`label`, `definition`, `validity`); `documentType` entfällt, weil es nur für Briefarten der Anwendung gilt |
 | `norm.schema.json` | Norm mit Schlüssel, Fundstelle, amtlicher URL, Quellenstand, ELI-Kennung (optional) | `normen.schema.json` (`t` → Fundstelle, `u` → amtliche URL, `geprueftAm` → Quellenstand, `q` → optionales Gesetzeszitat); `d` (Link auf ein Drittangebot) wird nicht übernommen |
 | `relation.schema.json` | Typisierte Verbindung (`s`, `p`, `o`) mit Geltungszeitraum, optionalem Geltungsbereich und Verweis auf Belege | `semantic-graph-relations` (`s`, `p`, `o`, `applicability`); die Bewertungsfelder wandern in `modelAssessment` und `curation` (siehe unten) |
-| `evidence.schema.json` | Beleg: Fundstelle, Quellenstand, eigene Beschreibung | **neu.** `semantic-graph-evidence` in `knowledge` enthält Modellnotizen und Sichtungsbegründungen, keine Belege. Belege entstehen aus dem Gesetzestext (siehe M5). |
+| `evidence.schema.json` | Beleg: Fundstelle, Quellenstand, eigene Beschreibung | **neu.** `semantic-graph-evidence` im Ausgangsbestand enthält Modellnotizen und Sichtungsbegründungen, keine Belege. Belege entstehen aus dem Gesetzestext (siehe M5). |
 | `model-assessment.schema.json` | Bewertung durch Sprachmodelle | `semantic-graph-votes` und die Felder `rank`, `validity`, `models`, `t`, `proposedBy` der Relationen; heißt dort „votes“, wird umbenannt |
 | `expert-vote.schema.json` | Stimme einer Fachperson | neu, siehe [expert-voting.md](expert-voting.md) |
 | `expert.schema.json` | Eintrag im Fachleute-Register (pseudonym, feste Auswahlwerte) | neu |
 | `release-manifest.schema.json` | Inhalt, Prüfsummen und Änderungen eines Releases, mit Formatkennung | neu |
 
-**Herkunft der Bewertungen.** Alle Werte in `knowledge` stammen aus Runden mit Sprachmodell-Agenten. Der Maintainer hat sie gesichtet, ist aber kein Rechtsexperte. Das Austauschformat hält deshalb drei Ebenen getrennt (siehe [expert-voting.md](expert-voting.md#ausgangslage)):
+**Herkunft der Bewertungen.** Alle Werte im Ausgangsbestand stammen aus Runden mit Sprachmodell-Agenten. Der Maintainer hat sie gesichtet, ist aber kein Rechtsexperte. Das Austauschformat hält deshalb drei Ebenen getrennt (siehe [expert-voting.md](expert-voting.md#ausgangslage)):
 
-| In `knowledge` | Im Austauschformat |
+| Im Ausgangsbestand | Im Austauschformat |
 | --- | --- |
 | `rank: supported`, `models: [...]` (9 Einträge je Verbindung: `ja`, `nein`, `anders: <Beziehung>`, `null` für keine Antwort) | `modelAssessment` (Zählung je Antwortart, Profil, Runde) |
 | `validity: agreed` oder `disputed` | `modelAssessment.agreement`: Uneinigkeit **der Modelle**, nie ein Fachstatus |
-| `t` (gewichteter Wert, laut `knowledge` keine Wahrscheinlichkeit) | `modelAssessment.score` |
+| `t` (gewichteter Wert, laut Ausgangsbestand keine Wahrscheinlichkeit) | `modelAssessment.score` |
 | Modellband `verified` (≥ 0,85) | `model_high` |
 | `proposedBy` | `modelAssessment.proposedBy` (Herkunft des Vorschlags) |
 | `rank: reviewed` | `curation: { by: "maintainer", on: "…" }`, keine Fachprüfung |
 | – | `expertStatus`, immer berechnet aus `data/votes/`, zu Beginn „offen“ |
 
-**Begriffe.** *Quellenstand* ist der Tag, an dem der Text einer Fundstelle gegen die amtliche Quelle gelesen wurde (bei Normen in `knowledge`: `geprueftAm`). *knownAt* ist der Stand des ganzen Graphen oder Releases. Beide werden nicht gleichgesetzt.
+**Begriffe.** *Quellenstand* ist der Tag, an dem der Text einer Fundstelle gegen die amtliche Quelle gelesen wurde (bei Normen im Ausgangsbestand: `geprueftAm`). *knownAt* ist der Stand des ganzen Graphen oder Releases. Beide werden nicht gleichgesetzt.
 
-**IDs.** Die `id` einer Verbindung leitet sich aus `s`, `p` und `o` ab, nicht aus Geltungszeitraum, Geltungsbereich oder Belegen. Ändern sich Letztere, bleibt es dieselbe Verbindung, und Stimmen darauf werden **veraltet** (Digest) statt verwaist. Bestehende `ledger:`-IDs aus `knowledge` bleiben als `legacyId` erhalten, damit Verweise zurückverfolgbar sind.
+**IDs.** Die `id` einer Verbindung leitet sich aus `s`, `p` und `o` ab, nicht aus Geltungszeitraum, Geltungsbereich oder Belegen. Ändern sich Letztere, bleibt es dieselbe Verbindung, und Stimmen darauf werden **veraltet** (Digest) statt verwaist. Bestehende `ledger:`-IDs aus dem Ausgangsbestand bleiben als `legacyId` erhalten, damit Verweise zurückverfolgbar sind.
 
 **Beispiel: eine Verbindung im Austauschformat** (Beleg neu aus dem Gesetzestext)
 
@@ -144,7 +144,7 @@ Die Freigabe wird in `NOTICE` und im jeweiligen Commit-Text festgehalten. Dateik
 }
 ```
 
-Eine [Modellbewertung](../schemas/examples/model-assessment.valid.json) verweist über `relationId` auf die Verbindung. Der Fachstatus steht im Release in einer abgeleiteten Datei (siehe M5). Eine Verbindung mit `rank: reviewed` in `knowledge` trüge zusätzlich `curation` (nur Sichtung, keine Fachprüfung). Das Beispiel zeigt die Form; die Beleg-Fundstelle ist von Hand aus dem Gesetzestext verfasst, weil Verbindungen in `knowledge` heute keine Belege tragen. Die IDs in diesem Dokument sind Beispiele. Verbindliche IDs entstehen beim Import aus `knowledge`.
+Eine [Modellbewertung](../schemas/examples/model-assessment.valid.json) verweist über `relationId` auf die Verbindung. Der Fachstatus steht im Release in einer abgeleiteten Datei (siehe M5). Eine Verbindung mit `rank: reviewed` im Ausgangsbestand trüge zusätzlich `curation` (nur Sichtung, keine Fachprüfung). Das Beispiel zeigt die Form; die Beleg-Fundstelle ist von Hand aus dem Gesetzestext verfasst, weil Verbindungen im Ausgangsbestand heute keine Belege tragen. Die IDs in diesem Dokument sind Beispiele. Verbindliche IDs entstehen beim Import aus dem Ausgangsbestand.
 
 **Beispiel: Validierung auf der Kommandozeile** (geplante Befehle)
 
@@ -166,15 +166,15 @@ npm run validate -- data/votes   # nur Stimmen
 
 ## M2 Kern
 
-**Ziel:** `packages/core` enthält die Logik aus `knowledge`, **ohne** eingebaute Daten. Daten kommen als Parameter herein.
+**Ziel:** `packages/core` enthält die Logik aus dem Ausgangsbestand, **ohne** eingebaute Daten. Daten kommen als Parameter herein.
 
 **Stand 28.11.2026:** Der Kern in `packages/core` (`@mappingthelaw/core`, privat) enthält die Graph- und Editionslogik, das Prüfprotokoll mit Drifterkennung und Weitergabe, den Zitationsparser, die Sprachprüfung und die Stichtagsabfrage. Normtabellen, Begriffs-Zusammenführungen und Zuordnungen zu Nutzungspfaden werden übergeben. Tests mit synthetischen Daten sichern das Verhalten, und ein Grenztest prüft die Abhängigkeiten des Kerns. Der Gleichheitsnachweis mit dem vollständigen Datenbestand gehört zur Umstellung in M2b. Zwei Tests halten das Verhalten des Parsers fest. Bereiche wie „§§ 60–67“ lassen Paragraphen mit Buchstaben (§ 65a) aus, und Artikel („Art. 13 DSGVO“) werden nicht erkannt.
 
 **Voraussetzung:** Freigabe der Quelle (E15, siehe [oben](#voraussetzung-rechte-an-den-quellen)).
 
-**Warum der Umbau nötig ist:** Fünf Module in `knowledge/src/knowledge` importieren JSON aus `content/` direkt: `plainWords`, `conceptIdentity`, `conceptTable`, `graphTables` und `appGraph`. Die übrigen Kernmodule nennen `content/`-Pfade nur in Kommentaren und sind schon rein. Im Kern dürfen nur Funktionen stehen, die Daten übergeben bekommen, sonst stünden Daten vor ihrer Rechteprüfung im Repository. Das Muster, an einem echten Modul:
+**Warum der Umbau nötig ist:** Fünf Module im ursprünglichen Graphcode importieren JSON aus `content/` direkt: `plainWords`, `conceptIdentity`, `conceptTable`, `graphTables` und `appGraph`. Die übrigen Kernmodule nennen `content/`-Pfade nur in Kommentaren und sind schon rein. Im Kern dürfen nur Funktionen stehen, die Daten übergeben bekommen, sonst stünden Daten vor ihrer Rechteprüfung im Repository. Das Muster, an einem echten Modul:
 
-**Vorher (in `knowledge`, `conceptIdentity.ts`):**
+**Vorher (im Ausgangsbestand, `conceptIdentity.ts`):**
 
 ```ts
 import raw from "../../content/semantic/merges.json" with { type: "json" };
@@ -194,18 +194,18 @@ export function conceptIdentity(merges: readonly ConceptMerge[]) {
 }
 ```
 
-**Umfang.** Die Reihenfolge richtet sich nach Abhängigkeiten, nicht nach Verzeichnissen: `voteCost` importiert `trust/hash`, `trust/propagation` importiert `knowledge/semanticRelations`. Die genaue Reihenfolge liefert die Kopplungskarte (Aufgabe A2 in [agent-prompts.md](agent-prompts.md)).
+**Umfang.** Die Reihenfolge richtet sich nach Abhängigkeiten, nicht nach Verzeichnissen: `voteCost` importiert `trust/hash`, `trust/propagation` importiert `knowledge/semanticRelations`.
 
 1. Graphmodell und Editionen (`graphEdition`, `evidenceGate`, `weightedTruth`, `semanticWorklist`, `semanticImpact`, `voteCost` mit ihren Abhängigkeiten).
 2. Prüfprotokoll (`src/trust`: Datensätze, Hash, Drift, Weitergabe).
 3. Zitationsparser (`src/citations/normParser`) und Prüfung auf Versprechenswörter (`src/sprache`).
-4. Stichtagsabfrage `relationsAt(release, datum)`: welche Verbindungen an einem Tag gelten. `applicability.mode` kennt in `knowledge` vier Werte: `atemporal` (gilt unabhängig von der Zeit), `open_ended`, `bounded` und `unspecified` (Zeitraum nicht erfasst). Das Ergebnis ist dreiwertig: gilt, gilt nicht, **unbekannt**. „Unbekannt“ wird weder als „gilt“ noch als „gilt nicht“ ausgegeben. Grenzen sind beidseitig eingeschlossen und getestet.
+4. Stichtagsabfrage `relationsAt(release, datum)`: welche Verbindungen an einem Tag gelten. `applicability.mode` kennt im Ausgangsbestand vier Werte: `atemporal` (gilt unabhängig von der Zeit), `open_ended`, `bounded` und `unspecified` (Zeitraum nicht erfasst). Das Ergebnis ist dreiwertig: gilt, gilt nicht, **unbekannt**. „Unbekannt“ wird weder als „gilt“ noch als „gilt nicht“ ausgegeben. Grenzen sind beidseitig eingeschlossen und getestet.
 
 **Reihenfolge innerhalb von M2 und M2b:** Zuerst wird 1:1 übernommen, dann folgt die Umstellung (M2b) mit Gleichheitsnachweis. Die gewollten Verhaltensänderungen unten kommen **danach**, sonst bricht sie den Nachweis; bis dahin entstehen sie als zusätzliche Funktionen neben den übernommenen.
 
-App-spezifische Module (`appGraph`, `plainWords`, `conceptTable`, `graphTables`, `conceptIdentity` in seiner heutigen Form) bleiben in `knowledge` oder Jobcenter-Hilfe. Der Test `boundary.test.ts` aus `knowledge` (keine DOM-, Netzwerk- oder Node-Zugriffe im Kern) wird mitgenommen.
+App-spezifische Module (`appGraph`, `plainWords`, `conceptTable`, `graphTables`, `conceptIdentity` in seiner heutigen Form) bleiben im Ausgangsbestand oder in der jeweiligen Anwendung. Der Test `boundary.test.ts` aus dem Ausgangsbestand (keine DOM-, Netzwerk- oder Node-Zugriffe im Kern) wird mitgenommen.
 
-**Beispiel: Zitationsparser** (tatsächliches Verhalten von `parseNormTitle` in `knowledge`, am 28.11.2026 ausgeführt)
+**Beispiel: Zitationsparser** (tatsächliches Verhalten von `parseNormTitle` im Ausgangsbestand, am 28.11.2026 ausgeführt)
 
 ```ts
 parseNormTitle('§ 59 SGB II i. V. m. § 309 Abs. 2 SGB III');
@@ -219,14 +219,14 @@ Zwei Verhaltensänderungen sind gewollt, kommen nach M2b und brauchen eigene Tes
 
 **Beispiel: Sprachprüfung.** `assertKeinVersprechen` kennt heute unter anderem „garantiert“ und „rechtssicher“ und lässt „in der Regel“ zu. „immer“ ist nicht erfasst; eine Aufnahme (ebenfalls nach M2b) braucht Wortgrenzen und Tests, damit Wörter wie „nimmer“ oder Zitate nicht fälschlich anschlagen. Die Liste enthält auch „unzulässig“ und „rechtswidrig“: Sie gilt für Texte an Nutzende, nicht für Graphdaten.
 
-**Beispiel: Quelle ändert sich.** In `knowledge` finden `driftFindings(next, previous)` Quellen, deren amtlicher Text sich gegenüber dem letzten Snapshot geändert hat (Textprüfsumme, Zitatfragmente), und die Weitergabe (`REVIEW_PROPAGATION`) nennt, welche Begriffe und Verbindungen neu gelesen werden sollten. Beides ist beratend und ändert keine Verbindung. **Neu in M3:** Hat ein Maintainer die Belege einer betroffenen Verbindung neu gelesen und den Quellenstand angehoben, ändert sich ihr Digest, und alle Stimmen darauf sind veraltet. Ohne angehobenen Quellenstand bleiben Stimmen gültig, auch wenn sich der Gesetzestext geändert hat. Die Drift-Prüfung ist deshalb Pflichtschritt vor jedem Release.
+**Beispiel: Quelle ändert sich.** Im Ausgangsbestand finden `driftFindings(next, previous)` Quellen, deren amtlicher Text sich gegenüber dem letzten Snapshot geändert hat (Textprüfsumme, Zitatfragmente), und die Weitergabe (`REVIEW_PROPAGATION`) nennt, welche Begriffe und Verbindungen neu gelesen werden sollten. Beides ist beratend und ändert keine Verbindung. **Neu in M3:** Hat ein Maintainer die Belege einer betroffenen Verbindung neu gelesen und den Quellenstand angehoben, ändert sich ihr Digest, und alle Stimmen darauf sind veraltet. Ohne angehobenen Quellenstand bleiben Stimmen gültig, auch wenn sich der Gesetzestext geändert hat. Die Drift-Prüfung ist deshalb Pflichtschritt vor jedem Release.
 
-**Fertig, wenn:** Tests aus `knowledge` laufen mit synthetischen Fixtures unter `packages/core/test/fixtures/`; kein Import aus `data/` oder einem Nachbar-Repository; jeder Import-Commit nennt seine Quelle:
+**Fertig, wenn:** Tests aus dem Ausgangsbestand laufen mit synthetischen Fixtures unter `packages/core/test/fixtures/`; kein Import aus `data/` oder einem Nachbar-Repository; jeder Import-Commit nennt seine Quelle:
 
 ```text
 feat(core): import trust ledger and drift detection
 
-Source: felixinberlin/sozialrecht-knowledge@<sha>, src/trust/
+Source: <repository>@<sha>, src/trust/
 Permission: <Verweis auf die Freigabe, E15>
 Data imports replaced by parameters; tests use synthetic fixtures.
 ```
@@ -235,16 +235,16 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 ## M2b Umstellung: Mapping the Law als gemeinsamer Kern
 
-**Stand 29.11.2026:** Die Schritte 1 bis 3 sind abgeschlossen: Der Gleichheitsnachweis war erfolgreich, `knowledge` nutzt den Kern, und die doppelten Module sind gelöscht. Dazu kam die Graph-Ansicht: Jobcenter-Hilfe, das Graph-Studio in `knowledge` und der Explorer nutzen dieselben Pakete. Was aus Jobcenter-Hilfe übernommen wird, wird hier frei veröffentlicht und dort entfernt. Die Tests der privaten Nutzer laufen bisher einzeln, noch nicht über das Skript aus Schritt 4. Es fehlen außerdem feste Versionen (5), Daten aus Releases (6, nach M8) und die Pakete auf npm (7).
+**Stand 29.11.2026:** Die Schritte 1 bis 3 sind abgeschlossen: Der Gleichheitsnachweis war erfolgreich, der Ausgangsbestand nutzt den Kern, und die doppelten Module sind gelöscht. Dazu kam die Graph-Ansicht: Externe Graph-Oberflächen und der Explorer nutzen dieselben Pakete. Die Tests der privaten Nutzer laufen bisher einzeln, noch nicht über das Skript aus Schritt 4. Es fehlen außerdem feste Versionen (5), Daten aus Releases (6, nach M8) und die Pakete auf npm (7).
 
-**Ziel:** Es gibt nur noch **eine** Graph-Engine. Sie liegt in diesem Repository. Die privaten Repositories des Maintainers (das Wissens-Repository `knowledge` und die Anwendungen, die es nutzen) beziehen sie von hier. `knowledge` wird schlanker: Dort bleiben Forschung, Modellrunden und Daten vor der Rechteprüfung.
+**Ziel:** Es gibt nur noch **eine** Graph-Engine. Sie liegt in diesem Repository. Die privaten Repositories des Maintainers (der Ausgangsbestand und die Anwendungen, die ihn nutzen) beziehen sie von hier. Der Ausgangsbestand wird schlanker: Dort bleiben Forschung, Modellrunden und Daten vor der Rechteprüfung.
 
 ```text
             Mapping the Law (öffentlich)
      Kern · Schemas · Fachabstimmung · Daten-Releases
                      │  wird genutzt von (nur in diese Richtung)
                      ▼
-     knowledge (privat)
+     Ausgangsbestand
      Modellrunden, Recherche, nicht geprüfte Daten;
      reicht den Kern an die Anwendungen weiter
           │                 │                 │
@@ -255,7 +255,7 @@ Data imports replaced by parameters; tests use synthetic fixtures.
 
 **Schritte**
 
-1. **Gleichheitsnachweis vor dem Umzug.** Die wichtigsten Funktionen der Engine in `knowledge` laufen auf den heutigen Daten; jedes Ergebnis wird mit Prüfsumme festgehalten. Nach der Umstellung müssen dieselben Eingaben dieselben Prüfsummen ergeben.
+1. **Gleichheitsnachweis vor dem Umzug.** Die wichtigsten Funktionen der Engine im Ausgangsbestand laufen auf den heutigen Daten; jedes Ergebnis wird mit Prüfsumme festgehalten. Nach der Umstellung müssen dieselben Eingaben dieselben Prüfsummen ergeben.
 
    ```text
    parity/graphEdition.sha256   9c1e…  ✓ gleich
@@ -264,7 +264,7 @@ Data imports replaced by parameters; tests use synthetic fixtures.
    ```
 
 2. **Grenzprüfung als Test.** Ein Test in diesem Repository schlägt fehl, sobald eine Datei aus einem Nachbar-Repository importiert oder private Pfade und Namen enthält. Er ergänzt den Scan vor jedem Push.
-3. **Umschalten.** `knowledge` bindet `packages/core` per `file:`-Verweis ein und reicht dessen Exporte unter den bisherigen Namen weiter. Die Anwendungen ändern zunächst keine Zeile; der doppelte Code in `knowledge` wird gelöscht.
+3. **Umschalten.** Der Ausgangsbestand bindet `packages/core` per `file:`-Verweis ein und reicht dessen Exporte unter den bisherigen Namen weiter. Die Anwendungen ändern zunächst keine Zeile; der doppelte Code im Ausgangsbestand wird gelöscht.
 4. **Prüfung der Nutzer bleibt privat.** Ein Skript, das diesen Kern baut und danach die Tests aller privaten Nutzer laufen lässt, liegt im privaten Repository, weil es dessen Namen und Pfade kennt. Eine Änderung am Kern kommt erst auf `main`, wenn dieses Skript grün ist.
 5. **Zwei Versionsreihen.** Der Kern hat eigene Versionen (`core 0.x`, SemVer), die Daten eigene Releases (`data-v0.1.0`). Anwendungen binden einen **festen** Daten-Release mit Prüfsummen ein, nie „den neuesten“. So ändert sich, was eine App zeigt, nur durch eine bewusste Aktualisierung.
 
@@ -272,10 +272,10 @@ Data imports replaced by parameters; tests use synthetic fixtures.
    { "mappingthelaw": { "core": "0.3.1", "data": "0.2.0", "dataSha256": "e5f0…" } }
    ```
 
-6. **Daten aus Releases, erst ab M8.** Anwendungen lesen Graph-Daten aus einem Daten-Release statt aus `knowledge`. Release 0.1.0 deckt nur §§ 60–67 SGB I ab, die privaten Anwendungen brauchen den ganzen SGB-II-Graphen. Der Wechsel der Daten folgt deshalb erst, wenn M8 die übrigen Bestände freigegeben hat. Bis dahin liefert `knowledge` die Daten, und nur die Engine kommt von hier. Jede Anwendung, auch die des Maintainers, nutzt dieselben Releases ohne Vorrecht.
+6. **Daten aus Releases, erst ab M8.** Anwendungen lesen Graph-Daten aus einem Daten-Release statt aus dem Ausgangsbestand. Release 0.1.0 deckt nur §§ 60–67 SGB I ab, die privaten Anwendungen brauchen den ganzen SGB-II-Graphen. Der Wechsel der Daten folgt deshalb erst, wenn M8 die übrigen Bestände freigegeben hat. Bis dahin liefert der Ausgangsbestand die Daten, und nur die Engine kommt von hier. Jede Anwendung, auch die des Maintainers, nutzt dieselben Releases ohne Vorrecht.
 7. **Später:** den Kern auf npm veröffentlichen, damit externe Teams ihn ohne den Workspace nutzen können.
 
-**Fertig, wenn:** Gleichheitsnachweis grün, Grenzprüfung grün, alle privaten Nutzer bestehen ihre Tests mit dem Kern aus diesem Repository, und `knowledge` enthält keine Kopie der Engine mehr. Die Daten-Umstellung (Schritt 6) ist ein eigener Abschluss nach M8.
+**Fertig, wenn:** Gleichheitsnachweis grün, Grenzprüfung grün, alle privaten Nutzer bestehen ihre Tests mit dem Kern aus diesem Repository, und der Ausgangsbestand enthält keine Kopie der Engine mehr. Die Daten-Umstellung (Schritt 6) ist ein eigener Abschluss nach M8.
 
 **Hinweis:** Die Schritte 1 und 3 ändern ein privates Repository. Das braucht jeweils Félix' ausdrückliche Zustimmung (siehe [AGENTS.md](../AGENTS.md#sources-inside-the-workspace-read-only-unless-félix-says-otherwise)).
 
@@ -368,16 +368,16 @@ Der [Standardsplan](standards-plan.md) begründet die Auswahl. Für § 59 SGB II
 
 **Inhalt:** Mitwirkungspflichten nach §§ 60–67 und § 65a SGB I (feste Normliste). Normverweise, eigene Beschreibungen und Verbindungen.
 
-**Herkunft der Verbindungen.** `knowledge` enthält nur für einen Teil dieser Verbindungen Modellbewertungen, und keine Verbindung dort trägt einen Beleg. Deshalb gibt es zwei Arten, die in den Daten unterscheidbar bleiben (`origin`):
+**Herkunft der Verbindungen.** Der Ausgangsbestand enthält nur für einen Teil dieser Verbindungen Modellbewertungen, und keine Verbindung dort trägt einen Beleg. Deshalb gibt es zwei Arten, die in den Daten unterscheidbar bleiben (`origin`):
 
 | `origin` | Bedeutung | Modellbewertung |
 | --- | --- | --- |
-| `imported` | Verbindung stammt aus `knowledge` | nur als Zählung je Verbindung („8 von 8 antwortenden Modellen stimmen zu, 9 gefragt“), **ohne** Modelltexte, Zitate oder Datensätze aus dem Prüfprotokoll, solange M8 nicht abgeschlossen ist; Voraussetzung ist die Teilprüfung nach E8 |
+| `imported` | Verbindung stammt aus dem Ausgangsbestand | nur als Zählung je Verbindung („8 von 8 antwortenden Modellen stimmen zu, 9 gefragt“), **ohne** Modelltexte, Zitate oder Datensätze aus dem Prüfprotokoll, solange M8 nicht abgeschlossen ist; Voraussetzung ist die Teilprüfung nach E8 |
 | `authored` | neu aus dem Gesetzestext formuliert | keine; die Oberfläche zeigt „nicht von Modellen bewertet“ |
 
 Belege (Fundstelle und Quellenstand) werden in beiden Fällen neu aus dem amtlichen Gesetzestext verfasst. Der Fachstatus aller Verbindungen ist „offen“: Dieser Release ist das erste Prüfpaket für Freiwillige.
 
-**Beispiel: Verbindungen im Release** (didaktisch; ob und in welcher Form `knowledge` sie enthält, klären die Aufgaben A8 und C1)
+**Beispiel: Verbindungen im Release** (didaktisch; ob und in welcher Form der Ausgangsbestand sie enthält, klären die Aufgaben A8 und C1)
 
 | Von | Beziehung | Zu | Beleg |
 | --- | --- | --- | --- |
@@ -462,9 +462,9 @@ return { show: true, relation };
 
 **Ziel:** Fachleute und Entwicklerteams können den Graphen erkunden, Belege lesen und abstimmen.
 
-**Stand 29.11.2026:** Die Graph-Ansicht ist aus Jobcenter-Hilfe übernommen, dort entfernt und hier als kleine Pakete frei verfügbar; Jobcenter-Hilfe nutzt jetzt diese Pakete. `apps/explorer` zeigt damit Release 0.1.0 (alle 668 Verbindungen, auch die zu Normen): Suche, Beziehungsart, Stichtag, Einzelansicht, Liste für Tastatur und Screenreader, Belege, Modellergebnis und Fachstatus in getrennten Zeilen. Die Pakete enthalten nur deutsche Texte; Anwendungen können eigene Übersetzungen übergeben. Cytoscape wird erst mit der Graph-Ansicht geladen. Das Formular gibt es in `apps/demo` und `apps/explorer`: Pflichtangaben je Wahl, Erklärung, lesbare Zusammenfassung und Download der Stimmen-Datei, Link zum [Leitfaden](reviewer-guide.md). Fehler stehen direkt am Feld und in einer verlinkten Übersicht. Demo und Explorer sind eine Website: Verbindungen, Begriffe und Normen führen in den Graphen, Verbindungen und Normen aus dem Graphen zurück in die Liste. Ein Test folgt jedem dieser Links. Der Kern prüft die Angaben. Tests zeigen, dass Verbindungs-ID und Digest mit Release 0.1.0 übereinstimmen (429 Verbindungen zwischen Begriffen; `governed_by`-Verbindungen zu Normen haben noch kein Formular). Das Formular dient zum Ausprobieren. Vor echten Stimmen fehlen der Übergabekanal (E14), die Prüfung des Einwilligungstexts (E6) und die Entscheidungen E4 und E5. Offen sind außerdem der Blind-Modus, die Barrierefreiheits- und Budgetprüfung und ein automatisierter End-to-End-Test.
+**Stand 29.11.2026:** Die Graph-Ansicht ist als kleine Pakete unter Apache-2.0 verfügbar. `apps/explorer` zeigt damit Release 0.1.0 (alle 668 Verbindungen, auch die zu Normen): Suche, Beziehungsart, Stichtag, Einzelansicht, Liste für Tastatur und Screenreader, Belege, Modellergebnis und Fachstatus in getrennten Zeilen. Die Pakete enthalten nur deutsche Texte; Anwendungen können eigene Übersetzungen übergeben. Cytoscape wird erst mit der Graph-Ansicht geladen. Das Formular gibt es in `apps/demo` und `apps/explorer`: Pflichtangaben je Wahl, Erklärung, lesbare Zusammenfassung und Download der Stimmen-Datei, Link zum [Leitfaden](reviewer-guide.md). Fehler stehen direkt am Feld und in einer verlinkten Übersicht. Demo und Explorer sind eine Website: Verbindungen, Begriffe und Normen führen in den Graphen, Verbindungen und Normen aus dem Graphen zurück in die Liste. Ein Test folgt jedem dieser Links. Der Kern prüft die Angaben. Tests zeigen, dass Verbindungs-ID und Digest mit Release 0.1.0 übereinstimmen (429 Verbindungen zwischen Begriffen; `governed_by`-Verbindungen zu Normen haben noch kein Formular). Das Formular dient zum Ausprobieren. Vor echten Stimmen fehlen der Übergabekanal (E14), die Prüfung des Einwilligungstexts (E6) und die Entscheidungen E4 und E5. Offen sind außerdem der Blind-Modus, die Barrierefreiheits- und Budgetprüfung und ein automatisierter End-to-End-Test.
 
-**Grundlage:** die Graph-Oberfläche aus Jobcenter-Hilfe (Preact, Design-Tokens), nicht die AI-Studio-Oberfläche. Sie ist nach E15 übernommen. Cytoscape wird erst mit der Graph-Ansicht geladen, und es gibt immer eine Liste zur Karte. Prüfungen nach dem Vorbild von Jobcenter-Hilfe (Dateigröße, End-to-End, Barrierefreiheit) fehlen noch. Alles, was Briefe, Fälle oder Formulare betrifft, bleibt draußen.
+**Grundlage:** die Graph-Oberfläche (Preact, Design-Tokens), nicht die AI-Studio-Oberfläche. Sie ist nach E15 übernommen. Cytoscape wird erst mit der Graph-Ansicht geladen, und es gibt immer eine Liste zur Karte. Prüfungen für Dateigröße, End-to-End-Verhalten und Barrierefreiheit fehlen noch. Alles, was Briefe, Fälle oder Formulare betrifft, bleibt draußen.
 
 **Umfang**
 
@@ -514,7 +514,7 @@ Die Tests prüfen alle fünf Fachstatus, fehlenden Fachstatus, geänderte Verbin
 
 ## M8 Rechteprüfung und Datenübernahme
 
-**Ziel:** Weitere Teile des SGB-II-Graphen aus `knowledge` veröffentlichen, nachdem ihre Rechte geprüft sind.
+**Ziel:** Weitere Teile des SGB-II-Graphen aus dem Ausgangsbestand veröffentlichen, nachdem ihre Rechte geprüft sind.
 
 **Stand:** Die [Vorprüfung](notes/a5-rights-inventory.md) erfasst die Felder mit Freitext und die Treffer des Musterscans. Die Sichtung der markierten Einträge und die Freigabe einzelner Bestände nach E8 stehen aus.
 
@@ -528,7 +528,7 @@ Die Tests prüfen alle fünf Fachstatus, fehlenden Fachstatus, geänderte Verbin
 
 **Teilprüfung vor M5:** Für die in M5 genutzten Felder (IDs, Beziehungsarten, Bezeichnungen, Modellzählungen) genügt eine vorgezogene, kleinere Prüfung nach demselben Schema; das Ergebnis steht in `data/releases/0.1.0/RIGHTS.md`.
 
-**Vorhandene Bewertungen: was wann veröffentlicht wird.** Alle bisherigen Bewertungen stammen aus Modellrunden oder aus der Sichtung durch den Maintainer. Keine davon wird zu einer Fachstimme. Veröffentlicht wird stufenweise, weil sich Veröffentlichtes kaum zurücknehmen lässt (Zahlen: `knowledge`, Stand 23.11.2026):
+**Vorhandene Bewertungen: was wann veröffentlicht wird.** Alle bisherigen Bewertungen stammen aus Modellrunden oder aus der Sichtung durch den Maintainer. Keine davon wird zu einer Fachstimme. Veröffentlicht wird stufenweise, weil sich Veröffentlichtes kaum zurücknehmen lässt (Zahlen: der Ausgangsbestand, Stand 23.11.2026):
 
 | Bestand | Umfang | Veröffentlichen | Als | Wann |
 | --- | --- | --- | --- | --- |
@@ -540,12 +540,12 @@ Die Tests prüfen alle fünf Fachstatus, fehlenden Fachstatus, geänderte Verbin
 | Datensätze des Prüfprotokolls mit Begründungen und Zitaten (`content/trust`) | rund 1.500 | erst nach Prüfung | höchstens ohne Zitate | nach A5 und der Prüfung in dieser Tabelle oben |
 | Notizen in `semantic-graph-evidence` | 1.385 | nein, nicht direkt | Belege werden neu aus dem Gesetzestext verfasst (siehe M5) | schrittweise |
 
-Zwei Rechtefragen sind zu trennen: die Freigabe durch den Rechteinhaber von `knowledge` (E15, eine einmalige Erklärung) und Inhalte Dritter in den Daten, etwa Zitate aus Kommentaren oder Weisungen, die gefunden und entfernt werden müssen (A5). Modellantworten und Sichtung enthalten keine Inhalte Dritter; sie sind der einfache Teil.
+Zwei Rechtefragen sind zu trennen: die Freigabe durch den Rechteinhaber des Ausgangsbestands (E15, eine einmalige Erklärung) und Inhalte Dritter in den Daten, etwa Zitate aus Kommentaren oder Weisungen, die gefunden und entfernt werden müssen (A5). Modellantworten und Sichtung enthalten keine Inhalte Dritter; sie sind der einfache Teil.
 
 **Beispiel: Rechtevermerk**
 
 ```markdown
-## content/semantic (Stand knowledge 23.11.2026)
+## content/semantic (Stand 23.11.2026)
 - Geprüft am: JJJJ-MM-TT, von: <Rolle>
 - Ergebnis: eigene Beschreibungen und Normverweise; 3 Zitate aus Kommentarliteratur entfernt
 - Lizenz im Release: CC BY 4.0
@@ -567,7 +567,7 @@ Zwei Rechtefragen sind zu trennen: die Freigabe durch den Rechteinhaber von `kno
 4. Die Verbindung wird korrigiert, der nächste Release `0.2.0` enthält Änderung, Diff und veraltete Stimmen. **(Teil 1)**
 5. Mindestens zwei voneinander unabhängige Anwendungen lesen `0.2.0`. **(Teil 2)**
 
-**Zu Teil 2:** Die Referenzanwendung (M7) stammt vom Projekt selbst und zählt nicht als unabhängig. Jobcenter-Hilfe ist Nutzer, wird aber vom selben Maintainer entwickelt. „Unabhängig“ heißt hier: andere Verantwortliche, anderer Code. Mindestens eine Anwendung muss deshalb von Dritten kommen. Das ist nicht planbar; es wird angestrebt, aber nicht zugesagt, und Teil 1 kann ohne Teil 2 erreicht werden.
+**Zu Teil 2:** Die Referenzanwendung (M7) stammt vom Projekt selbst und zählt nicht als unabhängig. „Unabhängig“ heißt hier: andere Verantwortliche, anderer Code. Mindestens eine Anwendung muss deshalb von Dritten kommen. Das ist nicht planbar; es wird angestrebt, aber nicht zugesagt, und Teil 1 kann ohne Teil 2 erreicht werden.
 
 ---
 
@@ -577,7 +577,7 @@ Ohne Freiwillige bleibt jede Verbindung „offen“, auch wenn die Modelle sich 
 
 Der [Leitfaden für die erste Prüfung](reviewer-guide.md) ist als Entwurf verfügbar. Er enthält drei Übungen zur Mitwirkung mit amtlichen Belegen.
 
-**Ausgangspunkt:** Fachleute beginnen nicht bei null. Die Modellrunden haben einen weit entwickelten Entwurf geliefert: Bei 600 von 668 Verbindungen stimmen alle antwortenden Modelle zu, bei 580 davon haben mindestens drei Modelle geantwortet (Stand 23.11.2026; Zustimmung aus einer Nachbarfrage mitgezählt, siehe [Methode](model-method.md#2-die-gewichtete-fassung)). Das ist ein Hinweis, kein Beweis, und es sagt nichts darüber, wie oft der Entwurf stimmt. Das zeigt erst die Trefferquote (siehe Messgrößen). Die Prüfpakete nutzen die Vorarbeit trotzdem: zuerst die 89 Verbindungen, bei denen Modelle uneinig sind (68) oder `knowledge` selbst Uneinigkeit markiert (29, davon 8 unter den 68), dann eine Zufallsstichprobe der übrigen.
+**Ausgangspunkt:** Fachleute beginnen nicht bei null. Die Modellrunden haben einen weit entwickelten Entwurf geliefert: Bei 600 von 668 Verbindungen stimmen alle antwortenden Modelle zu, bei 580 davon haben mindestens drei Modelle geantwortet (Stand 23.11.2026; Zustimmung aus einer Nachbarfrage mitgezählt, siehe [Methode](model-method.md#2-die-gewichtete-fassung)). Das ist ein Hinweis, kein Beweis, und es sagt nichts darüber, wie oft der Entwurf stimmt. Das zeigt erst die Trefferquote (siehe Messgrößen). Die Prüfpakete nutzen die Vorarbeit trotzdem: zuerst die 89 Verbindungen, bei denen Modelle uneinig sind (68) oder der Ausgangsbestand selbst Uneinigkeit markiert (29, davon 8 unter den 68), dann eine Zufallsstichprobe der übrigen.
 
 **Rechenbeispiel: Wie viel Prüfzeit braucht der Graph?** Annahmen: 10 Fachleute, je 10 Prüfungen im Monat, 15 Minuten je Prüfung, 3 Stimmen je Verbindung (Quorum nach Vorschlag E5). Das ergibt 100 Prüfungen im Monat und 2,5 Stunden je Person und Monat.
 
@@ -647,7 +647,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 ### Barrierefreiheit und Sprachen
 
 - Oberflächen zielen auf WCAG 2.2 AA (Orientierung an BITV 2.0); automatisierte Prüfungen ersetzen die manuelle nicht.
-- Deutsch ist die Sprache der Daten. Auch die Oberflächen und Pakete hier enthalten nur deutsche Texte (E21). Die Graph-Ansicht nimmt Texte einer Anwendung entgegen; die Übersetzungen liegen dort, zum Beispiel in Jobcenter-Hilfe.
+- Deutsch ist die Sprache der Daten. Auch die Oberflächen und Pakete hier enthalten nur deutsche Texte (E21). Die Graph-Ansicht nimmt Texte einer Anwendung entgegen; die Übersetzungen liegen dort.
 
 ### Sprachregeln
 
@@ -660,8 +660,8 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 
 | Nr. | Frage | Vorschlag | Nötig vor | Status |
 | --- | --- | --- | --- | --- |
-| E1 | Git-Historie aus `knowledge` übernehmen? | Nein. Neue Commits, die Quelle mit Commit-Hash im Commit-Text | M2 | **entschieden** (28.11.2026) |
-| E2 | Paketverwaltung und Node | npm-Workspaces, Node ≥ 24 (`.nvmrc` 24), exakt gepinnte Versionen; TypeScript 5.9.3 und Vitest 5.0.1 wie in `knowledge` | M1 | **entschieden** (28.11.2026) |
+| E1 | Git-Historie aus dem Ausgangsbestand übernehmen? | Nein. Neue Commits, die Quelle mit Commit-Hash im Commit-Text | M2 | **entschieden** (28.11.2026) |
+| E2 | Paketverwaltung und Node | npm-Workspaces, Node ≥ 24 (`.nvmrc` 24), exakt gepinnte Versionen; TypeScript 5.9.3 und Vitest 5.0.1 wie im Ausgangsbestand | M1 | **entschieden** (28.11.2026) |
 | E3 | Wo liegen Stimmen, und wie ist ihre Reihenfolge? | Eine JSON-Datei je Stimme in `data/votes/`; Reihenfolge nach Git-Historie; SQLite nur als lokaler, neu erzeugbarer Index | M3 | offen |
 | E4 | Identität der Fachleute | Pseudonym im Repository, Prüfung durch Maintainer außerhalb; Einreichung durch Maintainer. Konto mit OIDC später | M6 | offen |
 | E5 | Quorum | 3 gezählte Stimmen, 2/3-Mehrheit, mindestens 2 verschiedene Rollen für „bestätigt“ (Prototyp: Quorum 2, keine Rollenregel) | M3 | offen |
@@ -674,11 +674,11 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | E12 | Wer prüft Fachleute? | Anfangs der Maintainer allein, dokumentiert; Vier-Augen-Prinzip, sobald es einen zweiten Maintainer gibt | F4, M9 | offen |
 | E13 | Wie bildet das Datenmodell eine Eingrenzung ab? | Optionales Feld `scope` an der Verbindung (eigene Beschreibung, Teil des Digests). Eine Eingrenzung ändert `scope` oder fügt eine Verbindung hinzu, nie nur den Text eines Belegs. | M1 | offen |
 | E14 | Wie gelangt eine Stimmen-Datei von der Fachperson zum Maintainer? | Nicht öffentlich (Projektadresse oder Formular ohne Konto); Löschung der Übergabe nach dem Commit | M6, F4 | offen |
-| E15 | Rechte an `knowledge`, Jobcenter-Hilfe und den Dateien des AI-Studio-Zweigs | Der Maintainer hält die Rechte an allen drei Quellen. Jede Übernahme gilt als Freigabe unter Apache-2.0 (Code) bzw. CC BY 4.0 (Daten, Dokumentation), vermerkt in `NOTICE` und im Commit-Text; Dateikopfzeilen werden durch SPDX-Hinweise ersetzt. Inhalte Dritter in den Daten bleiben davon unberührt (A5, M8). | M2, M2b, M6 | **entschieden** (28.11.2026) |
+| E15 | Rechte an den ursprünglichen Graphdaten und den übernommenen Komponenten | Der Maintainer hält die Rechte an allen drei Quellen. Jede Übernahme gilt als Freigabe unter Apache-2.0 (Code) bzw. CC BY 4.0 (Daten, Dokumentation), vermerkt in `NOTICE` und im Commit-Text; Dateikopfzeilen werden durch SPDX-Hinweise ersetzt. Inhalte Dritter in den Daten bleiben davon unberührt (A5, M8). | M2, M2b, M6 | **entschieden** (28.11.2026) |
 | E16 | Name und Veröffentlichung des Kerns als Paket | Name `@mappingthelaw/core` (Scope und npm-Konto noch zu klären); Veröffentlichung auf npm erst nach M2b | M2b | **entschieden** (28.11.2026): Name `@mappingthelaw/core`; Veröffentlichung auf npm nach M2b |
 | E17 | Verhältnis zu den privaten Repositories | Mapping the Law ist der gemeinsame Kern; private Repositories beziehen ihn, nie umgekehrt (M2b) | M2b | **entschieden** (28.11.2026) |
 | E18 | Skripte der Modellrunden | Später öffentlich machen, damit die Methode vollständig nachvollziehbar ist; bis dahin beschreibt `docs/model-method.md` sie | Strang F | offen |
-| E19 | Rechtswerte (`rechtswerte` in `knowledge`) | Vorerst privat; späterer Kandidat für den Kern | – | offen |
+| E19 | Rechtswerte (`rechtswerte` im Ausgangsbestand) | Vorerst privat; späterer Kandidat für den Kern | – | offen |
 | E20 | Was enthält ein archivierter Release (Zenodo)? | Abgeleiteten Fachstatus und Zählungen je Rolle, keine einzelnen Stimmen-Dateien; so bleibt ein Widerruf im Repository umsetzbar | erster DOI | offen |
 | E21 | Sprachen | Mapping the Law enthält nur deutsche Texte. Übersetzungen gehören zu den Anwendungen, die sie brauchen; sie können eigene Texte übergeben. | M6 | **entschieden** (29.11.2026) |
 | E22 | Wo wird der Explorer veröffentlicht? | Neben der Demo auf GitHub Pages, unter `/explorer/` | Explorer online | **entschieden** (29.11.2026) |

@@ -34,8 +34,8 @@ Die Standards helfen, Fundstellen genauer zu bezeichnen, Graphdaten auszutausche
 
 | Candidate | Smallest useful exchange | Pass condition |
 | --- | --- | --- |
-| Jobcenter-Hilfe | Read one relation with its citation and expert status. | The consumer reproduces the same abstention. |
-| Graph Studio | Round-trip a relation as linked data. | Identifiers, validity, evidence and review survive. |
+| Advice tool (example) | Read one relation with its citation and expert status. | The consumer reproduces the same abstention. |
+| Graph editor (example) | Round-trip a relation as linked data. | Identifiers, validity, evidence and review survive. |
 | FörderFunke (P7) | Try an invented condition with an upstream example and a graph citation. | Missing input remains distinguishable. Check the interface and data rights before using real criteria. |
 
 ## ELI example and open tasks

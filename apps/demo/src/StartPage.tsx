@@ -45,6 +45,10 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
           nennen. Fachleute aus Sozialberatung und Sozialrecht können jede Verbindung prüfen, bestreiten
           oder korrigieren.
         </p>
+        <p>
+          Die erste Idee zu Mapping the Law entstand beim Brainstorming mit dem{" "}
+          <a href="https://felixinberlin.github.io/Amelie/">Amelie Project</a>.
+        </p>
         <p class="note">
           Den Graphen haben bisher Sprachmodelle erarbeitet; das Projekt hat ihn gesichtet. Fachleute
           haben ihn noch nicht geprüft. Deshalb ist der Fachstatus jeder Verbindung zunächst offen.

@@ -1,10 +1,12 @@
 // SPDX-License-Identifier: Apache-2.0
 // Structured German overview data for the #standards page: current state, open gates, evolution (S1-S14), and ecosystem links.
 
-export type StatusKey = "published" | "tested" | "draft" | "planned";
+export type StatusKey = "published" | "verified-example" | "verified-pilot" | "tested" | "draft" | "planned";
 
 export const STATUS_LABELS: Record<StatusKey, string> = {
-  published: "Veröffentlicht & lokal getestet",
+  published: "Beispiele veröffentlicht",
+  "verified-example": "Beispiel unabhängig geprüft",
+  "verified-pilot": "Offline-Pilot geprüft",
   tested: "Lokal getestet",
   draft: "Entwurf",
   planned: "Geplant",
@@ -127,7 +129,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S4",
         name: "ELI & LegalDocML.de",
-        status: "tested",
+        status: "verified-pilot",
         today: "Einzelbeleg für § 59 SGB II (art-z59) sowie Offline-Abgleich der gespeicherten SGB-II-XML-Datei für alle 71 SGB-II-Normen in Release 0.1.0; das Release selbst bleibt noch „unresolved“.",
         nextStep: "Gespeicherte XML-Dateien für SGB I und SGB X einlesen, zeitliche Fassungszeiträume prüfen und XML-Profilprüfung (GPL-3.0-Schema) klären.",
         evolution: "Weitere Sozialgesetzbücher -> automatischer Abgleich von Fassungsunterschieden -> Änderungshinweise für betroffene Relationen.",
@@ -135,7 +137,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S2",
         name: "SSSOM",
-        status: "tested",
+        status: "verified-example",
         today: "Deterministischer SSSOM-1.0-TSV-Export und -Parser in packages/term-links; skos:exactMatch bleibt ohne menschliche Prüfung gesperrt.",
         nextStep: "Das synthetische Beispiel ist mit sssom-py geprüft. Als Nächstes folgt eine echte fachlich geprüfte Begriffszuordnung.",
         evolution: "Prüfschlange für Zuordnungen -> Import fremder Mappings als Vorschläge -> Warnung bei Versionswechsel verknüpfter Vokabulare.",
@@ -168,7 +170,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         name: "schema.org",
         status: "planned",
         today: "Entwurfsplanung für Dataset, DefinedTermSet und Legislation in packages/schema-org.",
-        nextStep: "Ausgabe für Suchmaschinen mit gepinnter schema.org-Version prüfen und Altdaten in verknüpften Paketen ablösen.",
+        nextStep: "Ausgabe für Suchmaschinen mit gepinnter schema.org-Version prüfen.",
         evolution: "Datensatz-Beschreibung -> strukturierte Auszeichnung je Norm- und Begriffsseite -> geprüfte FIM-Leistungen als GovernmentService.",
       },
       {
@@ -228,7 +230,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S9",
         name: "PROV-O & Versionierung",
-        status: "tested",
+        status: "verified-example",
         today: "npm run export:prov erzeugt PROV-O-Turtle für Quellen und Stimmen; Release 0.1.0 enthält noch keine Fachstimmen.",
         nextStep: "RDFLib prüft den synthetischen Stimmenverlauf. Als Nächstes den Exporter in packages/prov kapseln.",
         evolution: "Durchgängige Herkunftskette auch für FIM, ELI und SSSOM -> signierte Releases (E7) -> optionale Zeitstempel (P9).",
@@ -254,24 +256,6 @@ export const STANDARD_LAYERS: StandardLayer[] = [
 ];
 
 export const ECOSYSTEM_GROUPS: EcosystemGroup[] = [
-  {
-    id: "eco-own",
-    title: "Eigene Anwendungen & Demonstratoren",
-    entries: [
-      {
-        name: "Jobcenter-Hilfe",
-        standard: "Release-Daten & Referenz-Muster",
-        role: "Liest versionierte Relationen samt Fundstelle und Fachstatus nach dem Muster von ./reference/.",
-        note: "Stellt sicher, dass ungeprüfte Aussagen in der Beratungshilfe offen bleiben und keine automatischen Rechtsfolgen versprochen werden.",
-      },
-      {
-        name: "Graph Studio",
-        standard: "S5 (JSON-LD), S6 (RDF)",
-        role: "Wechselseitiger Austausch von Relations-Paketen für die Fachprüfung.",
-        note: "IDs, Belegdaten, zeitliche Gültigkeit und Fachstatus müssen beim Round-Trip vollständig erhalten bleiben.",
-      },
-    ],
-  },
   {
     id: "eco-official",
     title: "Amtliche Portale & Rechtsdatenbanken",
