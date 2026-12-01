@@ -50,9 +50,11 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `schemas/` | Offenes Austauschformat (JSON Schema) |
 | `data/` | Versionierte Graph-Releases, nach Rechteprüfung, und drei Beispiele für Verknüpfungen mit FIM |
 | `packages/fim`, `packages/fim-examples` | Verbindung zu FIM, dem Katalog der Verwaltungsleistungen, über gemeinsame Paragraphen ([Anleitung](docs/integrations/fim.md)) |
-| `packages/term-links`, `legaldocml`, `eli` | SSSOM-1.0-Begriffszuordnungen sowie Offline-Parser und -Resolver für LegalDocML.de / ELI |
-| `packages/open-data`, `packages/schema-org` | Release als [JSON-LD](docs/integrations/json-ld.md), jede Verbindung mit ihrem Fachstatus, und [schema.org-Beschreibung](docs/integrations/schema-org.md); die Downloads beschreibt [OpenAPI](docs/integrations/openapi.md) |
+| `packages/term-links`, `legaldocml`, `eli`, `neuris` | [SSSOM-1.0-Begriffszuordnungen](docs/integrations/zuordnungen-sssom.md), Offline-Parser und Fassungsvergleich für LegalDocML.de / [ELI](docs/integrations/eli-legaldocml.md) sowie reine NeuRIS-Helfer |
+| `packages/open-data`, `packages/schema-org` | Release als CSV, [JSON-LD](docs/integrations/json-ld.md), [Neo4j/Cypher](docs/integrations/cypher.md), [DCAT-AP.de](docs/integrations/dcat-ap-de.md) und [schema.org-Beschreibung](docs/integrations/schema-org.md); Downloads beschreibt [OpenAPI](docs/integrations/openapi.md) |
+| `packages/prov`, `cpsv`, `cccev` | [PROV-O](docs/integrations/prov-o.md) für Stimmenherkunft sowie [CPSV-AP 3.1.0 und CCCEV 2.1.0](docs/integrations/cpsv-cccev.md) (synthetisch und SHACL-geprüft) |
 | `packages/rdf`, `packages/release-rdf` | RDF schreiben, und derselbe Graph als Turtle und N-Triples mit kleinem Vokabular ([Überblick](docs/integrations/rdf-owl.md)) |
+| `queries/`, `fixtures/synthetic-walkthrough/` | Fünf geprüfte [SPARQL-1.1-Abfragen](docs/integrations/sparql.md) sowie synthetischer Gesamtdurchlauf (`npm run walkthrough`, im Demo-Menü unter `#standards/durchlauf`) |
 | `packages/skos` | Eigene Begriffe als SKOS ausgeben, mit dem [Pfannkuchen-Streit](docs/integrations/skos.md) zum Ausprobieren |
 | `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, unter Apache-2.0 freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
 | weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung. **[Alle Pakete und wie man sie in eigenen Projekten nutzt](packages/README.md)** (Englisch) |

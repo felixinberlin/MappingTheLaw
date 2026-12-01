@@ -76,6 +76,7 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm run scan -- --range <a>..<b>` | pre-push scan of the commits in the range; exit code 1 on any blocking finding |
 | `npm run export:prov -- <release-folder> [--repo <path>] [--ref <rev>]` | PROV-O (Turtle) of a release's expert votes and trust records, checked against the manifest and the Git history of `data/votes/` |
 | `npm run build:packages` | build all packages, dependencies first and several at once; run it before testing applications that link them. `MTL_JOBS` sets how many run at the same time (normally 4). Never set `MTL_PACKAGES_BUILT` yourself: the build would be skipped and you could use old files. |
+| `npm run walkthrough` | run the synthetic end-to-end standards and persona-voting walkthrough (`fixtures/synthetic-walkthrough/run.ts`) |
 | `npm run dev:explorer` | build the packages and start the explorer (`apps/explorer`) with Vite |
 | `npm run dev` | start the site with Vite: the demo on `http://localhost:5173`, the graph below `/explorer/`; restart it after package or dependency changes; only when the task needs a running server |
 
