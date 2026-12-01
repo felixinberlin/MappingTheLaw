@@ -10,6 +10,8 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | show a release or graph package as a graph | [`package-view`](package-view/README.md), then `graph-layout` or [`graph-viewer`](graph-viewer/README.md) |
 | export a release | `open-data`, `schema-org` or [`release-rdf`](release-rdf/README.md) |
 | export vote and trust provenance as PROV-O | [`prov`](prov/README.md) |
+| describe checked FIM services as CPSV-AP 3.1.0 | [`cpsv`](cpsv/README.md) |
+| describe reviewed requirements as CCCEV 2.1.0 | [`cccev`](cccev/README.md) |
 | check or export your own concepts | [`skos`](skos/README.md): start with the great pancake dispute |
 | write any RDF graph | [`rdf`](rdf/README.md) |
 | read a federal law as XML and find a citation in it | [`legaldocml`](legaldocml/README.md), then [`eli`](eli/README.md) |
@@ -40,6 +42,8 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | `schema-org` | Describes a release for search engines | `core` |
 | [`rdf`](rdf/README.md) | A small RDF graph with Turtle and N-Triples writers | – |
 | [`prov`](prov/README.md) | Pure PROV-O Turtle writer for votes and trust records | `core` |
+| [`cpsv`](cpsv/README.md) | Exports checked public services as CPSV-AP 3.1.0 RDF | `rdf` |
+| [`cccev`](cccev/README.md) | Exports reviewed requirements and evidence types as CCCEV 2.1.0 RDF | `rdf` |
 | [`release-rdf`](release-rdf/README.md) | A release as RDF, with a vocabulary for its terms | `open-data`, `package-text`, `rdf` |
 | [`skos`](skos/README.md) | Your own concepts as SKOS, with checked labels | `rdf` |
 | [`legaldocml`](legaldocml/README.md) | Reads German LegalDocML.de 1.9 XML | – |
