@@ -7,6 +7,7 @@ import { readExportRelease } from "../../../scripts/read-export-release.ts";
 import { StandardsPage } from "../src/StandardsPage.js";
 import sparqlManifest from "../../../queries/expected-0.1.0.json";
 import { standardsExports } from "../../../fixtures/synthetic-standards/exports.ts";
+import walkthrough from "virtual:synthetic-walkthrough";
 import { STANDARD_LAYERS } from "../src/standards/data.js";
 import { toTurtle } from "@mappingthelaw/rdf";
 import { releaseToRdf } from "@mappingthelaw/release-rdf";
@@ -53,6 +54,9 @@ describe("standards pages", () => {
       ["s9", "Beispiel unabhängig geprüft"],
       ["s7", "Unabhängig geprüft"],
       ["s8", "Unabhängig geprüft"],
+      ["s10", "Beispiel unabhängig geprüft"],
+      ["s11", "Unabhängig geprüft"],
+      ["s12", "Lokal getestet"],
     ]) {
       expect(textOf(renderToString(<StandardsPage page={page} />))).toContain(label);
     }
@@ -175,6 +179,57 @@ describe("standards pages", () => {
     for (const text of ["Offene Fragen", "NeuRIS", "Open Legal Data",
       "Law in Progress", "GovData", "FörderFunke", "OO-LD", "OpenFisca", "GETTSIM", "Zeitwerk"]) {
       expect(projects).toContain(text);
+    }
+  });
+
+  it("connects the synthetic walkthrough page with persona reasons and named downloads", () => {
+    expect(overview).toContain('href="#standards/durchlauf"');
+    expect(overview).not.toContain("Geänderte Relation");
+    expect(routeFromHash("#standards/durchlauf")).toBe("standards");
+    expect(standardsPageFromHash("#standards/durchlauf")).toBe("durchlauf");
+
+    const html = renderToString(<StandardsPage page="durchlauf" />);
+    const text = textOf(html);
+    expect(text).toContain("34 Teststimmen");
+    expect(text).toContain("Enthaltungsregel");
+    expect(text).toContain("Persona Beratung");
+    expect(text).toContain("Warum:");
+    expect(text).toContain("unreviewed_requirement");
+    expect(text).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
+
+    expect(html).not.toMatch(/\sdownload(?=[\s>])|download="(?:true)?"/);
+    const downloads = [...html.matchAll(/href="([^"]+)" download="([^"]+)"/g)];
+    expect(downloads.length).toBeGreaterThanOrEqual(15);
+    for (const [, href, name] of downloads) {
+      expect(href!.endsWith(`/${name}`), href).toBe(true);
+    }
+
+    // Check status filter button counts and verify all persona comments/reasons across all relations are wording-safe.
+    expect(text).toContain(`Alle (${walkthrough.relations.length})`);
+    expect(text).toContain(`Bestätigt (${walkthrough.statusCounts.fachlich_bestaetigt})`);
+    expect(text).toContain(`Strittig (${walkthrough.statusCounts.strittig})`);
+    expect(text).toContain(`Korrektur (${walkthrough.statusCounts.korrektur_vorgeschlagen})`);
+    expect(text).toContain(`Abgelehnt (${walkthrough.statusCounts.fachlich_abgelehnt})`);
+    expect(text).toContain(`Offen / Veraltet (${walkthrough.statusCounts.offen})`);
+
+    for (const rel of walkthrough.relations) {
+      expect(rel.abstainMessage).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
+      for (const vote of rel.votes) {
+        expect(vote.comment.trim().length).toBeGreaterThan(0);
+        expect(vote.comment).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
+      }
+    }
+  });
+
+  it("shows walkthrough highlights and valid download filenames on s4, s9, s10, s11, s12, and s14", () => {
+    for (const page of ["s4", "s9", "s10", "s11", "s12", "s14"]) {
+      const html = renderToString(<StandardsPage page={page} />);
+      expect(html).toContain('href="#standards/durchlauf"');
+      expect(html).not.toMatch(/\sdownload(?=[\s>])|download="(?:true)?"/);
+      for (const [, href, name] of html.matchAll(/href="([^"]+)" download="([^"]+)"/g)) {
+        expect(href!.endsWith(`/${name}`), `${page}: ${href}`).toBe(true);
+      }
+      expect(textOf(html)).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
     }
   });
 });

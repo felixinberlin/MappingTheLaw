@@ -67,10 +67,10 @@ export const WHAT_WE_HAVE: PresentCapability[] = [
   },
   {
     id: "cap-eli",
-    title: "ELI & LegalDocML.de (@mappingthelaw/legaldocml, @mappingthelaw/eli)",
+    title: "ELI, LegalDocML.de & NeuRIS (@mappingthelaw/legaldocml, @mappingthelaw/eli, @mappingthelaw/neuris)",
     status: "tested",
     summary:
-      "Offline-Parser für amtliche RIS-XML-Dateien (LegalDocML.de 1.9 / norm/0.1). Geprüfter Einzelbeleg für § 59 SGB II (art-z59) und Offline-Abgleich einer gespeicherten SGB-II-Fassung (156 Artikel, Stand 2026-04-16): Alle 71 SGB-II-Normen aus Release 0.1.0 werden zugeordnet (31 exakt Paragraph, 27 exakt Absatz, 13 gröber, 0 mehrdeutig; 115 Normen anderer Gesetze bleiben offen).",
+      "Offline-Parser und Fassungsvergleich für amtliche RIS-XML-Dateien (LegalDocML.de 1.9 / norm/0.1, inklusive amtliche-abkuerzung und Art.-Nummern), gesetzesübergreifender Korpus-Resolver (--xml-dir) und reine Offline-NeuRIS-Helfer. Geprüfter Einzelbeleg für § 59 SGB II (art-z59) und Offline-Abgleich der gespeicherten SGB-II-Fassung (156 Artikel, Stand 2026-04-16) für alle 71 SGB-II-Normen aus Release 0.1.0; weitere Gesetze und Fassungsunterschiede sind offline mit Testdateien geprüft.",
     link: { href: "./explorer/#norm=sgb2_59", label: "§ 59 SGB II im Graphen öffnen" },
   },
   {
@@ -82,10 +82,10 @@ export const WHAT_WE_HAVE: PresentCapability[] = [
   },
   {
     id: "cap-exports",
-    title: "Herkunft & Referenzanwendung (PROV-O, ./reference/)",
+    title: "Herkunft, offene Exporte & Referenzanwendung (PROV-O, open-data, ./reference/)",
     status: "tested",
     summary:
-      "PROV-O-Turtle-Export für Quellen und Stimmen (npm run export:prov). RDFLib prüft das synthetische Stimmenbeispiel. Die Referenzanwendung zeigt, wie sich ein offener Fachstatus bei der Nutzung des Graphen auswirkt.",
+      "PROV-O-Turtle-Export für Quellen und Stimmen (npm run export:prov), offene Exporte (CSV, JSON-LD, Cypher in packages/open-data, lokal gegen Release 0.1.0 getestet) sowie die statische Referenzanwendung, die bei offenem Fachstatus bewusst keine Anspruchsantwort gibt.",
     link: { href: "./reference/", label: "Referenzanwendung öffnen" },
   },
 ];
@@ -94,7 +94,7 @@ export const WHAT_IS_MISSING: OpenGate[] = [
   {
     title: "Unabhängige Prüfung durch fremde Werkzeuge (E26)",
     detail:
-      "sssom-py und RDFLib lesen die Downloads des synthetischen Beispiels. pySHACL prüft den Aufbau von Release und Beispielstimmen. Ein lokaler Neo4j-Import steht noch aus.",
+      "sssom-py und RDFLib lesen die Downloads des synthetischen Beispiels. pySHACL prüft den Aufbau von Release, Beispielstimmen sowie die offiziellen EU-Regeln für CPSV-AP und CCCEV. Neo4j 5.26.34 prüft den Doppel-Import von Release 0.1.0 lokal.",
   },
   {
     title: "Rechte, Zugang & weitere Gesetze (E25 & RIS)",
@@ -109,7 +109,7 @@ export const WHAT_IS_MISSING: OpenGate[] = [
   {
     title: "Ausstehende Formate & Veröffentlichung",
     detail:
-      "SPARQL (queries/), CPSV-AP/CCCEV, LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
+      "LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
   },
 ];
 
@@ -131,8 +131,8 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         id: "S4",
         name: "ELI & LegalDocML.de",
         status: "verified-pilot",
-        today: "Einzelbeleg für § 59 SGB II (art-z59) sowie Offline-Abgleich der gespeicherten SGB-II-XML-Datei für alle 71 SGB-II-Normen in Release 0.1.0; das Release selbst bleibt noch „unresolved“.",
-        nextStep: "Gespeicherte XML-Dateien für SGB I und SGB X einlesen, zeitliche Fassungszeiträume prüfen und XML-Profilprüfung (GPL-3.0-Schema) klären.",
+        today: "Einzelbeleg für § 59 SGB II (art-z59), Offline-Abgleich der gespeicherten SGB-II-XML-Datei für alle 71 SGB-II-Normen, gesetzesübergreifende Korpus-Auflösung, Fassungsvergleich (diffLegalDocMlVersions) und reine Offline-NeuRIS-Parser in @mappingthelaw/neuris; das Release 0.1.0 bleibt noch „unresolved“.",
+        nextStep: "Gespeicherte XML-Dateien für SGB I, SGB III und SGB X einlesen, zeitliche Fassungszeiträume prüfen, RIS-robots.txt und Metadatenrechte sowie XML-Profilprüfung (GPL-3.0-Schema) klären.",
         evolution: "Weitere Sozialgesetzbücher -> automatischer Abgleich von Fassungsunterschieden -> Änderungshinweise für betroffene Relationen.",
       },
       {
@@ -170,24 +170,24 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         id: "S3",
         name: "schema.org",
         status: "verified-build",
-        today: "Der Export beschreibt die Veröffentlichung als Dataset und ihre Begriffe als DefinedTermSet. Normen mit Link und Quellenstand erscheinen als Legislation.",
+        today: "Der lokale Export beschreibt die Veröffentlichung als Dataset und ihre Begriffe als DefinedTermSet. Geprüfte Normverweise können als Legislation erscheinen.",
         nextStep: "Prüfen, ob eine Suchmaschine die Angaben der Datenseite liest.",
         evolution: "Datensatz-Beschreibung -> strukturierte Auszeichnung je Norm- und Begriffsseite -> geprüfte FIM-Leistungen als GovernmentService.",
       },
       {
         id: "S10",
         name: "CPSV-AP & CCCEV",
-        status: "planned",
-        today: "Konzeptphase; wartet auf S1 (FIM-Rechte) und geprüfte Zuordnungen aus S2.",
-        nextStep: "Erste geprüfte FIM-Leistung (CPSV-AP) mit einer synthetischen Nachweisanforderung (CCCEV) gegen EU-SHACL-Dateien prüfen.",
+        status: "verified-example",
+        today: "Die reinen Pakete @mappingthelaw/cpsv und @mappingthelaw/cccev erzeugen CPSV-AP-3.1.0- und CCCEV-2.1.0-RDF. Fehlende Pflichtangaben werden gemeldet und nie ergänzt; pySHACL 0.40.2 prüft synthetische Beispiele gegen die festgehaltenen offiziellen EU-SHACL-Regeln.",
+        nextStep: "Reale FIM-Leistungen mit belegter zuständiger Stelle und fachlich geprüften Nachweisanforderungen verknüpfen (abhängig von E25 und S2).",
         evolution: "Reale geprüfte Nachweise je Leistung -> Anschluss an europäische OOTS-ähnliche Nachweis-Schnittstellen.",
       },
       {
         id: "S14",
         name: "LegalRuleML",
         status: "planned",
-        today: "Bewusst zurückgestellt, da Regeln fachlich bestätigte Relationen, Gültigkeitsgrenzen und Ausnahmereihenfolgen verlangen.",
-        nextStep: "Dokumentierte Kriterien mit synthetischem Beispiel festlegen, welche bestätigten Relationen überhaupt Regeln bilden dürfen.",
+        today: "Kriterien und Abbruchgründe (Bestätigung, Geltungszeit, Ermessen, Overrides) sind mit einem synthetischen OASIS-LegalRuleML-1.0-Beispiel dokumentiert. Ein Code-Paket folgt erst mit fachlich bestätigten Relationen.",
+        nextStep: "Sobald Relationen fachlich bestätigt und juristisch für eine Regelform freigegeben sind, das Exportpaket gegen das offizielle OASIS-XSD umsetzen.",
         evolution: "Kleine fachlich geprüfte Regel-Teilmenge -> XML-Schema-Prüfung -> Vergleich mit offenen Regel-Engines (z. B. FörderFunke).",
       },
     ],
@@ -216,9 +216,9 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S11",
         name: "Neo4j / Cypher",
-        status: "planned",
-        today: "Ein öffentlicher Cypher-Export ist vorgesehen.",
-        nextStep: "Idempotenten Doppel-Import in einer lokalen Neo4j-Testinstanz fahren (262 Begriffe, 186 Normen, 668 Relationen samt Status).",
+        status: "verified-build",
+        today: "Der Cypher-Exporter in packages/open-data besteht den idempotenten Doppel-Import in einem lokalen Neo4j-5.26.34-Container (262 Begriffe, 186 Normen, 668 Relationen samt Fachstatus und Unique-Constraints).",
+        nextStep: "Dokumentierte Beispiel-Abfragen für Pfadanalysen ergänzen und bei weiteren Releases erneut importieren.",
         evolution: "Dokumentierte Beispiel-Queries für Pfadanalysen -> optionale Zusatzdatei für geprüfte FIM-Leistungsknoten.",
       },
     ],
@@ -232,16 +232,16 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         id: "S9",
         name: "PROV-O & Versionierung",
         status: "verified-example",
-        today: "npm run export:prov erzeugt PROV-O-Turtle für Quellen und Stimmen; Release 0.1.0 enthält noch keine Fachstimmen.",
-        nextStep: "RDFLib prüft den synthetischen Stimmenverlauf. Als Nächstes den Exporter in packages/prov kapseln.",
+        today: "Das reine Paket @mappingthelaw/prov und npm run export:prov erzeugen PROV-O-Turtle bytegenau für Quellen und Stimmen; Release 0.1.0 enthält noch keine Fachstimmen (0 Tripel).",
+        nextStep: "RDFLib 7.6.0 prüft das synthetische Streitfall- und Veraltungsbeispiel samt Gegenproben. Als Nächstes Herkunft für FIM, ELI und Zuordnungen ergänzen.",
         evolution: "Durchgängige Herkunftskette auch für FIM, ELI und SSSOM -> signierte Releases (E7) -> optionale Zeitstempel (P9).",
       },
       {
         id: "S12",
         name: "DCAT-AP.de",
-        status: "draft",
-        today: "Ungeprüfter Entwurf eines DCAT-AP.de-3.0-Katalogs liegt getrennt vom Hauptstand vor.",
-        nextStep: "Feste Download-Adresse über Release-Tag (E7) setzen und gegen den offiziellen DCAT-AP.de-Validator prüfen.",
+        status: "tested",
+        today: "dcatCatalog in packages/open-data erzeugt DCAT-AP.de-3.0-Metadaten samt echten Dateigrößen und SHA-256-Prüfsummen von Release 0.1.0 (ohne dcatde:contributorID). pySHACL 0.40.2 prüft die Basisregeln von DCAT-AP 3.0.0 offline.",
+        nextStep: "Feste Download-Adresse über Release-Tag (E7) setzen und Freigabe für den externen DCAT-AP.de-Validator einholen.",
         evolution: "Eigene „Daten“-Seite in der Demo -> Listung in GovData und data.europa.eu.",
       },
       {

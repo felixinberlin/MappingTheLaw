@@ -18,6 +18,13 @@ describe("demo wording", () => {
     ),
     diagram: renderToString(<DiagramView sample={sample} />),
     standards: renderToString(<StandardsPage />),
+    "standards walkthrough": renderToString(<StandardsPage page="durchlauf" />),
+    "standards s4": renderToString(<StandardsPage page="s4" />),
+    "standards s9": renderToString(<StandardsPage page="s9" />),
+    "standards s10": renderToString(<StandardsPage page="s10" />),
+    "standards s11": renderToString(<StandardsPage page="s11" />),
+    "standards s12": renderToString(<StandardsPage page="s12" />),
+    "standards s14": renderToString(<StandardsPage page="s14" />),
   };
 
   for (const [name, html] of Object.entries(pages)) {

@@ -35,6 +35,9 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
         <a class="button secondary" href="#paket&formular">
           Formular ausprobieren
         </a>
+        <a class="button secondary" href="#standards/durchlauf">
+          Standards-Durchlauf ansehen
+        </a>
       </p>
 
       <section aria-labelledby="about">

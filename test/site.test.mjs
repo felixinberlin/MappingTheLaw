@@ -141,4 +141,27 @@ describe("built site", () => {
     const text = readFileSync(join(out, "assets", file), "utf8");
     for (const library of ["cytoscape", "cytoscape-fcose", "cose-base", "layout-base", "preact"]) expect(text).toContain(`== ${library}`);
   });
+  it("emits the static walkthrough vote file and standard exports", () => {
+    for (const file of [
+      "synthetische-stimmen.json",
+      "durchlauf-herkunft.ttl",
+      "durchlauf-graph.json",
+      "durchlauf-graph.ttl",
+      "durchlauf-graph.nt",
+      "durchlauf-skos.ttl",
+      "durchlauf-graph.cypher",
+      "durchlauf-verbindungen.csv",
+      "durchlauf-zuordnungen.tsv",
+      "durchlauf-cpsv.ttl",
+      "durchlauf-cccev.ttl",
+      "durchlauf-dcat.jsonld",
+      "durchlauf-schema-org.jsonld",
+      "durchlauf-eli-diff.json",
+      "synthetisches-beispiel.lrml.xml",
+    ]) {
+      expect(existsSync(join(out, "examples", "walkthrough", file)), file).toBe(true);
+    }
+    const votes = JSON.parse(page("examples/walkthrough/synthetische-stimmen.json"));
+    expect(votes).toHaveLength(34);
+  });
 });

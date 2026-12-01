@@ -8,6 +8,8 @@ import { PancakeDispute } from "./standards/PancakeDispute.js";
 import { RdfExample } from "./standards/RdfExample.js";
 import { SparqlExamples } from "./standards/SparqlExamples.js";
 import { SyntheticExample } from "./standards/SyntheticExample.js";
+import { WalkthroughHighlight } from "./standards/WalkthroughHighlights.js";
+import { WalkthroughPage } from "./standards/WalkthroughPage.js";
 import { ECOSYSTEM_GROUPS, STANDARD_LAYERS, STATUS_LABELS, WHAT_IS_MISSING, WHAT_WE_HAVE, type StatusKey } from "./standards/data.js";
 import { downloadName, releaseFiles, releasePath, releaseVersion } from "./standards/releaseLinks.js";
 import { lessons } from "./standards/lessons.js";
@@ -38,7 +40,9 @@ export function StandardsPage({ page = "" }: { page?: string }) {
   const comparison = item && tradeoffs[item.id];
   const capability = item && WHAT_WE_HAVE.find(entry => entry.id === capabilityById[item.id]);
   const title = item?.name ?? (page === "projekte" ? "Projekte und offene Fragen"
-    : page === "json" ? "Wie die JSON-Standards zusammenspielen" : "Standards und Anbindungen");
+    : page === "json" ? "Wie die JSON-Standards zusammenspielen"
+    : page === "durchlauf" ? "Synthetischer Gesamtdurchlauf: Stimmen & Standards"
+    : "Standards und Anbindungen");
   const heading = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
@@ -74,6 +78,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
             {item.id === "S4" && <p>
               Im amtlichen XML trägt der Paragraph die Kennung <code>{lookup.verified.sgb2_59.elementId}</code>.
             </p>}
+            <WalkthroughHighlight id={item.id} />
           </section>
           {item.id === "S6" && <PancakeDispute />}
           {item.id === "S7" && <Bouncer />}
@@ -99,6 +104,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
           <section>
             <h2>Weiterlesen</h2>
             <ul>
+              <li><a href="#standards/durchlauf">Im synthetischen Gesamtdurchlauf mit 34 Teststimmen ansehen</a></li>
               {item.id === "S4" && <li><a href={lookup.verified.sgb2_59.paragraphHtml}>Amtliche Fassung öffnen</a></li>}
               {lesson.links.map(link => <li key={link.href}><a href={link.href}>{link.label}</a></li>)}
               {capability?.link && !lesson.links.some(link => link.href === capability.link?.href) && (
@@ -111,6 +117,8 @@ export function StandardsPage({ page = "" }: { page?: string }) {
         <Projects />
       ) : page === "json" ? (
         <JsonExplainer />
+      ) : page === "durchlauf" ? (
+        <WalkthroughPage />
       ) : (
         <>
           <p class="lead">Wie wir Gesetze identifizieren, Graphdaten austauschen und ihre Herkunft nachvollziehbar machen.</p>
@@ -132,6 +140,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
             </section>
           ))}
           <p class="start-actions">
+            <a class="button" href="#standards/durchlauf">Gesamtdurchlauf mit Teststimmen ansehen</a>
             <a class="button secondary" href="#standards/projekte">Projekte und offene Fragen</a>
             <a href={planUrl} download="standards-plan.md">Technischen Plan herunterladen</a>
           </p>

@@ -519,3 +519,147 @@ h1 {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Synthetic standards walkthrough */
+
+.walkthrough-personas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 0.5rem 0 0.85rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+}
+
+.walkthrough-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0;
+}
+
+.walkthrough-filter-btn {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.walkthrough-filter-btn:hover {
+  background: var(--color-hover);
+}
+
+.walkthrough-filter-btn[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  font-weight: 700;
+}
+
+.walkthrough-select-row {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.75rem 0;
+}
+
+.walkthrough-select-row label {
+  font-weight: 600;
+}
+
+.walkthrough-select-row select {
+  max-width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+}
+
+.walkthrough-box {
+  margin: 0.85rem 0;
+  padding: 0.85rem var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  overflow-wrap: break-word;
+}
+
+.walkthrough-box h3,
+.walkthrough-box h4 {
+  margin-top: 0;
+}
+
+.walkthrough-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 0.75rem;
+}
+
+.walkthrough-grid .walkthrough-box {
+  margin: 0;
+}
+
+.walkthrough-vote-list {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0.5rem 0 0.85rem;
+  padding: 0;
+  list-style: none;
+}
+
+.walkthrough-vote-item {
+  padding: 0.65rem 0.8rem;
+  border-left: 3px solid var(--color-border);
+  background: var(--color-bg);
+  border-radius: 4px;
+}
+
+.walkthrough-vote-item p {
+  margin: 0.25rem 0 0;
+}
+
+.walkthrough-vote-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+}
+
+.walkthrough-pre {
+  max-width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  overflow-x: auto;
+}
+
+.walkthrough-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+  font-size: 0.88rem;
+}
+
+.walkthrough-table th,
+.walkthrough-table td {
+  padding: 0.3rem 0.45rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.walkthrough-links-inline {
+  margin-bottom: 0;
+}
+
+.walkthrough-downloads {
+  display: grid;
+  gap: 0.4rem;
+}
