@@ -1,3 +1,7 @@
+import anatomySvgUrl from "../../../docs/images/statement-anatomy.svg?url&no-inline";
+import explorerSvgUrl from "../../../docs/images/explorer-widerspruch.svg?url&no-inline";
+import horizonSvgUrl from "../../../docs/images/horizon-roadmap.svg?url&no-inline";
+
 const steps = [
   {
     title: "Prüfpaket öffnen",
@@ -56,6 +60,33 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
           Den Graphen haben bisher Sprachmodelle erarbeitet; das Projekt hat ihn gesichtet. Fachleute
           haben ihn noch nicht geprüft. Deshalb ist der Fachstatus jeder Verbindung zunächst offen.
         </p>
+        <figure class="start-figure">
+          <img
+            src={anatomySvgUrl}
+            alt="Aufbau einer prüfbaren Rechtsaussage: Aussage im Graphen, drei getrennte Prüfebenen und Wirkung in nachnutzenden Anwendungen"
+            loading="lazy"
+            width={1380}
+            height={564}
+          />
+        </figure>
+      </section>
+
+      <section aria-labelledby="graph-preview">
+        <h2 id="graph-preview">Blick in den veröffentlichten Graphen</h2>
+        <p>
+          Release 0.1.0 umfasst 262 Begriffe, 186 Normen und 668 Verbindungen rund um SGB II, SGB I,
+          SGB X, SGB III und SGG. Im Explorer lässt sich die direkte Nachbarschaft jedes Begriffs und
+          jedes Paragraphen als Karte und als barrierearme Liste lesen:
+        </p>
+        <figure class="start-figure">
+          <img
+            src={explorerSvgUrl}
+            alt="Echte Nachbarschaft aus Release 0.1.0 rund um Widerspruch gegen einen Verwaltungsakt mit 17 direkten Verbindungen"
+            loading="lazy"
+            width={1680}
+            height={856}
+          />
+        </figure>
       </section>
 
       <section aria-labelledby="howto">
@@ -93,6 +124,26 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
             </div>
           ))}
         </dl>
+      </section>
+
+      <section aria-labelledby="horizon">
+        <h2 id="horizon">Was gemeinsam daraus wachsen kann</h2>
+        <p>
+          Das technische Fundament, die Prüfregeln und die offenen Austauschformate stehen bereit. Wenn
+          Beratungsstellen, Erwerbsloseninitiativen, Fachanwaltschaft, Law Clinics und Wissenschaft kleine
+          Themenpakete gegenlesen, wächst daraus Schritt für Schritt ein gemeinsamer Wissensstamm für
+          soziale Anwendungen — mit sichtbaren Streitständen, Hinweisen bei Gesetzesreformen und bewusster
+          Enthaltung, wo menschliche Beratung gefragt ist.
+        </p>
+        <figure class="start-figure">
+          <img
+            src={horizonSvgUrl}
+            alt="Drei Ausbaustufen: vom heutigen technischen Fundament über ein Fachnetzwerk zur gemeinsamen öffentlichen Infrastruktur"
+            loading="lazy"
+            width={1280}
+            height={492}
+          />
+        </figure>
       </section>
 
       <p class="cta">
