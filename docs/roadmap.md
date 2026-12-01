@@ -14,7 +14,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | --- | --- | --- |
 | **M0** Fundament | ✅ | – |
 | **M1** Austauschformat | 🟡 Schemas, Beispiele und `npm run validate` | Entscheidung E13 |
-| **M2** Kern | 🟡 alle geplanten Teile vorhanden | Zitationsparser: „i. V. m.“ erfassen und Unbekanntes melden; Sprachprüfung: „immer“ |
+| **M2** Kern | 🟡 alle geplanten Teile vorhanden; Zitationsanalyse erfasst „i. V. m.“ und meldet nicht unterstützte Textteile | Sprachprüfung: „immer“ |
 | **M2b** Gemeinsamer Kern | 🟡 Gemeinsamer Kern und wiederverwendbare Graph-Ansicht verfügbar | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
 | **M4** Offene Standards | 🟡 PROV-O-Export, [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI & LegalDocML.de (Offline-SGB-II-Pilot, 71/186 Normen), `#standards`-Übersicht | weitere Gesetze (SGB I/X), Fassungszeiträume, DCAT-AP.de, externe Werkzeuge, weitere FIM-Verknüpfungen (E25) |
@@ -32,7 +32,7 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei) und für Barrierefreiheit (die Größe beim Seitenstart prüft bereits ein Test), dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
 2. **Blind-Modus (M6):** Das Modellergebnis bleibt bis zur Abgabe verborgen. Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute).
 3. **Formular für Zuordnungen zu Normen (M6):** Die 239 Verbindungen zu Normen haben noch keines.
-4. **Fundstellen (M2, M4, M5):** Nach dem XML-Beispiel zu § 59 SGB II amtliche Fassungsverläufe prüfen und den Zitationsparser verbessern. Die nächsten Schritte für ELI und SSSOM stehen im [Standardsplan](standards-plan.md).
+4. **Fundstellen (M4, M5):** Nach dem XML-Beispiel zu § 59 SGB II amtliche Fassungsverläufe prüfen. Die nächsten Schritte für ELI und SSSOM stehen im [Standardsplan](standards-plan.md).
 
 ### Entscheidungen, die etwas aufhalten
 
@@ -205,17 +205,20 @@ export function conceptIdentity(merges: readonly ConceptMerge[]) {
 
 App-spezifische Module (`appGraph`, `plainWords`, `conceptTable`, `graphTables`, `conceptIdentity` in seiner heutigen Form) bleiben im Ausgangsbestand oder in der jeweiligen Anwendung. Der Test `boundary.test.ts` aus dem Ausgangsbestand (keine DOM-, Netzwerk- oder Node-Zugriffe im Kern) wird mitgenommen.
 
-**Beispiel: Zitationsparser** (tatsächliches Verhalten von `parseNormTitle` im Ausgangsbestand, am 28.11.2026 ausgeführt)
+**Beispiel: Zitationsparser**
 
 ```ts
 parseNormTitle('§ 59 SGB II i. V. m. § 309 Abs. 2 SGB III');
 // → [ { law: 'SGB II',  paragraph: '59' },
 //     { law: 'SGB III', paragraph: '309', absatz: '2' } ]
 parseNormTitle('§§ 60–67 SGB I');  // → acht Adressen, § 60 bis § 67 (ohne § 65a)
-parseNormTitle('Art. 13 DSGVO');   // → [] (nicht unterstützt, wird bisher stumm verworfen)
+analyseNormTitle('§ 59 SGB II i. V. m. § 309 Abs. 2 SGB III').chainStarts;
+// → [1], die Verknüpfung beginnt bei der zweiten Adresse
+analyseNormTitle('Art. 13 DSGVO').diagnostics;
+// → [{ kind: 'unsupported', start: 0, end: 13, quote: 'Art. 13 DSGVO' }]
 ```
 
-Zwei Verhaltensänderungen sind gewollt, kommen nach M2b und brauchen eigene Tests: Die Verknüpfung „i. V. m.“ wird erfasst, und Unbekanntes wird als „nicht unterstützt“ gemeldet statt verworfen. Der Bereich „§§ 60–67“ enthält § 65a nicht; der Umfang von M5 ist deshalb eine feste Liste.
+`parseNormTitle` liefert weiterhin die Adressliste. `analyseNormTitle` liefert zusätzlich die Verknüpfungen und die nicht erfassten Textteile mit Position im Originaltitel. Der Bereich „§§ 60–67“ enthält § 65a nicht. Der Umfang von M5 ist deshalb eine feste Liste.
 
 **Beispiel: Sprachprüfung.** `assertKeinVersprechen` kennt heute unter anderem „garantiert“ und „rechtssicher“ und lässt „in der Regel“ zu. „immer“ ist nicht erfasst; eine Aufnahme (ebenfalls nach M2b) braucht Wortgrenzen und Tests, damit Wörter wie „nimmer“ oder Zitate nicht fälschlich anschlagen. Die Liste enthält auch „unzulässig“ und „rechtswidrig“: Sie gilt für Texte an Nutzende, nicht für Graphdaten.
 

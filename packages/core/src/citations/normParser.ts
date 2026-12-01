@@ -79,6 +79,21 @@ export interface NormCitation extends CitationSpan {
   following: boolean;
 }
 
+export interface UnsupportedCitationFragment {
+  kind: 'unsupported';
+  /** UTF-16 offsets into the original title, with an exclusive end. */
+  start: number;
+  end: number;
+  quote: string;
+}
+
+export interface NormTitleAnalysis {
+  addresses: NormAddress[];
+  /** Address indices where a new group introduced by "i. V. m." begins. */
+  chainStarts: number[];
+  diagnostics: UnsupportedCitationFragment[];
+}
+
 export interface ReadingPageInput {
   page: number;
   text: string;
@@ -209,21 +224,27 @@ function neuerPfad(ref: Ref, p: Path, rank: number): Path {
   return fresh;
 }
 
-function adressenAus(refs: Ref[]): NormAddress[] {
+function adressenAus(refs: Ref[], chainBoundaries: ReadonlySet<number>) {
   const addresses: NormAddress[] = [];
-  for (const ref of refs) for (const p of ref.paths) {
-    let combos: Partial<Record<UnitLevel, string>>[] = [{}];
-    for (const level of UNIT_LEVELS) {
-      const values = p.values[level];
-      if (values) combos = combos.flatMap(c => values.map(v => ({ ...c, [level]: v })));
+  const chainStarts: number[] = [];
+  for (const [index, ref] of refs.entries()) {
+    if (addresses.length >= MAX_EXPAND) break;
+    if (chainBoundaries.has(index)) chainStarts.push(addresses.length);
+    for (const p of ref.paths) {
+      let combos: Partial<Record<UnitLevel, string>>[] = [{}];
+      for (const level of UNIT_LEVELS) {
+        const values = p.values[level];
+        if (values) combos = combos.flatMap(c => values.map(v => ({ ...c, [level]: v })));
+      }
+      for (const c of combos) if (addresses.length < MAX_EXPAND) addresses.push({ law: ref.law, paragraph: ref.paragraph, ...c });
     }
-    for (const c of combos) if (addresses.length < MAX_EXPAND) addresses.push({ law: ref.law, paragraph: ref.paragraph, ...c });
   }
-  return addresses;
+  return { addresses, chainStarts };
 }
 
-function parse(tokens: readonly Token[]): { addresses: NormAddress[]; following: boolean; used: number } {
+function parse(tokens: readonly Token[]) {
   const refs: Ref[] = [];
+  const chainBoundaries = new Set<number>();
   let groupStart = 0;
   let pendingRange = false;
   let afterSep = false;
@@ -281,7 +302,10 @@ function parse(tokens: readonly Token[]): { addresses: NormAddress[]; following:
     }
     if (t.kind === 'sep') {
       if (t.value === 'following') { following = true; used = i + 1; continue; }
-      if (t.value === 'chain') { groupStart = refs.length; }
+      if (t.value === 'chain') {
+        groupStart = refs.length;
+        chainBoundaries.add(groupStart);
+      }
       pendingRange = t.value === 'range';
       afterSep = true;
       continue;
@@ -289,8 +313,7 @@ function parse(tokens: readonly Token[]): { addresses: NormAddress[]; following:
     for (const r of refs.slice(groupStart)) if (!r.law) r.law = t.law;
     groupStart = refs.length; afterSep = false; used = i + 1;
   }
-  const addresses = adressenAus(refs);
-  return { addresses, following, used };
+  return { ...adressenAus(refs, chainBoundaries), following, used };
 }
 
 /** Every citation in the pages, in reading order, with its exact span in the unchanged page text. */
@@ -322,6 +345,23 @@ export function findNormCitations(pages: readonly ReadingPageInput[], options: F
 export function parseNormTitle(title: string): NormAddress[] {
   const start = title.indexOf('§');
   return start < 0 ? [] : parse(tokenize(title, start).tokens).addresses;
+}
+
+/** Analyse a curated title, retaining chain boundaries and reporting unparsed text. */
+export function analyseNormTitle(title: string): NormTitleAnalysis {
+  const start = title.indexOf('§');
+  const { tokens, ends } = start < 0 ? { tokens: [], ends: [] } : tokenize(title, start);
+  const { addresses, chainStarts, used } = parse(tokens);
+  const diagnostics: UnsupportedCitationFragment[] = [];
+  const unparsed = used ? [[0, start], [ends[used - 1], title.length]] : [[0, title.length]];
+  for (const [from, to] of unparsed) {
+    const fragment = title.slice(from, to);
+    const quote = fragment.trim();
+    if (!quote) continue;
+    const start = from + fragment.length - fragment.trimStart().length;
+    diagnostics.push({ kind: 'unsupported', start, end: start + quote.length, quote });
+  }
+  return { addresses, chainStarts, diagnostics };
 }
 
 /** "§ 31a Abs. 1 Satz 2 SGB II": an address written the short way letters use. */

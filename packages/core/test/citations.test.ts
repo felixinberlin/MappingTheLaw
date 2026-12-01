@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Originally written for Jobcenter-Hilfe; released under Apache-2.0 by the rights holder (decision E15).
 import { describe, expect, it } from 'vitest';
-import { findNormCitations, formatAddress, joinHyphenation, lawUrl, parseNormTitle } from '../src/citations/index.js';
+import { analyseNormTitle, findNormCitations, formatAddress, joinHyphenation, lawUrl, parseNormTitle } from '../src/citations/index.js';
 
 const read = (text: string, opts?: Parameters<typeof findNormCitations>[1]) =>
   findNormCitations([{ page: 1, text }], opts).map(c => c.addresses.map(formatAddress));
@@ -38,5 +38,34 @@ describe('citation grammar (Handbuch der Rechtsförmlichkeit, Rn. 77–83)', () 
     expect(lawUrl({ law: 'SGB II', paragraph: '31a' })).toBe('https://www.gesetze-im-internet.de/sgb_2/__31a.html');
     expect(lawUrl({ law: 'GrusiGV', paragraph: '1' })).toBeNull();
     expect(lawUrl({ law: null, paragraph: '31' })).toBeNull();
+  });
+
+  it('preserves chain boundaries after expanding lists and ranges', () => {
+    const title = '§§ 60–62 SGB I i. V. m. § 24 SGB X in Verbindung mit § 40 SGB II und § 41a SGB II';
+    const result = analyseNormTitle(title);
+    expect(result.addresses.map(formatAddress)).toEqual([
+      '§ 60 SGB I', '§ 61 SGB I', '§ 62 SGB I', '§ 24 SGB X', '§ 40 SGB II', '§ 41a SGB II',
+    ]);
+    expect(result.addresses).toEqual(parseNormTitle(title));
+    expect(result.chainStarts).toEqual([3, 4]);
+    expect(result.diagnostics).toEqual([]);
+  });
+
+  it('reports unsupported fragments with original title offsets', () => {
+    expect(analyseNormTitle('  Art. 13 DSGVO  ')).toEqual({
+      addresses: [],
+      chainStarts: [],
+      diagnostics: [{ kind: 'unsupported', start: 2, end: 15, quote: 'Art. 13 DSGVO' }],
+    });
+    const title = 'Art. 13 DSGVO und § 24 SGB X i. V. m. Art. 15 DSGVO';
+    const result = analyseNormTitle(title);
+    expect(result.addresses.map(formatAddress)).toEqual(['§ 24 SGB X']);
+    expect(result.chainStarts).toEqual([]);
+    expect(result.diagnostics.map(({ start, end, quote }) => {
+      expect(title.slice(start, end)).toBe(quote);
+      return quote;
+    })).toEqual(['Art. 13 DSGVO und', 'i. V. m. Art. 15 DSGVO']);
+    expect(analyseNormTitle('§ 99 UnbekG').diagnostics[0]?.quote).toBe('UnbekG');
+    expect(analyseNormTitle('  ').diagnostics).toEqual([]);
   });
 });
