@@ -167,3 +167,17 @@ describe("hasRisNamespace", () => {
     expect(() => parseLegalDocMl(xml)).toThrow("identification");
   });
 });
+
+describe("skipped elements", () => {
+  it("counts articles and paragraphs without an eId", () => {
+    expect(parseLegalDocMl(SAMPLE_XML).skipped).toEqual({ articles: 0, paragraphs: 0 });
+    const xml = SAMPLE_XML
+      .replace('<akn:article eId="art-z22">', "<akn:article>")
+      .replace('<akn:paragraph eId="art-z16b_abs-z2">', "<akn:paragraph>");
+    const doc = parseLegalDocMl(xml);
+    // The two paragraphs inside the skipped article are not counted.
+    expect(doc.skipped).toEqual({ articles: 1, paragraphs: 1 });
+    expect(doc.articles.map((article) => article.eId)).toEqual(["art-z16b", "art-z59", "art-z84"]);
+    expect(doc.articles[0]!.paragraphs).toHaveLength(1);
+  });
+});

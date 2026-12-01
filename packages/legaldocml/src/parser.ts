@@ -38,6 +38,11 @@ export interface LegalDocMlDocument {
   readonly title: string;
   readonly abbreviations: readonly string[];
   readonly articles: readonly LegalDocMlArticle[];
+  /**
+   * Elements left out because they have no eId. Above 0, the result is incomplete. Paragraphs inside a skipped article
+   * are not counted. 0 does not prove that the file is complete.
+   */
+  readonly skipped: { readonly articles: number; readonly paragraphs: number };
 }
 
 const UNSAFE_XML_DECLARATION = /<!(?:DOCTYPE|ENTITY|ELEMENT|ATTLIST)\b/i;
@@ -199,9 +204,13 @@ export function parseLegalDocMl(xml: string): LegalDocMlDocument {
   )];
 
   const articles: LegalDocMlArticle[] = [];
+  const skipped = { articles: 0, paragraphs: 0 };
   for (const articleBlock of extractTagBlocks(xml, "article")) {
     const eId = articleBlock.attrs.eId ?? "";
-    if (!eId) continue;
+    if (!eId) {
+      skipped.articles += 1;
+      continue;
+    }
 
     // Read the article's own <num> and <heading> before any child <paragraph> elements.
     const firstParagraphOffset = articleBlock.inner.search(/<(?:[A-Za-z0-9_-]+:)?paragraph\b/i);
@@ -221,7 +230,10 @@ export function parseLegalDocMl(xml: string): LegalDocMlDocument {
           text: stripTags(p.inner),
         };
       })
-      .filter((p) => p.eId !== "");
+      .filter((p) => {
+        if (p.eId === "") skipped.paragraphs += 1;
+        return p.eId !== "";
+      });
 
     articles.push({
       eId,
@@ -247,5 +259,6 @@ export function parseLegalDocMl(xml: string): LegalDocMlDocument {
     title,
     abbreviations,
     articles,
+    skipped,
   };
 }
