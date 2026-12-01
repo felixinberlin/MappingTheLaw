@@ -11,9 +11,10 @@ sozialrecht-knowledge, and to the limits of its catalogue reader, which follow a
 importer written for jobcenter-hilfe.
 The same applies to the vocabulary term links in packages/term-links, moved from
 sozialrecht-knowledge (fimSchemaOrgAdapter.ts) and rebuilt for SSSOM 1.0.
-The RDF export in packages/rdf and packages/release-rdf and the rules in
-schemas/shacl were written anew after a comparison with the MIT-licensed AI
-Studio prototype.
+The Cypher export in packages/open-data was written anew after an idea in the
+MIT-licensed AI Studio prototype. The RDF export in packages/rdf and
+packages/release-rdf and the rules in schemas/shacl were written anew after a
+comparison with the same prototype.
 Third-party libraries in the built explorer (cytoscape, cytoscape-fcose,
 cose-base, layout-base, preact, all MIT) are listed with their licences in
 apps/explorer/src/third-party-licenses.txt.
@@ -21,6 +22,6 @@ Data and documentation are licensed under Creative Commons Attribution 4.0
 International (see DATA_LICENSE), to the extent the project holds the rights.
 Statutory texts are official works (§ 5 UrhG). Third-party material keeps its
 own terms and is included only after a recorded rights check.
-The pinned official CPSV-AP 3.1.0 and CCCEV 2.1.0 SHACL files under
-schemas/shacl/external/ are published by the European Union (SEMIC) under
+The pinned official CPSV-AP 3.1.0, CCCEV 2.1.0, and DCAT-AP 3.0.0 SHACL files
+under schemas/shacl/external/ are published by the European Union (SEMIC) under
 CC BY 4.0 (see schemas/shacl/external/README.md).

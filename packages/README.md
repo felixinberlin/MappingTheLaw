@@ -8,7 +8,7 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | --- | --- |
 | work with a release, votes or German legal citations | [`core`](core/README.md) |
 | show a release or graph package as a graph | [`package-view`](package-view/README.md), then `graph-layout` or [`graph-viewer`](graph-viewer/README.md) |
-| export a release | `open-data`, `schema-org` or [`release-rdf`](release-rdf/README.md) |
+| export a release | [`open-data`](open-data/README.md), `schema-org` or [`release-rdf`](release-rdf/README.md) |
 | export vote and trust provenance as PROV-O | [`prov`](prov/README.md) |
 | describe checked FIM services as CPSV-AP 3.1.0 | [`cpsv`](cpsv/README.md) |
 | describe reviewed requirements as CCCEV 2.1.0 | [`cccev`](cccev/README.md) |
@@ -38,7 +38,7 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | `vote-form` | *Preact:* builds and checks a vote file. Sends and stores nothing. | `core`, `package-text` |
 | `release-data` | Loads the published release when it is needed | `core`, `graph-loader` |
 | `theme` | Colours and basic controls, light and dark | – |
-| `open-data` | Exports a release. Every statement keeps its status. | `core` |
+| [`open-data`](open-data/README.md) | Exports a release. Every statement keeps its status. | `core` |
 | `schema-org` | Describes a release for search engines | `core` |
 | [`rdf`](rdf/README.md) | A small RDF graph with Turtle and N-Triples writers | – |
 | [`prov`](prov/README.md) | Pure PROV-O Turtle writer for votes and trust records | `core` |

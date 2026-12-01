@@ -2,7 +2,7 @@
   "name": "@mappingthelaw/open-data",
   "version": "0.0.0",
   "private": true,
-  "description": "A release as JSON-LD. Every statement keeps its status.",
+  "description": "A release as CSV, JSON-LD, Neo4j Cypher and DCAT-AP.de. Every statement keeps its status.",
   "license": "Apache-2.0",
   "type": "module",
   "sideEffects": false,
