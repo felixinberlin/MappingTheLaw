@@ -131,12 +131,16 @@ function extractFrbrMeta(sectionXml: string | null): {
   return { uri, date, version, language };
 }
 
-/** Parse an official RIS / LegalDocML.de 1.9 XML string without network or DTD expansion. */
-export function parseLegalDocMl(xml: string): LegalDocMlDocument {
+/** UTF-8 never needs fewer bytes than `length`, so a much too long text is not encoded first. */
+const isTooLarge = (xml: string) =>
+  xml.length > MAX_LEGALDOCML_BYTES || new TextEncoder().encode(xml).byteLength > MAX_LEGALDOCML_BYTES;
+
+/** Everything checked before a file is read. Returns its namespace. */
+function checkRisXml(xml: string): string {
   if (typeof xml !== "string" || xml.trim() === "") {
     throw new Error("LegalDocML XML must not be empty");
   }
-  if (Buffer.byteLength(xml, "utf8") > MAX_LEGALDOCML_BYTES) {
+  if (isTooLarge(xml)) {
     throw new Error("LegalDocML XML exceeds maximum size limit");
   }
   if (UNSAFE_XML_DECLARATION.test(xml)) {
@@ -153,6 +157,26 @@ export function parseLegalDocMl(xml: string): LegalDocMlDocument {
   if (!namespace) {
     throw new Error("Unsupported LegalDocML namespace: expected RIS norm/0.1");
   }
+  return namespace;
+}
+
+/**
+ * Whether `parseLegalDocMl` accepts this file's size, declarations and namespace. Never throws. Use it to choose a
+ * parser. It does not show that a file is official, valid, complete or in force: anyone can write this namespace,
+ * and `parseLegalDocMl` can still reject the file.
+ */
+export function hasRisNamespace(xml: string): boolean {
+  try {
+    checkRisXml(xml);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** Parse a RIS / LegalDocML.de 1.9 XML string without network or DTD expansion. Works in Node and in browsers. */
+export function parseLegalDocMl(xml: string): LegalDocMlDocument {
+  const namespace = checkRisXml(xml);
 
   const identification = extractFirstBlock(xml, "identification");
   if (!identification) {

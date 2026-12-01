@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
-import { describe, expect, it } from "vitest";
-import { LEGALDOCML_RIS_NAMESPACE, MAX_LEGALDOCML_BYTES, parseLegalDocMl } from "../src/parser.js";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { hasRisNamespace, LEGALDOCML_RIS_NAMESPACE, MAX_LEGALDOCML_BYTES, parseLegalDocMl } from "../src/parser.js";
 
 const SAMPLE_XML = `<?xml version="1.0" encoding="UTF-8"?>
 <akn:akomaNtoso xmlns:akn="${LEGALDOCML_RIS_NAMESPACE}">
@@ -121,5 +121,49 @@ describe("parseLegalDocMl", () => {
 
     const missingExpr = SAMPLE_XML.replace(/<akn:FRBRExpression[\s\S]*?<\/akn:FRBRExpression>/, "");
     expect(() => parseLegalDocMl(missingExpr)).toThrow(/Missing FRBRWork or FRBRExpression/);
+  });
+});
+
+describe("in a browser", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("gives the same result without Node's Buffer", () => {
+    const expected = parseLegalDocMl(SAMPLE_XML);
+    vi.stubGlobal("Buffer", undefined);
+    expect(parseLegalDocMl(SAMPLE_XML)).toEqual(expected);
+    expect(hasRisNamespace(SAMPLE_XML)).toBe(true);
+  });
+
+  it("counts bytes, not characters", () => {
+    const fill = (text: string, bytes: number) => SAMPLE_XML + text.repeat(Math.ceil(bytes / new TextEncoder().encode(text).byteLength));
+    const room = MAX_LEGALDOCML_BYTES - new TextEncoder().encode(SAMPLE_XML).byteLength;
+    expect(hasRisNamespace(SAMPLE_XML + " ".repeat(room))).toBe(true);
+    expect(hasRisNamespace(SAMPLE_XML + " ".repeat(room + 1))).toBe(false);
+    for (const text of ["ä", "😀"]) {
+      const xml = fill(text, room + 4);
+      expect(xml.length).toBeLessThan(MAX_LEGALDOCML_BYTES);
+      expect(hasRisNamespace(xml)).toBe(false);
+      expect(() => parseLegalDocMl(xml)).toThrow("maximum size");
+    }
+  });
+});
+
+describe("hasRisNamespace", () => {
+  it.each([
+    ["empty text", ""],
+    ["something else", "<html></html>"],
+    ["OASIS Akoma Ntoso", '<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><doc/></akomaNtoso>'],
+    ["a file with a DTD", `<!DOCTYPE x>${SAMPLE_XML}`],
+    ["the namespace only in a text", `<akomaNtoso><p>${LEGALDOCML_RIS_NAMESPACE}</p></akomaNtoso>`],
+    ["no text at all", undefined as unknown as string],
+  ])("rejects %s without throwing, like the parser", (_, xml) => {
+    expect(hasRisNamespace(xml)).toBe(false);
+    expect(() => parseLegalDocMl(xml)).toThrow();
+  });
+
+  it("does not promise that the parser can read the rest", () => {
+    const xml = `<akomaNtoso xmlns="${LEGALDOCML_RIS_NAMESPACE}"><act/></akomaNtoso>`;
+    expect(hasRisNamespace(xml)).toBe(true);
+    expect(() => parseLegalDocMl(xml)).toThrow("identification");
   });
 });
