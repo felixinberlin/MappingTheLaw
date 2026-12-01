@@ -8,7 +8,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { renderProvenance } from "../scripts/prov-turtle.mjs";
+import { renderProvenance } from "@mappingthelaw/prov";
 
 const script = new URL("../scripts/export-prov.mjs", import.meta.url).pathname;
 const sha = (text) => createHash("sha256").update(text).digest("hex");

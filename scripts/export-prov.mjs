@@ -5,7 +5,7 @@ import { createHash } from "node:crypto";
 import { lstatSync, readFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { isDeepStrictEqual, parseArgs } from "node:util";
-import { renderProvenance } from "./prov-turtle.mjs";
+import { renderProvenance } from "@mappingthelaw/prov";
 import { readVoteHistory } from "./vote-history.mjs";
 
 const voteFile = "expert-votes.json";

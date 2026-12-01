@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import { exportSssomTsv } from "@mappingthelaw/term-links";
-import { renderProvenance } from "../../scripts/prov-turtle.mjs";
+import { renderProvenance } from "@mappingthelaw/prov";
 import { mappings, scenarios } from "./fixture.ts";
 
 export function standardsExports() {

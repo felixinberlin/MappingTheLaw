@@ -58,7 +58,7 @@ describe("vocabulary", () => {
   });
 
   it("also describes every mtl: term the PROV writer can use", () => {
-    const source = readFileSync(new URL("../../../scripts/prov-turtle.mjs", import.meta.url), "utf8");
+    const source = readFileSync(new URL("../../prov/src/index.ts", import.meta.url), "utf8");
     const names = [...source.matchAll(/"mtl:([A-Za-z_]+)"/g)].map((match) => match[1]!);
     expect(names.length).toBeGreaterThan(5);
     expect(names.filter((name) => !Object.hasOwn(TERMS, name))).toEqual([]);
