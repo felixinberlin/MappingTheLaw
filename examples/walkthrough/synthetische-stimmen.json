@@ -1,0 +1,427 @@
+[
+  {
+    "id": "vote-walkthrough-01",
+    "relationId": "rel:sha256:6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60",
+    "relationDigest": "sha256:26dc736487a87397b513e8124eaf469f9f2d9038f243b0d97b50fd3f8b425afd",
+    "expertId": "exp-demo-beratung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 60 Abs. 1 Satz 1 Nr. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Die allgemeine Mitwirkungspflicht verlangt ausdrücklich die Angabe aller leistungserheblichen Tatsachen.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-02",
+    "relationId": "rel:sha256:6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60",
+    "relationDigest": "sha256:26dc736487a87397b513e8124eaf469f9f2d9038f243b0d97b50fd3f8b425afd",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 60 Abs. 1 Satz 1 Nr. 1, 2 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Wortlaut und Systematik des § 60 SGB I tragen diese Voraussetzung eindeutig.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-03",
+    "relationId": "rel:sha256:6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60",
+    "relationDigest": "sha256:26dc736487a87397b513e8124eaf469f9f2d9038f243b0d97b50fd3f8b425afd",
+    "expertId": "exp-demo-forschung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 60 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Grundtatbestand für Antragstellung und Veränderungsmitteilung.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-04",
+    "relationId": "rel:sha256:6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60",
+    "relationDigest": "sha256:26dc736487a87397b513e8124eaf469f9f2d9038f243b0d97b50fd3f8b425afd",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "zustimmen",
+    "comment": "Entspricht dem gesetzlichen Prüfungsmaßstab im Antragsverfahren.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-05",
+    "relationId": "rel:sha256:6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60",
+    "relationDigest": "sha256:26dc736487a87397b513e8124eaf469f9f2d9038f243b0d97b50fd3f8b425afd",
+    "expertId": "exp-demo-gast",
+    "choice": "zustimmen",
+    "comment": "Praxishinweis: Auch geänderte Einkommensverhältnisse fallen unter diese Pflicht.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-06",
+    "relationId": "rel:sha256:794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8",
+    "relationDigest": "sha256:c2100fce87b69ee3918dfdb8e4172cb714f8a05749bfe20e23661caa43876242",
+    "expertId": "exp-demo-beratung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II i. V. m. § 60 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Ohne Angabe zu Miet- und Heizkosten lassen sich konkrete Bedarfe nicht ermitteln.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-07",
+    "relationId": "rel:sha256:794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8",
+    "relationDigest": "sha256:c2100fce87b69ee3918dfdb8e4172cb714f8a05749bfe20e23661caa43876242",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 60 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Erheblich sind jeweils nur die leistungsrelevanten Unterkunftsdaten.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-08",
+    "relationId": "rel:sha256:794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8",
+    "relationDigest": "sha256:c2100fce87b69ee3918dfdb8e4172cb714f8a05749bfe20e23661caa43876242",
+    "expertId": "exp-demo-forschung",
+    "choice": "zustimmen",
+    "comment": "Verknüpfung zwischen Leistungsnorm (§ 22 SGB II) und allgemeinem Verfahren (§ 60 SGB I) ist tragfähig.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-09",
+    "relationId": "rel:sha256:794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8",
+    "relationDigest": "sha256:c2100fce87b69ee3918dfdb8e4172cb714f8a05749bfe20e23661caa43876242",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "enthalten",
+    "comment": "Enthaltung: In Sonderfällen liegen Kostendaten bereits aus dem Vorbewilligungszeitraum vor.",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-10",
+    "relationId": "rel:sha256:221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5",
+    "relationDigest": "sha256:e257bf7bb7a4e3365c168c80dfab9b0866498ca89931c054b08352920b49e1a3",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 66 Abs. 1, 3 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Fehlende Mitwirkung kann eine Versagung auslösen, sofern Fristsetzung und Hinweis erfolgt sind.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-11",
+    "relationId": "rel:sha256:221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5",
+    "relationDigest": "sha256:e257bf7bb7a4e3365c168c80dfab9b0866498ca89931c054b08352920b49e1a3",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 66 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Auslösende Kausalität zwischen fehlender Mitwirkung und Ermessensentscheidung stimmt.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-12",
+    "relationId": "rel:sha256:221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5",
+    "relationDigest": "sha256:e257bf7bb7a4e3365c168c80dfab9b0866498ca89931c054b08352920b49e1a3",
+    "expertId": "exp-demo-beratung",
+    "choice": "zustimmen",
+    "comment": "Trifft als Auslöser zu; das Ermessen nach Abs. 1 und der Hinweis nach Abs. 3 bleiben gesondert zu prüfen.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-13",
+    "relationId": "rel:sha256:d2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d",
+    "relationDigest": "sha256:658e8a8647b84ed221abfcee55def5fba9a1589007b6f77f92ea942ef01c1ac0",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 15a Abs. 1 SGB II",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Die Aufforderung setzt Mitwirkung im Verfahren voraus.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-14",
+    "relationId": "rel:sha256:d2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d",
+    "relationDigest": "sha256:658e8a8647b84ed221abfcee55def5fba9a1589007b6f77f92ea942ef01c1ac0",
+    "expertId": "exp-demo-forschung",
+    "choice": "zustimmen",
+    "comment": "Systematische Anbindung an die Mitwirkungsgrundsätze ist im Geltungszeitraum belegt.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-15",
+    "relationId": "rel:sha256:d2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d",
+    "relationDigest": "sha256:658e8a8647b84ed221abfcee55def5fba9a1589007b6f77f92ea942ef01c1ac0",
+    "expertId": "exp-demo-beratung",
+    "choice": "zustimmen",
+    "comment": "Die Grenzen der Zumutbarkeit bleiben über § 65 SGB I gewahrt.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-16",
+    "relationId": "rel:sha256:43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500",
+    "relationDigest": "sha256:9b481fae1b8d6f642de3778e9b4735d2c871a59032101c3017aaaed7d1dcc43b",
+    "expertId": "exp-demo-forschung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 3 Abs. 2, 3, 4, 7 GrusiGV",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Die Betriebsausgaben- und Einnahmenberechnung nach § 3 GrusiGV belegt die Höhe absetzbarer Beträge.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-17",
+    "relationId": "rel:sha256:43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500",
+    "relationDigest": "sha256:9b481fae1b8d6f642de3778e9b4735d2c871a59032101c3017aaaed7d1dcc43b",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 11b Abs. 3 SGB II",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Das bereinigte Einkommen Selbständiger bildet die Grundlage für die Freibeträge.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-18",
+    "relationId": "rel:sha256:43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500",
+    "relationDigest": "sha256:9b481fae1b8d6f642de3778e9b4735d2c871a59032101c3017aaaed7d1dcc43b",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "zustimmen",
+    "comment": "Berechnungsnachweis ist Voraussetzung für die abschließende Einkommensanrechnung.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-19",
+    "relationId": "rel:sha256:51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77",
+    "relationDigest": "sha256:cc5c42f35266a69a1d226bbd89600b39d6a3dd19695c07db986d466255bf1dc2",
+    "expertId": "exp-demo-beratung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 65 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Bei Unzumutbarkeit oder eigenem Beschaffungsvorteil der Behörde greift § 65 SGB I als Ausnahme.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-20",
+    "relationId": "rel:sha256:51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77",
+    "relationDigest": "sha256:cc5c42f35266a69a1d226bbd89600b39d6a3dd19695c07db986d466255bf1dc2",
+    "expertId": "exp-demo-forschung",
+    "choice": "zustimmen",
+    "comment": "Bildet die gesetzliche Schrankenfunktion gegenüber § 60 SGB I im Kern ab.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-21",
+    "relationId": "rel:sha256:51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77",
+    "relationDigest": "sha256:cc5c42f35266a69a1d226bbd89600b39d6a3dd19695c07db986d466255bf1dc2",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "ablehnen",
+    "citation": {
+      "fundstelle": "§ 65 Abs. 1 Nr. 1, 2 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Einspruch: Die Pflicht zur Angabe von Tatsachen nach § 60 Abs. 1 SGB I entfällt nicht pauschal, sondern nur für den unzumutbaren Teil.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-22",
+    "relationId": "rel:sha256:ea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da",
+    "relationDigest": "sha256:879e34bbb0146a83561277130a34117a3833425cbb89ad741c9f5c8ed74243be",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 59 SGB II",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Ein Verstoß gegen die Meldepflicht eröffnet den Tatbestand des Meldeversäumnisses.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-23",
+    "relationId": "rel:sha256:ea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da",
+    "relationDigest": "sha256:879e34bbb0146a83561277130a34117a3833425cbb89ad741c9f5c8ed74243be",
+    "expertId": "exp-demo-forschung",
+    "choice": "zustimmen",
+    "comment": "Auslösender Zusammenhang zwischen Meldeaufforderung und Prüfungsfolgen besteht.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-24",
+    "relationId": "rel:sha256:ea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da",
+    "relationDigest": "sha256:879e34bbb0146a83561277130a34117a3833425cbb89ad741c9f5c8ed74243be",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "ablehnen",
+    "citation": {
+      "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Einspruch: Ohne fehlenden wichtigen Grund und ordnungsgemäße Rechtsfolgenbelehrung löst die Meldepflicht kein Meldeversäumnis aus.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-25",
+    "relationId": "rel:sha256:25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b",
+    "relationDigest": "sha256:b8a611915dfb3af70a4375917a4f49aec13dea3777a73c1958240d7a6c4abc04",
+    "expertId": "exp-demo-beratung",
+    "choice": "eingrenzen",
+    "citation": {
+      "fundstelle": "§ 31 Abs. 1 SGB II",
+      "quellenstand": "2026-11-29"
+    },
+    "scopeNote": "Nur abzugrenzen, weil §§ 31 ff. SGB II und § 66 SGB I unterschiedliche Rechtsgrundlagen haben und nicht kumulativ angewandt werden dürfen.",
+    "comment": "Keine Vermischung von Leistungsminderung und Versagung wegen fehlender Mitwirkung.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-26",
+    "relationId": "rel:sha256:25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b",
+    "relationDigest": "sha256:b8a611915dfb3af70a4375917a4f49aec13dea3777a73c1958240d7a6c4abc04",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "alternative",
+    "citation": {
+      "fundstelle": "§ 66 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "alternativePredicate": "exception_to",
+    "comment": "Die allgemeine Mitwirkungsversagung tritt hinter spezielle Tatbestände zurück.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-27",
+    "relationId": "rel:sha256:25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b",
+    "relationDigest": "sha256:b8a611915dfb3af70a4375917a4f49aec13dea3777a73c1958240d7a6c4abc04",
+    "expertId": "exp-demo-verwaltung",
+    "choice": "zustimmen",
+    "comment": "Lockere inhaltliche Nähe beider Rechtsfolgen bleibt als Orientierung hilfreich.",
+    "confidence": "niedrig",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-28",
+    "relationId": "rel:sha256:ce3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340",
+    "relationDigest": "sha256:f930e49705c784329e85093149d580b5a24a1dd2a5828749f153a305b97bc443",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "ablehnen",
+    "citation": {
+      "fundstelle": "§ 86b Abs. 2 SGG",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Abgelehnt: Der einstweilige Rechtsschutz ist ein prozessuales Sicherungsmittel und kein Oberbegriff einer materiellen Versagung.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-29",
+    "relationId": "rel:sha256:ce3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340",
+    "relationDigest": "sha256:f930e49705c784329e85093149d580b5a24a1dd2a5828749f153a305b97bc443",
+    "expertId": "exp-demo-forschung",
+    "choice": "ablehnen",
+    "citation": {
+      "fundstelle": "§ 86b Abs. 2 Satz 2 SGG",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Verwechslung von gerichtlichem Eilverfahren und behördlicher Versagungsentscheidung.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-30",
+    "relationId": "rel:sha256:ce3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340",
+    "relationDigest": "sha256:f930e49705c784329e85093149d580b5a24a1dd2a5828749f153a305b97bc443",
+    "expertId": "exp-demo-beratung",
+    "choice": "ablehnen",
+    "citation": {
+      "fundstelle": "§ 66 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Inhaltlich unzutreffend; das Modell-Ergebnis muss korrigiert werden.",
+    "confidence": "hoch",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-31",
+    "relationId": "rel:sha256:beaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0",
+    "relationDigest": "sha256:d08e1fdb5a464f7351656f973b78999d037bf6f3c176ada7eeeba72f36800062",
+    "expertId": "exp-demo-beratung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 86b Abs. 2 SGG",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Erste Prüfung: Existenzsichernde Unterkunftsbedarfe begründen regelmäßig Eilbedürftigkeit.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-32",
+    "relationId": "rel:sha256:e6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466",
+    "relationDigest": "sha256:b2744a2b666d59ec6093b0f3f35c3fa4a7b914956840a42487227a076fe0b54e",
+    "expertId": "exp-demo-beratung",
+    "choice": "zustimmen",
+    "citation": {
+      "fundstelle": "§ 66 Abs. 1 SGB I",
+      "quellenstand": "2026-11-29"
+    },
+    "comment": "Alte Stimme vor Aktualisierung der Fundstelle und Geltungszeit auf Fassungsstand 2025.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-33",
+    "relationId": "rel:sha256:e6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466",
+    "relationDigest": "sha256:b2744a2b666d59ec6093b0f3f35c3fa4a7b914956840a42487227a076fe0b54e",
+    "expertId": "exp-demo-anwaltschaft",
+    "choice": "zustimmen",
+    "comment": "Stimme auf älterem Relations-Digest; nach Aufnahme des § 22 SGB II neu zu sichten.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  },
+  {
+    "id": "vote-walkthrough-34",
+    "relationId": "rel:sha256:e6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466",
+    "relationDigest": "sha256:b2744a2b666d59ec6093b0f3f35c3fa4a7b914956840a42487227a076fe0b54e",
+    "expertId": "exp-demo-forschung",
+    "choice": "zustimmen",
+    "comment": "Dokumentiert das automatische Veralten einer Stimme bei Änderung des Relation-Digests.",
+    "confidence": "mittel",
+    "statement": "allgemeine-einschaetzung-v1"
+  }
+]

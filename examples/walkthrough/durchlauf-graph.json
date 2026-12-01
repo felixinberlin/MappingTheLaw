@@ -1,0 +1,1018 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "mtl": "https://mappingthelaw.org/ns#"
+  },
+  "@graph": [
+    {
+      "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough",
+      "@type": "skos:ConceptScheme",
+      "dcterms:title": {
+        "@language": "de",
+        "@value": "Mapping the Law, Release 0.0.0-synthetic-walkthrough"
+      },
+      "dcterms:license": {
+        "@id": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "mtl:knownAt": {
+        "@type": "xsd:date",
+        "@value": "2026-12-01"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "MITWIRKUNGSPFLICHT",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Mitwirkungspflicht im Sozialleistungsverfahren"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Allgemeine Obliegenheit von Leistungsberechtigten zur Aufklärung des Sachverhalts beizutragen (§§ 60 ff. SGB I)."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "ANGABE_TATSACHEN",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Angabe leistungserheblicher Tatsachen"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Pflicht zur vollständigen Angabe leistungsrelevanter Tatsachen und Änderungen gegenüber dem Leistungsträger."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "GRENZEN_MITWIRKUNG",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Grenzen der Mitwirkung und Unzumutbarkeit"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Schranken der Mitwirkung bei Unverhältnismäßigkeit, Unzumutbarkeit oder einfacherer behördlicher Beschaffung (§ 65 SGB I)."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "VERSAGUNG_ENTZIEHUNG",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Versagung oder Entziehung der Leistung wegen fehlender Mitwirkung"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Ermessensentscheidung nach § 66 SGB I nach vorherigem schriftlichem Hinweis und Fristsetzung."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "MELDEPFLICHT_SGB2",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Allgemeine Meldepflicht im SGB II"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Pflicht zur Meldung bei der Agentur für Arbeit oder dem Jobcenter nach § 59 SGB II i. V. m. § 309 SGB III."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "MELDEVERSAEUMNIS",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Meldeversäumnis nach § 32 SGB II"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Sanktionierbares Nichterscheinen zu einem Meldetermin ohne wichtigen Grund."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "PFLICHTVERLETZUNG_MINDERUNG",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Leistungsminderung bei Pflichtverletzung"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Minderung des Regelbedarfs nach §§ 31 ff. SGB II unter Wahrung der Bedarfe für Unterkunft und Heizung."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "KOOPERATIONSPLAN_VERPFLICHTUNG",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Kooperationsplan und Aufforderung mit Rechtsfolgenbelehrung"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Verbindliche Aufforderung zu Eigenbemühungen im Rahmen von § 15a SGB II."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "UNTERKUNFT_HEIZUNG",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Bedarfe für Unterkunft und Heizung"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Anerkennung angemessener Aufwendungen für Unterkunft und Heizung nach § 22 SGB II."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "EINKOMMENSABSETZUNG",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Absetzbeträge vom Erwerbseinkommen"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Bereinigung des Einkommens um Steuern, Beiträge und Freibeträge nach § 11b SGB II."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "SELBSTAENDIGEN_EINKOMMEN",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Berechnung des Einkommens Selbständiger"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Ermittlung des Einkommens aus selbständiger Arbeit nach § 3 GrusiGV im Bewilligungszeitraum."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG",
+      "@type": "skos:Concept",
+      "skos:inScheme": {
+        "@id": "https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough"
+      },
+      "skos:notation": "EINSTWEILIGE_ANORDNUNG",
+      "skos:prefLabel": {
+        "@language": "de",
+        "@value": "Einstweiliger Rechtsschutz im Sozialgerichtsverfahren"
+      },
+      "skos:definition": {
+        "@language": "de",
+        "@value": "Antrag auf Regelungsanordnung nach § 86b Abs. 2 SGG bei eiligem Leistungsbedarf."
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb1_60",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 60 Abs. 1 SGB I"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb1_65",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 65 Abs. 1 SGB I"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_1/__65.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb1_66",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 66 Abs. 1 SGB I"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_1/__66.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb2_11b",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 11b Abs. 3 SGB II"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_2/__11b.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb2_15a",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 15a SGB II"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_2/__15a.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb2_22",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 22 Abs. 1 SGB II"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_2/__22.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb2_31",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 31 Abs. 1 SGB II"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_2/__31.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgb2_59",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 59 SGB II"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgb_2/__59.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/sgg_86b",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 86b Abs. 2 SGG"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/sgg/__86b.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/norm/grusigv_3",
+      "@type": "mtl:Norm",
+      "rdfs:label": {
+        "@language": "de",
+        "@value": "§ 3 Abs. 2, 3, 4, 7 GrusiGV"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.gesetze-im-internet.de/algiiv_2008/__3.html"
+      },
+      "mtl:sourceCheckedOn": {
+        "@type": "xsd:date",
+        "@value": "2026-11-29"
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:requires"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN"
+      },
+      "mtl:expertStatus": "fachlich_bestaetigt",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "open_ended",
+      "mtl:validFrom": {
+        "@type": "xsd:date",
+        "@value": "2024-01-01"
+      },
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 60 Abs. 1 SGB I",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 4,
+        "mtl:carried": 0,
+        "mtl:reject": 0,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:requires"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN"
+      },
+      "mtl:expertStatus": "fachlich_bestaetigt",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "open_ended",
+      "mtl:validFrom": {
+        "@type": "xsd:date",
+        "@value": "2023-01-01"
+      },
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 22 Abs. 1 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__22.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        },
+        {
+          "mtl:kind": "concept_norm",
+          "rdfs:label": "§ 60 Abs. 1 SGB I",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 3,
+        "mtl:carried": 1,
+        "mtl:reject": 0,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:triggers"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG"
+      },
+      "mtl:expertStatus": "fachlich_bestaetigt",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "atemporal",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 66 Abs. 1 SGB I",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_1/__66.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 4,
+        "mtl:carried": 0,
+        "mtl:reject": 0,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:requires"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT"
+      },
+      "mtl:expertStatus": "fachlich_bestaetigt",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "bounded",
+      "mtl:validFrom": {
+        "@type": "xsd:date",
+        "@value": "2023-07-01"
+      },
+      "mtl:validUntil": {
+        "@type": "xsd:date",
+        "@value": "2027-12-31"
+      },
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 15a SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__15a.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 2,
+        "mtl:carried": 0,
+        "mtl:reject": 1,
+        "mtl:counterProposal": 1
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:evidence_for"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG"
+      },
+      "mtl:expertStatus": "fachlich_bestaetigt",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "atemporal",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 3 Abs. 2, 3, 4, 7 GrusiGV",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/algiiv_2008/__3.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        },
+        {
+          "mtl:kind": "concept_norm",
+          "rdfs:label": "§ 11b Abs. 3 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__11b.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 4,
+        "mtl:carried": 0,
+        "mtl:reject": 0,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:exception_to"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN"
+      },
+      "mtl:expertStatus": "strittig",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "atemporal",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 65 Abs. 1 SGB I",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_1/__65.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 3,
+        "mtl:carried": 0,
+        "mtl:reject": 1,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:triggers"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS"
+      },
+      "mtl:expertStatus": "strittig",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "open_ended",
+      "mtl:validFrom": {
+        "@type": "xsd:date",
+        "@value": "2023-01-01"
+      },
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 59 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__59.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 3,
+        "mtl:carried": 0,
+        "mtl:reject": 0,
+        "mtl:counterProposal": 1
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:related_to"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG"
+      },
+      "mtl:expertStatus": "korrektur_vorgeschlagen",
+      "mtl:evidenceStatus": "ausstehend",
+      "mtl:curatedByProject": false,
+      "mtl:validityMode": "unspecified",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "model_cited",
+          "rdfs:label": "§ 31 Abs. 1 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__31.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 2,
+        "mtl:carried": 0,
+        "mtl:reject": 1,
+        "mtl:counterProposal": 1
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:broader_than"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG"
+      },
+      "mtl:expertStatus": "fachlich_abgelehnt",
+      "mtl:evidenceStatus": "ausstehend",
+      "mtl:curatedByProject": false,
+      "mtl:validityMode": "unspecified",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "model_cited",
+          "rdfs:label": "§ 86b Abs. 2 SGG",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgg/__86b.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 3,
+        "mtl:carried": 0,
+        "mtl:reject": 1,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:triggers"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG"
+      },
+      "mtl:expertStatus": "offen",
+      "mtl:evidenceStatus": "ausstehend",
+      "mtl:curatedByProject": false,
+      "mtl:validityMode": "open_ended",
+      "mtl:validFrom": {
+        "@type": "xsd:date",
+        "@value": "2024-01-01"
+      },
+      "mtl:evidence": [
+        {
+          "mtl:kind": "model_cited",
+          "rdfs:label": "§ 86b Abs. 2 SGG",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgg/__86b.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 2,
+        "mtl:carried": 0,
+        "mtl:reject": 2,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:exception_to"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG"
+      },
+      "mtl:expertStatus": "offen",
+      "mtl:evidenceStatus": "geprueft",
+      "mtl:curatedByProject": true,
+      "mtl:validityMode": "open_ended",
+      "mtl:validFrom": {
+        "@type": "xsd:date",
+        "@value": "2025-01-01"
+      },
+      "mtl:evidence": [
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 66 Abs. 1 SGB I",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_1/__66.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        },
+        {
+          "mtl:kind": "authored",
+          "rdfs:label": "§ 22 Abs. 1 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__22.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 3,
+        "mtl:carried": 0,
+        "mtl:reject": 1,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:requires"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG"
+      },
+      "mtl:expertStatus": "offen",
+      "mtl:evidenceStatus": "ausstehend",
+      "mtl:curatedByProject": false,
+      "mtl:validityMode": "unspecified",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "model_cited",
+          "rdfs:label": "§ 11b Abs. 3 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__11b.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 2,
+        "mtl:carried": 0,
+        "mtl:reject": 1,
+        "mtl:counterProposal": 1
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:governed_by"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/norm/sgb2_59"
+      },
+      "mtl:expertStatus": "offen",
+      "mtl:evidenceStatus": "ausstehend",
+      "mtl:curatedByProject": false,
+      "mtl:validityMode": "atemporal",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "concept_norm",
+          "rdfs:label": "§ 59 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__59.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 4,
+        "mtl:carried": 0,
+        "mtl:reject": 0,
+        "mtl:counterProposal": 0
+      }
+    },
+    {
+      "@id": "https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894",
+      "@type": "rdf:Statement",
+      "rdf:subject": {
+        "@id": "https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG"
+      },
+      "rdf:predicate": {
+        "@id": "mtl:governed_by"
+      },
+      "rdf:object": {
+        "@id": "https://mappingthelaw.org/id/norm/sgb2_22"
+      },
+      "mtl:expertStatus": "offen",
+      "mtl:evidenceStatus": "ausstehend",
+      "mtl:curatedByProject": false,
+      "mtl:validityMode": "atemporal",
+      "mtl:evidence": [
+        {
+          "mtl:kind": "concept_norm",
+          "rdfs:label": "§ 22 Abs. 1 SGB II",
+          "rdfs:seeAlso": {
+            "@id": "https://www.gesetze-im-internet.de/sgb_2/__22.html"
+          },
+          "mtl:sourceCheckedOn": {
+            "@type": "xsd:date",
+            "@value": "2026-11-29"
+          }
+        }
+      ],
+      "mtl:modelResult": {
+        "rdfs:comment": {
+          "@language": "de",
+          "@value": "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"
+        },
+        "mtl:asked": 4,
+        "mtl:answered": 4,
+        "mtl:agree": 4,
+        "mtl:carried": 0,
+        "mtl:reject": 0,
+        "mtl:counterProposal": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/"
+  },
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/",
+      "name": "Mapping the Law, Release 0.0.0-synthetic-walkthrough",
+      "version": "0.0.0-synthetic-walkthrough",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "inLanguage": "de",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/ld+json",
+        "contentUrl": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/graph.json"
+      },
+      "about": {
+        "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#begriffe"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#begriffe",
+      "name": "Begriffe im Graphen",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Mitwirkungspflicht im Sozialleistungsverfahren",
+          "termCode": "MITWIRKUNGSPFLICHT",
+          "description": "Allgemeine Obliegenheit von Leistungsberechtigten zur Aufklärung des Sachverhalts beizutragen (§§ 60 ff. SGB I)."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Angabe leistungserheblicher Tatsachen",
+          "termCode": "ANGABE_TATSACHEN",
+          "description": "Pflicht zur vollständigen Angabe leistungsrelevanter Tatsachen und Änderungen gegenüber dem Leistungsträger."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Grenzen der Mitwirkung und Unzumutbarkeit",
+          "termCode": "GRENZEN_MITWIRKUNG",
+          "description": "Schranken der Mitwirkung bei Unverhältnismäßigkeit, Unzumutbarkeit oder einfacherer behördlicher Beschaffung (§ 65 SGB I)."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Versagung oder Entziehung der Leistung wegen fehlender Mitwirkung",
+          "termCode": "VERSAGUNG_ENTZIEHUNG",
+          "description": "Ermessensentscheidung nach § 66 SGB I nach vorherigem schriftlichem Hinweis und Fristsetzung."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Allgemeine Meldepflicht im SGB II",
+          "termCode": "MELDEPFLICHT_SGB2",
+          "description": "Pflicht zur Meldung bei der Agentur für Arbeit oder dem Jobcenter nach § 59 SGB II i. V. m. § 309 SGB III."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Meldeversäumnis nach § 32 SGB II",
+          "termCode": "MELDEVERSAEUMNIS",
+          "description": "Sanktionierbares Nichterscheinen zu einem Meldetermin ohne wichtigen Grund."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Leistungsminderung bei Pflichtverletzung",
+          "termCode": "PFLICHTVERLETZUNG_MINDERUNG",
+          "description": "Minderung des Regelbedarfs nach §§ 31 ff. SGB II unter Wahrung der Bedarfe für Unterkunft und Heizung."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Kooperationsplan und Aufforderung mit Rechtsfolgenbelehrung",
+          "termCode": "KOOPERATIONSPLAN_VERPFLICHTUNG",
+          "description": "Verbindliche Aufforderung zu Eigenbemühungen im Rahmen von § 15a SGB II."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Bedarfe für Unterkunft und Heizung",
+          "termCode": "UNTERKUNFT_HEIZUNG",
+          "description": "Anerkennung angemessener Aufwendungen für Unterkunft und Heizung nach § 22 SGB II."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Absetzbeträge vom Erwerbseinkommen",
+          "termCode": "EINKOMMENSABSETZUNG",
+          "description": "Bereinigung des Einkommens um Steuern, Beiträge und Freibeträge nach § 11b SGB II."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Berechnung des Einkommens Selbständiger",
+          "termCode": "SELBSTAENDIGEN_EINKOMMEN",
+          "description": "Ermittlung des Einkommens aus selbständiger Arbeit nach § 3 GrusiGV im Bewilligungszeitraum."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Einstweiliger Rechtsschutz im Sozialgerichtsverfahren",
+          "termCode": "EINSTWEILIGE_ANORDNUNG",
+          "description": "Antrag auf Regelungsanordnung nach § 86b Abs. 2 SGG bei eiligem Leistungsbedarf."
+        }
+      ]
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb1_60",
+      "name": "§ 60 Abs. 1 SGB I",
+      "legislationIdentifier": "§ 60 Abs. 1 SGB I",
+      "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb1_65",
+      "name": "§ 65 Abs. 1 SGB I",
+      "legislationIdentifier": "§ 65 Abs. 1 SGB I",
+      "url": "https://www.gesetze-im-internet.de/sgb_1/__65.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb1_66",
+      "name": "§ 66 Abs. 1 SGB I",
+      "legislationIdentifier": "§ 66 Abs. 1 SGB I",
+      "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb2_11b",
+      "name": "§ 11b Abs. 3 SGB II",
+      "legislationIdentifier": "§ 11b Abs. 3 SGB II",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb2_15a",
+      "name": "§ 15a SGB II",
+      "legislationIdentifier": "§ 15a SGB II",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__15a.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb2_22",
+      "name": "§ 22 Abs. 1 SGB II",
+      "legislationIdentifier": "§ 22 Abs. 1 SGB II",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb2_31",
+      "name": "§ 31 Abs. 1 SGB II",
+      "legislationIdentifier": "§ 31 Abs. 1 SGB II",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__31.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgb2_59",
+      "name": "§ 59 SGB II",
+      "legislationIdentifier": "§ 59 SGB II",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__59.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-sgg_86b",
+      "name": "§ 86b Abs. 2 SGG",
+      "legislationIdentifier": "§ 86b Abs. 2 SGG",
+      "url": "https://www.gesetze-im-internet.de/sgg/__86b.html"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/#norm-grusigv_3",
+      "name": "§ 3 Abs. 2, 3, 4, 7 GrusiGV",
+      "legislationIdentifier": "§ 3 Abs. 2, 3, 4, 7 GrusiGV",
+      "url": "https://www.gesetze-im-internet.de/algiiv_2008/__3.html"
+    }
+  ]
+}

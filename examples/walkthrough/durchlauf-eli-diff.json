@@ -1,0 +1,266 @@
+{
+  "eliReport": {
+    "totalNorms": 10,
+    "resolvedTotal": 7,
+    "coverageRatio": 0.7,
+    "summary": {
+      "total": 10,
+      "exactParagraph": 2,
+      "exactAbsatz": 4,
+      "coarserMatch": 1,
+      "ambiguous": 0,
+      "unresolved": 3,
+      "repealed": 0
+    },
+    "statutes": [
+      {
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/1953/s1239",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/1953/s1239/2026-01-01/1/deu",
+        "expressionDate": "2026-01-01",
+        "abbreviations": [
+          "SGG"
+        ],
+        "articleCount": 1,
+        "matchedTotal": 1,
+        "exactParagraph": 0,
+        "exactAbsatz": 1,
+        "coarserMatch": 0,
+        "ambiguous": 0,
+        "repealed": 0
+      },
+      {
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+        "expressionDate": "2026-04-16",
+        "abbreviations": [
+          "SGB 2",
+          "SGB II"
+        ],
+        "articleCount": 6,
+        "matchedTotal": 5,
+        "exactParagraph": 2,
+        "exactAbsatz": 3,
+        "coarserMatch": 0,
+        "ambiguous": 0,
+        "repealed": 0
+      },
+      {
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942/2026-04-16/1/deu",
+        "expressionDate": "2026-04-16",
+        "abbreviations": [
+          "AlgIIV 2008",
+          "GrusiGV"
+        ],
+        "articleCount": 1,
+        "matchedTotal": 1,
+        "exactParagraph": 0,
+        "exactAbsatz": 0,
+        "coarserMatch": 1,
+        "ambiguous": 0,
+        "repealed": 0
+      }
+    ],
+    "unresolvedByPrefix": {
+      "sgb1": 3
+    },
+    "results": [
+      {
+        "key": "grusigv_3",
+        "fundstelle": "§ 3 Abs. 2, 3, 4, 7 GrusiGV",
+        "status": "coarser_match",
+        "reason": "Citation spans multiple Absätze or sub-paragraph units; matched at paragraph element",
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942/2026-04-16/1/deu",
+        "expressionDate": "2026-04-16",
+        "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942/2026-04-16/1/deu/2026-07-14/regelungstext-1.xml",
+        "articleElementId": "art-z3",
+        "elementId": "art-z3",
+        "matchedGranularity": "paragraph",
+        "repealed": false,
+        "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2007/s2942/2026-04-16/1/deu/2026-07-14/regelungstext-1/art-z3.html"
+      },
+      {
+        "key": "sgb1_60",
+        "fundstelle": "§ 60 Abs. 1 SGB I",
+        "status": "unresolved",
+        "reason": "Citation targets another statute"
+      },
+      {
+        "key": "sgb1_65",
+        "fundstelle": "§ 65 Abs. 1 SGB I",
+        "status": "unresolved",
+        "reason": "Citation targets another statute"
+      },
+      {
+        "key": "sgb1_66",
+        "fundstelle": "§ 66 Abs. 1 SGB I",
+        "status": "unresolved",
+        "reason": "Citation targets another statute"
+      },
+      {
+        "key": "sgb2_11b",
+        "fundstelle": "§ 11b Abs. 3 SGB II",
+        "status": "exact_absatz",
+        "reason": "Exact Absatz match",
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+        "expressionDate": "2026-04-16",
+        "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml",
+        "articleElementId": "art-z11b",
+        "elementId": "art-z11b_abs-z3",
+        "matchedGranularity": "absatz",
+        "repealed": false,
+        "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1/art-z11b.html#art-z11b_abs-z3"
+      },
+      {
+        "key": "sgb2_15a",
+        "fundstelle": "§ 15a SGB II",
+        "status": "exact_paragraph",
+        "reason": "Exact paragraph match",
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+        "expressionDate": "2026-04-16",
+        "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml",
+        "articleElementId": "art-z15a",
+        "elementId": "art-z15a",
+        "matchedGranularity": "paragraph",
+        "repealed": false,
+        "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1/art-z15a.html"
+      },
+      {
+        "key": "sgb2_22",
+        "fundstelle": "§ 22 Abs. 1 SGB II",
+        "status": "exact_absatz",
+        "reason": "Exact Absatz match",
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+        "expressionDate": "2026-04-16",
+        "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml",
+        "articleElementId": "art-z22",
+        "elementId": "art-z22_abs-z1",
+        "matchedGranularity": "absatz",
+        "repealed": false,
+        "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1/art-z22.html#art-z22_abs-z1"
+      },
+      {
+        "key": "sgb2_31",
+        "fundstelle": "§ 31 Abs. 1 SGB II",
+        "status": "exact_absatz",
+        "reason": "Exact Absatz match",
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+        "expressionDate": "2026-04-16",
+        "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml",
+        "articleElementId": "art-z31",
+        "elementId": "art-z31_abs-z1",
+        "matchedGranularity": "absatz",
+        "repealed": false,
+        "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1/art-z31.html#art-z31_abs-z1"
+      },
+      {
+        "key": "sgb2_59",
+        "fundstelle": "§ 59 SGB II",
+        "status": "exact_paragraph",
+        "reason": "Exact paragraph match",
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+        "expressionDate": "2026-04-16",
+        "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml",
+        "articleElementId": "art-z59",
+        "elementId": "art-z59",
+        "matchedGranularity": "paragraph",
+        "repealed": false,
+        "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1/art-z59.html"
+      },
+      {
+        "key": "sgg_86b",
+        "fundstelle": "§ 86b Abs. 2 SGG",
+        "status": "exact_absatz",
+        "reason": "Exact Absatz match",
+        "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/1953/s1239",
+        "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/1953/s1239/2026-01-01/1/deu",
+        "expressionDate": "2026-01-01",
+        "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/1953/s1239/2026-01-01/1/deu/2026-07-14/regelungstext-1.xml",
+        "articleElementId": "art-z86b",
+        "elementId": "art-z86b_abs-z2",
+        "matchedGranularity": "absatz",
+        "repealed": false,
+        "paragraphHtml": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1953/s1239/2026-01-01/1/deu/2026-07-14/regelungstext-1/art-z86b.html#art-z86b_abs-z2"
+      }
+    ]
+  },
+  "sgb2Diff": {
+    "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+    "sameWork": true,
+    "olderExpressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2025-12-01/1/deu",
+    "newerExpressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+    "olderDate": "2025-12-01",
+    "newerDate": "2026-04-16",
+    "addedArticles": [
+      {
+        "number": "3a",
+        "eId": "art-z3a",
+        "heading": "Vorrang der Vermittlung"
+      }
+    ],
+    "removedArticles": [],
+    "newlyRepealed": [],
+    "headingChanges": [
+      {
+        "number": "15a",
+        "eId": "art-z15a",
+        "before": "Schlichtungsverfahren",
+        "after": "Verpflichtung"
+      }
+    ],
+    "absatzCountChanges": [
+      {
+        "number": "22",
+        "eId": "art-z22",
+        "beforeCount": 2,
+        "afterCount": 3
+      }
+    ]
+  },
+  "driftAffectedRelationIds": [
+    "rel:sha256:794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8",
+    "rel:sha256:d2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d",
+    "rel:sha256:e6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466",
+    "rel:sha256:f9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894"
+  ],
+  "linkedBsgDecisions": [
+    {
+      "dokumentNummer": "KORESYN001",
+      "ecli": "ECLI:DE:BSG:2025:SYN001",
+      "aktenzeichen": "B 14 AS 9001/25 SYN",
+      "datum": "2025-03-12",
+      "gericht": "BSG",
+      "leitsatz": "Synthetischer Testleitsatz: Vor einer Versagung nach § 66 SGB I ist die Erforderlichkeit der Unterkunftsnachweise zu prüfen.",
+      "matchedNormKeys": [
+        "sgb1_66",
+        "sgb2_22"
+      ],
+      "matchedCitations": [
+        "SGB 1 § 66 Abs 1",
+        "SGB 2 § 22 Abs 1"
+      ]
+    },
+    {
+      "dokumentNummer": "KORESYN002",
+      "ecli": "ECLI:DE:BSG:2025:SYN002",
+      "aktenzeichen": "B 4 AS 9002/25 SYN",
+      "datum": "2025-06-18",
+      "gericht": "BSG",
+      "leitsatz": "Synthetischer Testleitsatz: Einstweiliger Rechtsschutz nach § 86b Abs. 2 SGG erfordert Glaubhaftmachung des Anordnungsgrundes.",
+      "matchedNormKeys": [
+        "sgb2_59",
+        "sgg_86b"
+      ],
+      "matchedCitations": [
+        "SGB 2 § 59",
+        "SGG § 86b Abs 2"
+      ]
+    }
+  ]
+}

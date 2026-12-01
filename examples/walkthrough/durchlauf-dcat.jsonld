@@ -1,0 +1,294 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcatap": "http://data.europa.eu/r5r/",
+    "dcatde": "http://dcat-ap.de/def/dcatde/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.invalid/#projekt",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@language": "de",
+        "@value": "Mapping the Law"
+      },
+      "foaf:homepage": {
+        "@id": "https://example.invalid/",
+        "@type": "foaf:Document"
+      }
+    },
+    {
+      "@id": "https://example.invalid/#katalog",
+      "@type": "dcat:Catalog",
+      "dcterms:title": {
+        "@language": "de",
+        "@value": "Mapping the Law: Daten"
+      },
+      "dcterms:description": {
+        "@language": "de",
+        "@value": "Versionierte Releases eines offenen Wissensgraphen zum deutschen Sozialrecht."
+      },
+      "dcterms:publisher": {
+        "@id": "https://example.invalid/#projekt"
+      },
+      "dcterms:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/DEU",
+        "@type": "dcterms:LinguisticSystem"
+      },
+      "foaf:homepage": {
+        "@id": "https://example.invalid/",
+        "@type": "foaf:Document"
+      },
+      "dcat:dataset": {
+        "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough"
+      }
+    },
+    {
+      "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough",
+      "@type": "dcat:Dataset",
+      "dcterms:title": {
+        "@language": "de",
+        "@value": "Wissensgraph Sozialrecht, Release 0.0.0-synthetic-walkthrough"
+      },
+      "dcterms:description": {
+        "@language": "de",
+        "@value": "Synthetischer End-to-End-Standards-Durchlauf für Mapping the Law (Testdaten, keine echte Fachprüfung)."
+      },
+      "dcterms:publisher": {
+        "@id": "https://example.invalid/#projekt"
+      },
+      "dcterms:identifier": "mapping-the-law-0.0.0-synthetic-walkthrough",
+      "dcterms:issued": {
+        "@type": "xsd:date",
+        "@value": "2026-12-01"
+      },
+      "dcterms:language": {
+        "@id": "http://publications.europa.eu/resource/authority/language/DEU",
+        "@type": "dcterms:LinguisticSystem"
+      },
+      "dcterms:accessRights": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+        "@type": "dcterms:RightsStatement"
+      },
+      "dcat:version": "0.0.0-synthetic-walkthrough",
+      "dcat:landingPage": {
+        "@id": "https://example.invalid/",
+        "@type": "foaf:Document"
+      },
+      "dcat:contactPoint": {
+        "@type": "vcard:Kind",
+        "vcard:fn": "Mapping the Law",
+        "vcard:hasURL": {
+          "@id": "https://example.invalid/kontakt"
+        }
+      },
+      "dcat:keyword": [
+        {
+          "@language": "de",
+          "@value": "Sozialrecht"
+        },
+        {
+          "@language": "de",
+          "@value": "SGB II"
+        },
+        {
+          "@language": "de",
+          "@value": "Wissensgraph"
+        },
+        {
+          "@language": "de",
+          "@value": "Rechtsinformation"
+        }
+      ],
+      "dcat:theme": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/JUST",
+          "@type": "skos:Concept",
+          "skos:prefLabel": {
+            "@language": "de",
+            "@value": "Justiz, Rechtssystem und öffentliche Sicherheit"
+          }
+        },
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/SOCI",
+          "@type": "skos:Concept",
+          "skos:prefLabel": {
+            "@language": "de",
+            "@value": "Bevölkerung und Gesellschaft"
+          }
+        }
+      ],
+      "dcat:distribution": [
+        {
+          "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough-graph.json"
+        },
+        {
+          "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough-graph.nt"
+        },
+        {
+          "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough-graph.ttl"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough-graph.json",
+      "@type": "dcat:Distribution",
+      "dcterms:title": {
+        "@language": "de",
+        "@value": "Synthetischer Wissensgraph (JSON-LD)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/graph.json",
+        "@type": "rdfs:Resource"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/graph.json",
+        "@type": "rdfs:Resource"
+      },
+      "dcterms:license": {
+        "@id": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+        "@type": "dcterms:LicenseDocument"
+      },
+      "dcatde:licenseAttributionByText": {
+        "@language": "de",
+        "@value": "Mapping the Law"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE",
+        "@type": "skos:Concept",
+        "skos:prefLabel": {
+          "@language": "de",
+          "@value": "verfügbar"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/application/ld+json",
+        "@type": "dcterms:MediaType"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "31984"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256",
+          "@type": "spdx:ChecksumAlgorithm"
+        },
+        "spdx:checksumValue": {
+          "@type": "xsd:hexBinary",
+          "@value": "68166da7978af76ebfdb9ae2901d4c7b3959b1d56085ee60a3030e55d183c7bc"
+        }
+      }
+    },
+    {
+      "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough-graph.nt",
+      "@type": "dcat:Distribution",
+      "dcterms:title": {
+        "@language": "de",
+        "@value": "Synthetischer Wissensgraph (N-Triples)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/graph.nt",
+        "@type": "rdfs:Resource"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/graph.nt",
+        "@type": "rdfs:Resource"
+      },
+      "dcterms:license": {
+        "@id": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+        "@type": "dcterms:LicenseDocument"
+      },
+      "dcatde:licenseAttributionByText": {
+        "@language": "de",
+        "@value": "Mapping the Law"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE",
+        "@type": "skos:Concept",
+        "skos:prefLabel": {
+          "@language": "de",
+          "@value": "verfügbar"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/application/n-triples",
+        "@type": "dcterms:MediaType"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "61984"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256",
+          "@type": "spdx:ChecksumAlgorithm"
+        },
+        "spdx:checksumValue": {
+          "@type": "xsd:hexBinary",
+          "@value": "a811a7ce664b19bf6f472bd9ba59629cf87d6d44156f66f8f63737a9ac7a1c74"
+        }
+      }
+    },
+    {
+      "@id": "https://example.invalid/#datensatz-0.0.0-synthetic-walkthrough-graph.ttl",
+      "@type": "dcat:Distribution",
+      "dcterms:title": {
+        "@language": "de",
+        "@value": "Synthetischer Wissensgraph (Turtle)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/graph.ttl",
+        "@type": "rdfs:Resource"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://example.invalid/releases/0.0.0-synthetic-walkthrough/graph.ttl",
+        "@type": "rdfs:Resource"
+      },
+      "dcterms:license": {
+        "@id": "http://dcat-ap.de/def/licenses/cc-by/4.0",
+        "@type": "dcterms:LicenseDocument"
+      },
+      "dcatde:licenseAttributionByText": {
+        "@language": "de",
+        "@value": "Mapping the Law"
+      },
+      "dcatap:availability": {
+        "@id": "http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE",
+        "@type": "skos:Concept",
+        "skos:prefLabel": {
+          "@language": "de",
+          "@value": "verfügbar"
+        }
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/turtle",
+        "@type": "dcterms:MediaType"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "22461"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256",
+          "@type": "spdx:ChecksumAlgorithm"
+        },
+        "spdx:checksumValue": {
+          "@type": "xsd:hexBinary",
+          "@value": "5fe45b88d1d6af53a14d30fbbb5ffe7de03bf213085c16983aa59e1e68e7edc8"
+        }
+      }
+    }
+  ]
+}

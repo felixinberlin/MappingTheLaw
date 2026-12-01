@@ -1,0 +1,18 @@
+#sssom_version: "1.0"
+#curie_map:
+#  demo: "https://example.invalid/walkthrough/persona/"
+#  mtl: "https://mappingthelaw.org/id/"
+#  semapv: "https://w3id.org/semapv/vocab/"
+#  skos: "http://www.w3.org/2004/02/skos/core#"
+#  testb: "https://example.invalid/walkthrough/ext/"
+#  walkthrough: "https://example.invalid/walkthrough/concept/"
+#mapping_set_id: "https://example.invalid/walkthrough/mappings"
+#mapping_set_version: "0.0.0-synthetic-walkthrough"
+#mapping_set_title: "Synthetische Zuordnungen (Durchlauf)"
+#license: "https://creativecommons.org/licenses/by/4.0/"
+#subject_source: "walkthrough:concepts"
+#subject_source_version: "1"
+#mapping_date: "2026-12-01"
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	author_id	mapping_date	object_source	object_source_version	reviewer_id	other	comment
+walkthrough:ANGABE_TATSACHEN	Angabe leistungserheblicher Tatsachen	skos:closeMatch	testb:mitteilungsbogen	Mitteilungsbogen zu Änderungen	semapv:UnspecifiedMatching	demo:exp-demo-beratung	2026-12-01	testb:vocabulary	2		mtl_review_status=proposed	Synthetische Ähnlichkeit ohne abschließende Prüfung.
+walkthrough:UNTERKUNFT_HEIZUNG	Bedarfe für Unterkunft und Heizung	skos:exactMatch	testb:kdu-aufwendungen	Aufwendungen für Unterkunft und Heizung	semapv:ManualMappingCuration	demo:exp-demo-beratung	2026-12-01	testb:vocabulary	2	demo:exp-demo-anwaltschaft	mtl_review_status=reviewed|mtl_reviewed_at=2026-12-01|mtl_reviewed_source=https://example.invalid/walkthrough/review/kdu	Synthetisch durch Anwaltschaft und Forschung bestätigt.

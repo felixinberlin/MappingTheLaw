@@ -1,0 +1,562 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix mtl: <https://mappingthelaw.org/ns#> .
+
+<https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough>
+  a skos:ConceptScheme ;
+  dcterms:title "Mapping the Law, Release 0.0.0-synthetic-walkthrough"@de ;
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
+  mtl:knownAt "2026-12-01"^^xsd:date .
+
+<https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "MITWIRKUNGSPFLICHT" ;
+  skos:prefLabel "Mitwirkungspflicht im Sozialleistungsverfahren"@de ;
+  skos:definition "Allgemeine Obliegenheit von Leistungsberechtigten zur Aufklärung des Sachverhalts beizutragen (§§ 60 ff. SGB I)."@de .
+
+<https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "ANGABE_TATSACHEN" ;
+  skos:prefLabel "Angabe leistungserheblicher Tatsachen"@de ;
+  skos:definition "Pflicht zur vollständigen Angabe leistungsrelevanter Tatsachen und Änderungen gegenüber dem Leistungsträger."@de .
+
+<https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "GRENZEN_MITWIRKUNG" ;
+  skos:prefLabel "Grenzen der Mitwirkung und Unzumutbarkeit"@de ;
+  skos:definition "Schranken der Mitwirkung bei Unverhältnismäßigkeit, Unzumutbarkeit oder einfacherer behördlicher Beschaffung (§ 65 SGB I)."@de .
+
+<https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "VERSAGUNG_ENTZIEHUNG" ;
+  skos:prefLabel "Versagung oder Entziehung der Leistung wegen fehlender Mitwirkung"@de ;
+  skos:definition "Ermessensentscheidung nach § 66 SGB I nach vorherigem schriftlichem Hinweis und Fristsetzung."@de .
+
+<https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "MELDEPFLICHT_SGB2" ;
+  skos:prefLabel "Allgemeine Meldepflicht im SGB II"@de ;
+  skos:definition "Pflicht zur Meldung bei der Agentur für Arbeit oder dem Jobcenter nach § 59 SGB II i. V. m. § 309 SGB III."@de .
+
+<https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "MELDEVERSAEUMNIS" ;
+  skos:prefLabel "Meldeversäumnis nach § 32 SGB II"@de ;
+  skos:definition "Sanktionierbares Nichterscheinen zu einem Meldetermin ohne wichtigen Grund."@de .
+
+<https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "PFLICHTVERLETZUNG_MINDERUNG" ;
+  skos:prefLabel "Leistungsminderung bei Pflichtverletzung"@de ;
+  skos:definition "Minderung des Regelbedarfs nach §§ 31 ff. SGB II unter Wahrung der Bedarfe für Unterkunft und Heizung."@de .
+
+<https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "KOOPERATIONSPLAN_VERPFLICHTUNG" ;
+  skos:prefLabel "Kooperationsplan und Aufforderung mit Rechtsfolgenbelehrung"@de ;
+  skos:definition "Verbindliche Aufforderung zu Eigenbemühungen im Rahmen von § 15a SGB II."@de .
+
+<https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "UNTERKUNFT_HEIZUNG" ;
+  skos:prefLabel "Bedarfe für Unterkunft und Heizung"@de ;
+  skos:definition "Anerkennung angemessener Aufwendungen für Unterkunft und Heizung nach § 22 SGB II."@de .
+
+<https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "EINKOMMENSABSETZUNG" ;
+  skos:prefLabel "Absetzbeträge vom Erwerbseinkommen"@de ;
+  skos:definition "Bereinigung des Einkommens um Steuern, Beiträge und Freibeträge nach § 11b SGB II."@de .
+
+<https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "SELBSTAENDIGEN_EINKOMMEN" ;
+  skos:prefLabel "Berechnung des Einkommens Selbständiger"@de ;
+  skos:definition "Ermittlung des Einkommens aus selbständiger Arbeit nach § 3 GrusiGV im Bewilligungszeitraum."@de .
+
+<https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG>
+  a skos:Concept ;
+  skos:inScheme <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> ;
+  skos:notation "EINSTWEILIGE_ANORDNUNG" ;
+  skos:prefLabel "Einstweiliger Rechtsschutz im Sozialgerichtsverfahren"@de ;
+  skos:definition "Antrag auf Regelungsanordnung nach § 86b Abs. 2 SGG bei eiligem Leistungsbedarf."@de .
+
+<https://mappingthelaw.org/id/norm/sgb1_60>
+  a mtl:Norm ;
+  rdfs:label "§ 60 Abs. 1 SGB I"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__60.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgb1_65>
+  a mtl:Norm ;
+  rdfs:label "§ 65 Abs. 1 SGB I"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__65.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgb1_66>
+  a mtl:Norm ;
+  rdfs:label "§ 66 Abs. 1 SGB I"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__66.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgb2_11b>
+  a mtl:Norm ;
+  rdfs:label "§ 11b Abs. 3 SGB II"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__11b.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgb2_15a>
+  a mtl:Norm ;
+  rdfs:label "§ 15a SGB II"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__15a.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgb2_22>
+  a mtl:Norm ;
+  rdfs:label "§ 22 Abs. 1 SGB II"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__22.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgb2_31>
+  a mtl:Norm ;
+  rdfs:label "§ 31 Abs. 1 SGB II"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__31.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgb2_59>
+  a mtl:Norm ;
+  rdfs:label "§ 59 SGB II"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__59.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/sgg_86b>
+  a mtl:Norm ;
+  rdfs:label "§ 86b Abs. 2 SGG"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgg/__86b.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/norm/grusigv_3>
+  a mtl:Norm ;
+  rdfs:label "§ 3 Abs. 2, 3, 4, 7 GrusiGV"@de ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/algiiv_2008/__3.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> ;
+  rdf:predicate mtl:requires ;
+  rdf:object <https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> ;
+  mtl:expertStatus "fachlich_bestaetigt" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "open_ended" ;
+  mtl:validFrom "2024-01-01"^^xsd:date ;
+  mtl:evidence _:b0 ;
+  mtl:modelResult _:b1 .
+
+_:b0
+  mtl:kind "authored" ;
+  rdfs:label "§ 60 Abs. 1 SGB I" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__60.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b1
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "4"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "0"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> ;
+  rdf:predicate mtl:requires ;
+  rdf:object <https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> ;
+  mtl:expertStatus "fachlich_bestaetigt" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "open_ended" ;
+  mtl:validFrom "2023-01-01"^^xsd:date ;
+  mtl:evidence _:b2 ;
+  mtl:evidence _:b3 ;
+  mtl:modelResult _:b4 .
+
+_:b2
+  mtl:kind "authored" ;
+  rdfs:label "§ 22 Abs. 1 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__22.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b3
+  mtl:kind "concept_norm" ;
+  rdfs:label "§ 60 Abs. 1 SGB I" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__60.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b4
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "3"^^xsd:integer ;
+  mtl:carried "1"^^xsd:integer ;
+  mtl:reject "0"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> ;
+  rdf:predicate mtl:triggers ;
+  rdf:object <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> ;
+  mtl:expertStatus "fachlich_bestaetigt" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "atemporal" ;
+  mtl:evidence _:b5 ;
+  mtl:modelResult _:b6 .
+
+_:b5
+  mtl:kind "authored" ;
+  rdfs:label "§ 66 Abs. 1 SGB I" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__66.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b6
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "4"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "0"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> ;
+  rdf:predicate mtl:requires ;
+  rdf:object <https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> ;
+  mtl:expertStatus "fachlich_bestaetigt" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "bounded" ;
+  mtl:validFrom "2023-07-01"^^xsd:date ;
+  mtl:validUntil "2027-12-31"^^xsd:date ;
+  mtl:evidence _:b7 ;
+  mtl:modelResult _:b8 .
+
+_:b7
+  mtl:kind "authored" ;
+  rdfs:label "§ 15a SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__15a.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b8
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "2"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "1"^^xsd:integer ;
+  mtl:counterProposal "1"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN> ;
+  rdf:predicate mtl:evidence_for ;
+  rdf:object <https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> ;
+  mtl:expertStatus "fachlich_bestaetigt" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "atemporal" ;
+  mtl:evidence _:b9 ;
+  mtl:evidence _:b10 ;
+  mtl:modelResult _:b11 .
+
+_:b9
+  mtl:kind "authored" ;
+  rdfs:label "§ 3 Abs. 2, 3, 4, 7 GrusiGV" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/algiiv_2008/__3.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b10
+  mtl:kind "concept_norm" ;
+  rdfs:label "§ 11b Abs. 3 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__11b.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b11
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "4"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "0"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG> ;
+  rdf:predicate mtl:exception_to ;
+  rdf:object <https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> ;
+  mtl:expertStatus "strittig" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "atemporal" ;
+  mtl:evidence _:b12 ;
+  mtl:modelResult _:b13 .
+
+_:b12
+  mtl:kind "authored" ;
+  rdfs:label "§ 65 Abs. 1 SGB I" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__65.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b13
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "3"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "1"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> ;
+  rdf:predicate mtl:triggers ;
+  rdf:object <https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS> ;
+  mtl:expertStatus "strittig" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "open_ended" ;
+  mtl:validFrom "2023-01-01"^^xsd:date ;
+  mtl:evidence _:b14 ;
+  mtl:modelResult _:b15 .
+
+_:b14
+  mtl:kind "authored" ;
+  rdfs:label "§ 59 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__59.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b15
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "3"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "0"^^xsd:integer ;
+  mtl:counterProposal "1"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG> ;
+  rdf:predicate mtl:related_to ;
+  rdf:object <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> ;
+  mtl:expertStatus "korrektur_vorgeschlagen" ;
+  mtl:evidenceStatus "ausstehend" ;
+  mtl:curatedByProject "false"^^xsd:boolean ;
+  mtl:validityMode "unspecified" ;
+  mtl:evidence _:b16 ;
+  mtl:modelResult _:b17 .
+
+_:b16
+  mtl:kind "model_cited" ;
+  rdfs:label "§ 31 Abs. 1 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__31.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b17
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "2"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "1"^^xsd:integer ;
+  mtl:counterProposal "1"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> ;
+  rdf:predicate mtl:broader_than ;
+  rdf:object <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> ;
+  mtl:expertStatus "fachlich_abgelehnt" ;
+  mtl:evidenceStatus "ausstehend" ;
+  mtl:curatedByProject "false"^^xsd:boolean ;
+  mtl:validityMode "unspecified" ;
+  mtl:evidence _:b18 ;
+  mtl:modelResult _:b19 .
+
+_:b18
+  mtl:kind "model_cited" ;
+  rdfs:label "§ 86b Abs. 2 SGG" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgg/__86b.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b19
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "3"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "1"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> ;
+  rdf:predicate mtl:triggers ;
+  rdf:object <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> ;
+  mtl:expertStatus "offen" ;
+  mtl:evidenceStatus "ausstehend" ;
+  mtl:curatedByProject "false"^^xsd:boolean ;
+  mtl:validityMode "open_ended" ;
+  mtl:validFrom "2024-01-01"^^xsd:date ;
+  mtl:evidence _:b20 ;
+  mtl:modelResult _:b21 .
+
+_:b20
+  mtl:kind "model_cited" ;
+  rdfs:label "§ 86b Abs. 2 SGG" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgg/__86b.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b21
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "2"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "2"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> ;
+  rdf:predicate mtl:exception_to ;
+  rdf:object <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> ;
+  mtl:expertStatus "offen" ;
+  mtl:evidenceStatus "geprueft" ;
+  mtl:curatedByProject "true"^^xsd:boolean ;
+  mtl:validityMode "open_ended" ;
+  mtl:validFrom "2025-01-01"^^xsd:date ;
+  mtl:evidence _:b22 ;
+  mtl:evidence _:b23 ;
+  mtl:modelResult _:b24 .
+
+_:b22
+  mtl:kind "authored" ;
+  rdfs:label "§ 66 Abs. 1 SGB I" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__66.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b23
+  mtl:kind "authored" ;
+  rdfs:label "§ 22 Abs. 1 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__22.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b24
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "3"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "1"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> ;
+  rdf:predicate mtl:requires ;
+  rdf:object <https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> ;
+  mtl:expertStatus "offen" ;
+  mtl:evidenceStatus "ausstehend" ;
+  mtl:curatedByProject "false"^^xsd:boolean ;
+  mtl:validityMode "unspecified" ;
+  mtl:evidence _:b25 ;
+  mtl:modelResult _:b26 .
+
+_:b25
+  mtl:kind "model_cited" ;
+  rdfs:label "§ 11b Abs. 3 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__11b.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b26
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "2"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "1"^^xsd:integer ;
+  mtl:counterProposal "1"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> ;
+  rdf:predicate mtl:governed_by ;
+  rdf:object <https://mappingthelaw.org/id/norm/sgb2_59> ;
+  mtl:expertStatus "offen" ;
+  mtl:evidenceStatus "ausstehend" ;
+  mtl:curatedByProject "false"^^xsd:boolean ;
+  mtl:validityMode "atemporal" ;
+  mtl:evidence _:b27 ;
+  mtl:modelResult _:b28 .
+
+_:b27
+  mtl:kind "concept_norm" ;
+  rdfs:label "§ 59 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__59.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b28
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "4"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "0"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .
+
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894>
+  a rdf:Statement ;
+  rdf:subject <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> ;
+  rdf:predicate mtl:governed_by ;
+  rdf:object <https://mappingthelaw.org/id/norm/sgb2_22> ;
+  mtl:expertStatus "offen" ;
+  mtl:evidenceStatus "ausstehend" ;
+  mtl:curatedByProject "false"^^xsd:boolean ;
+  mtl:validityMode "atemporal" ;
+  mtl:evidence _:b29 ;
+  mtl:modelResult _:b30 .
+
+_:b29
+  mtl:kind "concept_norm" ;
+  rdfs:label "§ 22 Abs. 1 SGB II" ;
+  rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_2/__22.html> ;
+  mtl:sourceCheckedOn "2026-11-29"^^xsd:date .
+
+_:b30
+  rdfs:comment "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ;
+  mtl:asked "4"^^xsd:integer ;
+  mtl:answered "4"^^xsd:integer ;
+  mtl:agree "4"^^xsd:integer ;
+  mtl:carried "0"^^xsd:integer ;
+  mtl:reject "0"^^xsd:integer ;
+  mtl:counterProposal "0"^^xsd:integer .

@@ -1,0 +1,32 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix cpsv: <http://purl.org/vocab/cpsv#> .
+@prefix m8g: <http://data.europa.eu/m8g/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+
+<https://example.invalid/service/sgb2-regelbedarf-synthetisch>
+  a cpsv:PublicService ;
+  dct:identifier "99007030000001" ;
+  dct:title "Synthetische Grundsicherungsleistung (Durchlauf)"@de ;
+  dct:description "Testleistung für den End-to-End-Durchlauf mit belegter Behörde und geprüften Rechtsgrundlagen."@de ;
+  m8g:hasCompetentAuthority <https://example.invalid/org/musterjobcenter> ;
+  m8g:hasLegalResource <https://example.invalid/norm/sgb1_60> ;
+  m8g:hasLegalResource <https://example.invalid/norm/sgb2_22> .
+
+<https://example.invalid/org/musterjobcenter>
+  a m8g:PublicOrganisation ;
+  skos:prefLabel "Muster-Jobcenter (Testdaten)"@de ;
+  dct:spatial <https://example.invalid/atu/de> .
+
+<https://example.invalid/atu/de>
+  a <http://data.europa.eu/88u/dataset/atu-type> .
+
+<https://example.invalid/norm/sgb1_60>
+  a eli:LegalResource ;
+  rdfs:label "§ 60 Abs. 1 SGB I"@de .
+
+<https://example.invalid/norm/sgb2_22>
+  a eli:LegalResource ;
+  rdfs:label "§ 22 Abs. 1 SGB II"@de .

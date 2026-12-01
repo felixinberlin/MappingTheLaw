@@ -1,0 +1,36 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://example.invalid/walkthrough/scheme>
+  a skos:ConceptScheme ;
+  dcterms:title "Synthetischer Standards-Durchlauf (SKOS-Auszug)"@de ;
+  dcterms:license <http://creativecommons.org/licenses/by/4.0/> .
+
+<https://example.invalid/walkthrough/concept/MITWIRKUNGSPFLICHT>
+  a skos:Concept ;
+  skos:inScheme <https://example.invalid/walkthrough/scheme> ;
+  skos:notation "MITWIRKUNGSPFLICHT" ;
+  skos:prefLabel "Mitwirkungspflicht im Sozialleistungsverfahren"@de ;
+  skos:definition "Allgemeine Obliegenheit von Leistungsberechtigten zur Aufklärung des Sachverhalts beizutragen (§§ 60 ff. SGB I)."@de .
+
+<https://example.invalid/walkthrough/concept/ANGABE_TATSACHEN>
+  a skos:Concept ;
+  skos:inScheme <https://example.invalid/walkthrough/scheme> ;
+  skos:notation "ANGABE_TATSACHEN" ;
+  skos:prefLabel "Angabe leistungserheblicher Tatsachen"@de ;
+  skos:definition "Pflicht zur vollständigen Angabe leistungsrelevanter Tatsachen und Änderungen gegenüber dem Leistungsträger."@de .
+
+<https://example.invalid/walkthrough/concept/GRENZEN_MITWIRKUNG>
+  a skos:Concept ;
+  skos:inScheme <https://example.invalid/walkthrough/scheme> ;
+  skos:notation "GRENZEN_MITWIRKUNG" ;
+  skos:prefLabel "Grenzen der Mitwirkung und Unzumutbarkeit"@de ;
+  skos:definition "Schranken der Mitwirkung bei Unverhältnismäßigkeit, Unzumutbarkeit oder einfacherer behördlicher Beschaffung (§ 65 SGB I)."@de .
+
+<https://example.invalid/walkthrough/concept/VERSAGUNG_ENTZIEHUNG>
+  a skos:Concept ;
+  skos:inScheme <https://example.invalid/walkthrough/scheme> ;
+  skos:notation "VERSAGUNG_ENTZIEHUNG" ;
+  skos:prefLabel "Versagung oder Entziehung der Leistung wegen fehlender Mitwirkung"@de ;
+  skos:definition "Ermessensentscheidung nach § 66 SGB I nach vorherigem schriftlichem Hinweis und Fristsetzung."@de .

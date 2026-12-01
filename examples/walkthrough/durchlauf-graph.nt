@@ -1,0 +1,420 @@
+<https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> <http://purl.org/dc/terms/title> "Mapping the Law, Release 0.0.0-synthetic-walkthrough"@de .
+<https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> <http://purl.org/dc/terms/license> <http://creativecommons.org/licenses/by/4.0/> .
+<https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> <https://mappingthelaw.org/ns#knownAt> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> <http://www.w3.org/2004/02/skos/core#notation> "MITWIRKUNGSPFLICHT" .
+<https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> <http://www.w3.org/2004/02/skos/core#prefLabel> "Mitwirkungspflicht im Sozialleistungsverfahren"@de .
+<https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> <http://www.w3.org/2004/02/skos/core#definition> "Allgemeine Obliegenheit von Leistungsberechtigten zur Aufklärung des Sachverhalts beizutragen (§§ 60 ff. SGB I)."@de .
+<https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> <http://www.w3.org/2004/02/skos/core#notation> "ANGABE_TATSACHEN" .
+<https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> <http://www.w3.org/2004/02/skos/core#prefLabel> "Angabe leistungserheblicher Tatsachen"@de .
+<https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> <http://www.w3.org/2004/02/skos/core#definition> "Pflicht zur vollständigen Angabe leistungsrelevanter Tatsachen und Änderungen gegenüber dem Leistungsträger."@de .
+<https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG> <http://www.w3.org/2004/02/skos/core#notation> "GRENZEN_MITWIRKUNG" .
+<https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Grenzen der Mitwirkung und Unzumutbarkeit"@de .
+<https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG> <http://www.w3.org/2004/02/skos/core#definition> "Schranken der Mitwirkung bei Unverhältnismäßigkeit, Unzumutbarkeit oder einfacherer behördlicher Beschaffung (§ 65 SGB I)."@de .
+<https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> <http://www.w3.org/2004/02/skos/core#notation> "VERSAGUNG_ENTZIEHUNG" .
+<https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Versagung oder Entziehung der Leistung wegen fehlender Mitwirkung"@de .
+<https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> <http://www.w3.org/2004/02/skos/core#definition> "Ermessensentscheidung nach § 66 SGB I nach vorherigem schriftlichem Hinweis und Fristsetzung."@de .
+<https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> <http://www.w3.org/2004/02/skos/core#notation> "MELDEPFLICHT_SGB2" .
+<https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> <http://www.w3.org/2004/02/skos/core#prefLabel> "Allgemeine Meldepflicht im SGB II"@de .
+<https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> <http://www.w3.org/2004/02/skos/core#definition> "Pflicht zur Meldung bei der Agentur für Arbeit oder dem Jobcenter nach § 59 SGB II i. V. m. § 309 SGB III."@de .
+<https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS> <http://www.w3.org/2004/02/skos/core#notation> "MELDEVERSAEUMNIS" .
+<https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS> <http://www.w3.org/2004/02/skos/core#prefLabel> "Meldeversäumnis nach § 32 SGB II"@de .
+<https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS> <http://www.w3.org/2004/02/skos/core#definition> "Sanktionierbares Nichterscheinen zu einem Meldetermin ohne wichtigen Grund."@de .
+<https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG> <http://www.w3.org/2004/02/skos/core#notation> "PFLICHTVERLETZUNG_MINDERUNG" .
+<https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Leistungsminderung bei Pflichtverletzung"@de .
+<https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG> <http://www.w3.org/2004/02/skos/core#definition> "Minderung des Regelbedarfs nach §§ 31 ff. SGB II unter Wahrung der Bedarfe für Unterkunft und Heizung."@de .
+<https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> <http://www.w3.org/2004/02/skos/core#notation> "KOOPERATIONSPLAN_VERPFLICHTUNG" .
+<https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kooperationsplan und Aufforderung mit Rechtsfolgenbelehrung"@de .
+<https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> <http://www.w3.org/2004/02/skos/core#definition> "Verbindliche Aufforderung zu Eigenbemühungen im Rahmen von § 15a SGB II."@de .
+<https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> <http://www.w3.org/2004/02/skos/core#notation> "UNTERKUNFT_HEIZUNG" .
+<https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Bedarfe für Unterkunft und Heizung"@de .
+<https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> <http://www.w3.org/2004/02/skos/core#definition> "Anerkennung angemessener Aufwendungen für Unterkunft und Heizung nach § 22 SGB II."@de .
+<https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> <http://www.w3.org/2004/02/skos/core#notation> "EINKOMMENSABSETZUNG" .
+<https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Absetzbeträge vom Erwerbseinkommen"@de .
+<https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> <http://www.w3.org/2004/02/skos/core#definition> "Bereinigung des Einkommens um Steuern, Beiträge und Freibeträge nach § 11b SGB II."@de .
+<https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN> <http://www.w3.org/2004/02/skos/core#notation> "SELBSTAENDIGEN_EINKOMMEN" .
+<https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN> <http://www.w3.org/2004/02/skos/core#prefLabel> "Berechnung des Einkommens Selbständiger"@de .
+<https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN> <http://www.w3.org/2004/02/skos/core#definition> "Ermittlung des Einkommens aus selbständiger Arbeit nach § 3 GrusiGV im Bewilligungszeitraum."@de .
+<https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> <http://www.w3.org/2004/02/skos/core#inScheme> <https://mappingthelaw.org/id/release/0.0.0-synthetic-walkthrough> .
+<https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> <http://www.w3.org/2004/02/skos/core#notation> "EINSTWEILIGE_ANORDNUNG" .
+<https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> <http://www.w3.org/2004/02/skos/core#prefLabel> "Einstweiliger Rechtsschutz im Sozialgerichtsverfahren"@de .
+<https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> <http://www.w3.org/2004/02/skos/core#definition> "Antrag auf Regelungsanordnung nach § 86b Abs. 2 SGG bei eiligem Leistungsbedarf."@de .
+<https://mappingthelaw.org/id/norm/sgb1_60> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb1_60> <http://www.w3.org/2000/01/rdf-schema#label> "§ 60 Abs. 1 SGB I"@de .
+<https://mappingthelaw.org/id/norm/sgb1_60> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__60.html> .
+<https://mappingthelaw.org/id/norm/sgb1_60> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgb1_65> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb1_65> <http://www.w3.org/2000/01/rdf-schema#label> "§ 65 Abs. 1 SGB I"@de .
+<https://mappingthelaw.org/id/norm/sgb1_65> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__65.html> .
+<https://mappingthelaw.org/id/norm/sgb1_65> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgb1_66> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb1_66> <http://www.w3.org/2000/01/rdf-schema#label> "§ 66 Abs. 1 SGB I"@de .
+<https://mappingthelaw.org/id/norm/sgb1_66> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__66.html> .
+<https://mappingthelaw.org/id/norm/sgb1_66> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgb2_11b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb2_11b> <http://www.w3.org/2000/01/rdf-schema#label> "§ 11b Abs. 3 SGB II"@de .
+<https://mappingthelaw.org/id/norm/sgb2_11b> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__11b.html> .
+<https://mappingthelaw.org/id/norm/sgb2_11b> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgb2_15a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb2_15a> <http://www.w3.org/2000/01/rdf-schema#label> "§ 15a SGB II"@de .
+<https://mappingthelaw.org/id/norm/sgb2_15a> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__15a.html> .
+<https://mappingthelaw.org/id/norm/sgb2_15a> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgb2_22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb2_22> <http://www.w3.org/2000/01/rdf-schema#label> "§ 22 Abs. 1 SGB II"@de .
+<https://mappingthelaw.org/id/norm/sgb2_22> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__22.html> .
+<https://mappingthelaw.org/id/norm/sgb2_22> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgb2_31> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb2_31> <http://www.w3.org/2000/01/rdf-schema#label> "§ 31 Abs. 1 SGB II"@de .
+<https://mappingthelaw.org/id/norm/sgb2_31> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__31.html> .
+<https://mappingthelaw.org/id/norm/sgb2_31> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgb2_59> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgb2_59> <http://www.w3.org/2000/01/rdf-schema#label> "§ 59 SGB II"@de .
+<https://mappingthelaw.org/id/norm/sgb2_59> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__59.html> .
+<https://mappingthelaw.org/id/norm/sgb2_59> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/sgg_86b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/sgg_86b> <http://www.w3.org/2000/01/rdf-schema#label> "§ 86b Abs. 2 SGG"@de .
+<https://mappingthelaw.org/id/norm/sgg_86b> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgg/__86b.html> .
+<https://mappingthelaw.org/id/norm/sgg_86b> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/norm/grusigv_3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://mappingthelaw.org/ns#Norm> .
+<https://mappingthelaw.org/id/norm/grusigv_3> <http://www.w3.org/2000/01/rdf-schema#label> "§ 3 Abs. 2, 3, 4, 7 GrusiGV"@de .
+<https://mappingthelaw.org/id/norm/grusigv_3> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/algiiv_2008/__3.html> .
+<https://mappingthelaw.org/id/norm/grusigv_3> <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#requires> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <https://mappingthelaw.org/ns#expertStatus> "fachlich_bestaetigt" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <https://mappingthelaw.org/ns#validityMode> "open_ended" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <https://mappingthelaw.org/ns#validFrom> "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+_:b0 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b0 <http://www.w3.org/2000/01/rdf-schema#label> "§ 60 Abs. 1 SGB I" .
+_:b0 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__60.html> .
+_:b0 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <https://mappingthelaw.org/ns#evidence> _:b0 .
+_:b1 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b1 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b1 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b1 <https://mappingthelaw.org/ns#agree> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b1 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b1 <https://mappingthelaw.org/ns#reject> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b1 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A6a8e274200d1349e280598af2a1ab8079486350bb4d210710f527ceb040f8d60> <https://mappingthelaw.org/ns#modelResult> _:b1 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#requires> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#expertStatus> "fachlich_bestaetigt" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#validityMode> "open_ended" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#validFrom> "2023-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+_:b2 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b2 <http://www.w3.org/2000/01/rdf-schema#label> "§ 22 Abs. 1 SGB II" .
+_:b2 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__22.html> .
+_:b2 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#evidence> _:b2 .
+_:b3 <https://mappingthelaw.org/ns#kind> "concept_norm" .
+_:b3 <http://www.w3.org/2000/01/rdf-schema#label> "§ 60 Abs. 1 SGB I" .
+_:b3 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__60.html> .
+_:b3 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#evidence> _:b3 .
+_:b4 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b4 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b4 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b4 <https://mappingthelaw.org/ns#agree> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b4 <https://mappingthelaw.org/ns#carried> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b4 <https://mappingthelaw.org/ns#reject> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b4 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A794062230d9531e3ddb4ef865771036f3390477eb5796535beb269984b1450b8> <https://mappingthelaw.org/ns#modelResult> _:b4 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#triggers> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <https://mappingthelaw.org/ns#expertStatus> "fachlich_bestaetigt" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <https://mappingthelaw.org/ns#validityMode> "atemporal" .
+_:b5 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b5 <http://www.w3.org/2000/01/rdf-schema#label> "§ 66 Abs. 1 SGB I" .
+_:b5 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__66.html> .
+_:b5 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <https://mappingthelaw.org/ns#evidence> _:b5 .
+_:b6 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b6 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b6 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b6 <https://mappingthelaw.org/ns#agree> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b6 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b6 <https://mappingthelaw.org/ns#reject> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b6 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A221eae1e45c3bd01208679d606d244a865006ad3fbe18236c2361926cecb6cc5> <https://mappingthelaw.org/ns#modelResult> _:b6 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#requires> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/MITWIRKUNGSPFLICHT> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#expertStatus> "fachlich_bestaetigt" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#validityMode> "bounded" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#validFrom> "2023-07-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#validUntil> "2027-12-31"^^<http://www.w3.org/2001/XMLSchema#date> .
+_:b7 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b7 <http://www.w3.org/2000/01/rdf-schema#label> "§ 15a SGB II" .
+_:b7 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__15a.html> .
+_:b7 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#evidence> _:b7 .
+_:b8 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b8 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b8 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b8 <https://mappingthelaw.org/ns#agree> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b8 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b8 <https://mappingthelaw.org/ns#reject> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b8 <https://mappingthelaw.org/ns#counterProposal> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ad2aa3567d7b4345513bac3335ff7dd97c0abcdc66727e2ae1e17dc945888fa0d> <https://mappingthelaw.org/ns#modelResult> _:b8 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/SELBSTAENDIGEN_EINKOMMEN> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#evidence_for> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <https://mappingthelaw.org/ns#expertStatus> "fachlich_bestaetigt" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <https://mappingthelaw.org/ns#validityMode> "atemporal" .
+_:b9 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b9 <http://www.w3.org/2000/01/rdf-schema#label> "§ 3 Abs. 2, 3, 4, 7 GrusiGV" .
+_:b9 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/algiiv_2008/__3.html> .
+_:b9 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <https://mappingthelaw.org/ns#evidence> _:b9 .
+_:b10 <https://mappingthelaw.org/ns#kind> "concept_norm" .
+_:b10 <http://www.w3.org/2000/01/rdf-schema#label> "§ 11b Abs. 3 SGB II" .
+_:b10 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__11b.html> .
+_:b10 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <https://mappingthelaw.org/ns#evidence> _:b10 .
+_:b11 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b11 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b11 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b11 <https://mappingthelaw.org/ns#agree> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b11 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b11 <https://mappingthelaw.org/ns#reject> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b11 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A43eea95ae4ea13da2629ff239e693b8a833ca898e7049b54eed894cdf0c91500> <https://mappingthelaw.org/ns#modelResult> _:b11 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/GRENZEN_MITWIRKUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#exception_to> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/ANGABE_TATSACHEN> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <https://mappingthelaw.org/ns#expertStatus> "strittig" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <https://mappingthelaw.org/ns#validityMode> "atemporal" .
+_:b12 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b12 <http://www.w3.org/2000/01/rdf-schema#label> "§ 65 Abs. 1 SGB I" .
+_:b12 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__65.html> .
+_:b12 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <https://mappingthelaw.org/ns#evidence> _:b12 .
+_:b13 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b13 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b13 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b13 <https://mappingthelaw.org/ns#agree> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b13 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b13 <https://mappingthelaw.org/ns#reject> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b13 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A51fa17969fd0a4117aba6941e1475fcf635a09a7be88b46658db18d8d4d98e77> <https://mappingthelaw.org/ns#modelResult> _:b13 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#triggers> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/MELDEVERSAEUMNIS> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <https://mappingthelaw.org/ns#expertStatus> "strittig" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <https://mappingthelaw.org/ns#validityMode> "open_ended" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <https://mappingthelaw.org/ns#validFrom> "2023-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+_:b14 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b14 <http://www.w3.org/2000/01/rdf-schema#label> "§ 59 SGB II" .
+_:b14 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__59.html> .
+_:b14 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <https://mappingthelaw.org/ns#evidence> _:b14 .
+_:b15 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b15 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b15 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b15 <https://mappingthelaw.org/ns#agree> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b15 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b15 <https://mappingthelaw.org/ns#reject> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b15 <https://mappingthelaw.org/ns#counterProposal> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Aea122ca4c6ed5c319606d49302af48ef16ab41d13817c1d14ec6eaaf8e6742da> <https://mappingthelaw.org/ns#modelResult> _:b15 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/PFLICHTVERLETZUNG_MINDERUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#related_to> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <https://mappingthelaw.org/ns#expertStatus> "korrektur_vorgeschlagen" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <https://mappingthelaw.org/ns#evidenceStatus> "ausstehend" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <https://mappingthelaw.org/ns#curatedByProject> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <https://mappingthelaw.org/ns#validityMode> "unspecified" .
+_:b16 <https://mappingthelaw.org/ns#kind> "model_cited" .
+_:b16 <http://www.w3.org/2000/01/rdf-schema#label> "§ 31 Abs. 1 SGB II" .
+_:b16 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__31.html> .
+_:b16 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <https://mappingthelaw.org/ns#evidence> _:b16 .
+_:b17 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b17 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b17 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b17 <https://mappingthelaw.org/ns#agree> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b17 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b17 <https://mappingthelaw.org/ns#reject> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b17 <https://mappingthelaw.org/ns#counterProposal> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A25ac69b955d88c71552eba9ba9802213ef2ec73436b6c3546b35147697328c1b> <https://mappingthelaw.org/ns#modelResult> _:b17 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#broader_than> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <https://mappingthelaw.org/ns#expertStatus> "fachlich_abgelehnt" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <https://mappingthelaw.org/ns#evidenceStatus> "ausstehend" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <https://mappingthelaw.org/ns#curatedByProject> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <https://mappingthelaw.org/ns#validityMode> "unspecified" .
+_:b18 <https://mappingthelaw.org/ns#kind> "model_cited" .
+_:b18 <http://www.w3.org/2000/01/rdf-schema#label> "§ 86b Abs. 2 SGG" .
+_:b18 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgg/__86b.html> .
+_:b18 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <https://mappingthelaw.org/ns#evidence> _:b18 .
+_:b19 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b19 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b19 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b19 <https://mappingthelaw.org/ns#agree> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b19 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b19 <https://mappingthelaw.org/ns#reject> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b19 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ace3564a836d5ae5a7a84d926e1d305ca529e812716588a7cf281eafe702d0340> <https://mappingthelaw.org/ns#modelResult> _:b19 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/EINSTWEILIGE_ANORDNUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#triggers> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <https://mappingthelaw.org/ns#expertStatus> "offen" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <https://mappingthelaw.org/ns#evidenceStatus> "ausstehend" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <https://mappingthelaw.org/ns#curatedByProject> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <https://mappingthelaw.org/ns#validityMode> "open_ended" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <https://mappingthelaw.org/ns#validFrom> "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+_:b20 <https://mappingthelaw.org/ns#kind> "model_cited" .
+_:b20 <http://www.w3.org/2000/01/rdf-schema#label> "§ 86b Abs. 2 SGG" .
+_:b20 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgg/__86b.html> .
+_:b20 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <https://mappingthelaw.org/ns#evidence> _:b20 .
+_:b21 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b21 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b21 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b21 <https://mappingthelaw.org/ns#agree> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b21 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b21 <https://mappingthelaw.org/ns#reject> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b21 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Abeaffd24485f2ce2deccf75d4d1a7dd5662342f2d03b7ea0419a309943e9cba0> <https://mappingthelaw.org/ns#modelResult> _:b21 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/VERSAGUNG_ENTZIEHUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#exception_to> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#expertStatus> "offen" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#evidenceStatus> "geprueft" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#curatedByProject> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#validityMode> "open_ended" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#validFrom> "2025-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+_:b22 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b22 <http://www.w3.org/2000/01/rdf-schema#label> "§ 66 Abs. 1 SGB I" .
+_:b22 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_1/__66.html> .
+_:b22 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#evidence> _:b22 .
+_:b23 <https://mappingthelaw.org/ns#kind> "authored" .
+_:b23 <http://www.w3.org/2000/01/rdf-schema#label> "§ 22 Abs. 1 SGB II" .
+_:b23 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__22.html> .
+_:b23 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#evidence> _:b23 .
+_:b24 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b24 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b24 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b24 <https://mappingthelaw.org/ns#agree> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b24 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b24 <https://mappingthelaw.org/ns#reject> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b24 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ae6df3ef27ae35a5c649c3570214a48a0bab6d4144f59bdf8357beaafac1ca466> <https://mappingthelaw.org/ns#modelResult> _:b24 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/EINKOMMENSABSETZUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#requires> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/concept/KOOPERATIONSPLAN_VERPFLICHTUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <https://mappingthelaw.org/ns#expertStatus> "offen" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <https://mappingthelaw.org/ns#evidenceStatus> "ausstehend" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <https://mappingthelaw.org/ns#curatedByProject> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <https://mappingthelaw.org/ns#validityMode> "unspecified" .
+_:b25 <https://mappingthelaw.org/ns#kind> "model_cited" .
+_:b25 <http://www.w3.org/2000/01/rdf-schema#label> "§ 11b Abs. 3 SGB II" .
+_:b25 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__11b.html> .
+_:b25 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <https://mappingthelaw.org/ns#evidence> _:b25 .
+_:b26 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b26 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b26 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b26 <https://mappingthelaw.org/ns#agree> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b26 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b26 <https://mappingthelaw.org/ns#reject> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b26 <https://mappingthelaw.org/ns#counterProposal> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Ab7375d8c569240ed58da7687e7c187546c21f77cb41479b231e5f1c5e1beef8a> <https://mappingthelaw.org/ns#modelResult> _:b26 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/MELDEPFLICHT_SGB2> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#governed_by> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/norm/sgb2_59> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <https://mappingthelaw.org/ns#expertStatus> "offen" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <https://mappingthelaw.org/ns#evidenceStatus> "ausstehend" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <https://mappingthelaw.org/ns#curatedByProject> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <https://mappingthelaw.org/ns#validityMode> "atemporal" .
+_:b27 <https://mappingthelaw.org/ns#kind> "concept_norm" .
+_:b27 <http://www.w3.org/2000/01/rdf-schema#label> "§ 59 SGB II" .
+_:b27 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__59.html> .
+_:b27 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <https://mappingthelaw.org/ns#evidence> _:b27 .
+_:b28 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b28 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b28 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b28 <https://mappingthelaw.org/ns#agree> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b28 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b28 <https://mappingthelaw.org/ns#reject> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b28 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3A1df1923d39e1c974bf0a2e71eb830a773a0d9761d9b044fb1c67ebe0afc2a554> <https://mappingthelaw.org/ns#modelResult> _:b28 .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://mappingthelaw.org/id/concept/UNTERKUNFT_HEIZUNG> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://mappingthelaw.org/ns#governed_by> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://mappingthelaw.org/id/norm/sgb2_22> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <https://mappingthelaw.org/ns#expertStatus> "offen" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <https://mappingthelaw.org/ns#evidenceStatus> "ausstehend" .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <https://mappingthelaw.org/ns#curatedByProject> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <https://mappingthelaw.org/ns#validityMode> "atemporal" .
+_:b29 <https://mappingthelaw.org/ns#kind> "concept_norm" .
+_:b29 <http://www.w3.org/2000/01/rdf-schema#label> "§ 22 Abs. 1 SGB II" .
+_:b29 <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://www.gesetze-im-internet.de/sgb_2/__22.html> .
+_:b29 <https://mappingthelaw.org/ns#sourceCheckedOn> "2026-11-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <https://mappingthelaw.org/ns#evidence> _:b29 .
+_:b30 <http://www.w3.org/2000/01/rdf-schema#comment> "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de .
+_:b30 <https://mappingthelaw.org/ns#asked> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b30 <https://mappingthelaw.org/ns#answered> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b30 <https://mappingthelaw.org/ns#agree> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b30 <https://mappingthelaw.org/ns#carried> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b30 <https://mappingthelaw.org/ns#reject> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:b30 <https://mappingthelaw.org/ns#counterProposal> "0"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://mappingthelaw.org/id/relation/rel%3Asha256%3Af9bd4e2fa1b48e2caa8315f3c1d8b606a33b136ae8bc45ef6bef7c0b4befb894> <https://mappingthelaw.org/ns#modelResult> _:b30 .
