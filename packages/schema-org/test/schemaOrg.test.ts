@@ -24,6 +24,10 @@ it("describes the download, terminology and checked sources", () => {
   expect(JSON.stringify(doc)).not.toContain("GovernmentService");
 });
 
+it("refuses a local build without cleared rights", () => {
+  expect(() => releaseToSchemaOrg({ ...release, manifest: { ...release.manifest, rights: "not-cleared" } }, options)).toThrow("not cleared");
+});
+
 it("rejects credentials, insecure URLs and legacy case-data formats", () => {
   for (const downloadUrl of ["http://example.invalid", "https://test:secret@example.invalid"]) {
     expect(() => releaseToSchemaOrg(release, { ...options, downloadUrl })).toThrow(/HTTPS/);

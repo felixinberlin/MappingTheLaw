@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-import { looksLikeCaseData, type ReleaseFiles } from "@mappingthelaw/core";
+import { looksLikeCaseData, requireNotUncleared, type ReleaseFiles } from "@mappingthelaw/core";
 
 export interface DiscoveryOptions {
   /** Persistent public URL of the release's landing page. */
@@ -28,6 +28,7 @@ export function releaseToSchemaOrg(
   release: Pick<ReleaseFiles, "manifest" | "concepts" | "norms">,
   options: DiscoveryOptions,
 ): object {
+  requireNotUncleared(release.manifest);
   const releaseUrl = httpsUrl(options.releaseUrl);
   const downloadUrl = httpsUrl(options.downloadUrl);
   const terms = new URL(releaseUrl);

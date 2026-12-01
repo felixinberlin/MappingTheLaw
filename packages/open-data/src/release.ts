@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // What the exports read: a release with the derived expert status of every
 // relation. Nothing is exported without it.
-import type { ReleaseFiles } from "@mappingthelaw/core";
+import { requireNotUncleared, type ReleaseFiles } from "@mappingthelaw/core";
 
 export interface ExpertStatusEntry {
   relationId: string;
@@ -21,8 +21,9 @@ export interface ExportStatement {
   models: Assessment | undefined;
 }
 
-/** Every relation with its expert status. Stops when one has none, instead of assuming a status. */
+/** For all exports: stops when rights are not cleared. Every relation with its expert status. Stops when one has none, instead of assuming a status. */
 export function statements(release: ExportRelease): ExportStatement[] {
+  requireNotUncleared(release.manifest);
   const status = new Map(release.expertStatus.map((s) => [s.relationId, s.status]));
   const models = new Map(release.modelAssessments.map((m) => [m.relationId, m]));
   return release.relations.map((relation) => {

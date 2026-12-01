@@ -33,6 +33,10 @@ describe("release as RDF", () => {
     expect(() => releaseToRdf({ ...release, expertStatus: others })).toThrow("No expert status");
   });
 
+  it("refuses a local build without cleared rights", () => {
+    expect(() => releaseToRdf({ ...release, manifest: { ...release.manifest, rights: "not-cleared" } })).toThrow("not cleared");
+  });
+
   it("writes the same text each time, with one line per triple in N-Triples", () => {
     expect(toTurtle(releaseToRdf(release))).toBe(toTurtle(graph));
     expect(toNTriples(graph).trimEnd().split("\n")).toHaveLength(graph.triples.length);

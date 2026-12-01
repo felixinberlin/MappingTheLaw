@@ -12,6 +12,7 @@ export function readExportRelease(directory: string): ExportRelease {
     return readFileSync(path);
   };
   const manifest = JSON.parse(read("manifest.json").toString("utf8"));
+  if (manifest?.rights === "not-cleared") throw new Error("The rights to this local build are not cleared, so it cannot be exported.");
   if (manifest?.format !== "mapping-the-law-release-v1" || !manifest.files || manifest.license !== "CC-BY-4.0") {
     throw new Error("Expected a CC BY 4.0 Mapping the Law release.");
   }

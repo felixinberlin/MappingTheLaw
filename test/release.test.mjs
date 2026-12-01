@@ -11,8 +11,11 @@ const repoRoot = new URL("../", import.meta.url).pathname;
 const example = join(repoRoot, "apps/demo/src/sample/mitwirkung.json");
 let root;
 const releaseDir = () => join(root, "data/releases/0.1.0");
-const build = (out) =>
-  spawnSync(process.execPath, [join(repoRoot, "scripts/build-release.mjs"), "--package", example, "--release", "0.1.0", "--domain", "sgb1-mitwirkung", "--out", out], { encoding: "utf8" });
+const rightsFile = join(repoRoot, "data/releases/0.1.0/RIGHTS.md");
+const run = (...args) =>
+  spawnSync(process.execPath, [join(repoRoot, "scripts/build-release.mjs"), "--package", example, "--release", "0.1.0", "--domain", "sgb1-mitwirkung", ...args], { encoding: "utf8" });
+const build = (out) => run("--rights", "cc-by-4.0", "--rights-file", rightsFile, "--out", out);
+const buildLocal = (out) => run("--rights", "not-cleared", "--out", out);
 const validate = () => spawnSync(process.execPath, [join(repoRoot, "scripts/validate.mjs"), "--root", root], { encoding: "utf8" });
 const read = (name) => JSON.parse(readFileSync(join(releaseDir(), name), "utf8"));
 
@@ -103,6 +106,89 @@ describe("build-release protects the output folder", () => {
     expect(result.status).toBe(2);
     expect(result.stderr).toMatch(/Refusing to replace --out/);
     expect(readFileSync(join(out, kept), "utf8")).toBe(before);
+  });
+});
+
+describe("build-release never claims rights itself", () => {
+  const manifestOf = (out) => JSON.parse(readFileSync(join(out, "manifest.json"), "utf8"));
+
+  it.each([
+    ["no choice", [], "no default"],
+    ["another licence", ["--rights", "mit"], "no default"],
+    ["CC BY without a text", ["--rights", "cc-by-4.0"], "--rights-file"],
+    ["a text without cleared rights", ["--rights", "not-cleared", "--rights-file", rightsFile], "only for"],
+    ["a comparison it cannot make", ["--rights", "cc-by-4.0", "--rights-file", rightsFile, "--previous", "0.0.9"], "does not compare releases"],
+  ])("refuses %s and writes nothing", (name, args, message) => {
+    const out = join(root, `rights-${name.replaceAll(" ", "-")}`);
+    const result = run(...args, "--out", out);
+    expect(result.status).toBe(2);
+    expect(result.stderr).toContain(message);
+    expect(existsSync(out)).toBe(false);
+  });
+
+  it("refuses an empty text", () => {
+    const empty = join(root, "empty.md");
+    writeFileSync(empty, " \n");
+    expect(run("--rights", "cc-by-4.0", "--rights-file", empty, "--out", join(root, "empty")).stderr).toContain("is empty");
+  });
+
+  it("copies the given text exactly and adds no other claim", () => {
+    const own = join(root, "own-rights.md");
+    writeFileSync(own, "# Rechte\n\nErfundener Text.\n");
+    const out = join(root, "own-rights");
+    expect(run("--rights", "cc-by-4.0", "--rights-file", own, "--out", out).status).toBe(0);
+    expect(readFileSync(join(out, "RIGHTS.md"), "utf8")).toBe("# Rechte\n\nErfundener Text.\n");
+    for (const name of Object.keys(manifestOf(out).files)) expect(readFileSync(join(out, name), "utf8")).not.toMatch(/\bE15\b/);
+  });
+
+  it("marks a local build in its format, manifest and texts, without any licence", () => {
+    const out = join(root, "local");
+    expect(buildLocal(out).stdout).toContain("rights not cleared");
+    expect(buildLocal(out).status).toBe(0);
+    const manifest = manifestOf(out);
+    expect(manifest.format).toBe("mapping-the-law-local-build-v1");
+    expect(manifest.rights).toBe("not-cleared");
+    expect(manifest).not.toHaveProperty("license");
+    for (const name of ["manifest.json", ...Object.keys(manifest.files)]) expect(readFileSync(join(out, name), "utf8")).not.toMatch(/CC[- ]BY|creativecommons|\bE15\b|freigegeben/i);
+    expect(readFileSync(join(out, "RIGHTS.md"), "utf8")).toContain("Nicht geklärt");
+    expect(readFileSync(join(out, "CHANGELOG.md"), "utf8")).toContain("Rechte nicht geklärt");
+  });
+
+  it("never mixes local builds and releases", () => {
+    const local = join(root, "local-only"), release = join(root, "release-only");
+    expect(buildLocal(local).status).toBe(0);
+    expect(build(release).status).toBe(0);
+    expect(build(local).status).toBe(2);
+    expect(buildLocal(release).status).toBe(2);
+    expect(manifestOf(local).rights).toBe("not-cleared");
+    expect(manifestOf(release).license).toBe("CC-BY-4.0");
+  });
+
+  it("keeps local builds out of data/releases, also through a link", () => {
+    expect(run("--rights", "not-cleared").stderr).toContain("needs --out");
+    const link = join(root, "link-to-releases");
+    symlinkSync(join(repoRoot, "data/releases"), link);
+    for (const folder of [join(repoRoot, "data/releases"), link]) {
+      const out = join(folder, "9.9.9");
+      const result = buildLocal(out);
+      expect(result.status).toBe(2);
+      expect(result.stderr).toContain("must not be in data/releases");
+      expect(existsSync(out)).toBe(false);
+    }
+  });
+
+  it("lets no command export a local build, and validate rejects it among the releases", () => {
+    const out = join(root, "no-export");
+    buildLocal(out);
+    for (const [script, ...args] of [["export-jsonld.mjs"], ["export-jsonld.mjs", "--release-url", "https://example.invalid/r", "--download-url", "https://example.invalid/g"], ["export-rdf.mjs"], ["export-rdf.mjs", "--format", "ntriples"], ["export-prov.mjs"]]) {
+      const result = spawnSync(process.execPath, [join(repoRoot, "scripts", script), out, ...args], { encoding: "utf8" });
+      expect(result.status, script).toBe(1);
+      expect(result.stdout, script).toBe("");
+    }
+    const other = join(root, "other-root");
+    cpSync(join(repoRoot, "schemas"), join(other, "schemas"), { recursive: true });
+    cpSync(out, join(other, "data/releases/0.1.0"), { recursive: true });
+    expect(spawnSync(process.execPath, [join(repoRoot, "scripts/validate.mjs"), "--root", other]).status).toBe(1);
   });
 });
 

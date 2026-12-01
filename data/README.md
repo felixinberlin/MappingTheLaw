@@ -19,4 +19,9 @@ Versionierte Releases des Graphen im offenen Austauschformat (`schemas/`). Lizen
 
 **Verknüpfungen:** [links/fim-beispiele.json](links/fim-beispiele.json) zeigt an drei FIM-Leistungen, wie FIM und Graph über einen gemeinsamen Paragraphen zusammenhängen. Enthalten sind Schlüssel, Name, Freigabestatus, Link und zugeordnete Normen. Die Lizenz der Releases gilt für diese Angaben aus dem FIM-Portal nicht. Alle Links sind nicht enthalten, solange die Rechte ungeklärt sind (E25). Wie man lokal weitere Links erzeugt, steht in der [Anleitung](../docs/integrations/fim.md#auf-dem-eigenen-rechner-arbeiten).
 
-Prüfen: `npm run validate` (Schemas, Prüfsummen, Verweise). Neu bauen: `node scripts/build-release.mjs --package <graph.json> --release <x.y.z>` aus einem Paket von `scripts/sample-from-knowledge.mjs --all`.
+Prüfen: `npm run validate` (Schemas, Prüfsummen, Verweise). Neu bauen aus einem Paket von `scripts/sample-from-knowledge.mjs --all`:
+
+- **Mit geklärten Rechten:** `node scripts/build-release.mjs --package <graph.json> --release <x.y.z> --rights cc-by-4.0 --rights-file <RIGHTS.md>`. Die Datei sagt, wer welche Rechte freigegeben hat. Das Skript übernimmt sie unverändert und schreibt nie selbst eine Freigabe.
+- **Nur für die eigene Arbeit:** `node scripts/build-release.mjs --package <graph.json> --release <x.y.z> --rights not-cleared --out <Ordner>`. Das Ergebnis hat ein eigenes Format und keine Lizenz. Es darf nicht in `data/releases` liegen, und die Exporte lehnen es ab. Ansehen ist möglich. Die Markierung verhindert Versehen. Sie ist kein Schutz vor absichtlichen Änderungen.
+
+`--previous` wird abgelehnt, weil das Skript keine Releases vergleicht.

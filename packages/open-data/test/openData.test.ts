@@ -32,6 +32,13 @@ describe("release export", () => {
   });
 });
 
+describe("rights", () => {
+  it("refuses a local build without cleared rights", () => {
+    const local = small();
+    expect(() => releaseToJsonLd({ ...local, manifest: { ...local.manifest, rights: "not-cleared" } })).toThrow("not cleared");
+  });
+});
+
 describe("JSON-LD", () => {
   it("never states a relation as a plain fact", () => {
     const text = JSON.stringify(releaseToJsonLd(release));

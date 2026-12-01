@@ -263,7 +263,8 @@ export function readGraphFile(
 
 /** The files of a release (data/releases/<version>/) a reader needs, already parsed. */
 export interface ReleaseFiles {
-  manifest: { release: string; knownAt: string; domain: string };
+  /** `rights: "not-cleared"` marks a local build. Viewers may show it. Exports must refuse it. */
+  manifest: { release: string; knownAt: string; domain: string; rights?: string };
   concepts: { id: string; label: string; definition: string | null }[];
   norms: { key: string; fundstelle: string; title?: string; url: string | null; quellenstand: string | null }[];
   relations: {
@@ -278,6 +279,11 @@ export interface ReleaseFiles {
     curation?: { by: "maintainer" };
   }[];
   modelAssessments: (ModelAssessment & { relationId: string })[];
+}
+
+/** For every export: stops for a local build whose rights are not cleared. Does not prove that other rights are cleared. */
+export function requireNotUncleared({ rights }: { rights?: string }): void {
+  if (rights === "not-cleared") throw new Error("The rights to this local build are not cleared, so it cannot be exported.");
 }
 
 /**

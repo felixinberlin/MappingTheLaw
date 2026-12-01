@@ -4,14 +4,19 @@
 // bytes, so checksums and diffs are reproducible.
 //
 //   node scripts/sample-from-knowledge.mjs --knowledge ../knowledge --all --out /tmp/graph.json
-//   node scripts/build-release.mjs --package /tmp/graph.json --release 0.1.0
+//   node scripts/build-release.mjs --package /tmp/graph.json --release 0.1.0 --rights cc-by-4.0 --rights-file RIGHTS.md
+//   node scripts/build-release.mjs --package /tmp/graph.json --release 0.1.0 --rights not-cleared --out /tmp/local
+//
+// Without cleared rights, the result is for your own work only: it has another format and no licence, the exports
+// refuse it, and it cannot be in data/releases.
 //
 // The release is self-contained: the expert status is derived with the core
 // from the release's own (here: empty) expert and vote files.
 
 import { createHash } from "node:crypto";
-import { lstatSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, rmSync, writeFileSync } from "node:fs";
+import { basename, dirname, join, resolve, sep } from "node:path";
+import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { DRAFT_VOTING_POLICY, readGraphPackage, releaseRelationId, tallyRelation } from "../packages/core/dist/index.js";
 
@@ -21,16 +26,40 @@ const { values } = parseArgs({
     release: { type: "string" },
     domain: { type: "string", default: "sgb2-grundsicherung" },
     out: { type: "string" },
+    rights: { type: "string" },
+    "rights-file": { type: "string" },
+    // Only here to refuse it with a reason.
     previous: { type: "string" },
   },
 });
-if (!values.package || !/^\d+\.\d+\.\d+$/.test(values.release ?? "")) {
-  console.error("Usage: node scripts/build-release.mjs --package <graph.json> --release <x.y.z> [--domain <slug>] [--out <dir>]");
+function refuse(message) {
+  console.error(message);
   process.exit(2);
 }
+if (values.previous !== undefined) refuse("--previous is not supported: this script does not compare releases.");
+if (!values.package || !/^\d+\.\d+\.\d+$/.test(values.release ?? "")) {
+  refuse("Usage: node scripts/build-release.mjs --package <graph.json> --release <x.y.z> --rights cc-by-4.0 --rights-file <RIGHTS.md> [--domain <slug>] [--out <dir>]\n"
+    + "       node scripts/build-release.mjs --package <graph.json> --release <x.y.z> --rights not-cleared --out <dir> [--domain <slug>]");
+}
+// No default: only a person can say that the rights are cleared, and why. The script never writes that itself.
+const cleared = values.rights === "cc-by-4.0";
+if (!cleared && values.rights !== "not-cleared") refuse("Choose --rights cc-by-4.0 or --rights not-cleared. There is no default.");
+if (cleared && !values["rights-file"]) refuse("--rights cc-by-4.0 needs --rights-file: the text that says who cleared which rights.");
+if (!cleared && values["rights-file"]) refuse("--rights-file is only for --rights cc-by-4.0.");
+if (!cleared && !values.out) refuse("--rights not-cleared needs --out, so that a local build never lands among the releases.");
+const rights = cleared ? readFileSync(resolve(values["rights-file"]), "utf8") : undefined;
+if (rights?.trim() === "") refuse("The file in --rights-file is empty.");
+/** Other programs read only releases, so they refuse a local build. */
+const FORMAT = cleared ? "mapping-the-law-release-v1" : "mapping-the-law-local-build-v1";
 
 const pkg = readGraphPackage(JSON.parse(readFileSync(resolve(values.package), "utf8")));
 const outDir = resolve(values.out ?? join("data", "releases", values.release));
+/** The real path, also when the last folders do not exist yet. */
+function realPath(path) {
+  return existsSync(path) || dirname(path) === path ? realpathSync(path) : join(realPath(dirname(path)), basename(path));
+}
+const releases = realPath(fileURLToPath(new URL("../data/releases", import.meta.url)));
+if (!cleared && `${realPath(outDir)}${sep}`.startsWith(`${releases}${sep}`)) refuse("A build without cleared rights must not be in data/releases.");
 const sha256 = (text) => createHash("sha256").update(text).digest("hex");
 const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
 
@@ -45,7 +74,8 @@ function isReplaceable(dir) {
   if (!entries.every((entry) => entry.isFile()) || !entries.some((entry) => entry.name === "manifest.json")) return false;
   try {
     const manifest = JSON.parse(readFileSync(join(dir, "manifest.json"), "utf8"));
-    if (manifest?.format !== "mapping-the-law-release-v1") return false;
+    // A local build never replaces a release, nor the other way round.
+    if (manifest?.format !== FORMAT) return false;
     return entries.every(({ name }) => name === "manifest.json" || Object.hasOwn(manifest.files, name));
   } catch {
     return false;
@@ -183,16 +213,16 @@ const expertStatus = relations.map((r) => {
 });
 
 const diff = {
-  from: values.previous ?? null,
+  from: null,
   to: values.release,
   added: relations.map((r) => r.id),
   removed: [],
   changed: [],
 };
-const diffName = `diff-from-${values.previous ?? "none"}.json`;
+const diffName = "diff-from-none.json";
 
 const cited = relations.filter((r) => r.evidence.some((e) => e.kind === "model_cited")).length;
-const changelog = `# Release ${values.release}
+const changelog = `# ${cleared ? "Release" : "Lokaler Stand, Rechte nicht geklärt:"} ${values.release}
 
 Datenstand ${pkg.knownAt} · Quelle: ${pkg.source.repository}, Commit ${pkg.source.commit}
 
@@ -202,13 +232,9 @@ Datenstand ${pkg.knownAt} · Quelle: ${pkg.source.repository}, Commit ${pkg.sour
 - ELI-Kennungen sind noch nicht aufgelöst (\`eli: unresolved\`).
 `;
 
-const rights = `# Rechte
+const LOCAL_RIGHTS = `# Rechte
 
-- Daten unter Creative Commons Attribution 4.0 International (CC BY 4.0), soweit die Rechte beim Projekt liegen. Der Rechteinhaber der Quelle (das Wissens-Repository des Maintainers) hat sie dafür freigegeben (Entscheidung E15).
-- Gesetzestexte und Fundstellen sind amtliche Werke (§ 5 UrhG). Links führen zu gesetze-im-internet.de.
-- Begriffsbeschreibungen sind eigene Formulierungen des Projekts; die Vorprüfung fand keine Zitate aus Kommentaren oder Weisungen.
-- Nicht enthalten: die einzelnen Antworten der Modelle, wer eine Verbindung vorgeschlagen oder belegt hat, Begründungen der Modelle, Quellenpassagen und Datensätze des Prüfprotokolls.
-- Keine Personen- oder Falldaten.
+**Nicht geklärt.** Dieser Stand ist nur für die eigene Arbeit gedacht. Es gibt keine Lizenz und keine Freigabe. Er darf nicht veröffentlicht oder weitergegeben werden, bis die Rechte geklärt sind.
 `;
 
 const files = {
@@ -221,14 +247,14 @@ const files = {
   "expert-status.json": json(expertStatus),
   [diffName]: json(diff),
   "CHANGELOG.md": changelog,
-  "RIGHTS.md": rights,
+  "RIGHTS.md": rights ?? LOCAL_RIGHTS,
 };
 const manifest = {
-  format: "mapping-the-law-release-v1",
+  format: FORMAT,
   release: values.release,
   domain: values.domain,
   knownAt: pkg.knownAt,
-  license: "CC-BY-4.0",
+  ...(cleared ? { license: "CC-BY-4.0" } : { rights: "not-cleared" }),
   counts: { concepts: concepts.length, norms: norms.length, relations: relations.length, expertVotes: votes.length },
   files: Object.fromEntries(Object.keys(files).sort().map((name) => [name, `sha256:${sha256(files[name])}`])),
   derived: ["expert-status.json"],
@@ -237,11 +263,10 @@ const manifest = {
 };
 
 if (!isReplaceable(outDir)) {
-  console.error("Refusing to replace --out: it must be missing, empty or hold nothing but an earlier release.");
-  process.exit(2);
+  refuse(`Refusing to replace --out: it must be missing, empty or hold nothing but an earlier ${cleared ? "release" : "local build"}.`);
 }
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 for (const [name, text] of Object.entries(files)) writeFileSync(join(outDir, name), text);
 writeFileSync(join(outDir, "manifest.json"), json(manifest));
-console.log(`Release ${values.release}: ${concepts.length} concepts, ${norms.length} norms, ${relations.length} relations (${cited} with cited statutes) → ${outDir}`);
+console.log(`${cleared ? "Release" : "Local build, rights not cleared,"} ${values.release}: ${concepts.length} concepts, ${norms.length} norms, ${relations.length} relations (${cited} with cited statutes) → ${outDir}`);
