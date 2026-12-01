@@ -1,0 +1,76 @@
+# SPDX-License-Identifier: Apache-2.0
+# Rules for expert votes in the PROV-O export. A release without votes passes.
+# They check the form only. A file that passes can still be wrong about the law,
+# and an expert status in it is not proof that anyone reviewed it.
+# Only SHACL Core, so that any SHACL tool can run them. Each rule has an address
+# (provisional, it cannot be opened yet) and a German message.
+# verify.py breaks every rule on purpose.
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix mtl: <https://mappingthelaw.org/ns#> .
+@prefix rule: <https://mappingthelaw.org/shapes#> .
+
+rule:Vote a sh:NodeShape ;
+  sh:targetSubjectsOf mtl:choice ;
+  sh:property rule:vote-choice, rule:vote-expert, rule:vote-sequence, rule:vote-time, rule:vote-relation .
+
+rule:vote-choice a sh:PropertyShape ;
+  sh:path mtl:choice ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:in ( "zustimmen" "ablehnen" "alternative" "eingrenzen" "enthalten" ) ;
+  sh:message "Jede Stimme hat genau eine bekannte Auswahl."@de .
+
+rule:vote-expert a sh:PropertyShape ;
+  sh:path prov:wasAttributedTo ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:nodeKind sh:IRI ;
+  sh:pattern "/id/expert/exp-[a-z0-9-]+$" ;
+  sh:message "Jede Stimme gehört zu genau einer Kennung einer Fachperson. Namen gehören nicht in die Datei."@de .
+
+rule:vote-sequence a sh:PropertyShape ;
+  sh:path mtl:sequence ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:integer ;
+  sh:minInclusive 1 ;
+  sh:message "Jede Stimme hat genau einen Platz in der Reihenfolge."@de .
+
+rule:vote-time a sh:PropertyShape ;
+  sh:path prov:generatedAtTime ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:dateTime ;
+  sh:message "Jede Stimme hat genau einen Zeitpunkt."@de .
+
+rule:vote-relation a sh:PropertyShape ;
+  sh:path prov:wasDerivedFrom ;
+  sh:qualifiedValueShape [ sh:nodeKind sh:IRI ; sh:pattern "/id/relation/rel%3Asha256%3A[0-9a-f]{64}/sha256%3A[0-9a-f]{64}$" ] ;
+  sh:qualifiedMinCount 1 ;
+  sh:qualifiedMaxCount 1 ;
+  sh:message "Jede Stimme gehört zu genau einer Fassung einer Verbindung."@de .
+
+rule:vote-objection-citation a sh:NodeShape ;
+  sh:targetSubjectsOf mtl:choice ;
+  sh:or (
+    [ sh:not [ sh:property [ sh:path mtl:choice ; sh:in ( "ablehnen" "alternative" "eingrenzen" ) ; sh:minCount 1 ] ] ]
+    [ sh:property [ sh:path ( prov:wasDerivedFrom mtl:sourceCheckedOn ) ; sh:minCount 1 ; sh:datatype xsd:date ] ]
+  ) ;
+  sh:message "Ein Einwand braucht eine Fundstelle mit Quellenstand."@de .
+
+# Synthetic votes must say where their time comes from, so nobody takes them for real ones.
+rule:vote-time-source a sh:NodeShape ;
+  sh:targetSubjectsOf mtl:choice ;
+  sh:xone (
+    [ sh:property [ sh:path mtl:synthetic ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue true ] ;
+      sh:property [ sh:path mtl:timeSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue "synthetic-fixture" ] ;
+      sh:property [ sh:path mtl:gitCommit ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path mtl:synthetic ; sh:maxCount 0 ] ;
+      sh:property [ sh:path mtl:timeSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:hasValue "git-committer" ] ;
+      sh:property [ sh:path mtl:gitCommit ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^([0-9a-f]{40}|[0-9a-f]{64})$" ] ]
+  ) ;
+  sh:message "Eine Stimme ist entweder als erfunden gekennzeichnet oder nennt ihren Git-Commit."@de .
