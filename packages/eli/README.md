@@ -4,7 +4,8 @@ Offline ELI resolver matching release norm citations against official LegalDocML
 
 | Function | What it does |
 | --- | --- |
-| `resolveNormsFromLegalDocMl` | Maps release norms to official Work/Expression/Manifestation ELIs and element IDs with explicit match granularity |
+| `resolveNormsFromLegalDocMl` | Maps release norms to official Work/Expression/Manifestation ELIs and element IDs with explicit match granularity for one statute |
+| `resolveNormsAcrossCorpus` | Resolves release norms across multiple parsed LegalDocML statutes, keeping the highest-precision match per norm (`exact_absatz > exact_paragraph > coarser_match > ambiguous > unresolved`) |
 
 ## Statuses and limits
 
@@ -13,3 +14,5 @@ Offline ELI resolver matching release norm citations against official LegalDocML
 - **`ambiguous`:** citation links multiple statutes (`i. V. m.`), spans multiple paragraphs (`§§`), or uses `ff.`.
 - **`unresolved`:** citation targets another statute or an element not found in the XML.
 - **Temporal caveat:** matching a citation against a saved XML file proves structural identity in that expression only; whether that expression applied on a specific date must be checked separately.
+
+When supplying `portalBase`, use the returned `paragraphHtml` to open the matched provision. For an Absatz the URL points to an anchor on the article page, for example `art-z16c.html#art-z16c_abs-z1`. Read `matchedGranularity` to tell how precisely the link matches the citation.

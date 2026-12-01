@@ -15,6 +15,7 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | check or export your own concepts | [`skos`](skos/README.md): start with the great pancake dispute |
 | write any RDF graph | [`rdf`](rdf/README.md) |
 | read a federal law as XML and find a citation in it | [`legaldocml`](legaldocml/README.md), then [`eli`](eli/README.md) |
+| parse NeuRIS API payloads, article HTML, and court normenkette links | [`neuris`](neuris/README.md) |
 | link FIM services to norms | [`fim`](fim/README.md) |
 | record links to another vocabulary | [`term-links`](term-links/README.md) |
 
@@ -48,6 +49,7 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | [`skos`](skos/README.md) | Your own concepts as SKOS, with checked labels | `rdf` |
 | [`legaldocml`](legaldocml/README.md) | Reads German LegalDocML.de 1.9 XML | – |
 | [`eli`](eli/README.md) | Finds citations in a parsed law | `core`, `legaldocml` |
+| [`neuris`](neuris/README.md) | Pure offline NeuRIS allowlist, Hydra, article HTML, and normenkette helpers | – |
 | [`fim`](fim/README.md) | Links FIM services to norms | `core` |
 | `fim-examples` | The three published FIM examples | – |
 | [`term-links`](term-links/README.md) | Links to other vocabularies with their review status, as SSSOM | `core` |
@@ -79,6 +81,19 @@ npm pack --pack-destination /tmp/mtl-packed -w @mappingthelaw/rdf -w @mappingthe
 # In your project:
 npm install --ignore-scripts --offline /tmp/mtl-packed/*.tgz
 ```
+
+For the offline ELI resolver, run this from the checkout after building. The new directory keeps files from other builds out of the installation.
+
+```sh
+consumer=$(mktemp -d)
+npm pack --pack-destination "$consumer" -w @mappingthelaw/core -w @mappingthelaw/legaldocml -w @mappingthelaw/eli
+cd "$consumer"
+echo '{"name":"eli-example","private":true,"type":"module"}' > package.json
+npm install --ignore-scripts --offline --no-audit ./*.tgz
+node --input-type=module -e 'import { resolveNormsFromLegalDocMl } from "@mappingthelaw/eli"; console.log(typeof resolveNormsFromLegalDocMl)'
+```
+
+The last command prints `function`. This checks Node's public ESM entry point and dependency resolution. Consumer TypeScript declarations and Bun installation need their own checks.
 
 **Do not share these files yet.** They do not include the Apache-2.0 licence and `NOTICE`.
 

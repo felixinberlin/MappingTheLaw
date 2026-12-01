@@ -113,7 +113,7 @@ function extractElementText(xml: string, localName: string): string {
 }
 
 function parseArticleNumber(numText: string): string | null {
-  const match = numText.match(/^§\s*(\d+[a-z]?)\b/i);
+  const match = numText.match(/^(?:§|Art\.?|Artikel)\s*(\d+[a-z]?)\b/i);
   return match ? match[1]!.toLowerCase() : null;
 }
 
@@ -197,11 +197,16 @@ export function parseLegalDocMl(xml: string): LegalDocMlDocument {
   }
 
   const title = extractElementText(xml, "docTitle");
-  const abbreviations = [...new Set(
-    extractTagBlocks(xml, "abkuerzung")
+  const inlineAbbreviations = extractTagBlocks(xml, "inline")
+    .filter((block) => block.attrs.refersTo?.toLowerCase() === "amtliche-abkuerzung")
+    .map((block) => stripTags(block.inner))
+    .filter(Boolean);
+  const abbreviations = [...new Set([
+    ...extractTagBlocks(xml, "abkuerzung")
       .map((block) => stripTags(block.inner))
       .filter(Boolean),
-  )];
+    ...inlineAbbreviations,
+  ])];
 
   const articles: LegalDocMlArticle[] = [];
   const skipped = { articles: 0, paragraphs: 0 };

@@ -1,13 +1,14 @@
 # @mappingthelaw/legaldocml
 
-Offline parser for official German LegalDocML.de 1.9 / RIS XML files (`http://rechtsinformationen.bund.de/schema/norm/0.1`).
+Offline parser and version comparator for official German LegalDocML.de 1.9 / RIS XML files (`http://rechtsinformationen.bund.de/schema/norm/0.1`).
 
 | Function | What it does |
 | --- | --- |
-| `parseLegalDocMl` | Extracts Work/Expression/Manifestation ELIs, abbreviations, articles (`§`) and paragraphs (`Abs.`) with their element IDs, headings and wording (`text`) |
+| `parseLegalDocMl` | Extracts Work/Expression/Manifestation ELIs, abbreviations (including `<akn:inline refersTo="amtliche-abkuerzung">`), articles (`§`, `Art.`, `Artikel`) and paragraphs (`Abs.`) with their element IDs, headings and wording (`text`) |
 | `hasRisNamespace` | Says whether `parseLegalDocMl` accepts the file's size, declarations and namespace, without throwing. Use it to choose between this parser and one for other Akoma Ntoso files. |
+| `diffLegalDocMlVersions` | Compares two parsed Expression ELIs to report `sameWork`, added/removed articles, newly repealed articles, heading changes, and `Absatz` count shifts |
 
-Both functions work in Node and in browsers.
+All functions work in Node and in browsers.
 
 ## Limits and security
 

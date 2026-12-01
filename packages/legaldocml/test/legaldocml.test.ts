@@ -181,3 +181,47 @@ describe("skipped elements", () => {
     expect(doc.articles[0]!.paragraphs).toHaveLength(1);
   });
 });
+
+describe("official abbreviations and Art. headings", () => {
+  it("merges inline amtliche-abkuerzung entries with metadata abbreviations and deduplicates", () => {
+    const grusigvXml = `<?xml version="1.0" encoding="UTF-8"?>
+<akn:akomaNtoso xmlns:akn="${LEGALDOCML_RIS_NAMESPACE}">
+  <akn:act name="/akn/ontology/de/concept/documenttype/bund/regelungstext">
+    <akn:meta eId="m">
+      <akn:identification eId="i" source="x">
+        <akn:FRBRWork eId="w"><akn:FRBRuri eId="wu" value="https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942"/></akn:FRBRWork>
+        <akn:FRBRExpression eId="e"><akn:FRBRuri eId="eu" value="https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942/2026-04-16/1/deu"/><akn:FRBRdate date="2026-04-16" eId="ed" name="ausfertigung"/></akn:FRBRExpression>
+        <akn:FRBRManifestation eId="mf"><akn:FRBRuri eId="mfu" value="https://www.ris.bund.de/eli/bund/bgbl-1/2007/s2942/2026-04-16/1/deu/2026-07-14/regelungstext-1.xml"/></akn:FRBRManifestation>
+      </akn:identification>
+      <akn:proprietary eId="p">
+        <ris:legalDocML.de_metadaten xmlns:ris="http://rechtsinformationen.bund.de/schema/norm-metadata/0.1">
+          <ris:abkuerzung refersTo="interne-abkuerzung">AlgIIV 2008</ris:abkuerzung>
+        </ris:legalDocML.de_metadaten>
+      </akn:proprietary>
+    </akn:meta>
+    <akn:preface eId="p1">
+      <akn:longTitle eId="l1"><akn:p eId="tp1"><akn:docTitle eId="d1">Grundsicherungsgeld-Verordnung (<akn:inline name="attributsemantik-noch-undefiniert" refersTo="amtliche-abkuerzung">GrusiGV</akn:inline>)</akn:docTitle> (<akn:inline name="other" refersTo="amtliche-abkuerzung">GrusiGV</akn:inline>) (<akn:inline name="other" refersTo="kurzbezeichnung">Ignoriert</akn:inline>)</akn:p></akn:longTitle>
+    </akn:preface>
+    <akn:body eId="b">
+      <akn:article eId="art-z3"><akn:num eId="n3">§ 3</akn:num><akn:heading eId="h3">Berechnung</akn:heading></akn:article>
+    </akn:body>
+  </akn:act>
+</akn:akomaNtoso>`;
+
+    const doc = parseLegalDocMl(grusigvXml);
+    expect(doc.abbreviations).toEqual(["AlgIIV 2008", "GrusiGV"]);
+  });
+
+  it("extracts article numbers for Art., Art, and Artikel forms", () => {
+    const artXml = SAMPLE_XML.replace(
+      /<akn:body eId="hauptteil-n1">[\s\S]*?<\/akn:body>/,
+      `<akn:body eId="hauptteil-n1">
+        <akn:article eId="art-z1"><akn:num eId="n1">Art. 1</akn:num><akn:heading eId="h1">Würde</akn:heading></akn:article>
+        <akn:article eId="art-z20a"><akn:num eId="n20a">Art 20a</akn:num><akn:heading eId="h20a">Umwelt</akn:heading></akn:article>
+        <akn:article eId="art-z3"><akn:num eId="n3">Artikel 3</akn:num><akn:heading eId="h3">Gleichheit</akn:heading></akn:article>
+      </akn:body>`,
+    );
+    const doc = parseLegalDocMl(artXml);
+    expect(doc.articles.map((article) => article.number)).toEqual(["1", "20a", "3"]);
+  });
+});

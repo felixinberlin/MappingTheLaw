@@ -62,6 +62,38 @@ export interface ResolveOptions {
   readonly portalBase?: string;
 }
 
+export interface CorpusStatuteSummary {
+  readonly workEli: string;
+  readonly expressionEli: string;
+  readonly expressionDate: string | null;
+  readonly abbreviations: readonly string[];
+  readonly articleCount: number;
+  readonly matchedTotal: number;
+  readonly exactParagraph: number;
+  readonly exactAbsatz: number;
+  readonly coarserMatch: number;
+  readonly ambiguous: number;
+  readonly repealed: number;
+}
+
+export interface CorpusEliResolutionReport {
+  readonly totalNorms: number;
+  readonly resolvedTotal: number;
+  readonly coverageRatio: number;
+  readonly summary: EliResolutionSummary;
+  readonly statutes: readonly CorpusStatuteSummary[];
+  readonly unresolvedByPrefix: Readonly<Record<string, number>>;
+  readonly results: readonly EliNormResolution[];
+}
+
+const STATUS_RANK: Readonly<Record<EliMatchStatus, number>> = {
+  exact_absatz: 5,
+  exact_paragraph: 4,
+  coarser_match: 3,
+  ambiguous: 2,
+  unresolved: 1,
+};
+
 function compareText(a: string, b: string): number {
   return a < b ? -1 : a > b ? 1 : 0;
 }
@@ -83,7 +115,7 @@ function buildDocumentLaws(doc: LegalDocMlDocument): Set<string> {
   return laws;
 }
 
-function buildParagraphHtml(manifestationEli: string | null, elementId: string, portalBase?: string): string | undefined {
+function buildParagraphHtml(manifestationEli: string | null, articleId: string, elementId: string, portalBase?: string): string | undefined {
   if (!portalBase || !manifestationEli) return undefined;
   let base: URL;
   let manifest: URL;
@@ -95,7 +127,8 @@ function buildParagraphHtml(manifestationEli: string | null, elementId: string, 
   }
   if (base.protocol !== "https:") return undefined;
   const manifestPath = manifest.pathname.replace(/\.xml$/i, "");
-  return `${base.origin}/v1/legislation${manifestPath}/${elementId}.html`;
+  const fragment = elementId === articleId ? "" : `#${encodeURIComponent(elementId)}`;
+  return `${base.origin}/v1/legislation${manifestPath}/${encodeURIComponent(articleId)}.html${fragment}`;
 }
 
 function matchedResult(
@@ -108,7 +141,7 @@ function matchedResult(
   reason: string,
   portalBase?: string,
 ): EliNormResolution {
-  const paragraphHtml = buildParagraphHtml(doc.manifestationEli, elementId, portalBase);
+  const paragraphHtml = buildParagraphHtml(doc.manifestationEli, article.eId, elementId, portalBase);
   return {
     key: norm.key,
     fundstelle: norm.fundstelle,
@@ -297,6 +330,108 @@ export function resolveNormsFromLegalDocMl(
       unresolved: results.filter((r) => r.status === "unresolved").length,
       repealed: results.filter((r) => r.repealed === true).length,
     },
+    results,
+  };
+}
+
+/**
+ * Resolve release norms across multiple parsed LegalDocML.de 1.9 documents,
+ * picking the highest-precision match per norm deterministically.
+ */
+export function resolveNormsAcrossCorpus(
+  norms: readonly ReleaseNormInput[],
+  docs: readonly LegalDocMlDocument[],
+  options: ResolveOptions = {},
+): CorpusEliResolutionReport {
+  const sortedNorms = [...norms].sort((a, b) => compareText(a.key, b.key));
+  const sortedDocs = [...docs].sort(
+    (a, b) => compareText(a.expressionEli, b.expressionEli) || compareText(a.workEli, b.workEli),
+  );
+
+  const bestByKey = new Map<string, EliNormResolution>();
+  const statutes: CorpusStatuteSummary[] = [];
+
+  for (const doc of sortedDocs) {
+    const report = resolveNormsFromLegalDocMl(sortedNorms, doc, options);
+    const matchedTotal =
+      report.summary.exactParagraph + report.summary.exactAbsatz + report.summary.coarserMatch;
+    statutes.push({
+      workEli: doc.workEli,
+      expressionEli: doc.expressionEli,
+      expressionDate: doc.expressionDate,
+      abbreviations: doc.abbreviations,
+      articleCount: doc.articles.length,
+      matchedTotal,
+      exactParagraph: report.summary.exactParagraph,
+      exactAbsatz: report.summary.exactAbsatz,
+      coarserMatch: report.summary.coarserMatch,
+      ambiguous: report.summary.ambiguous,
+      repealed: report.summary.repealed,
+    });
+
+    for (const res of report.results) {
+      const prev = bestByKey.get(res.key);
+      if (!prev || STATUS_RANK[res.status] > STATUS_RANK[prev.status]) {
+        bestByKey.set(res.key, res);
+      }
+    }
+  }
+
+  const results: EliNormResolution[] = sortedNorms.map(
+    (norm) =>
+      bestByKey.get(norm.key) ?? {
+        key: norm.key,
+        fundstelle: norm.fundstelle,
+        status: "unresolved",
+        reason:
+          sortedDocs.length === 0
+            ? "No LegalDocML documents provided"
+            : "No parsed LegalDocML statute in corpus matched this norm",
+      },
+  );
+
+  const prefixCounts = new Map<string, number>();
+  let exactParagraph = 0;
+  let exactAbsatz = 0;
+  let coarserMatch = 0;
+  let ambiguous = 0;
+  let unresolved = 0;
+  let repealed = 0;
+
+  for (const res of results) {
+    if (res.status === "exact_paragraph") exactParagraph += 1;
+    else if (res.status === "exact_absatz") exactAbsatz += 1;
+    else if (res.status === "coarser_match") coarserMatch += 1;
+    else if (res.status === "ambiguous") ambiguous += 1;
+    else {
+      unresolved += 1;
+      const prefix = res.key.split("_")[0] ?? res.key;
+      prefixCounts.set(prefix, (prefixCounts.get(prefix) ?? 0) + 1);
+    }
+    if (res.repealed === true) repealed += 1;
+  }
+
+  const unresolvedByPrefix: Record<string, number> = {};
+  for (const prefix of [...prefixCounts.keys()].sort(compareText)) {
+    unresolvedByPrefix[prefix] = prefixCounts.get(prefix)!;
+  }
+
+  const resolvedTotal = exactParagraph + exactAbsatz + coarserMatch;
+  return {
+    totalNorms: results.length,
+    resolvedTotal,
+    coverageRatio: results.length > 0 ? resolvedTotal / results.length : 0,
+    summary: {
+      total: results.length,
+      exactParagraph,
+      exactAbsatz,
+      coarserMatch,
+      ambiguous,
+      unresolved,
+      repealed,
+    },
+    statutes,
+    unresolvedByPrefix,
     results,
   };
 }
