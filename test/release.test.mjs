@@ -177,17 +177,33 @@ describe("build-release never claims rights itself", () => {
     }
   });
 
-  it("lets no command export a local build, and validate rejects it among the releases", () => {
-    const out = join(root, "no-export");
-    buildLocal(out);
-    for (const [script, ...args] of [["export-jsonld.mjs"], ["export-jsonld.mjs", "--release-url", "https://example.invalid/r", "--download-url", "https://example.invalid/g"], ["export-rdf.mjs"], ["export-rdf.mjs", "--format", "ntriples"], ["export-prov.mjs"]]) {
-      const result = spawnSync(process.execPath, [join(repoRoot, "scripts", script), out, ...args], { encoding: "utf8" });
-      expect(result.status, script).toBe(1);
-      expect(result.stdout, script).toBe("");
-    }
+});
+
+// One command per test: several in one test can exceed its time limit on a busy computer.
+describe("a local build without cleared rights", () => {
+  let local;
+  beforeAll(() => {
+    local = join(root, "no-export");
+    const result = buildLocal(local);
+    if (result.status !== 0) throw new Error(result.stderr);
+  });
+
+  it.each([
+    ["JSON-LD", "export-jsonld.mjs", []],
+    ["schema.org", "export-jsonld.mjs", ["--release-url", "https://example.invalid/r", "--download-url", "https://example.invalid/g"]],
+    ["Turtle", "export-rdf.mjs", []],
+    ["N-Triples", "export-rdf.mjs", ["--format", "ntriples"]],
+    ["PROV-O", "export-prov.mjs", []],
+  ])("is refused by the %s export", (_, script, args) => {
+    const result = spawnSync(process.execPath, [join(repoRoot, "scripts", script), local, ...args], { encoding: "utf8" });
+    expect(result.status).toBe(1);
+    expect(result.stdout).toBe("");
+  });
+
+  it("is rejected by validate among the releases", () => {
     const other = join(root, "other-root");
     cpSync(join(repoRoot, "schemas"), join(other, "schemas"), { recursive: true });
-    cpSync(out, join(other, "data/releases/0.1.0"), { recursive: true });
+    cpSync(local, join(other, "data/releases/0.1.0"), { recursive: true });
     expect(spawnSync(process.execPath, [join(repoRoot, "scripts/validate.mjs"), "--root", other]).status).toBe(1);
   });
 });

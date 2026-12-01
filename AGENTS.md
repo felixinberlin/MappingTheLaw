@@ -66,16 +66,16 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | Command | What it does |
 | --- | --- |
 | `npm ci` | install exactly what `package-lock.json` records |
-| `npm run typecheck` | TypeScript check of root tests and config and of every workspace |
+| `npm run typecheck` | build the packages, then check the types of the root files and every workspace, several at once |
 | `npm test` | Vitest, once, offline |
 | `npm run build` | build every workspace (the demo into `apps/demo/dist`) |
 | `npm run validate` | schema examples behave as named; data files match their schemas (part of `check`) |
-| `npm run check` | typecheck, tests, validate, build; run before every commit and before every merge into `future-main` |
+| `npm run check` | build the packages once, then typecheck, tests, validate and build. Stops at the first failure and shows how long each step took. Run it before every commit and before every merge into `future-main`. |
 | `npm run fim` | FIM on this computer; lists its commands ([guide](docs/integrations/fim.md#auf-dem-eigenen-rechner-arbeiten)). `codelist` uses the network. **Agents never run `services`:** the FIM Portal excludes them. |
 | `npm run votes:check` | check the vote store (schemas, core rules, Git order) and print the expert status of relations with votes |
 | `npm run scan -- --range <a>..<b>` | pre-push scan of the commits in the range; exit code 1 on any blocking finding |
 | `npm run export:prov -- <release-folder> [--repo <path>] [--ref <rev>]` | PROV-O (Turtle) of a release's expert votes and trust records, checked against the manifest and the Git history of `data/votes/` |
-| `npm run build:packages` | build all packages, dependencies first; run it before testing applications that link them |
+| `npm run build:packages` | build all packages, dependencies first and several at once; run it before testing applications that link them. `MTL_JOBS` sets how many run at the same time (normally 4). Never set `MTL_PACKAGES_BUILT` yourself: the build would be skipped and you could use old files. |
 | `npm run dev:explorer` | build the packages and start the explorer (`apps/explorer`) with Vite |
 | `npm run dev` | start the site with Vite: the demo on `http://localhost:5173`, the graph below `/explorer/`; restart it after package or dependency changes; only when the task needs a running server |
 

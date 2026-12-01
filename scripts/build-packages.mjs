@@ -3,9 +3,9 @@
 // Builds every package under packages/ so that each one finds its
 // dependencies already built. The order comes from the package.json files; a
 // cycle between packages stops the build.
-import { execFileSync } from "node:child_process";
 import { existsSync, lstatSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { fail, runJobs, runScript } from "./run-jobs.mjs";
 
 /** Package names, dependencies first. `packages`: name → names it depends on. */
 export function buildOrder(packages) {
@@ -60,9 +60,27 @@ export function removeLeftovers(root) {
   return removed;
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const root = new URL("../", import.meta.url);
+/** Builds all packages. Those that do not need each other are built side by side. */
+export async function buildPackages(root) {
+  const packages = readPackages(root);
+  const order = buildOrder(packages); // stops at a cycle
   for (const file of removeLeftovers(root)) console.error(`Removed leftover ${file}`);
-  for (const name of buildOrder(readPackages(root)))
-    execFileSync("npm", ["run", "build", "-w", name, "--if-present", "--silent"], { cwd: fileURLToPath(root), stdio: "inherit" });
+  const folders = new Map(readdirSync(new URL("packages/", root)).flatMap((folder) => {
+    const url = new URL(`packages/${folder}/`, root);
+    if (!existsSync(new URL("package.json", url))) return [];
+    const { name, scripts = {} } = JSON.parse(readFileSync(new URL("package.json", url), "utf8"));
+    return [[name, { url, scripts }]];
+  }));
+  await runJobs(new Map(order.map((name) => {
+    const { url, scripts } = folders.get(name);
+    return [name, {
+      needs: packages.get(name).filter((need) => packages.has(need)),
+      run: async () => scripts.build ? runScript(scripts, "build", url) : undefined,
+    }];
+  })));
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  // npm run check builds once and then sets this for its own steps. Never set it yourself: you could use old files.
+  if (process.env.MTL_PACKAGES_BUILT !== "1") await buildPackages(new URL("../", import.meta.url)).catch(fail);
 }

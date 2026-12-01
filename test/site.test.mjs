@@ -117,17 +117,19 @@ describe("built site", () => {
       await new Promise((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
     }
   });
-  it("includes the RDF files, identical to the command's output, and links them from the release page", () => {
-    const release = "data/releases/0.1.0";
-    const run = (...args) => execFileSync(process.execPath, ["scripts/export-rdf.mjs", ...args], {
-      cwd: new URL("..", import.meta.url), encoding: "utf8", maxBuffer: 8 * 1024 * 1024,
-    });
-    expect(page(`${release}/graph.ttl`)).toBe(run(release));
-    expect(page(`${release}/graph.nt`)).toBe(run(release, "--format", "ntriples"));
-    expect(page("vocabulary.ttl")).toBe(run("--vocabulary"));
-    expect(page("examples/pfannkuchen.ttl")).toBe(execFileSync(process.execPath, ["fixtures/pfannkuchen/run.ts"], {
-      cwd: new URL("..", import.meta.url), encoding: "utf8", stdio: ["ignore", "pipe", "pipe"],
+  // One command per test: several in one test can exceed its time limit on a busy computer.
+  it.each([
+    ["data/releases/0.1.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.1.0"]],
+    ["data/releases/0.1.0/graph.nt", ["scripts/export-rdf.mjs", "data/releases/0.1.0", "--format", "ntriples"]],
+    ["vocabulary.ttl", ["scripts/export-rdf.mjs", "--vocabulary"]],
+    ["examples/pfannkuchen.ttl", ["fixtures/pfannkuchen/run.ts"]],
+  ])("includes %s exactly as its command writes it", (file, command) => {
+    expect(page(file)).toBe(execFileSync(process.execPath, command, {
+      cwd: new URL("..", import.meta.url), encoding: "utf8", maxBuffer: 8 * 1024 * 1024, stdio: ["ignore", "pipe", "pipe"],
     }));
+  });
+  it("includes the SHACL rules and links all RDF files from the release page", () => {
+    const release = "data/releases/0.1.0";
     for (const name of ["release", "votes"]) {
       expect(page(`shapes/${name}.shapes.ttl`)).toBe(readFileSync(new URL(`../schemas/shacl/${name}.shapes.ttl`, import.meta.url), "utf8"));
     }
