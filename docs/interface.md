@@ -1,6 +1,6 @@
 # Oberfläche
 
-> **Entwurf vom 28.11.2026.** Leitlinien für die erste Oberfläche (Demo, später Explorer). Die Statusregeln stehen in [expert-voting.md](expert-voting.md), die Meilensteine in der [Roadmap](roadmap.md).
+> **Stand: 01.12.2026.** Leitlinien für die gemeinsame Website aus Demo (`/`), Graph-Explorer (`/explorer/`) und statischer Referenzanwendung (`/reference/`). Die Statusregeln stehen in [expert-voting.md](expert-voting.md), die Meilensteine in der [Roadmap](roadmap.md).
 
 ## Grundsätze
 
@@ -11,7 +11,7 @@
 5. **Lesbare Bezeichnungen statt Kennungen.** „hat Frist“ statt `HAS_DEADLINE`; die technische ID nur in einer Detailzeile.
 6. **Konkrete Daten statt „aktuell“.** „Quellenstand 23.11.2026 · gilt seit 01.01.2005“.
 7. **Keine Versprechen.** Keine Wörter wie „rechtssicher“, „garantiert“ oder „verifiziert“ für Daten, die keine Fachleute geprüft haben. Im Fuß jeder Seite: „Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.“
-8. **Wenig Rahmen.** Eine obere Leiste statt Seitenleiste. Fortschrittsanzeigen, Community-Bereiche und Graph-Ansichten kommen später.
+8. **Wenig Rahmen.** Eine gemeinsame obere Leiste statt Seitenleiste. Die Graph-Ansicht im Explorer ist immer mit einer barrierearmen Liste gekoppelt; persönliche Fortschrittsanzeigen und Community-Bereiche folgen später.
 
 ## Bildschirm 1: Prüfpaket (in der Demo)
 
@@ -30,7 +30,7 @@
 └───────────────────────────────────────────────────────────────┘
 ```
 
-Ein Klick auf eine Verbindung öffnet ihre Angaben (Beleg, Geltung, Modelle, Fachstatus). In der Demo öffnet „Diese Verbindung einschätzen“ dort das Formular aus Bildschirm 2, zum Ausprobieren. „Im Graph ansehen“ führt von der Verbindung, ihren Begriffen und Normen an die passende Stelle im Graphen; von dort geht es für Verbindungen und Normen zurück in die Liste. Selbst geladene Graphen und Fassungen haben keine solchen Links, weil der Graph den Release zeigt. Adressen: `#paket&relation=…`, `#paket&norm=…` und `#paket&formular`. Einen eigenen Bildschirm je Verbindung gibt es noch nicht.
+Ein Klick auf eine Verbindung öffnet ihre Angaben (Beleg, Geltung, Modelle, Fachstatus). In Demo und Explorer öffnet „Diese Verbindung einschätzen“ dort das Formular aus Bildschirm 2 (`@mappingthelaw/vote-form`), zum Ausprobieren. „Im Graph ansehen“ führt von der Verbindung, ihren Begriffen und Normen an die passende Stelle im Explorer (`/explorer/#relation=…`, `#concept=…`, `#norm=…`); von dort geht es für Verbindungen und Normen des Prüfpakets zurück in die Liste. Selbst geladene Graphen und Fassungen haben keine solchen Links, weil der Explorer den veröffentlichten Release zeigt. Adressen in der Demo: `#paket&relation=…`, `#paket&norm=…` und `#paket&formular`.
 
 ## Bildschirm 2: Eine Verbindung prüfen
 

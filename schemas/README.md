@@ -1,6 +1,6 @@
 # Austauschformat
 
-Dieser Entwurf für M1 verwendet [JSON Schema Draft 2020-12](https://json-schema.org/draft/2020-12). Die IDs unter `https://mappingthelaw.org/schemas/` sind Platzhalter zur Auflösung von Referenzen. Ein Validator lädt alle Schemas lokal. Unter [examples/](examples/) stehen zu jedem Schema ein gültiges und ein ungültiges Beispiel mit synthetischen Daten.
+Das Austauschformat aus [M1](../docs/roadmap.md#m1-werkzeug-und-austauschformat) verwendet [JSON Schema Draft 2020-12](https://json-schema.org/draft/2020-12). Die IDs unter `https://mappingthelaw.org/schemas/` sind Platzhalter zur Auflösung von Referenzen. `npm run validate` lädt alle Schemas lokal und prüft sowohl die synthetischen gültigen und ungültigen Beispiele unter [examples/](examples/) als auch alle veröffentlichten Daten unter [`data/`](../data/README.md).
 
 Die Schemas beschreiben einzelne Einträge. Releases bündeln die Einträge in den Dateien aus dem [Release-Manifest](release-manifest.schema.json). Gegen das Schema für Stimmen werden eingereichte Dateien geprüft. Im Release validiert `#/$defs/releaseEntry` dieselben Felder und zusätzlich die laufende Nummer aus der Historie.
 
@@ -31,4 +31,4 @@ Die Schemas beschreiben einzelne Einträge. Releases bündeln die Einträge in d
 | Manifest | `format`, `release`, `domain`, `knownAt`, `license` | Neue Formatkennung und Metadaten des unveränderlichen Datenpakets. `knownAt` bezeichnet den Paketstand. |
 | Manifest | `counts`, `files`, `derived`, `changes`, `diff` | Neue Zählungen, SHA-256-Prüfsummen und Dateiverweise. `derived` benennt die aus den anderen Dateien berechenbaren Ergebnisse. |
 
-Ein Validator wertet die Formate `date` und `uri` als Assertionen aus. Die spätere Paketvalidierung prüft zusätzlich die Reihenfolge von Datumsgrenzen, aufgelöste Referenzen, Zählsummen, unterschiedliche Beziehungstypen bei Alternativen, Prüfsummen und den Inhalt aller referenzierten Dateien. Die Dateien unter `examples/` sind einzelne Schemafälle. Die Modellbewertung zeigt ihre eigene Form und ist keinem Release zugeordnet.
+Der Validator (`scripts/validate.mjs`) wertet die Formate `date` und `uri` als Assertionen aus und prüft darüber hinaus die Reihenfolge von Datumsgrenzen, aufgelöste Referenzen, Zählsummen, unterschiedliche Beziehungstypen bei Alternativen, SHA-256-Prüfsummen und den Inhalt aller im Release-Manifest referenzierten Dateien. Die Dateien unter `examples/` testen einzelne Schemafälle; die Beispiel-Modellbewertung zeigt ihre eigene Form unabhängig von einem Release.

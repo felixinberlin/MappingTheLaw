@@ -1,12 +1,12 @@
 # Roadmap
 
-> **Entwurf, Stand 29.11.2026.** Alles hier ist ein Plan, kein Versprechen. Entscheidungen, die noch offen sind, stehen als **Vorschlag** in der Tabelle [Offene Entscheidungen](#offene-entscheidungen) und gelten erst, wenn sie dort als entschieden markiert sind. Zahlen aus dem Ausgangsbestand gelten für den Stand 23.11.2026 und wurden am 28.11.2026 aus den Dateien nachgerechnet.
+> **Entwurf, Stand 01.12.2026.** Alles hier ist ein Plan, kein Versprechen. Entscheidungen, die noch offen sind, stehen als **Vorschlag** in der Tabelle [Offene Entscheidungen](#offene-entscheidungen) und gelten erst, wenn sie dort als entschieden markiert sind. Zahlen aus dem Ausgangsbestand gelten für den Stand 23.11.2026 und wurden am 28.11.2026 aus den Dateien nachgerechnet.
 
 Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein endet mit etwas, das man ausführen, testen oder lesen kann. Qualität und Pflegbarkeit gehen vor Umfang (siehe [Vision](vision.md#woran-wir-erfolg-messen)).
 
-## Stand und nächste Schritte (29.11.2026)
+## Stand und nächste Schritte
 
-**Kurz:** Kern, Schemaentwurf, Abstimmungsregeln und Release 0.1.0 sind da. Demo und [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) sind eine Website und verweisen aufeinander. Das Formular für Einschätzungen lässt sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft**, und echte Stimmen nimmt das Projekt noch nicht an.
+**Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und Release 0.1.0 sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `668`)**, und echte Stimmen nimmt das Projekt noch nicht an.
 
 ✅ fertig · 🟡 teilweise · ⬜ nicht begonnen
 
@@ -17,7 +17,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | **M2** Kern | 🟡 alle geplanten Teile vorhanden; Zitationsanalyse erfasst „i. V. m.“ und meldet nicht unterstützte Textteile | Sprachprüfung: „immer“ |
 | **M2b** Gemeinsamer Kern | 🟡 Gemeinsamer Kern und wiederverwendbare Graph-Ansicht verfügbar | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
-| **M4** Offene Standards | 🟡 PROV-O-Export, [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI & LegalDocML.de (Offline-SGB-II-Pilot, 71/186 Normen), `#standards`-Übersicht | weitere Gesetze (SGB I/X), Fassungszeiträume, DCAT-AP.de, externe Werkzeuge, weitere FIM-Verknüpfungen (E25) |
+| **M4** Offene Standards | 🟡 PROV-O (`@mappingthelaw/prov`), [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI/LegalDocML.de/NeuRIS (Offline-Kern, 71/186 SGB-II-Normen), CSV/JSON-LD/RDF/OWL/SKOS, SHACL, SPARQL (5 Abfragen), CPSV-AP/CCCEV, Neo4j/Cypher (Doppel-Import geprüft), DCAT-AP.de-Export, OpenAPI, LegalRuleML-Spezifikation sowie `#standards`-Durchlauf | weitere Gesetze (SGB I/X), Fassungszeiträume, externer DCAT-AP.de-Validator, Rechte an allen FIM-Links (E25), Festlegung E26 |
 | **M5** Release 0.1.0 | 🟡 veröffentlicht, ganzer Graph | ELI (186 von 186 Normen `unresolved`), geprüfte Belege (0 von 668), dokumentierte Teilprüfung der Rechte (E8), Tag (E7) |
 | **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
 | **M7** Referenzanwendung | ✅ veröffentlicht in Demo und offline | – |
@@ -275,7 +275,7 @@ Data imports replaced by parameters; tests use synthetic fixtures.
    { "mappingthelaw": { "core": "0.3.1", "data": "0.2.0", "dataSha256": "e5f0…" } }
    ```
 
-6. **Daten aus Releases, erst ab M8.** Anwendungen lesen Graph-Daten aus einem Daten-Release statt aus dem Ausgangsbestand. Release 0.1.0 deckt nur §§ 60–67 SGB I ab, die privaten Anwendungen brauchen den ganzen SGB-II-Graphen. Der Wechsel der Daten folgt deshalb erst, wenn M8 die übrigen Bestände freigegeben hat. Bis dahin liefert der Ausgangsbestand die Daten, und nur die Engine kommt von hier. Jede Anwendung, auch die des Maintainers, nutzt dieselben Releases ohne Vorrecht.
+6. **Daten aus Releases, erst ab M8.** Anwendungen lesen Graph-Daten aus einem Daten-Release statt aus dem Ausgangsbestand. Release 0.1.0 enthält zwar bereits alle 668 Verbindungen und Modellzählungen, noch nicht aber die weitergehenden Freitext-, Weisungs- und Prüfprotokollbestände, die manche privaten Anwendungen benötigen. Der vollständige Wechsel der Daten folgt deshalb erst, wenn M8 diese Bestände geprüft und freigegeben hat. Bis dahin liefert der Ausgangsbestand dort die Zusatzdaten, während der gemeinsame Kern und die Ansichtsbausteine von hier kommen. Jede Anwendung, auch die des Maintainers, nutzt veröffentlichte Releases ohne Vorrecht.
 7. **Später:** den Kern auf npm veröffentlichen, damit externe Teams ihn ohne den Workspace nutzen können.
 
 **Fertig, wenn:** Gleichheitsnachweis grün, Grenzprüfung grün, alle privaten Nutzer bestehen ihre Tests mit dem Kern aus diesem Repository, und der Ausgangsbestand enthält keine Kopie der Engine mehr. Die Daten-Umstellung (Schritt 6) ist ein eigener Abschluss nach M8.
@@ -324,7 +324,7 @@ Der [Standardsplan](standards-plan.md) begründet die Auswahl. Für § 59 SGB II
 
 **Ziel:** Normverweise sind maschinenlesbar mit amtlichen Kennungen verknüpft, und das Prüfprotokoll lässt sich in einem gängigen Vokabular exportieren.
 
-**Stand 28.11.2026:** Die [Standardsrecherche](notes/a4-standards.md) belegt das Kennungsmuster an § 59 SGB II. Der Kern unterscheidet Work-ELI, Fassungs-ELI und den Paragraphenverweis. Die neun Normschlüssel des Mitwirkungspakets sind als `unresolved` erfasst. Der PROV-O-Export ist vorhanden: `npm run export:prov -- <Release-Ordner>` schreibt Stimmen und Datensätze des Prüfprotokolls eines Releases als Turtle. Er prüft die Prüfsummen des Manifests, vergleicht jede Stimme mit ihrer ursprünglichen Datei in der Git-Historie, nimmt Commit und Commit-Zeit als Herkunft und schreibt keine Freitexte der Fachleute. Die Ausgabe ist sortiert und byteweise reproduzierbar. Der Namensraum `https://mappingthelaw.org/` ist ein Platzhalter, solange das Projekt keine eigene Domain hat.
+**Stand 01.12.2026:** Aus M4 ist ein vollständiger, einzeln getesteter Satz offener Schnittstellen gewachsen (Einzelseiten in [docs/README.md](README.md), Übersicht in [standards-plan.md](standards-plan.md)). `@mappingthelaw/legaldocml`, `@mappingthelaw/eli` und `@mappingthelaw/neuris` lösen im lokalen SGB-II-Pilot 71 von 186 Normen ohne Mehrdeutigkeit auf; Release 0.1.0 selbst bleibt unverändert auf `unresolved`, bis die übrigen Gesetze und Rechtefragen geklärt sind. `@mappingthelaw/prov` (`npm run export:prov -- <Release-Ordner>`) schreibt Stimmen und Datensätze des Prüfprotokolls deterministisch als W3C-PROV-O-Turtle, prüft die Manifest-Prüfsummen gegen die Git-Historie und gibt keine Freitexte der Fachleute aus. Der Namensraum `https://mappingthelaw.org/` dient als Platzhalter, solange das Projekt keine eigene Domain hat.
 
 **Umfang**
 
@@ -685,7 +685,10 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | E20 | Was enthält ein archivierter Release (Zenodo)? | Abgeleiteten Fachstatus und Zählungen je Rolle, keine einzelnen Stimmen-Dateien; so bleibt ein Widerruf im Repository umsetzbar | erster DOI | offen |
 | E21 | Sprachen | Mapping the Law enthält nur deutsche Texte. Übersetzungen gehören zu den Anwendungen, die sie brauchen; sie können eigene Texte übergeben. | M6 | **entschieden** (29.11.2026) |
 | E22 | Wo wird der Explorer veröffentlicht? | Neben der Demo auf GitHub Pages, unter `/explorer/` | Explorer online | **entschieden** (29.11.2026) |
+| E23 | Wie hält eine Stimme fest, dass sie blind entstand? | Feld in der Stimmen-Datei (Schema), beim Erzeugen gesetzt; es ändert den Fachstatus nicht | Blind-Modus | offen |
+| E24 | Werkzeug für automatische Browser-Prüfungen | Playwright als Entwicklungswerkzeug, nicht Teil der Pakete | automatische Browser-Prüfungen (M6) | offen |
 | E25 | Dürfen weitere FIM-Verknüpfungen veröffentlicht werden? | Die Demo zeigt drei Beispiele mit Schlüssel, Name, Status, Link, Rechtsgrundlage und zugeordneten Normen. Für die Daten im FIM-Portal haben wir keine Lizenz gefunden, und das Portal schließt bestimmte KI-Agenten in seiner `robots.txt` aus. Alles Weitere bleibt außerhalb des Repositorys, bis die Rechte geklärt sind, am besten mit der FITKO ([Einzelheiten](integrations/fim.md#warum-nur-beispiele)). | weitere FIM-Verknüpfungen | offen |
+| E26 | Werkzeuge für unabhängige Prüfungen (RDF, SHACL) | RDFLib und pySHACL in festen Versionen mit `uv` ausführen, getrennt von npm; lokal für S5–S10 und S12 bereits im Einsatz, während `npm run check` rein offline ohne Python bleibt ([Standardsplan](standards-plan.md)) | verbindliche Festlegung für Beitragende | offen |
 
 ## Definition of Done (für jeden Meilenstein)
 

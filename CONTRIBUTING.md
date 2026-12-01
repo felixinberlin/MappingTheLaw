@@ -2,7 +2,7 @@
 
 Willkommen sind zwei Arten von Beiträgen: **fachliche Prüfung** (Sozialberatung, Sozialrecht) und **technische Weiterentwicklung** (Code, Schemas, Validierung, Dokumentation).
 
-Code und der erste Daten-Release sind da, eine Fachprüfung steht noch aus. Am meisten helfen Issues mit Hinweisen, Fragen und Fundstellen. Was als Nächstes kommt, steht in der [Roadmap](docs/roadmap.md#stand-und-nächste-schritte-29112026).
+Code, offene Austauschformate und der erste Daten-Release ([0.1.0](data/releases/0.1.0/)) sind da; eine menschliche Fachprüfung steht noch aus. Am meisten helfen derzeit Hinweise auf ungenaue Verbindungen, fehlende Voraussetzungen oder präzisere amtliche Fundstellen. Was als Nächstes ansteht, zeigt die Übersicht in der [README](README.md#wo-wir-stehen-und-was-noch-offen-ist) und im Detail die [Roadmap](docs/roadmap.md#stand-und-nächste-schritte).
 
 Bitte beachte den [Verhaltenskodex](CODE_OF_CONDUCT.md).
 
@@ -23,7 +23,7 @@ Du musst keinen Code schreiben. Öffne ein Issue mit:
 - der Fundstelle mit Stand,
 - optional deiner Rolle (z. B. Sozialberatung, Anwaltschaft) und möglichen Interessenkonflikten.
 
-Hinweise in Issues sind öffentlich und zählen nicht als Fachstimme. Das Formular in der [Demo](https://felixinberlin.github.io/MappingTheLaw/#paket) (eine Verbindung öffnen, dann „Diese Verbindung einschätzen“) ist zum Ausprobieren: Echte Stimmen nimmt das Projekt noch nicht an. Bitte reiche die erzeugte Datei nicht öffentlich ein. Den vertraulichen Weg beschreibt dieses Dokument, sobald er feststeht. Wie eine Prüfung abläuft, zeigt der [Leitfaden](docs/reviewer-guide.md).
+Hinweise in Issues sind öffentlich und zählen nicht als Fachstimme. Das Formular im [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) und in der [Demo](https://felixinberlin.github.io/MappingTheLaw/#paket) (eine Verbindung öffnen, dann „Diese Verbindung einschätzen“) dient zum Ausprobieren: Echte Stimmen nimmt das Projekt noch nicht an. Bitte reiche die erzeugte Datei nicht öffentlich ein. Den vertraulichen Weg beschreibt dieses Dokument, sobald er feststeht (`E14`). Wie eine Prüfung in fünf Minuten abläuft, zeigt der [Leitfaden](docs/reviewer-guide.md).
 
 ## Technische Beiträge
 
