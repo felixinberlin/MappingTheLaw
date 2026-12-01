@@ -13,6 +13,10 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
+    "./draft": {
+      "types": "./dist/draft.d.ts",
+      "default": "./dist/draft.js"
+    },
     "./vote-form.css": "./src/vote-form.css"
   },
   "scripts": {

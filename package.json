@@ -28,7 +28,8 @@
     "build:packages": "node scripts/build-packages.mjs",
     "export:jsonld": "node scripts/export-jsonld.mjs",
     "export:rdf": "node scripts/export-rdf.mjs",
-    "example:skos": "node fixtures/pfannkuchen/run.ts"
+    "example:skos": "node fixtures/pfannkuchen/run.ts",
+    "walkthrough": "npm run build:packages --silent && node fixtures/synthetic-walkthrough/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.19.4",

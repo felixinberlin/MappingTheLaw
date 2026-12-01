@@ -1,8 +1,9 @@
 import { defineConfig } from "vitest/config";
 import { syntheticStandards } from "./fixtures/synthetic-standards/vite-plugin.ts";
+import { syntheticWalkthrough } from "./fixtures/synthetic-walkthrough/vite-plugin.ts";
 
 export default defineConfig({
-  plugins: [syntheticStandards()],
+  plugins: [syntheticStandards(), syntheticWalkthrough()],
   oxc: { jsx: { runtime: "automatic", importSource: "preact" } },
   test: {
     include: [
