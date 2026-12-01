@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 856" width="1680" height="856" role="img" aria-labelledby="exp-title exp-desc" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif">
+  <title id="exp-title">Mapping the Law · Explorer-Nachbarschaft zu „Widerspruch gegen einen Verwaltungsakt“ (Release 0.1.0)</title>
+  <desc id="exp-desc">Echte Nachbarschaft aus Release 0.1.0 mit 17 Verbindungen rund um den Begriff „Widerspruch gegen einen Verwaltungsakt“: Bescheide, die einen Widerspruch auslösen können, Voraussetzungen, Rechtsfolgen, verknüpfte Paragraphen im SGG sowie eine von Sprachmodellen unterschiedlich bewertete Verbindung.</desc>
+  <defs>
+    <marker id="arr-std" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#1d2a44"/>
+    </marker>
+    <marker id="arr-gov" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="arr-dis" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#b86e00"/>
+    </marker>
+  </defs>
+
+  <rect width="1680" height="856" rx="12" fill="#fbf7f0"/>
+  <rect x="1" y="1" width="1678" height="854" rx="11" fill="none" stroke="#e4dccb" stroke-width="1.5"/>
+
+  <!-- Top Header Bar (Explorer Chrome Preview) -->
+  <rect x="24" y="20" width="1632" height="64" rx="10" fill="#ffffff" stroke="#d5ccb8" stroke-width="1.25"/>
+  <text x="46" y="47" font-size="18" font-weight="700" fill="#1d2a44">Explorer-Fokusansicht · „Widerspruch gegen einen Verwaltungsakt“</text>
+  <text x="46" y="68" font-size="12.5" fill="#55607a">Erzeugt aus Release 0.1.0 (17 direkte Verbindungen zu 15 Nachbarknoten aus 668 Verbindungen insgesamt)</text>
+
+  <!-- Legend pills in header -->
+  <rect x="1196" y="34" width="132" height="34" rx="8" fill="#dbe8f7" stroke="#1f5fa8" stroke-width="1.25"/>
+  <text x="1262" y="55" font-size="12" font-weight="700" text-anchor="middle" fill="#1d2a44">Gesetzesnorm</text>
+
+  <rect x="1340" y="34" width="132" height="34" rx="14" fill="#fff4e0" stroke="#b86e00" stroke-width="1.25"/>
+  <text x="1406" y="55" font-size="12" font-weight="600" text-anchor="middle" fill="#1d2a44">Rechtsbegriff</text>
+
+  <rect x="1484" y="34" width="152" height="34" rx="14" fill="#fff0d4" stroke="#b86e00" stroke-width="2"/>
+  <text x="1560" y="55" font-size="12" font-weight="700" text-anchor="middle" fill="#945700">Modelle uneinig</text>
+
+  <!-- Edges -->
+  <path d="M 398.0 132.0 C 533.0 132.0, 563.0 378.5, 698.0 378.5" fill="none" stroke="#1d2a44" stroke-width="1.75" marker-end="url(#arr-std)" data-neighbor="concept:CONCEPT_ABLEHNUNGSBESCHEID"/>
+  <path d="M 398.0 222.3 C 533.0 222.3, 563.0 398.3, 698.0 398.3" fill="none" stroke="#1d2a44" stroke-width="1.75" marker-end="url(#arr-std)" data-neighbor="concept:decision.versagung__ROW_270"/>
+  <path d="M 698.0 418.2 C 563.0 418.2, 533.0 312.6, 398.0 312.6" fill="none" stroke="#1d2a44" stroke-width="1.75" data-neighbor="concept:CONCEPT_BEVOLLMAECHTIGTE_PERSON"/>
+  <path d="M 698.0 438.1 C 563.0 438.1, 533.0 402.9, 398.0 402.9" fill="none" stroke="#1d2a44" stroke-width="1.75" data-neighbor="concept:CONCEPT_WIDERSPRUCH_FORM"/>
+  <path d="M 698.0 457.9 C 563.0 457.9, 533.0 493.1, 398.0 493.1" fill="none" stroke="#1d2a44" stroke-width="1.75" data-neighbor="concept:KDU_UEBERPRUEFUNGSANTRAG"/>
+  <path d="M 698.0 477.8 C 563.0 477.8, 533.0 583.4, 398.0 583.4" fill="none" stroke="#1d2a44" stroke-width="1.75" data-neighbor="concept:UNTAETIGKEITSKLAGE"/>
+  <path d="M 698.0 497.7 C 563.0 497.7, 533.0 673.7, 398.0 673.7" fill="none" stroke="#1d2a44" stroke-width="1.75" data-neighbor="concept:CONCEPT_RE_WIDERSPRUCHSAUSSCHUSS"/>
+  <path d="M 698.0 517.5 C 563.0 517.5, 533.0 764.0, 398.0 764.0" fill="none" stroke="#1d2a44" stroke-width="1.75" marker-end="url(#arr-std)" data-neighbor="concept:DEC_OBJECTION_RES_SGG_85"/>
+  <path d="M 982.0 378.5 C 1117.0 378.5, 1147.0 132.0, 1282.0 132.0" fill="none" stroke="#1f5fa8" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arr-gov)" data-neighbor="norm:sgg66"/>
+  <path d="M 982.0 401.7 C 1117.0 401.7, 1147.0 237.3, 1282.0 237.3" fill="none" stroke="#1f5fa8" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arr-gov)" data-neighbor="norm:sgg84"/>
+  <path d="M 982.0 424.8 C 1117.0 424.8, 1147.0 342.7, 1282.0 342.7" fill="none" stroke="#b86e00" stroke-width="2.4" marker-end="url(#arr-dis)" data-neighbor="concept:CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID"/>
+  <path d="M 982.0 448.0 C 1117.0 448.0, 1147.0 448.0, 1282.0 448.0" fill="none" stroke="#1d2a44" stroke-width="1.75" marker-end="url(#arr-std)" data-neighbor="concept:KDU_WIDERSPRUCH"/>
+  <path d="M 982.0 471.2 C 1117.0 471.2, 1147.0 553.3, 1282.0 553.3" fill="none" stroke="#1d2a44" stroke-width="1.75" marker-end="url(#arr-std)" data-neighbor="concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS"/>
+  <path d="M 982.0 494.3 C 1117.0 494.3, 1147.0 658.7, 1282.0 658.7" fill="none" stroke="#1d2a44" stroke-width="1.75" marker-end="url(#arr-std)" data-neighbor="concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"/>
+  <path d="M 982.0 517.5 C 1117.0 517.5, 1147.0 764.0, 1282.0 764.0" fill="none" stroke="#1d2a44" stroke-width="1.75" marker-end="url(#arr-std)" data-neighbor="concept:CONCEPT_AUFSCHIEBENDE_WIRKUNG"/>
+
+  <!-- Edge Labels -->
+  <g><rect x="455.9" y="187.6" width="103.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="507.5" y="202.1" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">kann auslösen</text></g>
+  <g><rect x="455.9" y="259.0" width="103.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="507.5" y="273.5" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">kann auslösen</text></g>
+  <g><rect x="439.9" y="330.4" width="135.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="507.5" y="344.9" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">hängt zusammen mit</text></g>
+  <g><rect x="439.9" y="401.8" width="135.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="507.5" y="416.3" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">hängt zusammen mit</text></g>
+  <g><rect x="439.9" y="473.2" width="135.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="507.5" y="487.7" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">hängt zusammen mit</text></g>
+  <g><rect x="439.9" y="544.6" width="135.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="507.5" y="559.1" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">hängt zusammen mit</text></g>
+  <g><rect x="439.9" y="616.0" width="135.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="507.5" y="630.5" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">hängt zusammen mit</text></g>
+  <g><rect x="410.0" y="687.4" width="199.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="509.6" y="701.9" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">kann auslösen · setzt voraus</text></g>
+  <g><rect x="1114.5" y="187.6" width="116.0" height="21" rx="10.5" fill="#ffffff" stroke="#9ab8df" stroke-width="1"/><text x="1172.5" y="202.1" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1f5fa8">ist geregelt in</text></g>
+  <g><rect x="1114.5" y="270.9" width="116.0" height="21" rx="10.5" fill="#ffffff" stroke="#9ab8df" stroke-width="1"/><text x="1172.5" y="285.4" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1f5fa8">ist geregelt in</text></g>
+  <g><rect x="978.0" y="354.2" width="308.0" height="21" rx="10.5" fill="#ffffff" stroke="#b86e00" stroke-width="1.5"/><text x="1132.0" y="368.7" font-size="10.8" font-weight="700" text-anchor="middle" fill="#945700">ist Oberbegriff zu · hängt zusammen mit (6/9)</text></g>
+  <g><rect x="1104.9" y="437.5" width="135.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="1172.5" y="452.0" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">ist Oberbegriff zu</text></g>
+  <g><rect x="1124.1" y="520.8" width="96.8" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="1172.5" y="535.3" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">setzt voraus</text></g>
+  <g><rect x="1124.1" y="604.1" width="96.8" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="1172.5" y="618.6" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">setzt voraus</text></g>
+  <g><rect x="1120.9" y="687.4" width="103.2" height="21" rx="10.5" fill="#ffffff" stroke="#d8d0c0" stroke-width="1"/><text x="1172.5" y="701.9" font-size="10.8" font-weight="500" text-anchor="middle" fill="#1d2a44">kann auslösen</text></g>
+
+  <!-- Center Focus Node -->
+  <g data-node="concept:CONCEPT_SGB2_WIDERSPRUCH">
+    <rect x="693" y="391" width="294" height="114" rx="22" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-opacity="0.28"/>
+    <rect x="698" y="396" width="284" height="104" rx="18" fill="#1d2a44" stroke="#1f5fa8" stroke-width="2.5"/>
+    <text x="840" y="432" font-size="15.5" font-weight="700" text-anchor="middle" fill="#ffffff">Widerspruch gegen einen</text>
+    <text x="840" y="453" font-size="15.5" font-weight="700" text-anchor="middle" fill="#ffffff">Verwaltungsakt</text>
+    <rect x="732" y="466" width="216" height="22" rx="11" fill="#2e3f63"/>
+    <text x="840" y="481" font-size="11" font-weight="600" text-anchor="middle" fill="#dbe8f7">● Fachstatus: offen · 17 Verbindungen</text>
+  </g>
+
+  <!-- Neighbor Nodes -->
+  <g data-node="concept:CONCEPT_ABLEHNUNGSBESCHEID"><rect x="50.0" y="113.0" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="136.5">Ablehnungsbescheid</tspan></text></g>
+  <g data-node="concept:decision.versagung__ROW_270"><rect x="50.0" y="196.3" width="348" height="52" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="219.3">Versagungsbescheid wegen fehlender</tspan><tspan x="224" y="234.3">Mitwirkung</tspan></text></g>
+  <g data-node="concept:CONCEPT_BEVOLLMAECHTIGTE_PERSON"><rect x="50.0" y="293.6" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="317.1">Bevollmächtigte Person</tspan></text></g>
+  <g data-node="concept:CONCEPT_WIDERSPRUCH_FORM"><rect x="50.0" y="369.9" width="348" height="66" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="392.4">Formfreier / Elektronischer</tspan><tspan x="224" y="407.4">Widerspruch (Verzicht auf</tspan><tspan x="224" y="422.4">Schriftformerfordernis)</tspan></text></g>
+  <g data-node="concept:KDU_UEBERPRUEFUNGSANTRAG"><rect x="50.0" y="474.1" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="497.6">Überprüfungsantrag gem. § 44 SGB X</tspan></text></g>
+  <g data-node="concept:UNTAETIGKEITSKLAGE"><rect x="50.0" y="564.4" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="587.9">Untätigkeitsklage</tspan></text></g>
+  <g data-node="concept:CONCEPT_RE_WIDERSPRUCHSAUSSCHUSS"><rect x="50.0" y="654.7" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="678.2">Widerspruchsausschuss</tspan></text></g>
+  <g data-node="concept:DEC_OBJECTION_RES_SGG_85"><rect x="50.0" y="745.0" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="224.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="224" y="768.5">Widerspruchsbescheid</tspan></text></g>
+  <g data-node="norm:sgg66"><rect x="1282.0" y="113.0" width="348" height="38" rx="7" fill="#dbe8f7" stroke="#1f5fa8" stroke-width="1.5"/><text x="1456.0" font-size="12.2" font-weight="700" text-anchor="middle" fill="#1d2a44"><tspan x="1456" y="136.5">§ 66 SGG</tspan></text></g>
+  <g data-node="norm:sgg84"><rect x="1282.0" y="218.3" width="348" height="38" rx="7" fill="#dbe8f7" stroke="#1f5fa8" stroke-width="1.5"/><text x="1456.0" font-size="12.2" font-weight="700" text-anchor="middle" fill="#1d2a44"><tspan x="1456" y="241.8">§ 84 Abs. 1 SGG</tspan></text></g>
+  <g data-node="concept:CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID"><rect x="1282.0" y="323.7" width="348" height="38" rx="13" fill="#fff0d4" stroke="#b86e00" stroke-width="2"/><text x="1456.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="1456" y="347.2">Widerspruch gegen Rentenbescheid</tspan></text></g>
+  <g data-node="concept:KDU_WIDERSPRUCH"><rect x="1282.0" y="429.0" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="1456.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="1456" y="452.5">Widerspruch gegen KdU-Kürzung</tspan></text></g>
+  <g data-node="concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS"><rect x="1282.0" y="534.3" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="1456.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="1456" y="557.8">Bekanntgabe eines Verwaltungsakts</tspan></text></g>
+  <g data-node="concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"><rect x="1282.0" y="639.7" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="1456.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="1456" y="663.2">Verwaltungsakt (Bescheid)</tspan></text></g>
+  <g data-node="concept:CONCEPT_AUFSCHIEBENDE_WIRKUNG"><rect x="1282.0" y="745.0" width="348" height="38" rx="13" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/><text x="1456.0" font-size="12.2" font-weight="600" text-anchor="middle" fill="#1d2a44"><tspan x="1456" y="768.5">Aufschiebende Wirkung</tspan></text></g>
+
+  <!-- Caption Footer -->
+  <text x="32" y="830" font-size="12.5" fill="#55607a">Mapping the Law · Release 0.1.0 (Datenstand 23.11.2026) · Gestrichelt: „ist geregelt in“ · Kräftig bernsteinfarben: Modelle uneinig (6/9 ja, 3 nein) · Keine Fachprüfung</text>
+</svg>

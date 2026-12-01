@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 564" width="1380" height="564" role="img" aria-labelledby="anat-title anat-desc" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif">
+  <title id="anat-title">Mapping the Law · Aufbau einer prüfbaren Rechtsaussage</title>
+  <desc id="anat-desc">Eine einzelne Verbindung im Wissensgraphen trennt Quelle und Geltungszeitraum, Bewertung durch Sprachmodelle und menschliche Fachprüfung, damit nachnutzende Anwendungen bei offenen oder strittigen Stellen sich enthalten können.</desc>
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#1d2a44"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#1c6b48"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#a86200"/>
+    </marker>
+  </defs>
+
+  <rect width="1380" height="564" rx="12" fill="#fbf7f0"/>
+  <rect x="1" y="1" width="1378" height="562" rx="11" fill="none" stroke="#e4dccb" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-size="21" font-weight="700" fill="#1d2a44">Warum eine Verbindung mehr ist als eine KI-Antwort</text>
+  <text x="36" y="66" font-size="13.5" fill="#4c5870">Kein einzelnes Feld „Wahrheit“: Quelle, Modellentwurf und menschliche Fachprüfung bleiben getrennt — bis in jede Anwendung.</text>
+
+  <!-- COLUMN 1: The Statement -->
+  <rect x="32" y="88" width="384" height="420" rx="12" fill="#ffffff" stroke="#d5ccb8" stroke-width="1.5"/>
+  <rect x="32" y="88" width="384" height="38" rx="12" fill="#efe8da"/>
+  <rect x="32" y="114" width="384" height="12" fill="#efe8da"/>
+  <text x="52" y="113" font-size="13" font-weight="700" letter-spacing="0.4" fill="#1d2a44">1 · EINE AUSSAGE IM GRAPHEN</text>
+
+  <!-- Concept S -->
+  <rect x="56" y="146" width="336" height="58" rx="12" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/>
+  <text x="224" y="171" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1d2a44">Versagungsbescheid wegen</text>
+  <text x="224" y="191" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1d2a44">fehlender Mitwirkung</text>
+
+  <!-- Predicate arrow -->
+  <line x1="224" y1="204" x2="224" y2="256" stroke="#1d2a44" stroke-width="2" marker-end="url(#arr-ink)"/>
+  <rect x="156" y="216" width="136" height="24" rx="12" fill="#1d2a44"/>
+  <text x="224" y="232.5" font-size="12" font-weight="600" text-anchor="middle" fill="#ffffff">setzt voraus</text>
+
+  <!-- Concept O -->
+  <rect x="56" y="262" width="336" height="54" rx="12" fill="#fff4e0" stroke="#b86e00" stroke-width="1.5"/>
+  <text x="224" y="286" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1d2a44">Aufforderung zur Mitwirkung</text>
+  <text x="224" y="304" font-size="11.5" text-anchor="middle" fill="#55607a">mit schriftlichem Hinweis auf die Folgen</text>
+
+  <!-- Norm box -->
+  <line x1="224" y1="316" x2="224" y2="352" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr-blue)"/>
+  <rect x="166" y="323" width="116" height="20" rx="4" fill="#ffffff"/>
+  <text x="224" y="337" font-size="11" font-weight="600" text-anchor="middle" fill="#1f5fa8">ist geregelt in</text>
+
+  <rect x="56" y="358" width="336" height="56" rx="8" fill="#dbe8f7" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="224" y="381" font-size="14" font-weight="700" text-anchor="middle" fill="#1d2a44">§ 66 Abs. 3 SGB I</text>
+  <text x="224" y="400" font-size="11.5" text-anchor="middle" fill="#324668">Quellenstand 23.11.2026 · gilt seit 01.01.2005</text>
+
+  <!-- Digest footer note inside card 1 -->
+  <rect x="56" y="430" width="336" height="56" rx="8" fill="#f6f2e9" stroke="#e2dac8" stroke-width="1"/>
+  <text x="72" y="450" font-size="11.5" font-weight="600" fill="#1d2a44">SHA-256-Digest über Aussage + Belege</text>
+  <text x="72" y="467" font-size="11" fill="#55607a">Ändert sich Fassung oder Beleg, veralten</text>
+  <text x="72" y="481" font-size="11" fill="#55607a">frühere Fachstimmen automatisch.</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="416" y1="298" x2="450" y2="298" stroke="#1d2a44" stroke-width="2" marker-end="url(#arr-ink)"/>
+
+  <!-- COLUMN 2: Three Strictly Separate Layers -->
+  <rect x="456" y="88" width="468" height="420" rx="12" fill="#ffffff" stroke="#d5ccb8" stroke-width="1.5"/>
+  <rect x="456" y="88" width="468" height="38" rx="12" fill="#efe8da"/>
+  <rect x="456" y="114" width="468" height="12" fill="#efe8da"/>
+  <text x="476" y="113" font-size="13" font-weight="700" letter-spacing="0.4" fill="#1d2a44">2 · DREI GETRENNTE PRÜFEBENEN</text>
+
+  <!-- Layer A: Official Source -->
+  <rect x="476" y="142" width="428" height="102" rx="10" fill="#f3f7fc" stroke="#9ab8df" stroke-width="1.25"/>
+  <text x="494" y="165" font-size="12.5" font-weight="700" fill="#1f5fa8">Amtliche Quelle &amp; Fassung (ELI / LegalDocML.de)</text>
+  <text x="494" y="185" font-size="11.5" fill="#1d2a44">Verweist auf Gesetz, Verkündungsfassung und Absatz.</text>
+  <text x="494" y="203" font-size="11.5" fill="#1d2a44">Verbindet Paragraphen mit Verwaltungsleistungen (FIM).</text>
+  <text x="494" y="222" font-size="11" font-weight="700" fill="#324668">Bei Gesetzesänderung: betroffene Stimmen werden ↻ veraltet.</text>
+
+  <!-- Layer B: Language Models -->
+  <rect x="476" y="256" width="428" height="102" rx="10" fill="#fdf8ee" stroke="#dfbe82" stroke-width="1.25"/>
+  <text x="494" y="279" font-size="12.5" font-weight="700" fill="#945700">Modellbewertung (nur Vorfilter, nie Fachstatus)</text>
+  <text x="494" y="299" font-size="11.5" fill="#1d2a44">9 Sprachmodelle gefragt · Zustimmung, Ablehnung, Alternative.</text>
+  <text x="494" y="317" font-size="11.5" fill="#1d2a44">Sortiert Prüfpakete: Modell-Uneinigkeit zuerst für Menschen.</text>
+  <text x="494" y="336" font-size="11" font-weight="700" fill="#945700">Auch 9 von 9 Modellen ergeben niemals „fachlich bestätigt“.</text>
+
+  <!-- Layer C: Human Specialists -->
+  <rect x="476" y="370" width="428" height="120" rx="10" fill="#f1f8f4" stroke="#8ec4a8" stroke-width="1.5"/>
+  <text x="494" y="393" font-size="12.5" font-weight="700" fill="#1c6b48">Fachprüfung (Beratung · Anwaltschaft · Wissenschaft)</text>
+  <text x="494" y="413" font-size="11.5" fill="#1d2a44">Pseudonyme Einzelstimmen: zustimmen · eingrenzen · ablehnen.</text>
+  <text x="494" y="431" font-size="11.5" fill="#1d2a44">Jeder Einwand verlangt Paragraph + Quellenstand als Beleg.</text>
+  <text x="494" y="451" font-size="11.5" font-weight="700" fill="#1c6b48">● offen  ·  ◐ strittig (Einwand sichtbar!)  ·  ✓ bestätigt</text>
+  <text x="494" y="470" font-size="11" fill="#4c5870">Bestätigung ab Quorum + mindestens zwei verschiedenen Rollen.</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="924" y1="298" x2="958" y2="298" stroke="#1d2a44" stroke-width="2" marker-end="url(#arr-ink)"/>
+
+  <!-- COLUMN 3: Downstream Application Behavior -->
+  <rect x="964" y="88" width="384" height="420" rx="12" fill="#ffffff" stroke="#d5ccb8" stroke-width="1.5"/>
+  <rect x="964" y="88" width="384" height="38" rx="12" fill="#efe8da"/>
+  <rect x="964" y="114" width="384" height="12" fill="#efe8da"/>
+  <text x="984" y="113" font-size="13" font-weight="700" letter-spacing="0.4" fill="#1d2a44">3 · WIRKUNG IN ANWENDUNGEN</text>
+
+  <!-- Release badge -->
+  <rect x="984" y="142" width="344" height="48" rx="8" fill="#f6f2e9" stroke="#d5ccb8" stroke-width="1"/>
+  <text x="1156" y="162" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1d2a44">Versionierter Release (CC BY 4.0)</text>
+  <text x="1156" y="180" font-size="11" text-anchor="middle" fill="#55607a">JSON · RDF/SHACL · CSV · Cypher · OpenAPI</text>
+
+  <line x1="1156" y1="190" x2="1072" y2="224" stroke="#1c6b48" stroke-width="1.75" marker-end="url(#arr-green)"/>
+  <line x1="1156" y1="190" x2="1240" y2="224" stroke="#a86200" stroke-width="1.75" marker-end="url(#arr-amber)"/>
+
+  <!-- Case 1: Confirmed -->
+  <rect x="984" y="232" width="344" height="114" rx="10" fill="#eef8f2" stroke="#1c6b48" stroke-width="1.5"/>
+  <text x="1002" y="256" font-size="12.5" font-weight="700" fill="#1c6b48">✓ Fachlich bestätigt (aktuelle Fassung)</text>
+  <text x="1002" y="277" font-size="11.5" fill="#1d2a44">Anwendung zeigt den Zusammenhang mit</text>
+  <text x="1002" y="295" font-size="11.5" fill="#1d2a44">amtlicher Fundstelle, Geltungszeitraum</text>
+  <text x="1002" y="313" font-size="11.5" fill="#1d2a44">und Verweis auf den Prüfstand im Release.</text>
+  <text x="1002" y="332" font-size="10.5" fill="#3e6150">Allgemeine Rechtsinformation, keine Rechtsberatung.</text>
+
+  <!-- Case 2: Abstain -->
+  <rect x="984" y="360" width="344" height="130" rx="10" fill="#fff6e8" stroke="#b86e00" stroke-width="1.5"/>
+  <text x="1002" y="384" font-size="12.5" font-weight="700" fill="#945700">● Offen · ◐ Strittig · ↻ Veraltet</text>
+  <text x="1002" y="405" font-size="11.5" font-weight="700" fill="#1d2a44">shouldAbstain() → Bewusste Enthaltung</text>
+  <text x="1002" y="424" font-size="11.5" fill="#1d2a44">Keine Scheinsicherheit: Anwendung hält</text>
+  <text x="1002" y="442" font-size="11.5" fill="#1d2a44">unbestätigte Aussagen zurück, nennt den</text>
+  <text x="1002" y="460" font-size="11.5" fill="#1d2a44">Grund und verweist auf Beratungsstellen.</text>
+
+  <!-- Bottom caption -->
+  <text x="36" y="540" font-size="12.5" fill="#55607a">Mapping the Law · Prinzipien des Kerns (@mappingthelaw/core) · Stand Release 0.1.0: alle 668 Verbindungen stehen ehrlich auf „● offen“ (noch 0 Fachstimmen).</text>
+</svg>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 492" width="1280" height="492" role="img" aria-labelledby="hor-title hor-desc" font-family="system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, sans-serif">
+  <title id="hor-title">Mapping the Law · Vom offenen Fundament zur gemeinsamen öffentlichen Infrastruktur</title>
+  <desc id="hor-desc">Drei Ausbaustufen: Heute stehen der deterministische Kern, Release 0.1.0, Explorer, Referenzanwendung und offene Austauschformate bereit. Im nächsten Schritt prüfen Fachleute aus Beratung, Anwaltschaft und Wissenschaft Themenpakete. Daraus wächst eine offene Wissensinfrastruktur für unabhängige soziale Anwendungen.</desc>
+  <defs>
+    <marker id="arr-step" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto">
+      <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#1f5fa8"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="492" rx="12" fill="#fbf7f0"/>
+  <rect x="1" y="1" width="1278" height="490" rx="11" fill="none" stroke="#e4dccb" stroke-width="1.5"/>
+
+  <text x="36" y="42" font-size="21" font-weight="700" fill="#1d2a44">Was heute da ist — und was gemeinsam daraus entstehen kann</text>
+  <text x="36" y="66" font-size="13.5" fill="#4c5870">Die technische Architektur steht bereit. Der nächste große Schritt gehört den Menschen mit Fachkenntnis im Sozialrecht.</text>
+
+  <!-- Stage 1: Today -->
+  <rect x="32" y="92" width="376" height="348" rx="12" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+  <rect x="32" y="92" width="376" height="44" rx="12" fill="#dbe8f7"/>
+  <rect x="32" y="122" width="376" height="14" fill="#dbe8f7"/>
+  <text x="52" y="120" font-size="13.5" font-weight="700" fill="#1d2a44">HEUTE DA · TECHNISCHES FUNDAMENT</text>
+
+  <text x="52" y="162" font-size="13" font-weight="700" fill="#1f5fa8">✓ Deterministischer Kern (Apache-2.0)</text>
+  <text x="52" y="181" font-size="12" fill="#3b465c">Offline lauffähig, ohne Cloud-Konto, ohne KI-Zwang.</text>
+
+  <text x="52" y="211" font-size="13" font-weight="700" fill="#1f5fa8">✓ Daten-Release 0.1.0 (CC BY 4.0)</text>
+  <text x="52" y="230" font-size="12" fill="#3b465c">262 Begriffe · 186 Normen · 668 Verbindungen</text>
+  <text x="52" y="247" font-size="12" fill="#3b465c">rund um SGB II, SGB I, SGB X, SGB III und SGG.</text>
+
+  <text x="52" y="277" font-size="13" font-weight="700" fill="#1f5fa8">✓ Explorer, Stimmformular &amp; Referenz-App</text>
+  <text x="52" y="296" font-size="12" fill="#3b465c">Interaktive Karte, barrierearme Liste, Enthaltungsregel.</text>
+
+  <text x="52" y="326" font-size="13" font-weight="700" fill="#1f5fa8">✓ Offene Standards &amp; Prüfbarkeit</text>
+  <text x="52" y="345" font-size="12" fill="#3b465c">JSON Schema, ELI/LegalDocML.de, FIM, RDF/SHACL,</text>
+  <text x="52" y="362" font-size="12" fill="#3b465c">SPARQL, PROV-O, Neo4j/Cypher und DCAT-AP.de.</text>
+
+  <rect x="52" y="382" width="336" height="40" rx="8" fill="#fff4e0" stroke="#dfbe82" stroke-width="1"/>
+  <text x="220" y="406" font-size="11.5" font-weight="700" text-anchor="middle" fill="#945700">Stand heute: 0 Fachstimmen · alle 668 „offen“</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="408" y1="266" x2="444" y2="266" stroke="#1f5fa8" stroke-width="2.25" marker-end="url(#arr-step)"/>
+
+  <!-- Stage 2: Specialist Review Network -->
+  <rect x="452" y="92" width="376" height="348" rx="12" fill="#ffffff" stroke="#b86e00" stroke-width="1.75"/>
+  <rect x="452" y="92" width="376" height="44" rx="12" fill="#fff0d4"/>
+  <rect x="452" y="122" width="376" height="14" fill="#fff0d4"/>
+  <text x="472" y="120" font-size="13.5" font-weight="700" fill="#1d2a44">NÄCHSTER SCHRITT · FACHNETZWERK</text>
+
+  <text x="472" y="162" font-size="13" font-weight="700" fill="#945700">→ Kleine Prüfpakete statt Mammutwerk</text>
+  <text x="472" y="181" font-size="12" fill="#3b465c">15 Verbindungen in ~45 Minuten; die 89 zwischen</text>
+  <text x="472" y="198" font-size="12" fill="#3b465c">Modellen strittigen Stellen kommen zuerst dran.</text>
+
+  <text x="472" y="228" font-size="13" font-weight="700" fill="#945700">→ Vielfalt der Perspektiven</text>
+  <text x="472" y="247" font-size="12" fill="#3b465c">Sozialberatungsstellen, Erwerbsloseninitiativen,</text>
+  <text x="472" y="264" font-size="12" fill="#3b465c">Fachanwaltschaft, Law Clinics und Wissenschaft.</text>
+
+  <text x="472" y="294" font-size="13" font-weight="700" fill="#945700">→ Handgeprüfte Belege &amp; Gesetzesfassungen</text>
+  <text x="472" y="313" font-size="12" fill="#3b465c">Jede Aussage auf amtlichen Wortlaut zurückgeführt;</text>
+  <text x="472" y="330" font-size="12" fill="#3b465c">automatische Hinweise, wenn sich ein Gesetz ändert.</text>
+
+  <rect x="472" y="382" width="336" height="40" rx="8" fill="#f6f2e9" stroke="#d5ccb8" stroke-width="1"/>
+  <text x="640" y="407" font-size="12" font-weight="600" text-anchor="middle" fill="#1d2a44">Ziel: erster externer Einwand bis Release 0.2.0</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="828" y1="266" x2="864" y2="266" stroke="#1f5fa8" stroke-width="2.25" marker-end="url(#arr-step)"/>
+
+  <!-- Stage 3: Public Infrastructure -->
+  <rect x="872" y="92" width="376" height="348" rx="12" fill="#ffffff" stroke="#1c6b48" stroke-width="1.75"/>
+  <rect x="872" y="92" width="376" height="44" rx="12" fill="#e2f3ea"/>
+  <rect x="872" y="122" width="376" height="14" fill="#e2f3ea"/>
+  <text x="892" y="120" font-size="13.5" font-weight="700" fill="#1d2a44">PERSPEKTIVE · ÖFFENTLICHES GUT</text>
+
+  <text x="892" y="162" font-size="13" font-weight="700" fill="#1c6b48">★ Gemeinsame Basis für soziale Werkzeuge</text>
+  <text x="892" y="181" font-size="12" fill="#3b465c">Bescheid-Erklärer, Fristenrechner, Beratungshilfen</text>
+  <text x="892" y="198" font-size="12" fill="#3b465c">und Antrags-Wegweiser nutzen denselben Stand.</text>
+
+  <text x="892" y="228" font-size="13" font-weight="700" fill="#1c6b48">★ Einmal klären, überall verbessern</text>
+  <text x="892" y="247" font-size="12" fill="#3b465c">Kein Team muss Paragraphenketten im Stillen neu</text>
+  <text x="892" y="264" font-size="12" fill="#3b465c">erfinden; ein Korrekturhinweis hilft allen Projekten.</text>
+
+  <text x="892" y="294" font-size="13" font-weight="700" fill="#1c6b48">★ Ehrliche digitale Auskünfte für Ratsuchende</text>
+  <text x="892" y="313" font-size="12" fill="#3b465c">Werkzeuge zeigen ihre Quellen offen — und wissen,</text>
+  <text x="892" y="330" font-size="12" fill="#3b465c">wann ein Fall in menschliche Beratung gehört.</text>
+
+  <rect x="892" y="382" width="336" height="40" rx="8" fill="#eef8f2" stroke="#8ec4a8" stroke-width="1"/>
+  <text x="1060" y="406" font-size="11.5" font-weight="700" text-anchor="middle" fill="#1c6b48">Gleicher Zugang für alle Anwendungen (CC BY 4.0)</text>
+
+  <text x="36" y="468" font-size="12.5" fill="#55607a">Mapping the Law · Offene Infrastruktur für allgemeines Rechtswissen · Keine Rechtsberatung im Einzelfall · Code: Apache-2.0 · Daten: CC BY 4.0</text>
+</svg>
