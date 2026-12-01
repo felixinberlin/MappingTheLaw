@@ -65,7 +65,12 @@ const casePatterns = [
   /\b\d{3}[A-Z]\d{6}\b/i,
   /\b(?:Kundennummer|BG[- ]?Nummer|Aktenzeichen)\s*[:=]\s*(?=[0-9A-Z/-]*\d)[0-9A-Z/-]{4,}\b/i,
   /\b(?:geb(?:\.|oren)(?:\s+am)?|Geburtsdatum\s*:?)\s*(?:\d{1,2}\.\s*\d{1,2}\.\s*\d{2,4}|\d{4}-\d{2}-\d{2})/i,
+  // BG numbers: 12345BG1234567 or 12345//1234567 (Jobcenter), 123456/1234567 (municipal).
+  /\b\d{5} ?(?:BG|\/\/) ?\d{7}\b/i,
+  /\b\d{6}\/\d{7}\b/,
+  // IBANs: German ones also with spaces, others written as one word.
   /\bDE\d{2}(?: ?\d{4}){4} ?\d{2}\b/i,
+  /\b[A-Z]{2}\d{2}[A-Z0-9]{12,30}\b/i,
   /\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/,
   // Phone numbers: German (0176 1234567, 030/1234567) and international (+49 30 1234567).
   /(?:\+49|\b0049)[\s/-]?[1-9]\d{1,4}[\s/-]?\d{3,}/,
@@ -89,7 +94,11 @@ function hasStreetAddress(value: string): boolean {
   return false;
 }
 
-/** The check behind `case_data_suspected`, for forms that show which field is meant. */
+/**
+ * The project's one check for personal and case data in texts: votes, forms, schema.org and term links use it. Add
+ * patterns here, not in a package. It finds known formats only. Names, for example, are not found, so `false` does not
+ * mean that a text is safe to publish.
+ */
 export const looksLikeCaseData = (value: string) => casePatterns.some((pattern) => pattern.test(value)) || hasStreetAddress(value);
 
 /** Semantic checks after schema validation. A match in free text requires review. */

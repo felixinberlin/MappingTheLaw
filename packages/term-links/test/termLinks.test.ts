@@ -63,7 +63,7 @@ describe("termLinks", () => {
     const syntheticIban = ["DE00", "0000", "0000", "0000", "0000", "00"].join("");
     const hostileValues = [
       "Akte 12345BG1234567",
-      "BG-Nummer 355021/0012345",
+      "BG-Nummer 123456/1234567",
       `Konto ${syntheticIban}`,
       "Musterstraße 12, Berlin",
     ];

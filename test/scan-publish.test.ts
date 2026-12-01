@@ -12,6 +12,7 @@ const script = new URL("../scripts/scan-publish.mjs", import.meta.url).pathname;
 const OK_EMAIL = "1+test@users.noreply.github.com";
 const FOREIGN_EMAIL = ["max.mustermann", "example.org"].join("@");
 const REAL_LOOKING_BG = ["987", "B", "654321"].join("");
+const BG_NUMBERS = [["98765", "BG", "7654321"].join(""), ["98765", "BG", "7654321"].join(" "), ["98765", "7654321"].join("//"), ["987654", "7654321"].join("/")];
 const IBAN = ["DE89", "3704", "0044", "0532", "0130", "00"].join(" ");
 const KEY = ["-----BEGIN", "OPENSSH", "PRIVATE KEY-----"].join(" ");
 const BIRTH_DATE = ["01", "02", "1980"].join(".");
@@ -44,9 +45,9 @@ function scan(dir: string, range?: string) {
 }
 
 describe("scan-publish", () => {
-  it("passes a clean history, including the synthetic example number", () => {
+  it("passes a clean history, including the synthetic example numbers", () => {
     const dir = repo();
-    commit(dir, { "README.md": "Beispiel: Max Mustermann, BG-Nummer 123D456789.\n" });
+    commit(dir, { "README.md": "Beispiele: Max Mustermann, 123D456789, 12345BG1234567, 12345//1234567, 123456/1234567. B 14 AS 28/19 R, 2014/24/EU.\n" });
     const { status, out } = scan(dir);
     expect(status).toBe(0);
     expect(out).toContain("0 blocking");
@@ -54,6 +55,7 @@ describe("scan-publish", () => {
 
   it.each([
     ["bg-or-customer-number", { "notes.md": `Kunde ${REAL_LOOKING_BG}\n` }],
+    ...BG_NUMBERS.map((number): [string, Record<string, string>] => ["bg-number", { "notes.md": `Zeichen ${number}\n` }]),
     ["iban", { "notes.md": `Konto ${IBAN}\n` }],
     ["date-of-birth", { "notes.md": `geb. ${BIRTH_DATE}\n` }],
     ["private-key", { "id.txt": `${KEY}\nabc\n` }],
@@ -67,7 +69,7 @@ describe("scan-publish", () => {
     const { status, out } = scan(dir);
     expect(status).toBe(1);
     expect(out).toMatch(new RegExp(`BLOCK\\s+${rule}`));
-    for (const secret of [REAL_LOOKING_BG, IBAN, BIRTH_DATE, FOREIGN_EMAIL, "TOKEN=x"]) expect(out).not.toContain(secret);
+    for (const secret of [REAL_LOOKING_BG, ...BG_NUMBERS, IBAN, BIRTH_DATE, FOREIGN_EMAIL, "TOKEN=x"]) expect(out).not.toContain(secret);
   });
 
   it("blocks a commit by a non-noreply author and a value in a commit message", () => {

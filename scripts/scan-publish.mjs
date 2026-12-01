@@ -31,13 +31,14 @@ const range = values.range ?? defaultRange();
 
 const ALLOWED_EMAIL = [/@users\.noreply\.github\.com$/, /^noreply@anthropic\.com$/, /@example\.invalid$/];
 /** Synthetic examples that the project's own docs use on purpose. */
-const SYNTHETIC = new Set(["123D456789"]);
+const SYNTHETIC = new Set(["123D456789", "12345BG1234567", "12345//1234567", "123456/1234567"]);
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/g;
 const BINARY = /\.(pdf|png|jpe?g|gif|webp|heic|tiff?|docx?|xlsx?|pptx?|odt|zip|7z|rar|gz|mp4|mov|mp3|wav)$/i;
 
 /** Rules on text: id, severity, pattern, optional filter on the match. */
 const TEXT_RULES = [
   { id: "bg-or-customer-number", severity: "BLOCK", pattern: /\b\d{3}[A-Z]\d{6}\b/g, keep: (m) => !SYNTHETIC.has(m) },
+  { id: "bg-number", severity: "BLOCK", pattern: /\b\d{5} ?(?:BG|\/\/) ?\d{7}\b|\b\d{6}\/\d{7}\b/gi, keep: (m) => !SYNTHETIC.has(m) },
   { id: "iban", severity: "BLOCK", pattern: /\bDE\d{2}(?: ?\d{4}){4} ?\d{2}\b/g },
   { id: "date-of-birth", severity: "BLOCK", pattern: /\bgeb(?:\.|oren)\s*(?:am\s*)?\d{1,2}\.\s?\d{1,2}\.\s?\d{2,4}/gi },
   { id: "private-key", severity: "BLOCK", pattern: /-----BEGIN [A-Z ]*PRIVATE KEY-----/g },

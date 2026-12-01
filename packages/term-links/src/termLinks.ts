@@ -74,8 +74,6 @@ const REVIEW_STATUSES: readonly TermReviewStatus[] = ["proposed", "reviewed", "r
 const CONTROL_CHARS = /[\t\r\n]/;
 const CURIE_PATTERN = /^[A-Za-z_][A-Za-z0-9._-]*:[^\s]+$/;
 const UNSAFE_SCHEME = /^(?:http|javascript|data|file|mailto|vbscript|ftp):/i;
-const BG_NUMBER_PATTERN = /\b(?:\d{5}BG\d{7}|\d{6}\/\d{7})\b/i;
-const IBAN_PATTERN = /\b[A-Z]{2}\d{2}[A-Z0-9]{12,30}\b/;
 
 export function hasControlCharacters(value: string): boolean {
   return CONTROL_CHARS.test(value);
@@ -97,9 +95,8 @@ export function isCurieOrHttpsUri(value: string): boolean {
   return CURIE_PATTERN.test(value) && !value.includes("//");
 }
 
-export function hasPersonalCaseData(value: string): boolean {
-  return looksLikeCaseData(value) || BG_NUMBER_PATTERN.test(value) || IBAN_PATTERN.test(value);
-}
+/** The shared check from core, under this package's name. */
+export const hasPersonalCaseData: (value: string) => boolean = looksLikeCaseData;
 
 function checkRequiredText(value: unknown, field: string, problems: string[]): void {
   if (typeof value !== "string" || value.trim() === "") {

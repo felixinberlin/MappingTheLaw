@@ -17,7 +17,7 @@ function httpsUrl(value: string): string {
 }
 
 function publicText(value: string): string {
-  if (looksLikeCaseData(value) || /\b(?:\d{5}BG\d{7}|\d{6}\/\d{7}|[A-Z]{2}\d{2}[A-Z0-9]{12,30})\b/i.test(value)) {
+  if (looksLikeCaseData(value)) {
     throw new Error("Potential case data in public discovery metadata.");
   }
   return value;
