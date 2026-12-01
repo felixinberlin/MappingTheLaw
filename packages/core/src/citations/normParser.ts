@@ -224,19 +224,31 @@ function neuerPfad(ref: Ref, p: Path, rank: number): Path {
   return fresh;
 }
 
-function adressenAus(refs: Ref[], chainBoundaries: ReadonlySet<number>) {
+function expandAddresses(refs: Ref[], chainBoundaries: ReadonlySet<number>) {
   const addresses: NormAddress[] = [];
   const chainStarts: number[] = [];
+
+  // Visit units in citation order and stop as soon as the output is full.
+  function append(path: Path, address: NormAddress, depth: number): void {
+    const level = UNIT_LEVELS[depth];
+    if (level === undefined) {
+      addresses.push(address);
+      return;
+    }
+    const values = path.values[level];
+    if (!values) return append(path, address, depth + 1);
+    for (const value of values) {
+      append(path, { ...address, [level]: value }, depth + 1);
+      if (addresses.length === MAX_EXPAND) break;
+    }
+  }
+
   for (const [index, ref] of refs.entries()) {
-    if (addresses.length >= MAX_EXPAND) break;
+    if (addresses.length === MAX_EXPAND) break;
     if (chainBoundaries.has(index)) chainStarts.push(addresses.length);
-    for (const p of ref.paths) {
-      let combos: Partial<Record<UnitLevel, string>>[] = [{}];
-      for (const level of UNIT_LEVELS) {
-        const values = p.values[level];
-        if (values) combos = combos.flatMap(c => values.map(v => ({ ...c, [level]: v })));
-      }
-      for (const c of combos) if (addresses.length < MAX_EXPAND) addresses.push({ law: ref.law, paragraph: ref.paragraph, ...c });
+    for (const path of ref.paths) {
+      append(path, { law: ref.law, paragraph: ref.paragraph }, 0);
+      if (addresses.length === MAX_EXPAND) break;
     }
   }
   return { addresses, chainStarts };
@@ -313,7 +325,7 @@ function parse(tokens: readonly Token[]) {
     for (const r of refs.slice(groupStart)) if (!r.law) r.law = t.law;
     groupStart = refs.length; afterSep = false; used = i + 1;
   }
-  return { ...adressenAus(refs, chainBoundaries), following, used };
+  return { ...expandAddresses(refs, chainBoundaries), following, used };
 }
 
 /** Every citation in the pages, in reading order, with its exact span in the unchanged page text. */

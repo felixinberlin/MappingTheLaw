@@ -51,6 +51,15 @@ describe('citation grammar (Handbuch der Rechtsförmlichkeit, Rn. 77–83)', () 
     expect(result.diagnostics).toEqual([]);
   });
 
+  it('keeps the first 20 addresses in order across nested unit ranges and chains', () => {
+    const title = '§ 1 SGB I i. V. m. § 2 Abs. 1–20 Satz 1–20 Nr. 1–20 SGB II i. V. m. § 3 SGB X';
+    const result = analyseNormTitle(title);
+    const expected = ['§ 1 SGB I', ...Array.from({ length: 19 }, (_, i) => `§ 2 Abs. 1 Satz 1 Nr. ${i + 1} SGB II`)];
+    expect(result.addresses.map(formatAddress)).toEqual(expected);
+    expect(result.chainStarts).toEqual([1]);
+    expect(read(title)).toEqual([expected]);
+  });
+
   it('reports unsupported fragments with original title offsets', () => {
     expect(analyseNormTitle('  Art. 13 DSGVO  ')).toEqual({
       addresses: [],
