@@ -6,6 +6,7 @@ import { Bouncer } from "./standards/Bouncer.js";
 import { JsonExplainer } from "./standards/JsonExplainer.js";
 import { PancakeDispute } from "./standards/PancakeDispute.js";
 import { RdfExample } from "./standards/RdfExample.js";
+import { SparqlExamples } from "./standards/SparqlExamples.js";
 import { SyntheticExample } from "./standards/SyntheticExample.js";
 import { ECOSYSTEM_GROUPS, STANDARD_LAYERS, STATUS_LABELS, WHAT_IS_MISSING, WHAT_WE_HAVE, type StatusKey } from "./standards/data.js";
 import { downloadName, releaseFiles, releasePath, releaseVersion } from "./standards/releaseLinks.js";
@@ -76,6 +77,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
           </section>
           {item.id === "S6" && <PancakeDispute />}
           {item.id === "S7" && <Bouncer />}
+          {item.id === "S8" && <SparqlExamples />}
           {comparison && (
             <section>
               <h2>Was ändert sich mit dem Standard?</h2>

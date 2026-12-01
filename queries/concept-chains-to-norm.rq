@@ -1,0 +1,24 @@
+# Zweistufige Begriffsketten, die über governed_by auf § 66 SGB I führen.
+# Beide Schritte bleiben eigene Aussagen mit eigenem Fachstatus. Erwartet auf Release 0.1.0: 22 Zeilen.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX mtl: <https://mappingthelaw.org/ns#>
+
+SELECT DISTINCT ?rel1 ?conceptALabel ?predicate ?conceptBLabel ?status1 ?rel2 ?normLabel ?status2
+WHERE {
+  ?rel1 a rdf:Statement ;
+        rdf:subject ?conceptA ;
+        rdf:predicate ?predicate ;
+        rdf:object ?conceptB ;
+        mtl:expertStatus ?status1 .
+  ?rel2 a rdf:Statement ;
+        rdf:subject ?conceptB ;
+        rdf:predicate mtl:governed_by ;
+        rdf:object <https://mappingthelaw.org/id/norm/sgb1_66> ;
+        mtl:expertStatus ?status2 .
+  ?conceptA skos:prefLabel ?conceptALabel .
+  ?conceptB skos:prefLabel ?conceptBLabel .
+  <https://mappingthelaw.org/id/norm/sgb1_66> rdfs:label ?normLabel .
+}
+ORDER BY ?conceptALabel ?predicate ?conceptBLabel ?rel1 ?rel2

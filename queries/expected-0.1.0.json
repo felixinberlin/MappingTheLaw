@@ -1,0 +1,88 @@
+{
+  "release": "0.1.0",
+  "verifiedWith": "rdflib==7.6.0",
+  "queries": [
+    {
+      "id": "status-summary",
+      "file": "status-summary.rq",
+      "title": "Verbindungen nach Fachstatus und Belegstand",
+      "description": "Zählt alle erfassten Verbindungen (rdf:Statement) nach Fachstatus und Belegstand.",
+      "statusColumns": ["expertStatus"],
+      "expectedCount": 1,
+      "firstRow": {
+        "expertStatus": "offen",
+        "evidenceStatus": "ausstehend",
+        "count": "668"
+      },
+      "summary": "Alle 668 Verbindungen in Release 0.1.0 haben den Fachstatus „offen“ und den Belegstand „ausstehend“."
+    },
+    {
+      "id": "unreviewed-by-norm",
+      "file": "unreviewed-by-norm.rq",
+      "title": "Ungeprüfte Verbindungen zu § 66 SGB I",
+      "description": "Listet alle offenen Verbindungen, deren Zielnorm oder Beleg auf § 66 SGB I verweist.",
+      "statusColumns": ["expertStatus"],
+      "expectedCount": 34,
+      "firstRow": {
+        "subjectLabel": "Aufforderung zur Mitwirkung",
+        "predicate": "https://mappingthelaw.org/ns#governed_by",
+        "objectLabel": "§ 66 Abs. 1, 3 SGB I",
+        "expertStatus": "offen",
+        "evidenceStatus": "ausstehend"
+      },
+      "summary": "34 offene Verbindungen (6 direkte governed_by-Verweise und 28 über Beleg-Fundstellen)."
+    },
+    {
+      "id": "concept-chains-to-norm",
+      "file": "concept-chains-to-norm.rq",
+      "title": "Zweistufige Begriffsketten bis § 66 SGB I",
+      "description": "Verfolgt zweistufige Ketten über zwei getrennte Aussagen bis zu § 66 SGB I und gibt beide Fachstatus zurück.",
+      "statusColumns": ["status1", "status2"],
+      "expectedCount": 22,
+      "firstRow": {
+        "conceptALabel": "Aufforderung zur Mitwirkung",
+        "predicate": "https://mappingthelaw.org/ns#related_to",
+        "conceptBLabel": "Versagung / Entziehung",
+        "status1": "offen",
+        "normLabel": "§ 66 Abs. 1, 3 SGB I",
+        "status2": "offen"
+      },
+      "summary": "22 zweistufige Ketten, jeweils mit dem Fachstatus beider Einzelaussagen."
+    },
+    {
+      "id": "model-disagreement-open",
+      "file": "model-disagreement-open.rq",
+      "title": "Modelle uneinig, Fachstatus noch offen",
+      "description": "Findet offene Verbindungen, bei denen Sprachmodelle Ablehnungen oder andere Beziehungsarten genannt haben.",
+      "statusColumns": ["expertStatus"],
+      "expectedCount": 68,
+      "firstRow": {
+        "subjectLabel": "Ausschluss des Vertrauensschutzes (Bösgläubigkeit)",
+        "predicate": "https://mappingthelaw.org/ns#related_to",
+        "objectLabel": "Abschließende Bewilligung",
+        "expertStatus": "offen",
+        "agree": "6",
+        "reject": "3",
+        "counterProposal": "0"
+      },
+      "summary": "68 offene Verbindungen mit Modell-Einwänden oder Gegenvorschlägen; Modellzählungen bleiben vom Fachstatus getrennt."
+    },
+    {
+      "id": "mitwirkung-worklist",
+      "file": "mitwirkung-worklist.rq",
+      "title": "Prüfliste Mitwirkung (§§ 60–67 SGB I)",
+      "description": "Sammelt alle Verbindungen mit Bezug zu §§ 60–67 und § 65a SGB I samt Fachstatus, Belegstand und Geltungsart.",
+      "statusColumns": ["expertStatus"],
+      "expectedCount": 86,
+      "firstRow": {
+        "subjectLabel": "Anerkennung von Garagen-/Stellplatzkosten als Unterkunftskosten",
+        "predicate": "https://mappingthelaw.org/ns#related_to",
+        "objectLabel": "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+        "expertStatus": "offen",
+        "evidenceStatus": "ausstehend",
+        "validityMode": "atemporal"
+      },
+      "summary": "86 offene Verbindungen im Prüfbereich Mitwirkung."
+    }
+  ]
+}

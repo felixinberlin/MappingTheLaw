@@ -1,0 +1,26 @@
+# Ungeprüfte Verbindungen, die auf § 66 SGB I verweisen (als Zielnorm oder Beleg).
+# Jede Antwort enthält den Fachstatus. Erwartetes Ergebnis auf Release 0.1.0: 34 Zeilen.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX mtl: <https://mappingthelaw.org/ns#>
+
+SELECT DISTINCT ?rel ?subjectLabel ?predicate ?objectLabel ?expertStatus ?evidenceStatus
+WHERE {
+  ?rel a rdf:Statement ;
+       rdf:subject ?s ;
+       rdf:predicate ?predicate ;
+       rdf:object ?o ;
+       mtl:expertStatus ?expertStatus ;
+       mtl:evidenceStatus ?evidenceStatus .
+  FILTER (?expertStatus = "offen")
+  FILTER (
+    ?o = <https://mappingthelaw.org/id/norm/sgb1_66> ||
+    EXISTS {
+      ?rel mtl:evidence/rdfs:seeAlso <https://www.gesetze-im-internet.de/sgb_1/__66.html> .
+    }
+  )
+  ?s skos:prefLabel ?subjectLabel .
+  ?o skos:prefLabel|rdfs:label ?objectLabel .
+}
+ORDER BY ?subjectLabel ?predicate ?objectLabel ?rel

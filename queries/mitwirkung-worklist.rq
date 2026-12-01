@@ -1,0 +1,35 @@
+# Prüfliste für den Bereich Mitwirkung (§§ 60–67 und § 65a SGB I) samt Fachstatus und Geltung.
+# Erwartetes Ergebnis auf Release 0.1.0: 86 Zeilen.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX mtl: <https://mappingthelaw.org/ns#>
+
+SELECT DISTINCT ?rel ?subjectLabel ?predicate ?objectLabel ?expertStatus ?evidenceStatus ?validityMode
+WHERE {
+  VALUES (?norm ?normUrl) {
+    (<https://mappingthelaw.org/id/norm/sgb1_60> <https://www.gesetze-im-internet.de/sgb_1/__60.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_61> <https://www.gesetze-im-internet.de/sgb_1/__61.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_62> <https://www.gesetze-im-internet.de/sgb_1/__62.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_63> <https://www.gesetze-im-internet.de/sgb_1/__63.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_64> <https://www.gesetze-im-internet.de/sgb_1/__64.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_65> <https://www.gesetze-im-internet.de/sgb_1/__65.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_65a> <https://www.gesetze-im-internet.de/sgb_1/__65a.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_66> <https://www.gesetze-im-internet.de/sgb_1/__66.html>)
+    (<https://mappingthelaw.org/id/norm/sgb1_67> <https://www.gesetze-im-internet.de/sgb_1/__67.html>)
+  }
+  ?rel a rdf:Statement ;
+       rdf:subject ?s ;
+       rdf:predicate ?predicate ;
+       rdf:object ?o ;
+       mtl:expertStatus ?expertStatus ;
+       mtl:evidenceStatus ?evidenceStatus ;
+       mtl:validityMode ?validityMode .
+  FILTER (
+    ?o = ?norm ||
+    EXISTS { ?rel mtl:evidence/rdfs:seeAlso ?normUrl . }
+  )
+  ?s skos:prefLabel ?subjectLabel .
+  ?o skos:prefLabel|rdfs:label ?objectLabel .
+}
+ORDER BY ?subjectLabel ?predicate ?objectLabel ?rel

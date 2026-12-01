@@ -1,0 +1,16 @@
+# Verbindungen nach Fachstatus und Belegstand zählen.
+# Erwartetes Ergebnis auf Release 0.1.0: 1 Zeile ("offen", "ausstehend", 668).
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX mtl: <https://mappingthelaw.org/ns#>
+
+SELECT ?expertStatus ?evidenceStatus (COUNT(DISTINCT ?rel) AS ?count)
+WHERE {
+  ?rel a rdf:Statement ;
+       rdf:subject ?s ;
+       rdf:predicate ?p ;
+       rdf:object ?o ;
+       mtl:expertStatus ?expertStatus ;
+       mtl:evidenceStatus ?evidenceStatus .
+}
+GROUP BY ?expertStatus ?evidenceStatus
+ORDER BY ?expertStatus ?evidenceStatus

@@ -208,10 +208,10 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S8",
         name: "SPARQL",
-        status: "planned",
-        today: "Geplanter Fragenkatalog im Ordner queries/, abhängig von der RDF-Basis aus S6.",
-        nextStep: "Geprüfte Standardabfragen (z. B. offene Relationen zu einer Norm) auf deutsch dokumentieren und gegen eine externe Engine prüfen.",
-        evolution: "Abfragen für die tägliche Prüfarbeit -> optionale Browser-Abfrageseite auf statischen RDF-Dateien.",
+        status: "verified-build",
+        today: "Fünf SPARQL-1.1-Abfragen im Ordner queries/ laufen lokal mit RDFLib 7.6.0 identisch über Turtle und JSON-LD von Release 0.1.0. Jede Abfrage liest beschriebene Aussagen und gibt den Fachstatus mit aus.",
+        nextStep: "Dieselben Abfragen bei Bedarf mit einer zweiten unabhängigen SPARQL-Engine prüfen (E26) und weitere Prüflisten ergänzen.",
+        evolution: "Weitere Abfragen für die tägliche Prüfarbeit -> optionale Browser-Abfrageseite auf statischen RDF-Dateien.",
       },
       {
         id: "S11",

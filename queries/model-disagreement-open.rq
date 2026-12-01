@@ -1,0 +1,23 @@
+# Verbindungen mit offenem Fachstatus, bei denen Modelle ablehnen oder eine andere Art vorschlagen.
+# Modellzählungen stehen getrennt vom Fachstatus und ersetzen keine Fachprüfung. Erwartet auf Release 0.1.0: 68 Zeilen.
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX mtl: <https://mappingthelaw.org/ns#>
+
+SELECT DISTINCT ?rel ?subjectLabel ?predicate ?objectLabel ?expertStatus ?agree ?reject ?counterProposal
+WHERE {
+  ?rel a rdf:Statement ;
+       rdf:subject ?s ;
+       rdf:predicate ?predicate ;
+       rdf:object ?o ;
+       mtl:expertStatus ?expertStatus ;
+       mtl:modelResult ?mr .
+  ?mr mtl:agree ?agree ;
+      mtl:reject ?reject ;
+      mtl:counterProposal ?counterProposal .
+  FILTER (?expertStatus = "offen" && (?reject > 0 || ?counterProposal > 0))
+  ?s skos:prefLabel ?subjectLabel .
+  ?o skos:prefLabel|rdfs:label ?objectLabel .
+}
+ORDER BY DESC(?reject) DESC(?counterProposal) ?subjectLabel ?predicate ?objectLabel ?rel

@@ -5,6 +5,7 @@ import { App, routeFromHash } from "../src/App.js";
 import { releaseToJsonLd } from "@mappingthelaw/open-data";
 import { readExportRelease } from "../../../scripts/read-export-release.ts";
 import { StandardsPage } from "../src/StandardsPage.js";
+import sparqlManifest from "../../../queries/expected-0.1.0.json";
 import { standardsExports } from "../../../fixtures/synthetic-standards/exports.ts";
 import { STANDARD_LAYERS } from "../src/standards/data.js";
 import { toTurtle } from "@mappingthelaw/rdf";
@@ -51,7 +52,7 @@ describe("standards pages", () => {
       ["s4", "Offline-Pilot geprüft"],
       ["s9", "Beispiel unabhängig geprüft"],
       ["s7", "Unabhängig geprüft"],
-      ["s8", "Geplant"],
+      ["s8", "Unabhängig geprüft"],
     ]) {
       expect(textOf(renderToString(<StandardsPage page={page} />))).toContain(label);
     }
@@ -112,6 +113,21 @@ describe("standards pages", () => {
     const text = textOf(renderToString(<StandardsPage page="s7" />));
     for (const part of ["der Türsteher für Daten", "Pfannkuchenverordnung“ ist erfunden", "Kommt rein.", "Falsch, aber ordentlich",
       "kann trotzdem falsch sein", "ob ein eingetragener Fachstatus echt ist"]) expect(text).toContain(part);
+  });
+
+  it("shows the five verified SPARQL queries on S8 in sync with queries/expected-0.1.0.json", () => {
+    const html = renderToString(<StandardsPage page="s8" />);
+    const text = textOf(html);
+    for (const part of [
+      "Geprüfte SPARQL-Abfragen zu Release 0.1.0",
+      "RDFLib 7.6.0",
+      "Einen öffentlichen Abfragedienst gibt es nicht",
+      "status-summary.rq",
+      ...sparqlManifest.queries.map((q) => q.title),
+    ]) {
+      expect(text).toContain(part);
+    }
+    expect(html).toContain('href="./data/releases/0.1.0/"');
   });
 
   it("gives every download its own file name", () => {
