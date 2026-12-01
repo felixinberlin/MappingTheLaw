@@ -56,6 +56,19 @@ console.log(toTurtle(skosToGraph(vocabulary))); // throws an error if checkSkos 
 
 `de` and `de-AT` are different languages. Upper and lower case make no difference in a language tag, so the export writes `de-at`. They do make a difference in labels. A label without a language is in its own group.
 
+## Sort your words first
+
+A list of words that help to **recognise** a topic is not a list of **names** for it. `checkSkos` cannot judge meaning, so it accepts all of these:
+
+| Word | What it is | What to do |
+| --- | --- | --- |
+| "Eierkuchen" | another name for the flat pancake | `alternative` |
+| "Pfankuchen" | a typing mistake | `hidden`, as in the W3C example |
+| "Pfannkuchens" | another form of the same word | Your decision. SKOS does not say that hidden labels are for word forms. |
+| "in Fett gebacken" | only a clue | Leave it out. It is not a name. |
+
+**A person should sort the words before any export.** Otherwise, other programs will read your clues as names.
+
 ## Limits
 
 - **Hidden does not mean secret.** Hidden labels are in the file, so never put private data in them.

@@ -27,6 +27,10 @@ Die Ausgabe enthält zwei getrennte Begriffe und eine Warnung, weil beide „Pfa
 
 `uv run packages/skos/test/verify-skos.py` liest das Beispiel mit RDFLib 7.6.0 und prüft S13 und S14 unabhängig von unserem Code. Zwei absichtlich eingebaute Fehler werden erkannt.
 
+## Wörter vorher sortieren
+
+Ein Wort, an dem man ein Thema **erkennt**, ist nicht immer ein **Name** dafür. „Eierkuchen“ ist ein anderer Name, „Pfankuchen“ ein Tippfehler und „in Fett gebacken“ nur ein Hinweis. `checkSkos` kann die Bedeutung nicht beurteilen und lässt alle drei zu. Deshalb sortiert ein Mensch die Wörter vor dem Export. Ob gebeugte Formen wie „Pfannkuchens“ als verborgene Bezeichnungen dienen sollen, entscheidet jedes Projekt selbst. SKOS gibt das nicht vor.
+
 ## Grenzen
 
 - **Verborgene Bezeichnungen sind nicht geheim.** Sie stehen in der Datei. Private Daten gehören nicht hinein.

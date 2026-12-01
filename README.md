@@ -55,7 +55,7 @@ Mehr dazu: [Vision](docs/vision.md) und [Roadmap](docs/roadmap.md).
 | `packages/rdf`, `packages/release-rdf` | RDF schreiben, und derselbe Graph als Turtle und N-Triples mit kleinem Vokabular ([Überblick](docs/integrations/rdf-owl.md)) |
 | `packages/skos` | Eigene Begriffe als SKOS ausgeben, mit dem [Pfannkuchen-Streit](docs/integrations/skos.md) zum Ausprobieren |
 | `packages/graph-*`, `packages/fullscreen` | Graph-Ansicht aus kleinen Paketen, unter Apache-2.0 freigegeben: Modell, Anordnung, Zeichenfläche, Bedienung ([Überblick](packages/graph-viewer/README.md)) |
-| weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung |
+| weitere `packages/` | Gemeinsame Teile der Anwendungen: Texte, Angaben zu einer Verbindung, Formular, Laden von Graphen, Gestaltung. **[Alle Pakete und wie man sie in eigenen Projekten nutzt](packages/README.md)** (Englisch) |
 | `apps/explorer` | Graph erkunden, Angaben lesen, Formular für Einschätzungen ausprobieren (`npm run dev:explorer`) |
 | `apps/reference` | Statische [Referenzanwendung](docs/roadmap.md#m7-referenzanwendung) mit Enthaltung und Quellenangaben |
 | `apps/demo` | Erste Demo (Vite und Preact): Startseite, Prüfpaket „Mitwirkung“ als Liste und als Diagramm, eigene Graphen laden, Formular für Einschätzungen zum Ausprobieren |
