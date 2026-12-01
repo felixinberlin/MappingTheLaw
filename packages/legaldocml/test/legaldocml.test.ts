@@ -77,15 +77,29 @@ describe("parseLegalDocMl", () => {
       number: "16b",
       heading: "Einstiegsgeld",
       repealed: false,
+      text: "§ 16b Einstiegsgeld (1) Text 1 (2) Text 2",
       paragraphs: [
-        { eId: "art-z16b_abs-z1", numText: "(1)", number: "1" },
-        { eId: "art-z16b_abs-z2", numText: "(2)", number: "2" },
+        { eId: "art-z16b_abs-z1", numText: "(1)", number: "1", text: "(1) Text 1" },
+        { eId: "art-z16b_abs-z2", numText: "(2)", number: "2", text: "(2) Text 2" },
       ],
     });
     expect(doc.articles[1]!.heading).toBe("Bedarfe für Unterkunft & Heizung");
     expect(doc.articles[1]!.paragraphs.map((p) => p.number)).toEqual(["1", "1a"]);
-    expect(doc.articles[2]!.paragraphs).toEqual([{ eId: "art-z59_abs-z", numText: "", number: null }]);
+    expect(doc.articles[2]!.paragraphs).toEqual([{ eId: "art-z59_abs-z", numText: "", number: null, text: "Text" }]);
     expect(doc.articles[3]!.repealed).toBe(true);
+  });
+
+  it("keeps list items, sentence markers and entities apart in the text", () => {
+    const xml = SAMPLE_XML.replace(
+      '<akn:p eId="p1t">Text 1</akn:p>',
+      '<akn:blockList eId="b"><akn:listIntroduction eId="li">Erster Satz.<akn:marker eId="m"/>Wer</akn:listIntroduction>' +
+        '<akn:item eId="i1"><akn:num eId="n1">1.</akn:num><akn:p eId="t1">A &amp; B oder</akn:p></akn:item>' +
+        '<akn:item eId="i2"><akn:num eId="n2">2.</akn:num><akn:p eId="t2">C</akn:p></akn:item></akn:blockList>',
+    );
+    const article = parseLegalDocMl(xml).articles[0]!;
+    expect(article.paragraphs[0]!.text).toBe("(1) Erster Satz. Wer 1. A & B oder 2. C");
+    expect(article.paragraphs[1]!.text).toBe("(2) Text 2");
+    expect(article.text).toBe("§ 16b Einstiegsgeld (1) Erster Satz. Wer 1. A & B oder 2. C (2) Text 2");
   });
 
   it("rejects empty, oversized, DTD/ENTITY, prototype 1.7 namespaces, and missing FRBR metadata without echoing XML", () => {

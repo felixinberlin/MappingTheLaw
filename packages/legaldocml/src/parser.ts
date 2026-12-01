@@ -10,6 +10,8 @@ export interface LegalDocMlParagraph {
   readonly eId: string;
   readonly numText: string;
   readonly number: string | null;
+  /** Wording without markup, number included. Every tag becomes a space, so list items never run together. */
+  readonly text: string;
 }
 
 export interface LegalDocMlArticle {
@@ -18,6 +20,8 @@ export interface LegalDocMlArticle {
   readonly number: string | null;
   readonly heading: string;
   readonly repealed: boolean;
+  /** Wording of the whole article without markup, number and heading included. */
+  readonly text: string;
   readonly paragraphs: readonly LegalDocMlParagraph[];
 }
 
@@ -190,6 +194,7 @@ export function parseLegalDocMl(xml: string): LegalDocMlDocument {
           eId: pId,
           numText: pNumText,
           number: parseParagraphNumber(pNumText),
+          text: stripTags(p.inner),
         };
       })
       .filter((p) => p.eId !== "");
@@ -200,6 +205,7 @@ export function parseLegalDocMl(xml: string): LegalDocMlDocument {
       number: parseArticleNumber(numText),
       heading,
       repealed: heading.toLowerCase() === "(weggefallen)",
+      text: stripTags(articleBlock.inner),
       paragraphs,
     });
   }
