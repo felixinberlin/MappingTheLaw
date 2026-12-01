@@ -128,8 +128,11 @@ describe("built site", () => {
     expect(page("examples/pfannkuchen.ttl")).toBe(execFileSync(process.execPath, ["fixtures/pfannkuchen/run.ts"], {
       cwd: new URL("..", import.meta.url), encoding: "utf8", stdio: ["ignore", "pipe", "pipe"],
     }));
+    for (const name of ["release", "votes"]) {
+      expect(page(`shapes/${name}.shapes.ttl`)).toBe(readFileSync(new URL(`../schemas/shacl/${name}.shapes.ttl`, import.meta.url), "utf8"));
+    }
     const landing = page(`${release}/index.html`);
-    for (const href of ["./graph.ttl", "./graph.nt", "../../../vocabulary.ttl"]) expect(landing).toContain(`href="${href}"`);
+    for (const href of ["./graph.ttl", "./graph.nt", "../../../vocabulary.ttl", "../../../shapes/release.shapes.ttl"]) expect(landing).toContain(`href="${href}"`);
   });
   it("ships the licences of the bundled libraries", () => {
     const file = readdirSync(join(out, "assets")).find((f) => f.startsWith("third-party-licenses"));

@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
+import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import type { Plugin } from "vite";
 import { releaseToJsonLd } from "@mappingthelaw/open-data";
@@ -15,6 +16,7 @@ const site = "https://felixinberlin.github.io/MappingTheLaw/";
 const contentTypes: Record<string, string> = {
   html: "text/html", json: "application/json", ttl: "text/turtle", nt: "application/n-triples",
 };
+const shapes = (name: string) => readFileSync(new URL(`../../../../schemas/shacl/${name}.shapes.ttl`, import.meta.url), "utf8");
 const json = (value: object) => JSON.stringify(value, null, 2) + "\n";
 
 function landingPage(metadata: string): string {
@@ -49,6 +51,7 @@ function landingPage(metadata: string): string {
       <li>Derselbe Graph als RDF: <a href="./graph.ttl" download>Turtle</a> (gut lesbar) oder
         <a href="./graph.nt" download>N-Triples</a> (ein Tripel je Zeile)</li>
       <li><a href="../../../vocabulary.ttl" download>Vokabular</a> mit Erklärungen der eigenen Begriffe</li>
+      <li><a href="../../../shapes/release.shapes.ttl" download>SHACL-Regeln</a>, um den Aufbau der RDF-Dateien selbst zu prüfen</li>
     </ul>
     <p><a href="../../../#standards/json">So spielen die JSON-Standards zusammen</a></p>
     <p>Die Daten sind unter <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> verfügbar.</p>
@@ -76,6 +79,8 @@ export function releaseFilesPlugin(): Plugin {
       [releaseFiles.ntriples]: toNTriples(rdf),
       [releaseFiles.vocabulary]: toTurtle(vocabularyGraph()),
       [releaseFiles.pancakes]: toTurtle(skosToGraph(pfannkuchen)),
+      [releaseFiles.releaseShapes]: shapes("release"),
+      [releaseFiles.voteShapes]: shapes("votes"),
       [releaseFiles.contract]: json(contract),
     };
   }

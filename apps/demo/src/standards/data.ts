@@ -94,7 +94,7 @@ export const WHAT_IS_MISSING: OpenGate[] = [
   {
     title: "Unabhängige Prüfung durch fremde Werkzeuge (E26)",
     detail:
-      "sssom-py und RDFLib lesen die Downloads des synthetischen Beispiels. Prüfungen mit pySHACL und ein lokaler Neo4j-Import stehen noch aus.",
+      "sssom-py und RDFLib lesen die Downloads des synthetischen Beispiels. pySHACL prüft den Aufbau von Release und Beispielstimmen. Ein lokaler Neo4j-Import steht noch aus.",
   },
   {
     title: "Rechte, Zugang & weitere Gesetze (E25 & RIS)",
@@ -109,7 +109,7 @@ export const WHAT_IS_MISSING: OpenGate[] = [
   {
     title: "Ausstehende Formate & Veröffentlichung",
     detail:
-      "SHACL (packages/shapes), SPARQL (queries/), CPSV-AP/CCCEV, LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
+      "SPARQL (queries/), CPSV-AP/CCCEV, LegalRuleML sowie das feste Release-Tag 0.1.0 und der geprüfte DCAT-AP.de-Katalogeintrag (E7).",
   },
 ];
 
@@ -200,9 +200,9 @@ export const STANDARD_LAYERS: StandardLayer[] = [
       {
         id: "S7",
         name: "SHACL",
-        status: "planned",
-        today: "Regel-Checkliste liegt vor; packages/shapes wartet auf die RDF-Ausgabe aus S6.",
-        nextStep: "SHACL-Shapes schreiben, mit pySHACL gegen Release 0.1.0 und gezielte Negativbeispiele testen (prüft Struktur, keine Rechtsgültigkeit).",
+        status: "verified-build",
+        today: "37 Regeln prüfen den Aufbau von Release und Stimmen. pySHACL nimmt Release 0.1.0 an und lehnt eine leere Datei ab. 73 absichtliche Fehler werden gefunden, mindestens einer je Regel. Die Regeln prüfen die Form und nicht, ob eine Aussage rechtlich stimmt.",
+        nextStep: "Die Regeln mit einem zweiten SHACL-Werkzeug ausführen.",
         evolution: "Kombination mit offiziellen EU-Shapes aus S10 -> gemeinsames Experiment mit FörderFunke (P7).",
       },
       {

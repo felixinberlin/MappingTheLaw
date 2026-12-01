@@ -9,6 +9,8 @@ export const releaseFiles = {
   ntriples: `${releasePath}/graph.nt`,
   vocabulary: "vocabulary.ttl",
   pancakes: "examples/pfannkuchen.ttl",
+  releaseShapes: "shapes/release.shapes.ttl",
+  voteShapes: "shapes/votes.shapes.ttl",
   contract: "openapi.json",
 } as const;
 

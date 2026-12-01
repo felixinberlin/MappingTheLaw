@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "preact/hooks";
 import lookup from "../../../docs/notes/federal-norm-lookup.json";
 import planUrl from "../../../docs/standards-plan.md?url&no-inline";
+import { Bouncer } from "./standards/Bouncer.js";
 import { JsonExplainer } from "./standards/JsonExplainer.js";
 import { PancakeDispute } from "./standards/PancakeDispute.js";
 import { RdfExample } from "./standards/RdfExample.js";
@@ -74,6 +75,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
             </p>}
           </section>
           {item.id === "S6" && <PancakeDispute />}
+          {item.id === "S7" && <Bouncer />}
           {comparison && (
             <section>
               <h2>Was ändert sich mit dem Standard?</h2>

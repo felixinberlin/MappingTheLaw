@@ -50,7 +50,8 @@ describe("standards pages", () => {
       ["s2", "Beispiel unabhängig geprüft"],
       ["s4", "Offline-Pilot geprüft"],
       ["s9", "Beispiel unabhängig geprüft"],
-      ["s7", "Geplant"],
+      ["s7", "Unabhängig geprüft"],
+      ["s8", "Geplant"],
     ]) {
       expect(textOf(renderToString(<StandardsPage page={page} />))).toContain(label);
     }
@@ -107,9 +108,15 @@ describe("standards pages", () => {
     expect(text).not.toContain("Balliner");
   });
 
+  it("explains with the bouncer what SHACL can and cannot check", () => {
+    const text = textOf(renderToString(<StandardsPage page="s7" />));
+    for (const part of ["der Türsteher für Daten", "Pfannkuchenverordnung“ ist erfunden", "Kommt rein.", "Falsch, aber ordentlich",
+      "kann trotzdem falsch sein", "ob ein eingetragener Fachstatus echt ist"]) expect(text).toContain(part);
+  });
+
   it("gives every download its own file name", () => {
     const found: string[] = [];
-    for (const page of ["s3", "s5", "s6", "s13", "json"]) {
+    for (const page of ["s3", "s5", "s6", "s7", "s13", "json"]) {
       const html = renderToString(<StandardsPage page={page} />);
       // Preact turns a bare `download` into the file name "true" in the browser.
       expect(html).not.toMatch(/\sdownload(?=[\s>])|download="(?:true)?"/);
@@ -118,7 +125,7 @@ describe("standards pages", () => {
         found.push(name!);
       }
     }
-    expect(found.sort()).toEqual(["dataset.json", "graph.json", "graph.nt", "graph.ttl", "openapi.json", "openapi.json", "pfannkuchen.ttl", "vocabulary.ttl"]);
+    expect(found.sort()).toEqual(["dataset.json", "graph.json", "graph.nt", "graph.ttl", "openapi.json", "openapi.json", "pfannkuchen.ttl", "release.shapes.ttl", "vocabulary.ttl", "votes.shapes.ttl"]);
   });
 
   it("puts the real XML case and the three FIM examples on their own pages", () => {

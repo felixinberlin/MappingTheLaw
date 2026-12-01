@@ -39,7 +39,7 @@ export const lessons: Readonly<Record<string, Lesson>> = {
   },
   S7: {
     purpose: "Prüfen, ob Graphdaten die erwartete Struktur haben.",
-    example: "Eine geplante SHACL-Regel meldet eine ablehnende Stimme mit fehlender Fundstelle. Die Auswertung der Fundstelle bleibt Aufgabe der fachlichen Prüfung.",
+    example: "Eine Regel meldet jede Verbindung ohne Fachstatus. Eine andere meldet einen Einwand ohne Fundstelle. Ob die Fundstelle den Einwand trägt, prüfen weiterhin Fachleute.",
     links: [{ label: "SHACL beim W3C", href: "https://www.w3.org/TR/shacl/" }],
   },
   S8: {
