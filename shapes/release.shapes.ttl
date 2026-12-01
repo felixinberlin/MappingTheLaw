@@ -1,0 +1,281 @@
+# SPDX-License-Identifier: Apache-2.0
+# Rules for the RDF of a Mapping the Law release (Turtle, N-Triples or JSON-LD).
+# They check the form only. A file that passes can still be wrong about the law,
+# and an expert status in it is not proof that anyone reviewed it.
+# Only SHACL Core, so that any SHACL tool can run them. Each rule has an address
+# (provisional, it cannot be opened yet) and a German message.
+# verify.py breaks every rule on purpose.
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix mtl: <https://mappingthelaw.org/ns#> .
+@prefix rule: <https://mappingthelaw.org/shapes#> .
+
+# An empty or foreign file has nothing to check and would pass. These rules always apply.
+
+rule:one-release-target a sh:NodeShape ;
+  sh:targetNode skos:ConceptScheme ;
+  sh:property rule:one-release .
+
+rule:one-release a sh:PropertyShape ;
+  sh:path [ sh:inversePath rdf:type ] ;
+  sh:minCount 1 ; sh:maxCount 1 ;
+  sh:message "Die Datei muss genau einen Release enthalten."@de .
+
+rule:has-concepts-target a sh:NodeShape ;
+  sh:targetNode skos:Concept ;
+  sh:property rule:has-concepts .
+
+rule:has-concepts a sh:PropertyShape ;
+  sh:path [ sh:inversePath rdf:type ] ;
+  sh:minCount 1 ;
+  sh:message "Die Datei enthält keine Begriffe."@de .
+
+rule:has-relations-target a sh:NodeShape ;
+  sh:targetNode rdf:Statement ;
+  sh:property rule:has-relations .
+
+rule:has-relations a sh:PropertyShape ;
+  sh:path [ sh:inversePath rdf:type ] ;
+  sh:minCount 1 ;
+  sh:message "Die Datei enthält keine Verbindungen."@de .
+
+# Release, concepts and norms
+
+rule:Release a sh:NodeShape ;
+  sh:targetClass skos:ConceptScheme ;
+  sh:property rule:release-title, rule:release-license, rule:release-date .
+
+rule:release-title a sh:PropertyShape ;
+  sh:path dcterms:title ;
+  sh:minCount 1 ;
+  sh:datatype rdf:langString ;
+  sh:message "Der Release braucht einen Titel mit Sprachangabe."@de .
+
+rule:release-license a sh:PropertyShape ;
+  sh:path dcterms:license ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:in ( <http://creativecommons.org/licenses/by/4.0/> ) ;
+  sh:message "Ein Release braucht genau eine Lizenz, und zwar CC BY 4.0."@de .
+
+rule:release-date a sh:PropertyShape ;
+  sh:path mtl:knownAt ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:date ;
+  sh:message "Der Release braucht genau einen Datenstand als Datum."@de .
+
+rule:Concept a sh:NodeShape ;
+  sh:targetClass skos:Concept ;
+  sh:property rule:concept-scheme, rule:concept-notation, rule:concept-label, rule:concept-label-language, rule:concept-label-roles, rule:concept-other-label-roles .
+
+rule:concept-scheme a sh:PropertyShape ;
+  sh:path skos:inScheme ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:class skos:ConceptScheme ;
+  sh:message "Jeder Begriff gehört zu genau einem Release in dieser Datei."@de .
+
+rule:concept-notation a sh:PropertyShape ;
+  sh:path skos:notation ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:string ;
+  sh:pattern "\\S" ;
+  sh:message "Jeder Begriff braucht genau eine Kennung."@de .
+
+rule:concept-label a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:minCount 1 ;
+  sh:datatype rdf:langString ;
+  sh:pattern "\\S" ;
+  sh:message "Jeder Begriff braucht eine Bezeichnung mit Sprachangabe."@de .
+
+rule:concept-label-language a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:uniqueLang true ;
+  sh:message "Ein Begriff hat je Sprache höchstens eine bevorzugte Bezeichnung (SKOS S14)."@de .
+
+rule:concept-label-roles a sh:PropertyShape ;
+  sh:path skos:prefLabel ;
+  sh:disjoint skos:altLabel, skos:hiddenLabel ;
+  sh:message "Eine bevorzugte Bezeichnung hat bei einem Begriff keine weitere Rolle (SKOS S13)."@de .
+
+rule:concept-other-label-roles a sh:PropertyShape ;
+  sh:path skos:altLabel ;
+  sh:disjoint skos:hiddenLabel ;
+  sh:message "Eine Bezeichnung ist bei einem Begriff nicht zugleich alternativ und verborgen (SKOS S13)."@de .
+
+rule:Norm a sh:NodeShape ;
+  sh:targetClass mtl:Norm ;
+  sh:property rule:norm-label, rule:norm-link, rule:norm-date .
+
+rule:norm-label a sh:PropertyShape ;
+  sh:path rdfs:label ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype rdf:langString ;
+  sh:pattern "\\S" ;
+  sh:message "Jede Norm braucht genau eine Fundstelle als Bezeichnung."@de .
+
+rule:norm-link a sh:PropertyShape ;
+  sh:path rdfs:seeAlso ;
+  sh:maxCount 1 ;
+  sh:nodeKind sh:IRI ;
+  sh:pattern "^https://www[.]gesetze-im-internet[.]de/" ;
+  sh:message "Der Link einer Norm führt zu gesetze-im-internet.de."@de .
+
+rule:norm-date a sh:PropertyShape ;
+  sh:path mtl:sourceCheckedOn ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:date ;
+  sh:message "Der Quellenstand einer Norm ist höchstens ein Datum."@de .
+
+# Relations: each one is described and has its status.
+
+rule:Relation a sh:NodeShape ;
+  sh:targetClass rdf:Statement ;
+  sh:property rule:relation-subject, rule:relation-type, rule:relation-one-object, rule:relation-expert-status, rule:relation-evidence-status, rule:relation-curated, rule:relation-evidence, rule:relation-model-result .
+
+rule:relation-subject a sh:PropertyShape ;
+  sh:path rdf:subject ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:class skos:Concept ;
+  sh:message "Jede Verbindung geht von genau einem Begriff aus dieser Datei aus."@de .
+
+rule:relation-type a sh:PropertyShape ;
+  sh:path rdf:predicate ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:in ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:governed_by mtl:related_to mtl:close_match mtl:exact_match ) ;
+  sh:message "Jede Verbindung hat genau eine bekannte Beziehungsart."@de .
+
+rule:relation-one-object a sh:PropertyShape ;
+  sh:path rdf:object ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:message "Jede Verbindung hat genau ein Ziel."@de .
+
+rule:relation-expert-status a sh:PropertyShape ;
+  sh:path mtl:expertStatus ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:in ( "offen" "strittig" "fachlich_bestaetigt" "fachlich_abgelehnt" "korrektur_vorgeschlagen" ) ;
+  sh:message "Jede Verbindung braucht genau einen bekannten Fachstatus."@de .
+
+rule:relation-evidence-status a sh:PropertyShape ;
+  sh:path mtl:evidenceStatus ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:in ( "ausstehend" "geprueft" ) ;
+  sh:message "Jede Verbindung braucht genau einen bekannten Prüfstand ihrer Belege."@de .
+
+rule:relation-curated a sh:PropertyShape ;
+  sh:path mtl:curatedByProject ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:boolean ;
+  sh:message "Jede Verbindung gibt mit ja oder nein an, ob das Projekt sie gesichtet hat."@de .
+
+rule:relation-evidence a sh:PropertyShape ;
+  sh:path mtl:evidence ;
+  sh:node rule:Evidence ;
+  sh:message "Ein Beleg ist unvollständig oder falsch aufgebaut."@de .
+
+rule:relation-model-result a sh:PropertyShape ;
+  sh:path mtl:modelResult ;
+  sh:maxCount 1 ;
+  sh:node rule:ModelResult ;
+  sh:message "Ein Modellergebnis ist falsch aufgebaut, oder es gibt mehrere."@de .
+
+rule:relation-address a sh:NodeShape ;
+  sh:targetClass rdf:Statement ;
+  sh:nodeKind sh:IRI ;
+  sh:pattern "/id/relation/rel%3Asha256%3A[0-9a-f]{64}$" ;
+  sh:message "Jede Verbindung braucht eine Kennung, die aus ihrem Inhalt berechnet ist."@de .
+
+rule:relation-direction a sh:NodeShape ;
+  sh:targetClass rdf:Statement ;
+  sh:or (
+    [ sh:not [ sh:property [ sh:path rdf:predicate ; sh:hasValue mtl:governed_by ] ] ]
+    [ sh:property [ sh:path rdf:object ; sh:class mtl:Norm ] ]
+  ) ;
+  sh:or (
+    [ sh:not [ sh:property [ sh:path rdf:predicate ; sh:in ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:related_to mtl:close_match mtl:exact_match ) ; sh:minCount 1 ] ] ]
+    [ sh:property [ sh:path rdf:object ; sh:class skos:Concept ] ]
+  ) ;
+  sh:message "„ist geregelt in“ führt zu einer Norm aus dieser Datei. Alle anderen Beziehungsarten führen zu einem Begriff."@de .
+
+rule:relation-validity a sh:NodeShape ;
+  sh:targetClass rdf:Statement ;
+  sh:xone (
+    [ sh:property [ sh:path mtl:validityMode ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "atemporal" "unspecified" ) ] ;
+      sh:property [ sh:path mtl:validFrom ; sh:maxCount 0 ] ;
+      sh:property [ sh:path mtl:validUntil ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path mtl:validityMode ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "open_ended" ) ] ;
+      sh:property [ sh:path mtl:validFrom ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+      sh:property [ sh:path mtl:validUntil ; sh:maxCount 0 ] ]
+    [ sh:property [ sh:path mtl:validityMode ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "bounded" ) ] ;
+      sh:property [ sh:path mtl:validFrom ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ;
+      sh:property [ sh:path mtl:validUntil ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ] ]
+  ) ;
+  sh:message "Die Art der Geltung und ihre Daten passen nicht zusammen."@de .
+
+rule:relation-period-target a sh:NodeShape ;
+  sh:targetClass rdf:Statement ;
+  sh:property rule:relation-period .
+
+rule:relation-period a sh:PropertyShape ;
+  sh:path mtl:validFrom ;
+  sh:lessThanOrEquals mtl:validUntil ;
+  sh:message "Die Geltung endet vor ihrem Beginn."@de .
+
+rule:relation-checked-evidence a sh:NodeShape ;
+  sh:targetClass rdf:Statement ;
+  sh:or (
+    [ sh:not [ sh:property [ sh:path mtl:evidenceStatus ; sh:hasValue "geprueft" ] ] ]
+    [ sh:property [ sh:path ( mtl:evidence mtl:kind ) ; sh:hasValue "authored" ] ]
+  ) ;
+  sh:message "Nur eine am Gesetzestext geprüfte Fundstelle erlaubt den Prüfstand „geprueft“. Von Modellen genannte Fundstellen reichen nicht."@de .
+
+# Nothing else on a relation, for example no model score or answer of a single model.
+rule:relation-closed a sh:NodeShape ;
+  sh:targetClass rdf:Statement ;
+  sh:closed true ;
+  sh:ignoredProperties ( rdf:type rdf:subject rdf:predicate rdf:object mtl:expertStatus mtl:evidenceStatus mtl:curatedByProject mtl:validityMode mtl:validFrom mtl:validUntil mtl:evidence mtl:modelResult ) ;
+  sh:message "Eine Verbindung hat eine unerwartete Angabe, zum Beispiel einen Modellwert."@de .
+
+# Used by the relation rules above.
+
+rule:Evidence a sh:NodeShape ;
+  sh:property [ sh:path mtl:kind ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "authored" "model_cited" "concept_norm" ) ] ;
+  sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "\\S" ] ;
+  sh:property [ sh:path rdfs:seeAlso ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:pattern "^https://www[.]gesetze-im-internet[.]de/" ] ;
+  sh:property [ sh:path mtl:sourceCheckedOn ; sh:maxCount 1 ; sh:datatype xsd:date ] .
+
+rule:ModelResult a sh:NodeShape ;
+  sh:closed true ;
+  sh:ignoredProperties ( rdf:type ) ;
+  sh:property [ sh:path rdfs:comment ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "Modellergebnis, keine Fachprüfung und keine Wahrscheinlichkeit"@de ) ] ;
+  sh:property [ sh:path mtl:asked ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+  sh:property [ sh:path mtl:answered ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:lessThanOrEquals mtl:asked ] ;
+  sh:property [ sh:path mtl:agree ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+  sh:property [ sh:path mtl:carried ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+  sh:property [ sh:path mtl:reject ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+  sh:property [ sh:path mtl:counterProposal ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] .
+
+# No relation is also stated as a plain fact, because it would lose its status.
+rule:no-plain-facts-target a sh:NodeShape ;
+  sh:targetSubjectsOf mtl:requires, mtl:triggers, mtl:exception_to, mtl:evidence_for, mtl:identifies, mtl:part_of, mtl:broader_than, mtl:supersedes, mtl:governed_by, mtl:related_to, mtl:close_match, mtl:exact_match, skos:broader, skos:narrower, skos:related, skos:broaderTransitive, skos:narrowerTransitive, skos:semanticRelation, skos:mappingRelation, skos:exactMatch, skos:closeMatch, skos:broadMatch, skos:narrowMatch, skos:relatedMatch ;
+  sh:property rule:no-plain-facts .
+
+rule:no-plain-facts a sh:PropertyShape ;
+  sh:path [ sh:alternativePath ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:governed_by mtl:related_to mtl:close_match mtl:exact_match skos:broader skos:narrower skos:related skos:broaderTransitive skos:narrowerTransitive skos:semanticRelation skos:mappingRelation skos:exactMatch skos:closeMatch skos:broadMatch skos:narrowMatch skos:relatedMatch ) ] ;
+  sh:maxCount 0 ;
+  sh:message "Eine Verbindung steht als einfache Tatsache in der Datei. Dann fehlt ihr Fachstatus."@de .
