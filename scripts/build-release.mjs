@@ -10,7 +10,7 @@
 // from the release's own (here: empty) expert and vote files.
 
 import { createHash } from "node:crypto";
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { lstatSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { DRAFT_VOTING_POLICY, readGraphPackage, releaseRelationId, tallyRelation } from "../packages/core/dist/index.js";
@@ -33,6 +33,24 @@ const pkg = readGraphPackage(JSON.parse(readFileSync(resolve(values.package), "u
 const outDir = resolve(values.out ?? join("data", "releases", values.release));
 const sha256 = (text) => createHash("sha256").update(text).digest("hex");
 const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
+
+// The output folder is deleted before writing. Only a missing folder, an empty one, or one whose every entry is a
+// regular file listed in its own release manifest may be replaced; anything unclear is refused.
+function isReplaceable(dir) {
+  const stat = lstatSync(dir, { throwIfNoEntry: false });
+  if (!stat) return true;
+  if (!stat.isDirectory()) return false;
+  const entries = readdirSync(dir, { withFileTypes: true });
+  if (entries.length === 0) return true;
+  if (!entries.every((entry) => entry.isFile()) || !entries.some((entry) => entry.name === "manifest.json")) return false;
+  try {
+    const manifest = JSON.parse(readFileSync(join(dir, "manifest.json"), "utf8"));
+    if (manifest?.format !== "mapping-the-law-release-v1") return false;
+    return entries.every(({ name }) => name === "manifest.json" || Object.hasOwn(manifest.files, name));
+  } catch {
+    return false;
+  }
+}
 
 // --- Norm keys: "SGB II § 59" → "sgb2_59", "SGG § 66" → "sgg_66".
 const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"];
@@ -218,6 +236,10 @@ const manifest = {
   diff: diffName,
 };
 
+if (!isReplaceable(outDir)) {
+  console.error("Refusing to replace --out: it must be missing, empty or hold nothing but an earlier release.");
+  process.exit(2);
+}
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 for (const [name, text] of Object.entries(files)) writeFileSync(join(outDir, name), text);

@@ -2,7 +2,7 @@
 // Builds a release from the small example package and checks it with
 // npm run validate, including tampered copies.
 import { spawnSync } from "node:child_process";
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
@@ -59,6 +59,50 @@ describe("build-release", () => {
   it("points governed_by links to the exact norm and lists that norm", () => {
     const norms = new Set(read("norms.json").map((n) => n.key));
     for (const r of read("relations.json").filter((x) => x.p === "governed_by")) expect(norms.has(r.o.slice("norm:".length))).toBe(true);
+  });
+});
+
+describe("build-release protects the output folder", () => {
+  it("replaces an empty folder and an earlier release", () => {
+    const out = join(root, "replace");
+    mkdirSync(out);
+    expect(build(out).status).toBe(0);
+    expect(build(out).status).toBe(0);
+    expect(existsSync(join(out, "manifest.json"))).toBe(true);
+  });
+
+  it.each([
+    ["a folder with other files", (out) => {
+      mkdirSync(out);
+      writeFileSync(join(out, "keep.txt"), "keep");
+    }, "keep.txt"],
+    ["a release with an added file", (out) => {
+      cpSync(releaseDir(), out, { recursive: true });
+      writeFileSync(join(out, "keep.txt"), "keep");
+    }, "keep.txt"],
+    ["a release with an added folder", (out) => {
+      cpSync(releaseDir(), out, { recursive: true });
+      mkdirSync(join(out, "notes"));
+      writeFileSync(join(out, "notes/keep.txt"), "keep");
+    }, "notes/keep.txt"],
+    ["a folder with another manifest", (out) => {
+      mkdirSync(out);
+      writeFileSync(join(out, "manifest.json"), JSON.stringify({ format: "other", files: {} }));
+    }, "manifest.json"],
+    ["a release manifest without a file list", (out) => {
+      mkdirSync(out);
+      writeFileSync(join(out, "manifest.json"), JSON.stringify({ format: "mapping-the-law-release-v1" }));
+      writeFileSync(join(out, "keep.txt"), "keep");
+    }, "keep.txt"],
+    ["a link to a release", (out) => symlinkSync(releaseDir(), out), "manifest.json"],
+  ])("refuses %s and deletes nothing", (name, prepare, kept) => {
+    const out = join(root, name.replaceAll(" ", "-"));
+    prepare(out);
+    const before = readFileSync(join(out, kept), "utf8");
+    const result = build(out);
+    expect(result.status).toBe(2);
+    expect(result.stderr).toMatch(/Refusing to replace --out/);
+    expect(readFileSync(join(out, kept), "utf8")).toBe(before);
   });
 });
 
