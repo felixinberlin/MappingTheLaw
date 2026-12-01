@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Synthetisches LegalRuleML-1.0-Beispiel (S14).
+  Alle Kennungen (example.invalid), Fristen und Regeln sind frei erfunden.
+  Keine Aussage über reales Sozialrecht und keine Fachprüfung.
+-->
+<lrml:LegalRuleML
+  xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/"
+  xmlns:ruleml="http://ruleml.org/spec"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <lrml:LegalSources>
+    <lrml:LegalSource
+      key="src-synthetic-norm-1"
+      sameAs="https://example.invalid/norm/uebungspflicht-1" />
+  </lrml:LegalSources>
+
+  <lrml:References>
+    <lrml:Reference
+      refersTo="rel-synthetic-duty"
+      refID="https://example.invalid/relation/synthetic-duty/sha256:0000"
+      refIDSystemName="mapping-the-law-synthetic" />
+    <lrml:Reference
+      refersTo="rel-synthetic-exception"
+      refID="https://example.invalid/relation/synthetic-exception/sha256:1111"
+      refIDSystemName="mapping-the-law-synthetic" />
+  </lrml:References>
+
+  <lrml:TimeInstants>
+    <lrml:Time key="t-2026-start">
+      <ruleml:Data xsi:type="http://www.w3.org/2001/XMLSchema#date">2026-01-01</ruleml:Data>
+    </lrml:Time>
+    <lrml:Time key="t-2026-end">
+      <ruleml:Data xsi:type="http://www.w3.org/2001/XMLSchema#date">2026-12-31</ruleml:Data>
+    </lrml:Time>
+  </lrml:TimeInstants>
+
+  <lrml:TemporalCharacteristics key="tc-2026">
+    <lrml:TemporalCharacteristic key="tc-inforce">
+      <lrml:forStatus value="http://docs.oasis-open.org/legalruleml/ns/v1.0/vocab#InForce" />
+      <lrml:hasStatusDevelopment value="http://docs.oasis-open.org/legalruleml/ns/v1.0/vocab#Efficacious" />
+      <lrml:atTimeInstant keyref="#t-2026-start" />
+    </lrml:TemporalCharacteristic>
+  </lrml:TemporalCharacteristics>
+
+  <lrml:Context key="ctx-synthetic">
+    <lrml:appliesTemporalCharacteristics keyref="#tc-2026" />
+    <lrml:inScope keyref="#rule-duty" />
+    <lrml:inScope keyref="#rule-exception" />
+  </lrml:Context>
+
+  <lrml:Statements>
+    <lrml:PrescriptiveStatement key="rule-duty">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="https://example.invalid/pred/antrag-gestellt" />
+            <ruleml:Var>person</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel iri="https://example.invalid/pred/uebungsnachweis-vorlegen" />
+              <ruleml:Var>person</ruleml:Var>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+
+    <lrml:PrescriptiveStatement key="rule-exception">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="https://example.invalid/pred/nachweis-bereits-vorhanden" />
+            <ruleml:Var>person</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Permission>
+            <ruleml:Atom>
+              <ruleml:Rel iri="https://example.invalid/pred/keine-erneute-vorlage" />
+              <ruleml:Var>person</ruleml:Var>
+            </ruleml:Atom>
+          </lrml:Permission>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+
+    <lrml:OverrideStatement>
+      <lrml:Overrides over="#rule-duty" under="#rule-exception" />
+    </lrml:OverrideStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>
