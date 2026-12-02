@@ -1,0 +1,62 @@
+[
+  {
+    "context": "rel:sha256:52940cf2264213e38811e47611294335153dc600bdd0e4512d79e96e138f680f",
+    "fundstelle": "§ 39 Abs. 3 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:52940cf2264213e38811e47611294335153dc600bdd0e4512d79e96e138f680f",
+    "fundstelle": "§ 39 Abs. 2 Satz 3 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:6531bacc0f26bc3f061e0bbfe54444a88e7672cae65063588ab9e599334abe87",
+    "fundstelle": "§ 95 Abs. 2 Nr. 2 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:6531bacc0f26bc3f061e0bbfe54444a88e7672cae65063588ab9e599334abe87",
+    "fundstelle": "§ 39 Abs. 4 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:87fe5b60a0d78802cf4980eac7dbf0e2f7d4bf992f2e717696c0f984f6b0b19a",
+    "fundstelle": "§ 39 Abs. 4 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:87fe5b60a0d78802cf4980eac7dbf0e2f7d4bf992f2e717696c0f984f6b0b19a",
+    "fundstelle": "§ 39 Abs. 1 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:965a64e380cffec61f5e8650f8f8cdcc6f639a2fbca60c5b62449949d8a7ed13",
+    "fundstelle": "§ 39 Abs. 4 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:c5eeb022f14056899f78d0191b61e9f9a91b407e2ce1cf895fe4843e5894081e",
+    "fundstelle": "§ 39 Abs. 1 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:c5eeb022f14056899f78d0191b61e9f9a91b407e2ce1cf895fe4843e5894081e",
+    "fundstelle": "§ 4a Abs. 2 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:c7387b52a4f9199fc7b1cd96679f66f01a8ebef48434da8fa7ec14ba6e24ad60",
+    "fundstelle": "§ 12a Abs. 1 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:e8f3da347f8f1001712f5d47179d299ed9692fe109ed12e0db1ca868534f0504",
+    "fundstelle": "§ 39 Abs. 1 Satz 1 AufenthG",
+    "reason": "provision not found"
+  },
+  {
+    "context": "rel:sha256:e8f3da347f8f1001712f5d47179d299ed9692fe109ed12e0db1ca868534f0504",
+    "fundstelle": "§ 4a Abs. 2 Satz 1 AufenthG",
+    "reason": "provision not found"
+  }
+]

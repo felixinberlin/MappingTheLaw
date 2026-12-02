@@ -5,6 +5,7 @@
 # ///
 """Read the public graph release and discovery exports with an independent RDF parser."""
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -13,7 +14,7 @@ from urllib.parse import quote
 from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
 
 ROOT = Path(__file__).resolve().parents[3]
-RELEASE = ROOT / "data/releases/0.1.0"
+RELEASE = ROOT / os.environ.get("MTL_RELEASE", "data/releases/0.1.0")
 BASE = "https://mappingthelaw.org/"
 MTL = Namespace(BASE + "ns#")
 SCHEMA = Namespace("https://schema.org/")
@@ -44,9 +45,10 @@ def graph(data):
 
 
 relations = load("relations")
+manifest = load("manifest")
 expected_status = {row["relationId"]: row["status"] for row in load("expert-status")}
 rdf = graph(output())
-assert len(set(rdf.subjects(RDF.type, RDF.Statement))) == len(relations) == 668
+assert len(set(rdf.subjects(RDF.type, RDF.Statement))) == len(relations) == manifest["counts"]["relations"]
 for relation in relations:
     node = id_for("relation", relation["id"])
     subject = endpoint(relation["s"])
@@ -74,7 +76,7 @@ assert len(set(discovery.subjects(RDF.type, SCHEMA.Legislation))) == sum(
     bool(norm["url"] and norm["quellenstand"]) for norm in load("norms")
 )
 assert not set(discovery.subjects(RDF.type, SCHEMA.GovernmentService))
-print("RDFLib verified 668 qualified relations, their citations and statuses, and the discovery export.")
+print(f"RDFLib verified release {manifest['release']}, all {len(relations)} qualified relations, and the discovery export.")
 
 if len(sys.argv) == 2:
     archive = Graph().parse(sys.argv[1], format="json-ld")

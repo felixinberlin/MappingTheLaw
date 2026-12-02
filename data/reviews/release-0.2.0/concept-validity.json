@@ -1,0 +1,627 @@
+{
+  "source": {
+    "repository": "knowledge (private)",
+    "commit": "d8d65af",
+    "file": "content/semantic/graph/concepts.json",
+    "field": "validity"
+  },
+  "note": "Gültigkeit der Begriffe, wie sie das Wissens-Repository des Maintainers führt. Release 0.1.0 hat sie nicht übernommen. Korrekturen aus der Prüfrunde stehen in concepts.json dieses Ordners.",
+  "validity": {
+    "ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "ALG2_001": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "ANHOERUNG_MELDEVERSAEUMNIS": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "ANHOERUNG_MINDERUNG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "ANHOERUNG_PARAGRAPH_24": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "ANHOERUNG_PERSOENLICH__ROW_150": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "ANLAGE_KDU": {
+      "from": "2026-10-01",
+      "until": null
+    },
+    "APPEAL_REVIEWDOC_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "AUSSACHLICHES_ATTATT_KOSTEN": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "AUSSCHLUSSFRIST_MINDERUNG__ROW_136": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "AUSSERGEWOEHNLICHE_HAERTE__ROW_131": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "BEGUENSTIGENDER_VERWALTUNGSAKT": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "BOESGLAEUBIGKEIT_AUSSCSHLUSS_VERTRAUENSSCHUTZ": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "BUT_001": {
+      "from": "2011-01-01",
+      "until": null
+    },
+    "CONCEPT_ABLEHNUNG_BEWEISLAST": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_ADMINISTRATIVE_OFFENSE": {
+      "from": "2024-02-01",
+      "until": null
+    },
+    "CONCEPT_ALTFAELLE_WEITERBILDUNG_2025": {
+      "from": "2025-01-01",
+      "until": null
+    },
+    "CONCEPT_ANGABE_TATSACHEN": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_AUFENTHALTSTITEL_24": {
+      "from": "2022-06-01",
+      "until": null
+    },
+    "CONCEPT_AUFWENDUNGSERSETZUNG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_AUSKUNFTSVERWEIGERUNG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_BA_APPROVAL": {
+      "from": "2024-02-01",
+      "until": null
+    },
+    "CONCEPT_BETRIEBSKOSTEN_GUTHABEN": {
+      "from": "2021-01-01",
+      "until": null
+    },
+    "CONCEPT_BETRIEBSKOSTEN_NACHFORDORDERUNG": {
+      "from": "2021-01-01",
+      "until": null
+    },
+    "CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT": {
+      "from": "2022-06-01",
+      "until": null
+    },
+    "CONCEPT_BEZEICHNUNG_BEWEISMITTEL": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_BUERGERGELDBONUS_2023": {
+      "from": "2023-07-01",
+      "until": "2024-03-27"
+    },
+    "CONCEPT_CRIMINAL_LIABILITY_FRAUDULENT_PERMIT": {
+      "from": "2024-02-01",
+      "until": null
+    },
+    "CONCEPT_EINLADUNG_PRASENZ": {
+      "from": "2023-07-01",
+      "until": null
+    },
+    "CONCEPT_EMPLOYER_DUTY_TO_INFORM": {
+      "from": "2024-02-01",
+      "until": null
+    },
+    "CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG": {
+      "from": "2022-06-01",
+      "until": null
+    },
+    "CONCEPT_EZB_DECLARATION": {
+      "from": "2024-02-01",
+      "until": null
+    },
+    "CONCEPT_FIKTIONSBESCHEINIGUNG_SGB2": {
+      "from": "2022-06-01",
+      "until": null
+    },
+    "CONCEPT_GRENZEN_MITWIRKUNG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_KOOPERATIONSPLAN": {
+      "from": "2023-07-01",
+      "until": null
+    },
+    "CONCEPT_KOSTENSENKUNG_AUFFORDERUNG": {
+      "from": "2021-01-01",
+      "until": null
+    },
+    "CONCEPT_LOCAL_PRESENCE_REQUIREMENT": {
+      "from": "2023-08-08",
+      "until": null
+    },
+    "CONCEPT_LOSS_OF_BENEFIT_CLAIM": {
+      "from": "2023-08-08",
+      "until": null
+    },
+    "CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG": {
+      "from": "2023-07-01",
+      "until": null
+    },
+    "CONCEPT_NACHHOLUNG_MITWIRKUNG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_ORSTNAHE_BEREICH": {
+      "from": "2023-08-08",
+      "until": null
+    },
+    "CONCEPT_PERSOENLICHES_ERSCHEINEN": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_POTENZIALANALYSE": {
+      "from": "2023-07-01",
+      "until": null
+    },
+    "CONCEPT_PRIORITY_CHECK": {
+      "from": "2024-02-01",
+      "until": null
+    },
+    "CONCEPT_RECHTSKREISWECHSEL": {
+      "from": "2022-06-01",
+      "until": null
+    },
+    "CONCEPT_REQUEST_NON_AVAILABILITY": {
+      "from": "2023-08-08",
+      "until": null
+    },
+    "CONCEPT_RE_BERUFSUNFAEHIGKEIT_SGB6": {
+      "from": "2001-01-01",
+      "until": null
+    },
+    "CONCEPT_RE_ERWERBSMINDERUNGSRENTE_TEIL": {
+      "from": "2001-01-01",
+      "until": null
+    },
+    "CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL": {
+      "from": "2001-01-01",
+      "until": null
+    },
+    "CONCEPT_RE_QUALITAETSSICHERUNG": {
+      "from": "2003-01-01",
+      "until": null
+    },
+    "CONCEPT_RE_RENTENKLAGE_SOZIALGERICHT": {
+      "from": "1953-09-03",
+      "until": null
+    },
+    "CONCEPT_RUECKNAHME_ABLEHNUNG_SGB_X_44": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "CONCEPT_SCHLICHTUNGSVERFAHREN_ABWICKLUNG": {
+      "from": "2026-07-01",
+      "until": "2026-12-31"
+    },
+    "CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG": {
+      "from": "2016-08-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_ANTRAG_EINMONATIG_HEIZKOSTEN": {
+      "from": "2023-01-01",
+      "until": "2023-12-31"
+    },
+    "CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_AUFHEBUNG_VERSAGUNG_NACHGEHOLT": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_AUSNAHME_VORRANG_ALTERSRENTE_HIST": {
+      "from": "2023-01-01",
+      "until": "2026-12-31"
+    },
+    "CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_ERSATZW_ANTRAGSTELLUNG_JC": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_HINWEIS_VERSAGUNG_FOLGEN": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_IDENTITAETSPRUEFUNG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_APPLICATION": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_ASSURANCE_MOVE": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_COST_REDUCTION": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_DIRECT_PAYMENT": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_GRACE_PERIOD": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_HARDSHIP": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_INFO_LETTER": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_MAX_LIMIT": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_MOVE_U25": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_ONETIME_HEATING": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_RENT_DEBTS": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KD_UTILITY_DEFICIT": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_KONTOAUSZUGSPFLICHT": {
+      "from": "2021-01-12",
+      "until": null
+    },
+    "CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_RUECKNAHME_ANTRAG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_VERMOEGENSPRUEFUNG_EINMONATIG": {
+      "from": "2023-01-01",
+      "until": "2023-12-31"
+    },
+    "CONCEPT_SGB2_VERSAGUNG_ENTZIEHUNG_MITWIRKUNG": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_VERZICHT_SOZIALLEISTUNGEN": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_VORLAUFIGE_LEISTUNG": {
+      "from": "2016-08-01",
+      "until": null
+    },
+    "CONCEPT_SGB2_WOHNGELD_MORATORIUM": {
+      "from": "2023-01-01",
+      "until": "2023-06-30"
+    },
+    "CONCEPT_U25_SONDERREGELUNG": {
+      "from": "2021-01-01",
+      "until": null
+    },
+    "CONCEPT_UNTERSUCHUNGEN": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_VERSAGUNG_ENTZIEHUNG": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_VORDROCKE_EKS": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_WB_DAUER_BERUFSABSCHLUSS_2023": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_WEITERBILDUNGSGELD_2023": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "CONCEPT_WIDERSPRUCH_FORM": {
+      "from": "2023-08-01",
+      "until": null
+    },
+    "CONCEPT_WOHNSITZREGELUNG": {
+      "from": "2022-06-01",
+      "until": null
+    },
+    "CONCEPT_ZUSTAENDIGKEITSWECHSEL_SGB2_SGB3_2025": {
+      "from": "2025-01-01",
+      "until": null
+    },
+    "CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "DAUER_ENTZUG_ARBEITSVERWEIGERUNG__ROW_135": {
+      "from": "2024-03-28",
+      "until": "2026-06-30"
+    },
+    "DECISION_FICTION_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "DECISION_FINAL_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "DECISION_TEMPORARY_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "DEC_REFUSAL_SGBI_66": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "DEC_SANCTION_BREACH_SGBII_31": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "DIREKTUEBERWEISUNG_VERMIETER": {
+      "from": "2026-10-01",
+      "until": null
+    },
+    "EGV_001": {
+      "from": "2005-01-01",
+      "until": "2023-12-31"
+    },
+    "EIGENTUMSKOSTEN_ANMELDUNG": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "EINSTWEILIGER_RECHTSSCHUTZ_SGB2": {
+      "from": "2012-11-01",
+      "until": null
+    },
+    "ENERGIE_WARMWASSER_ANGABEN": {
+      "from": "2026-10-01",
+      "until": null
+    },
+    "ERMESSENSENTSCHEIDUNG_RUECKNAHME": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "HOECHSTGRENZE_MINDERUNG__ROW_130": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "KDU_001": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "KENNTNIS_DER_RECHTSFOLGEN": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "KLAGE_SGB2": {
+      "from": "2012-11-01",
+      "until": null
+    },
+    "LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG": {
+      "from": "2024-03-28",
+      "until": "2026-03-27"
+    },
+    "LEISTUNGSMINDERUNG_30_PROZENT": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS": {
+      "from": "2023-01-01",
+      "until": "2026-06-30"
+    },
+    "MEHRB_001": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "MELDEAUFFORDERUNG__ROW_210": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "MELDEVERSAEMNIS_ERSTES": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "MELDEVERSAEMNIS_WIEDERHOLT": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "MIETEKKOSTEN_ANTRAAG": {
+      "from": "2026-10-01",
+      "until": null
+    },
+    "MINDERUNGSBESCHEID_MELDEVERSAEMNIS": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "MINDERUNGSZEITRAUM_DAUER": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "NACHTRAEGLICHE_MITWIRKUNG__ROW_132": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "NACHTRAEGLICHE_MITWIRKUNG__ROW_153": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "PFLICHTVERLETZUNG_EIGENBEMUEHUNGEN__ROW_119": {
+      "from": "2023-07-01",
+      "until": null
+    },
+    "PFLICHTVERLETZUNG_MAASSNAHME": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "PFLICHTVERLETZUNG_SGB2": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "PFLICHTVERLETZUNG_SPERRZEIT_SGB_III": {
+      "from": "2017-01-01",
+      "until": null
+    },
+    "PRECLUSION_EVIDENCE_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "RECHTSFOLGENBELEHRUNG_MELDEVERSAEUMNIS": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "RECOVERY_SETTLEMENT_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "REQUEST_FINAL_DECISION_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "REQUEST_INFORMATION_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "RUECKNAHMEFRIST_DAUERWIRKUNG": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "RUECKNAHMEFRIST_EIN_JAHR": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "SCHLICHTUNGSVERFAHREN_SGB2": {
+      "from": "2023-07-01",
+      "until": "2026-06-30"
+    },
+    "SGB10_P24_ANHOERUNG_ERSTATTUNG": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "SGB10_P50_ABS3_FESTSETZUNG_VA": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "SGB10_P50_ABS4_VERJAEHRUNG": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "SONDERREGELUNG_330_SGB_III": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "SOZG_001": {
+      "from": "2005-01-01",
+      "until": null
+    },
+    "SPERRZEIT_SGB3_FESTGESTELLT": {
+      "from": "2017-01-01",
+      "until": null
+    },
+    "UEBERGANGSREGELUNG_MELDEVERSAEMNIS": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "VERPFLICHTUNG_VERWALTUNGSAKT_15A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "VERTRAUENSSCHUTZ_ABWAEGUNG": {
+      "from": "2018-12-20",
+      "until": null
+    },
+    "WARNING_PRECLUSION_SGB2_41A": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "WICHTIGER_GRUND__ROW_128": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "WICHTIGER_GRUND__ROW_182": {
+      "from": "2023-01-01",
+      "until": null
+    },
+    "WICHTIGER_GRUND__ROW_217": {
+      "from": "2026-07-01",
+      "until": null
+    },
+    "housing.kdu.mischeigentum_kredit__ROW_275": {
+      "from": "2023-07-01",
+      "until": null
+    },
+    "procedure.mitwirkung.request__ROW_263": {
+      "from": "2023-01-01",
+      "until": null
+    }
+  }
+}

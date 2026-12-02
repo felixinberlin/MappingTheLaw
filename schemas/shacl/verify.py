@@ -4,9 +4,10 @@
 # dependencies = ["pyshacl==0.40.2", "rdflib==7.6.0"]
 # ///
 """Run the SHACL rules with pySHACL, break every rule on purpose, and compare them with npm run validate."""
-from hashlib import sha256
 import json
 import logging
+import os
+from hashlib import sha256
 from pathlib import Path
 import shutil
 import subprocess
@@ -18,7 +19,7 @@ from rdflib.namespace import DCTERMS, PROV
 
 logging.getLogger("rdflib.term").setLevel(logging.CRITICAL)  # one mistake is an impossible date on purpose
 ROOT = Path(__file__).resolve().parents[2]
-RELEASE = ROOT / "data/releases/0.1.0"
+RELEASE = ROOT / os.environ.get("MTL_RELEASE", "data/releases/0.1.0")
 MTL = Namespace("https://mappingthelaw.org/ns#")
 RULE = Namespace("https://mappingthelaw.org/shapes#")
 ID = "https://mappingthelaw.org/id/"
@@ -253,13 +254,15 @@ nothing = {"one-release", "has-concepts", "has-relations"}
 assert broken_rules(Graph(), release_shapes) == nothing
 assert broken_rules(load("<https://example.invalid/a> <https://example.invalid/b> 1 ."), release_shapes) == nothing
 
-# The published release, in two formats, and its votes (none yet).
+# The selected release, in two formats, and its votes.
+manifest = json.loads((RELEASE / "manifest.json").read_text())
+count = manifest["counts"]["relations"]
 for data, kind in ((node("scripts/export-rdf.mjs", str(RELEASE)), "turtle"), (node("scripts/export-jsonld.mjs", str(RELEASE)), "json-ld")):
     graph = load(data, kind)
-    assert len(set(graph.subjects(RDF.type, RDF.Statement))) == 668
+    assert len(set(graph.subjects(RDF.type, RDF.Statement))) == count
     assert broken_rules(graph, release_shapes) == set()
 assert broken_rules(load(node("scripts/export-prov.mjs", str(RELEASE))), vote_shapes) == set()
-print("pySHACL: release 0.1.0 passes as Turtle and JSON-LD, with all 668 relations. An empty file does not.")
+print(f"pySHACL: release {manifest['release']} passes as Turtle and JSON-LD, with all {count} relations. An empty file does not.")
 
 
 # --- npm run validate must refuse the same mistakes in the JSON files.
@@ -270,7 +273,7 @@ def tampered(file, change, export=False):
         root = Path(folder)
         shutil.copytree(ROOT / "schemas", root / "schemas")
         target = root / "data/releases/0.1.0"
-        shutil.copytree(RELEASE, target)
+        shutil.copytree(ROOT / "data/releases/0.1.0", target)
         data = json.loads((target / file).read_text())
         change(data)
         (target / file).write_text(json.dumps(data))

@@ -1,0 +1,287 @@
+{
+  "sourceDate": "2026-12-02",
+  "scope": {
+    "packages": 36,
+    "relations": 58,
+    "validity": 10,
+    "definitions": 84,
+    "normLinks": 348
+  },
+  "batches": [
+    {
+      "package": "check-01.json",
+      "reviewer": "Codex (Subagent)",
+      "checks": [
+        {
+          "key": "rel:sha256:102d2e12fb08133159a92b5eed1823b18c2feaf4f3055e18d838ef987a2bbb35",
+          "choice": "offen",
+          "fundstellen": [
+            "§ 20 Abs. 1 und 3 SGB X"
+          ],
+          "note": "Absatz 1 regelt die Amtsermittlung, Absatz 3 die Entgegennahme von Anträgen. Die Voraussetzungen einer Sachablehnung oder Beweislastumkehr ergeben sich aus keiner der beiden Fassungen."
+        },
+        {
+          "key": "rel:sha256:2c33420ff1018b2b170df6ae7fa138b23d522fa546ece23676176892a2413f84",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 21 Abs. 1 Satz 2 Nr. 2 SGB X"
+          ],
+          "note": "Die Vorschrift erfasst die Einholung sachverständiger Äußerungen und bildet damit die konkretere verfahrensrechtliche Grundlage für ein Gutachten."
+        },
+        {
+          "key": "rel:sha256:fe49eb9f317d8cd708bd324b3cf315ea80d5e37950db22581ce51960fadbceb0",
+          "choice": "offen",
+          "fundstellen": [
+            "§ 20 Abs. 1 und 3 SGB X"
+          ],
+          "note": "Die allgemeine Amtsermittlung und die Pflicht zur Entgegennahme von Anträgen regeln die interne prüfärztliche Stellungnahme der Rentenversicherung nicht konkret."
+        }
+      ]
+    },
+    {
+      "package": "check-12.json",
+      "reviewer": "Codex (Subagent)",
+      "checks": [
+        {
+          "key": "CONCEPT_SGB2_KD_APPLICATION|gov|§ 37 Abs. 1 Satz 1 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 37 Abs. 1 Satz 1 SGB II"
+          ],
+          "note": "Satz 1 begründet das allgemeine Antragserfordernis. Es erfasst auch die Bedarfe für Unterkunft und Heizung."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_APPLICATION|gov|§ 37 Abs. 1 Satz 2 SGB II",
+          "choice": "bisher",
+          "fundstellen": [
+            "§ 37 Abs. 1 Satz 2 SGB II"
+          ],
+          "note": "Satz 2 regelt ausschließlich die gesondert zu beantragenden Leistungen nach § 24 Abs. 1 und 3 und § 28 Abs. 5. Für die Bedarfe nach § 22 gilt Satz 1."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_ASSURANCE_MOVE|gov|§ 22 Abs. 4 Satz 1 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 4 Satz 1 SGB II"
+          ],
+          "note": "Satz 1 bestimmt, wann und bei welchem Träger die Zusicherung zur neuen Unterkunft eingeholt werden soll."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_ASSURANCE_MOVE|gov|§ 22 Abs. 4 Satz 3 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 4 Satz 3 SGB II"
+          ],
+          "note": "Satz 3 regelt die Wirkung einer vorherigen schriftlichen Zusicherung für die Anerkennung höherer als angemessener Aufwendungen nach dem Umzug."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_COST_REDUCTION|definition",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 1a Satz 2 SGB II",
+            "§ 22 Abs. 1 Satz 9 SGB II",
+            "§ 22 Abs. 1 Satz 10 SGB II",
+            "§ 22 Abs. 1 Satz 12 SGB II"
+          ],
+          "note": "B beschreibt Mitteilung, Fortanerkennung und Ausnahme wegen Unwirtschaftlichkeit. Die Mitteilung knüpft an den abstrakt angemessenen Umfang an. Für die Fortanerkennung kommt es auf die Umstände des Einzelfalls an."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_COST_REDUCTION|gov|§ 22 Abs. 1a Satz 2 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 1a Satz 2 SGB II"
+          ],
+          "note": "Satz 2 regelt die Mitteilung und Unterrichtung bei Überschreiten des abstrakt angemessenen Umfangs."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_COST_REDUCTION|gov|§ 22 Abs. 1 Satz 10 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 1 Satz 10 SGB II"
+          ],
+          "note": "Satz 10 legt fest, dass die Karenzzeit für die Unterkunft nicht auf die Frist nach Satz 9 angerechnet wird."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_COST_REDUCTION|gov|§ 22 Abs. 1 Satz 12 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 1 Satz 12 SGB II"
+          ],
+          "note": "Satz 12 erlaubt, bei Unwirtschaftlichkeit auf eine Kostensenkung zu verzichten."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_DIRECT_PAYMENT|gov|§ 22 Abs. 7 Satz 1 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 7 Satz 1 SGB II"
+          ],
+          "note": "Satz 1 regelt ausdrücklich die Direktzahlung auf Antrag."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_DIRECT_PAYMENT|gov|§ 22 Abs. 7 Satz 2 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 7 Satz 2 SGB II"
+          ],
+          "note": "Satz 2 ordnet die Direktzahlung als Soll-Regel an, wenn die zweckentsprechende Verwendung nicht sichergestellt ist."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_GRACE_PERIOD|definition",
+          "choice": "offen",
+          "fundstellen": [
+            "§ 22 Abs. 1 Satz 2 SGB II",
+            "§ 22 Abs. 1 Satz 7 SGB II",
+            "§ 22 Abs. 1 Satz 8 SGB II"
+          ],
+          "note": "B präzisiert den Beginn und den Bezug zur Unterkunft. Beide Fassungen behandeln die Obergrenze als zwingend. Satz 7 erlaubt höhere Aufwendungen im Einzelfall und Satz 8 sieht Fälle vor, in denen die Karenzregelung nicht gilt."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_GRACE_PERIOD|gov|§ 22 Abs. 1 Satz 2 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 1 Satz 2 SGB II"
+          ],
+          "note": "Satz 2 bestimmt Beginn und Dauer der Karenzzeit ausdrücklich für die Unterkunft."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_GRACE_PERIOD|gov|§ 22 Abs. 1 Satz 6 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 22 Abs. 1 Satz 6 SGB II"
+          ],
+          "note": "Satz 6 begrenzt die Anerkennung von Unterkunftskosten auch während der Karenzzeit. Satz 7 regelt Ausnahmen."
+        },
+        {
+          "key": "CONCEPT_SGB2_KD_GRACE_PERIOD|gov|§ 65 Abs. 4 Satz 1 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 65 Abs. 4 Satz 1 SGB II"
+          ],
+          "note": "Das Übergangsrecht definiert einen Ausschluss der Karenzzeit für bestimmte Fälle, in denen zuvor nur angemessene Aufwendungen anerkannt wurden."
+        }
+      ]
+    },
+    {
+      "package": "check-30.json",
+      "reviewer": "Codex (Subagent)",
+      "checks": [
+        {
+          "key": "RUECKNAHMEFRIST_DAUERWIRKUNG|definition",
+          "choice": "offen",
+          "fundstellen": [
+            "§ 45 Abs. 2 Satz 3 Nr. 2 und Abs. 3 Sätze 1–4 SGB X"
+          ],
+          "note": "B grenzt den Anwendungsbereich genauer ein, lässt aber die wesentlich unvollständigen Angaben beim Zehnjahrestatbestand aus. A ist zu pauschal."
+        },
+        {
+          "key": "RUECKNAHMEFRIST_DAUERWIRKUNG|gov|§ 45 Abs. 3 Satz 1 SGB X",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 45 Abs. 3 Sätze 1 und 3 SGB X"
+          ],
+          "note": "Satz 1 regelt die Zweijahresfrist unmittelbar. Satz 3 ergänzt die Zehnjahresfrist für bestimmte Fälle."
+        },
+        {
+          "key": "RUECKNAHMEFRIST_EIN_JAHR|gov|§ 45 Abs. 4 Satz 2 SGB X",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 45 Abs. 4 Satz 2 SGB X"
+          ],
+          "note": "Satz 2 setzt die Einjahresfrist ab Kenntnis der Tatsachen fest, die eine Rücknahme für die Vergangenheit rechtfertigen."
+        }
+      ]
+    },
+    {
+      "package": "check-36.json",
+      "reviewer": "Codex",
+      "checks": [
+        {
+          "key": "CONCEPT_ORSTNAHE_BEREICH|definition",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 7b Abs. 1 Satz 2–4 SGB II",
+            "§ 13 Abs. 3 Satz 1 SGB II"
+          ],
+          "note": "Die Fassung beschreibt den gesetzlichen Maßstab für Erreichbarkeit, die möglichen Ziele und das grenznahe Ausland. Für die konkrete Wegezeit verweist sie auf die Verordnungsebene."
+        },
+        {
+          "key": "CONCEPT_ORSTNAHE_BEREICH|gov|§ 7b Abs. 1 Satz 3 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 7b Abs. 1 Satz 3 SGB II"
+          ],
+          "note": "Der Satz definiert, wann ein Aufenthalt im näheren Bereich vorliegt."
+        },
+        {
+          "key": "CONCEPT_ORSTNAHE_BEREICH|gov|§ 13 Abs. 3 Satz 1 SGB II",
+          "choice": "bisher",
+          "fundstellen": [
+            "§ 7b Abs. 1 Satz 3 SGB II",
+            "§ 13 Abs. 3 Satz 1 SGB II"
+          ],
+          "note": "Die Vorschrift ermächtigt zum Erlass näherer Bestimmungen. Die materielle Definition des Bereichs steht in § 7b Abs. 1 Satz 3 SGB II."
+        },
+        {
+          "key": "CONCEPT_PERSOENLICHES_ERSCHEINEN|definition",
+          "choice": "offen",
+          "fundstellen": [
+            "§ 61 SGB I",
+            "§ 59 SGB II",
+            "§ 309 Abs. 1 Satz 1 SGB III"
+          ],
+          "note": "§ 61 SGB I regelt eine Mitwirkungsobliegenheit auf Verlangen des zuständigen Leistungsträgers. A bezeichnet sie pauschal als Pflicht, B beschreibt nur die Aufforderung und verengt sie auf das Jobcenter. Die Meldepflicht ist gesondert geregelt."
+        },
+        {
+          "key": "CONCEPT_PERSOENLICHES_ERSCHEINEN|gov|§ 61 Satz 1 SGB I",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 61 SGB I"
+          ],
+          "note": "Diese Norm regelt das persönliche Erscheinen auf Verlangen des Sozialleistungsträgers unmittelbar."
+        },
+        {
+          "key": "CONCEPT_PERSOENLICHES_ERSCHEINEN|gov|§ 59 Satz 1 SGB II",
+          "choice": "bisher",
+          "fundstellen": [
+            "§ 61 SGB I",
+            "§ 59 SGB II",
+            "§ 309 Abs. 1 Satz 1 SGB III"
+          ],
+          "note": "§ 59 SGB II verweist auf die eigenständige Meldepflicht. Der unmittelbare Anker für die hier beschriebene Mitwirkung ist § 61 SGB I."
+        },
+        {
+          "key": "CONCEPT_POTENZIALANALYSE|definition",
+          "choice": "offen",
+          "fundstellen": [
+            "§ 15 Abs. 1 Satz 1 und Abs. 2 Satz 1 SGB II"
+          ],
+          "note": "B bildet den Inhalt der Analyse und den Zusammenhang mit dem Kooperationsplan genauer ab, sollte aber die Soll-Formulierung der Norm wiedergeben. A zählt Rehabilitationsbedarfe zum Inhalt, obwohl Satz 1 sie nicht eigens nennt."
+        },
+        {
+          "key": "CONCEPT_POTENZIALANALYSE|gov|§ 15 Abs. 1 Satz 1 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 15 Abs. 1 Satz 1 SGB II"
+          ],
+          "note": "Die Vorschrift benennt und beschreibt die Potenzialanalyse ausdrücklich. Dieser Satz ist die genaue Fundstelle innerhalb des bereits verknüpften Paragraphen."
+        },
+        {
+          "key": "CONCEPT_RECHTSFOLGENBELEHRUNG|gov|§ 31 Abs. 1 Satz 1 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 31 Abs. 1 Satz 1 SGB II"
+          ],
+          "note": "Die schriftliche Belehrung oder Kenntnis der Rechtsfolgen steht ausdrücklich als Voraussetzung im Satz."
+        },
+        {
+          "key": "CONCEPT_RECHTSFOLGENBELEHRUNG|gov|§ 32 Abs. 1 Satz 1 SGB II",
+          "choice": "vorschlag",
+          "fundstellen": [
+            "§ 32 Abs. 1 Satz 1 SGB II"
+          ],
+          "note": "Die schriftliche Belehrung oder Kenntnis der Rechtsfolgen steht ausdrücklich in der Regelung zum Meldeversäumnis."
+        }
+      ]
+    }
+  ]
+}
