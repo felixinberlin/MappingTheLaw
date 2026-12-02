@@ -33,6 +33,8 @@ Wer die gespeicherten XML-Archive hat, kann den Release separat reproduzieren. D
 
 ## Eine kleine Modellprüfung fortsetzen
 
+Wer eine konkrete Änderung beitragen möchte, findet eine Issue-Vorlage, ein ausführbares lokales Beispiel und den Weg in den nächsten Release unter [Graph weiterentwickeln](graph-weiterentwickeln.md).
+
 - Mit einer konkreten Frage beginnen, etwa welcher Absatz eine Normzuordnung trägt. Release, IDs und Quellenstand festhalten. In [review.json](../data/releases/0.2.0/review.json) steht, was übernommen wurde. Die Eingaben `relations.json` und `concepts.json` im [Prüfordner](../data/reviews/release-0.2.0/) enthalten auch Vorschläge, die auf eine Gegenprobe warten. Bei Normzuordnungen lässt sich zuerst prüfen, ob der Abschnitt bereits verlinkt ist.
 - Für parallele Arbeit eignen sich zwei kurze Aufträge zugleich, je drei bis fünf Fälle zu demselben Thema. Für jede Aufgabe die bestehende und die vorgeschlagene Fassung als A/B zeigen. Den Lösungsschlüssel erst nach der Antwort zur Zuordnung verwenden. Die [Promptvorlage](agent-prompts.md#current-graph-review-prompt) lässt sich direkt übernehmen.
 - Je Fall Schlüssel, Entscheidung, Fundstelle, Quellenstand und Begründung speichern. `offen` ist ein Ergebnis, wenn der Gesetzestext die Wahl nicht trägt. Ein Wortlauttreffer zeigt die Fundstelle. Die Begründung muss erklären, wie sie zur Aussage passt und welche Ausnahmen fehlen könnten.

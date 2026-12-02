@@ -2,7 +2,7 @@
 
 ## Current graph review prompt
 
-Use the [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen) before choosing a task. The original implementation waves below are retained for context.
+Use the [graph contribution guide](graph-weiterentwickeln.md) and [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen) before choosing a task. The original implementation waves below are retained for context.
 
 ```text
 Review only the supplied cases from one topic, three to five per task. Read

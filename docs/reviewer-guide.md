@@ -2,6 +2,8 @@
 
 Dieser Leitfaden richtet sich an Fachleute aus Sozialberatung, Anwaltschaft, Wissenschaft und Verwaltung. Die Demo zeigt den Ablauf zum Kennenlernen. Der Graph wurde von Sprachmodellen erarbeitet und vom Projekt gesichtet. Eine fachliche Prüfung steht noch aus.
 
+Einen belegten Hinweis können Sie auch ohne Formular beitragen. Die [Anleitung zur Weiterentwicklung](graph-weiterentwickeln.md) enthält eine Vorlage und zeigt, wie ein Hinweis in die nächste Datenfassung gelangt.
+
 ## In fünf Minuten einsteigen
 
 1. **Verbindung öffnen.** Eine Verbindung ist eine Aussage zwischen zwei Begriffen oder zwischen einem Begriff und einer Norm. Bei „Versagung wegen fehlender Mitwirkung erfordert schriftlichen Hinweis“ ist „erfordert“ die Beziehungsart. Achten Sie auch auf die Richtung der Aussage.

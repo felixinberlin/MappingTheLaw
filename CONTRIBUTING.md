@@ -6,6 +6,8 @@ Code, offene Austauschformate und [Daten-Release 0.2.0](data/releases/0.2.0/) st
 
 Bitte beachte den [Verhaltenskodex](CODE_OF_CONDUCT.md).
 
+Für den Weg vom Fundstellenhinweis bis in den nächsten Release gibt es eine [Anleitung mit Vorlage und lokalem Beispiel](docs/graph-weiterentwickeln.md).
+
 ## Grundregeln für alle Beiträge
 
 1. **Keine echten Falldaten.** Reiche niemals echte Namen, Anschriften, Kundennummern, BG-Nummern, Aktenzeichen oder echte Behördenschreiben ein, auch nicht geschwärzt. Beispiele sind immer synthetisch. Ist dir das versehentlich passiert, melde es vertraulich (siehe [SECURITY.md](SECURITY.md)).

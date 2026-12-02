@@ -4,6 +4,7 @@
 | --- | --- |
 | [vision.md](vision.md) | Problem, Idee, erste Domäne, Zielgruppen, Abgrenzung |
 | [graph-ausprobieren.md](graph-ausprobieren.md) | Explorer, Downloads, lokaler Nachbau und kleine Prüfpakete für Folgesitzungen |
+| [graph-weiterentwickeln.md](graph-weiterentwickeln.md) | Korrektur begründen, lokal testen, Menschen und Modelle einbinden und zum nächsten Release beitragen |
 | [data-model.md](data-model.md) | Glossar: Begriff, Norm, Verbindung, Beziehungsart, Beleg, Modellbewertung, Sichtung, Fachstimme, Fachstatus, Release; warum es kein Feld „Wahrheit“ gibt |
 | [model-method.md](model-method.md) | Wie die Modellbewertungen entstanden sind: Agenten, Konsensrunde, gewichtete Fassung, Schwächen |
 | [roadmap.md](roadmap.md) | [Stand und nächste Schritte](roadmap.md#stand-und-nächste-schritte), Rechte an den Quellen, Meilensteine M1–M9 (mit M2b) und Strang F mit Beispielen, offene Entscheidungen E1–E26, Definition of Done |
