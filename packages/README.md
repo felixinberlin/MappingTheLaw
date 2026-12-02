@@ -15,6 +15,7 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | check or export your own concepts | [`skos`](skos/README.md): start with the great pancake dispute |
 | write any RDF graph | [`rdf`](rdf/README.md) |
 | read a federal law as XML and find a citation in it | [`legaldocml`](legaldocml/README.md), then [`eli`](eli/README.md) |
+| check a citation or quote against the statute text of gesetze-im-internet.de | [`gii`](gii/README.md) |
 | parse NeuRIS API payloads, article HTML, and court normenkette links | [`neuris`](neuris/README.md) |
 | link FIM services to norms | [`fim`](fim/README.md) |
 | record links to another vocabulary | [`term-links`](term-links/README.md) |
@@ -48,6 +49,7 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | [`release-rdf`](release-rdf/README.md) | A release as RDF, with a vocabulary for its terms | `open-data`, `package-text`, `rdf` |
 | [`skos`](skos/README.md) | Your own concepts as SKOS, with checked labels | `rdf` |
 | [`legaldocml`](legaldocml/README.md) | Reads German LegalDocML.de 1.9 XML | – |
+| [`gii`](gii/README.md) | Reads the statute XML of gesetze-im-internet.de: paragraphs, Absätze, sentences, quotes | – |
 | [`eli`](eli/README.md) | Finds citations in a parsed law | `core`, `legaldocml` |
 | [`neuris`](neuris/README.md) | Pure offline NeuRIS allowlist, Hydra, article HTML, and normenkette helpers | – |
 | [`fim`](fim/README.md) | Links FIM services to norms | `core` |

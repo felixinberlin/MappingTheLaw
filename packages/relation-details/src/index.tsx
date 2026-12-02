@@ -119,6 +119,12 @@ function NormList({ norms, hrefs }: { norms: PackageNorm[]; hrefs?: GraphHrefs |
             {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
           </span>
           {hrefs?.norms(norm).map(({ label, href }) => <SeeInGraph key={href} href={href} name={label} />)}
+          {norm.quote && (
+            <details class="norm-wording">
+              <summary>Wortlaut<span class="visually-hidden"> von {norm.citation}</span></summary>
+              <blockquote>{norm.quote}</blockquote>
+            </details>
+          )}
         </li>
       ))}
     </ul>
@@ -136,7 +142,9 @@ function EvidenceFact({ rel }: { rel: PackageRelation }) {
     <>
       {authored.length > 0 && (
         <>
-          <p class="sublabel">Geprüft</p>
+          <p class="sublabel">
+            Am Gesetzestext abgeglichen <span class="muted">(Wortlaut an der Fundstelle gefunden; keine Fachprüfung)</span>
+          </p>
           <EvidenceList items={authored} />
         </>
       )}
@@ -159,7 +167,7 @@ function EvidenceList({ items }: { items: NonNullable<PackageRelation["evidence"
   return (
     <ul class="norms">
       {items.map((item) => (
-        <li key={item.fundstelle}>
+        <li key={`${item.kind}|${item.fundstelle}|${item.note ?? ""}`}>
           {item.url ? (
             <a href={item.url} target="_blank" rel="noopener noreferrer">
               {item.fundstelle}
@@ -169,6 +177,7 @@ function EvidenceList({ items }: { items: NonNullable<PackageRelation["evidence"
             <span>{item.fundstelle}</span>
           )}{" "}
           <span class="muted">{item.quellenstand ? `Quellenstand ${formatDate(item.quellenstand)}` : "Quellenstand nicht erfasst"}</span>
+          {item.note && <blockquote class="evidence-note">{item.note}</blockquote>}
         </li>
       ))}
     </ul>

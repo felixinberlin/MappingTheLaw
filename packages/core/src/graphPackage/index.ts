@@ -41,6 +41,8 @@ export interface PackageEvidence {
   fundstelle: string;
   url: string | null;
   quellenstand: string | null;
+  /** The project's note on the citation, e.g. the quoted wording that was found at this provision. */
+  note?: string;
 }
 
 export interface PackageRelation {
@@ -95,6 +97,8 @@ export interface PackageNorm {
   url: string | null;
   /** Day the norm text was compared with the official source; null if unknown. */
   checkedAt: string | null;
+  /** Wording of the norm from the official source, when the package carries it. */
+  quote?: string;
 }
 
 export interface GraphPackage {
@@ -266,7 +270,7 @@ export interface ReleaseFiles {
   /** `rights: "not-cleared"` marks a local build. Viewers may show it. Exports must refuse it. */
   manifest: { release: string; knownAt: string; domain: string; rights?: string };
   concepts: { id: string; label: string; definition: string | null }[];
-  norms: { key: string; fundstelle: string; title?: string; url: string | null; quellenstand: string | null }[];
+  norms: { key: string; fundstelle: string; title?: string; url: string | null; quellenstand: string | null; quote?: string }[];
   relations: {
     id: string;
     legacyId?: string;
@@ -274,7 +278,7 @@ export interface ReleaseFiles {
     p: string;
     o: string;
     applicability: Applicability;
-    evidence: { kind?: PackageEvidence["kind"]; fundstelle: string; url?: string | null; quellenstand: string | null }[];
+    evidence: { kind?: PackageEvidence["kind"]; fundstelle: string; url?: string | null; quellenstand: string | null; note?: string }[];
     evidenceStatus: "geprueft" | "ausstehend";
     curation?: { by: "maintainer" };
   }[];
@@ -317,7 +321,7 @@ export function releaseToPackage(release: ReleaseFiles): GraphPackage {
       p: r.p,
       o: bare(r.o),
       ...common,
-      evidence: r.evidence.map((e) => ({ kind: e.kind ?? "authored", fundstelle: e.fundstelle, url: e.url ?? null, quellenstand: e.quellenstand })),
+      evidence: r.evidence.map((e) => ({ kind: e.kind ?? "authored", fundstelle: e.fundstelle, url: e.url ?? null, quellenstand: e.quellenstand, ...(e.note ? { note: e.note } : {}) })),
       evidenceStatus: r.evidenceStatus,
     });
   }
@@ -338,6 +342,7 @@ export function releaseToPackage(release: ReleaseFiles): GraphPackage {
       title: n.title ?? null,
       url: n.url,
       checkedAt: n.quellenstand,
+      ...(n.quote ? { quote: n.quote } : {}),
     })),
     relations,
     normLinks,

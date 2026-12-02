@@ -78,3 +78,16 @@
 .see-in-graph:hover {
   background: var(--color-accent-soft);
 }
+
+.norm-wording summary {
+  cursor: pointer;
+}
+
+.norm-wording blockquote,
+.evidence-note {
+  margin: 0.25rem 0 0.5rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid currentColor;
+  opacity: 0.85;
+  white-space: pre-wrap;
+}

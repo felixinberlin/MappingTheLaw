@@ -29,3 +29,18 @@ describe("relation facts", () => {
     expect(text).toContain("Zeitraum nicht erfasst");
   });
 });
+
+describe("a citation found in the statute text", () => {
+  const checked: PackageRelation = {
+    ...relation,
+    evidence: [{ kind: "authored", fundstelle: "§ 60 Abs. 1 Satz 1 SGB I", url: "https://www.gesetze-im-internet.de/sgb_1/__60.html", quellenstand: "2026-12-02", note: "„Wer Sozialleistungen beantragt oder erhält“" }],
+  };
+  const text = renderToString(<RelationFacts graph={{ ...graph, relations: [checked] }} relation={checked} />).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  it("shows the quote and never calls the match an expert review", () => {
+    expect(text).toContain("Am Gesetzestext abgeglichen");
+    expect(text).toContain("keine Fachprüfung");
+    expect(text).toContain("„Wer Sozialleistungen beantragt oder erhält“");
+    expect(text).not.toMatch(/\bGeprüft\b/);
+    expect(text).toContain("Kein geprüfter Beleg");
+  });
+});
