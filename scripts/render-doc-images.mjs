@@ -194,7 +194,7 @@ function renderStatementAnatomy() {
   <text x="1002" y="460" font-size="11.5" fill="#1d2a44">Grund und verweist auf Beratungsstellen.</text>
 
   <!-- Bottom caption -->
-  <text x="36" y="540" font-size="12.5" fill="#55607a">Mapping the Law · Prinzipien des Kerns (@mappingthelaw/core) · Stand Release 0.1.0: alle 668 Verbindungen stehen ehrlich auf „● offen“ (noch 0 Fachstimmen).</text>
+  <text x="36" y="540" font-size="12.5" fill="#55607a">Mapping the Law · Prinzipien des Kerns (@mappingthelaw/core) · Release 0.2.0: alle 666 Verbindungen fachlich offen · 0 Fachstimmen</text>
 </svg>
 `;
 }
@@ -419,7 +419,7 @@ function renderHorizonRoadmap() {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="hor-title hor-desc" font-family="${esc(FONT)}">
   <title id="hor-title">Mapping the Law · Vom offenen Fundament zur gemeinsamen öffentlichen Infrastruktur</title>
-  <desc id="hor-desc">Drei Ausbaustufen: Heute stehen der deterministische Kern, Release 0.1.0, Explorer, Referenzanwendung und offene Austauschformate bereit. Im nächsten Schritt prüfen Fachleute aus Beratung, Anwaltschaft und Wissenschaft Themenpakete. Daraus wächst eine offene Wissensinfrastruktur für unabhängige soziale Anwendungen.</desc>
+  <desc id="hor-desc">Drei Ausbaustufen: Heute stehen der deterministische Kern, Release 0.2.0, Explorer, Referenzanwendung und offene Austauschformate bereit. Im nächsten Schritt prüfen Fachleute aus Beratung, Anwaltschaft und Wissenschaft Themenpakete. Daraus wächst eine offene Wissensinfrastruktur für unabhängige soziale Anwendungen.</desc>
   <defs>
     <marker id="arr-step" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto">
       <path d="M 0 0.8 L 9.5 5 L 0 9.2 z" fill="#1f5fa8"/>
@@ -441,8 +441,8 @@ function renderHorizonRoadmap() {
   <text x="52" y="162" font-size="13" font-weight="700" fill="#1f5fa8">✓ Deterministischer Kern (Apache-2.0)</text>
   <text x="52" y="181" font-size="12" fill="#3b465c">Offline lauffähig, ohne Cloud-Konto, ohne KI-Zwang.</text>
 
-  <text x="52" y="211" font-size="13" font-weight="700" fill="#1f5fa8">✓ Daten-Release 0.1.0 (CC BY 4.0)</text>
-  <text x="52" y="230" font-size="12" fill="#3b465c">262 Begriffe · 186 Normen · 668 Verbindungen</text>
+  <text x="52" y="211" font-size="13" font-weight="700" fill="#1f5fa8">✓ Daten-Release 0.2.0 (CC BY 4.0)</text>
+  <text x="52" y="230" font-size="12" fill="#3b465c">268 Begriffe · 244 Normen · 666 Verbindungen</text>
   <text x="52" y="247" font-size="12" fill="#3b465c">rund um SGB II, SGB I, SGB X, SGB III und SGG.</text>
 
   <text x="52" y="277" font-size="13" font-weight="700" fill="#1f5fa8">✓ Explorer, Stimmformular &amp; Referenz-App</text>
@@ -453,7 +453,7 @@ function renderHorizonRoadmap() {
   <text x="52" y="362" font-size="12" fill="#3b465c">SPARQL, PROV-O, Neo4j/Cypher und DCAT-AP.de.</text>
 
   <rect x="52" y="382" width="336" height="40" rx="8" fill="#fff4e0" stroke="#dfbe82" stroke-width="1"/>
-  <text x="220" y="406" font-size="11.5" font-weight="700" text-anchor="middle" fill="#945700">Stand heute: 0 Fachstimmen · alle 668 „offen“</text>
+  <text x="220" y="406" font-size="11.5" font-weight="700" text-anchor="middle" fill="#945700">0 Fachstimmen · alle 666 fachlich offen</text>
 
   <!-- Arrow 1 -> 2 -->
   <line x1="408" y1="266" x2="444" y2="266" stroke="#1f5fa8" stroke-width="2.25" marker-end="url(#arr-step)"/>
@@ -477,7 +477,7 @@ function renderHorizonRoadmap() {
   <text x="472" y="330" font-size="12" fill="#3b465c">automatische Hinweise, wenn sich ein Gesetz ändert.</text>
 
   <rect x="472" y="382" width="336" height="40" rx="8" fill="#f6f2e9" stroke="#d5ccb8" stroke-width="1"/>
-  <text x="640" y="407" font-size="12" font-weight="600" text-anchor="middle" fill="#1d2a44">Ziel: erster externer Einwand bis Release 0.2.0</text>
+  <text x="640" y="407" font-size="12" font-weight="600" text-anchor="middle" fill="#1d2a44">Ziel: erster externer Einwand bis in einen Release</text>
 
   <!-- Arrow 2 -> 3 -->
   <line x1="828" y1="266" x2="864" y2="266" stroke="#1f5fa8" stroke-width="2.25" marker-end="url(#arr-step)"/>

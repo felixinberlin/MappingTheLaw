@@ -1,6 +1,6 @@
 # Oberfläche
 
-> **Stand: 01.12.2026.** Leitlinien für die gemeinsame Website aus Demo (`/`), Graph-Explorer (`/explorer/`) und statischer Referenzanwendung (`/reference/`). Die Statusregeln stehen in [expert-voting.md](expert-voting.md), die Meilensteine in der [Roadmap](roadmap.md).
+> **Stand: 02.12.2026.** Leitlinien für die gemeinsame Website aus Demo (`/`), Graph-Explorer (`/explorer/`) und statischer Referenzanwendung (`/reference/`). Die Statusregeln stehen in [expert-voting.md](expert-voting.md), die Meilensteine in der [Roadmap](roadmap.md).
 
 ## Grundsätze
 
@@ -91,6 +91,10 @@ Das Prüfpaket gibt es auch als Diagramm. Es wird aus denselben Daten erzeugt wi
 Bildfolge und Video: `npm run frames -w @mappingthelaw/demo` schreibt jeden Schritt als SVG, ohne Browser. Vier davon stehen im README; ein Test hält sie mit den Daten gleich. Aus allen Schritten entsteht mit `ffmpeg` ein kurzes Video (Befehl in [AGENTS.md](../AGENTS.md)); das Video bleibt außerhalb von Git. Echte Zeitpunkte könnten später aus einer dokumentierten Versionsgeschichte kommen.
 
 Verbinden mehrere Verbindungen dasselbe Begriffspaar, verlaufen sie als nebeneinanderliegende Bögen mit getrennten Beschriftungen. Bekannte Grenze: Bei vielen sich kreuzenden Linien bleibt das Diagramm dicht; die Liste ist dann die besser lesbare Ansicht.
+
+## Release 0.2.0 im Explorer
+
+Die Ansicht zeigt die Fassung und ihren Quellenstand. Die Normansicht bietet den gespeicherten Wortlaut zum Aufklappen. Belege an Normzuordnungen sind in der Verbindungsansicht verfügbar.
 
 ## Später
 

@@ -1,6 +1,6 @@
 # Working in Mapping the Law
 
-Guide for coding agents and humans. Read [README.md](README.md) and [docs/vision.md](docs/vision.md) first.
+Guide for coding agents and humans. Read [README.md](README.md) and [docs/vision.md](docs/vision.md) first. Use [Graph ausprobieren](docs/graph-ausprobieren.md) for the published graph, offline checks, and review handoff.
 
 ## Public repository
 
@@ -69,6 +69,7 @@ Node 24 or newer (`.nvmrc`), npm workspaces. Versions are pinned exactly (`.npmr
 | `npm run typecheck` | build the packages, then check the types of the root files and every workspace, several at once |
 | `npm test` | Vitest, once, offline |
 | `npm run build` | build every workspace (the demo into `apps/demo/dist`) |
+| `node scripts/statute-check.mjs --gii <XML folder> --release data/releases/0.2.0` | check stored statute addresses offline after building the packages |
 | `npm run validate` | schema examples behave as named; data files match their schemas (part of `check`) |
 | `npm run check` | build the packages once, then typecheck, tests, validate and build. Stops at the first failure and shows how long each step took. Run it before every commit and before every merge into `future-main`. |
 | `npm run fim` | FIM on this computer; lists its commands ([guide](docs/integrations/fim.md#auf-dem-eigenen-rechner-arbeiten)). `codelist` uses the network. **Agents never run `services`:** the FIM Portal excludes them. |

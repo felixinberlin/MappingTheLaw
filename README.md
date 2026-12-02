@@ -6,9 +6,9 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen im deutschen Soz
 
 *English:* **Mapping the Law** is open civic infrastructure for German social law (`SGB II`, `SGB I`, `SGB X`, `SGB III`, `SGG`). Instead of burying legal assumptions in app code or trusting opaque AI answers, it models atomic statements between legal concepts and statutory norms, keeps LLM drafts strictly separate from human specialist review, preserves minority objections with mandatory citations, and publishes reproducible open releases (`CC BY 4.0` / `Apache-2.0`) that tell downstream tools both **what applies** and **when to abstain**.
 
-**[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.1.0](data/releases/0.1.0/)** · **[Dokumentation](docs/README.md)**
+**[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.2.0 herunterladen](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/)** · **[Dokumentation](docs/README.md)**
 
-> **Ehrlicher Stand (01.12.2026):** Das technische Fundament, die Prüf- und Enthaltungsregeln, der interaktive Explorer und [Release 0.1.0](data/releases/0.1.0/) (**262 Begriffe · 186 Normen · 668 Verbindungen**) sind veröffentlicht. Den heutigen Graphen haben Sprachmodelle erarbeitet und das Projekt gesichtet — **geprüfte Stimmen von Fachleuten gibt es noch nicht (`0` von `668`)**. Deshalb steht jede Verbindung im Release sichtbar auf `● offen`, und die Referenzanwendung enthält sich automatisch. Das Stimmformular lässt sich bereits im Browser ausprobieren; der nächste Meilenstein ist die erste echte fachliche Prüfrunde ([Stand und offene Aufgaben](#wo-wir-stehen-und-was-noch-offen-ist)).
+> **Release 0.2.0 (02.12.2026)** enthält 268 Begriffe, 244 Normen und 666 Verbindungen. 591 Verbindungen tragen ein maschinell im amtlichen Gesetzestext wiedergefundenes Zitat. Alle 666 stehen fachlich auf „offen“. Die Referenzanwendung enthält sich bei der Mitwirkungsfrage. [Was sich verbessert hat](data/reviews/release-0.2.0/README.md) · [Graph lokal ausprobieren](docs/graph-ausprobieren.md)
 
 ---
 
@@ -29,7 +29,7 @@ Wer einen Bescheid vom Jobcenter erhält, mit einer Frist ringt oder in einer Be
 
 ### 1. Nachbarschaft im Explorer: *Widerspruch gegen einen Verwaltungsakt*
 
-Im [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) lässt sich der gesamte Release `0.1.0` durchsuchen, nach Stichtag und Beziehungsart filtern und rund um jeden Begriff oder Paragraphen erkunden — wahlweise als interaktive Karte oder als barrierearme Liste für Tastatur und Screenreader.
+Im [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) lässt sich der gesamte Release `0.2.0` durchsuchen, nach Stichtag und Beziehungsart filtern und rund um jeden Begriff oder Paragraphen erkunden — wahlweise als interaktive Karte oder als barrierearme Liste für Tastatur und Screenreader.
 
 ![Echte Nachbarschaft aus Release 0.1.0 rund um „Widerspruch gegen einen Verwaltungsakt“ mit 17 direkten Verbindungen](docs/images/explorer-widerspruch.svg)
 
@@ -55,7 +55,7 @@ Die Werkzeuge, Datenformate und Schutzregeln dieses Repositories sind gebaut. Je
 
 ### Was mit einem Netzwerk aus Fachleuten und Partnern möglich wird
 
-- **Prüfbare Qualität in überschaubarer Zeit:** Niemand muss hunderte Paragraphen am Stück durcharbeiten. Ein Prüfpaket von 15 Verbindungen dauert rund 45 Minuten ([Leitfaden für Prüfende](docs/reviewer-guide.md)). Schon mit **zehn Freiwilligen** (je rund 2,5 Stunden im Monat) lassen sich alle **89 Stellen im Graphen, an denen Sprachmodelle uneinig waren**, innerhalb eines Quartals aus mehreren fachlichen Rollen prüfen ([Rechenbeispiel in Strang F](docs/roadmap.md#strang-f-freiwillige-fachleute)).
+- **Prüfbare Qualität in überschaubarer Zeit:** Niemand muss hunderte Paragraphen am Stück durcharbeiten. Ein Prüfpaket von 15 Verbindungen dauert rund 45 Minuten ([Leitfaden für Prüfende](docs/reviewer-guide.md)). Schon mit **zehn Freiwilligen** (je rund 2,5 Stunden im Monat) lässt sich ein Prüfpaket in der Größenordnung der **89 markierten Stellen aus 0.1.0** innerhalb eines Quartals aus mehreren fachlichen Rollen prüfen ([Rechenbeispiel in Strang F](docs/roadmap.md#strang-f-freiwillige-fachleute)).
 - **Sichtbare Streitstände statt falscher Eindeutigkeit:** Im Sozialrecht gibt es Auslegungsspielräume, Ermessen und Ausnahmen. Ein einzelner mit Fundstelle belegter Einwand verhindert den Status „bestätigt“ und hält die Stelle als `◐ strittig` sichtbar — niemand wird still überstimmt ([Fachabstimmung](docs/expert-voting.md)).
 - **Gezielte Pflege bei Gesetzesänderungen:** Über amtliche Kennungen (`ELI` und `LegalDocML.de`) erkennt das System geänderte Paragraphenfassungen und markiert genau die betroffenen Verbindungen und Fachstimmen als `↻ veraltet`, statt ganze Anwendungen im Blindflug veralten zu lassen.
 - **Ein gemeinsames Fundament für viele Werkzeuge:** Beratungsstellen-Leitfäden, verständliche Bescheid-Erklärer, Fristen- und Verfahrenswegweiser, Verknüpfungen zu Verwaltungsleistungen ([FIM](docs/integrations/fim.md)) und wissenschaftliche Auswertungen können denselben versionierten Release einbinden — offline, nachvollziehbar und zu gleichen Bedingungen für alle.
@@ -68,10 +68,10 @@ Transparenz gehört zum Kern des Projekts: Alles, was bereits geprüft läuft, u
 
 | Bereich | Heute vorhanden | Offen für die nächsten Schritte |
 | --- | --- | --- |
-| **Graph & Belege** | [Release 0.1.0](data/releases/0.1.0/) mit 262 Begriffen, 186 Normen und 668 Verbindungen (`CC BY 4.0`); Modellzählungen und Sichtung sauber getrennt | Redaktionell gegen den amtlichen Gesetzestext geprüfte Einzelbelege je Verbindung (beginnend mit `§§ 60–67 SGB I`), Rechteprüfung weiterer Quellbestände (`M8`, `E8`) |
+| **Graph & Belege** | [Release 0.2.0](data/releases/0.2.0/) mit amtlichem Wortlaut, Zitatabgleich, Modellprüfungen und maschinenlesbarem Diff (`CC BY 4.0`) | Redaktionell gegen den amtlichen Gesetzestext geprüfte Einzelbelege je Verbindung (beginnend mit `§§ 60–67 SGB I`), Rechteprüfung weiterer Quellbestände (`M8`, `E8`) |
 | **Fachprüfung & Gemeinschaft** | Deterministische Status- und Quorumregeln (`@mappingthelaw/core`), Stimmformular in Demo & Explorer, [Prüfleitfaden](docs/reviewer-guide.md) mit Übungsfällen | Rechtlich geprüfter Einwilligungstext (`E6`), vertraulicher Übergabeweg für Stimmdateien (`E14`), verbindliches Quorum (`E5`), Gewinnung der ersten Prüfenden ([Strang F](docs/roadmap.md#strang-f-freiwillige-fachleute)) |
 | **Oberflächen & Nachnutzung** | [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/), [Demo](https://felixinberlin.github.io/MappingTheLaw/), statische [Referenzanwendung](apps/reference/) mit `shouldAbstain()`, wiederverwendbare Pakete ([packages/README.md](packages/README.md)) | Formular für `governed_by`-Normzuordnungen, Blind-Modus ohne sichtbare Modellwerte für unabhängige Stichproben (`E23`), automatisierte Browser- und Screenreader-Prüfungen (`M6`, `E24`) |
-| **Amtliche Quellen & Standards** | Offline-Parser und Prüfer für `LegalDocML.de` / `ELI` (71/186 SGB-II-Normen im lokalen Pilot), 3 freigegebene `FIM`-Beispiele, geprüfte Exporte für JSON-LD, CSV, RDF/SHACL, SPARQL, PROV-O, Cypher, CPSV-AP/CCCEV, DCAT-AP.de und OpenAPI | Gespeicherte amtliche XML-Fassungen weiterer Bücher (`SGB I`, `SGB X`), Rechteklärung für den vollständigen `FIM`-Katalog (`E25`), signierter Release-Tag `data-v0.1.0` (`E7`) |
+| **Amtliche Quellen & Standards** | Offline-Parser und Prüfer für `LegalDocML.de` / `ELI` (71/186 SGB-II-Normen im lokalen Pilot), 3 freigegebene `FIM`-Beispiele, geprüfte Exporte für JSON-LD, CSV, RDF/SHACL, SPARQL, PROV-O, Cypher, CPSV-AP/CCCEV, DCAT-AP.de und OpenAPI | LegalDocML.de-Fassungsverläufe weiterer Bücher (`SGB I`, `SGB X`), Rechteklärung für den vollständigen `FIM`-Katalog (`E25`), signierter Release-Tag `data-v0.1.0` (`E7`) |
 
 ---
 
@@ -96,11 +96,11 @@ Das Projekt besteht aus kleinen, zyklenfreien Paketen ohne versteckte Abhängigk
 | --- | --- |
 | [`packages/core`](packages/core/README.md) | Datenfreier Kern: Graphmodell, Status- und Abstimmungsregeln, `shouldAbstain`, Zitationsparser (`§ 59 SGB II i. V. m. …`), Stichtagsabfrage, Drift-Erkennung und Sprachprüfung |
 | [`schemas/`](schemas/README.md) | Offenes Austauschformat in JSON Schema Draft 2020-12 (Begriffe, Normen, Verbindungen, Belege, Modellbewertungen, Fachstimmen, Register, Release-Manifest) |
-| [`data/`](data/README.md) | Versionierte Graph-Releases ([`0.1.0`](data/releases/0.1.0/)) und drei geprüfte Beispiele für Verknüpfungen mit Verwaltungsleistungen ([`fim-beispiele.json`](data/links/fim-beispiele.json)) |
-| [`apps/explorer`](apps/explorer/) | Interaktiver Graph-Explorer für alle 668 Verbindungen mit Suche, Stichtagsfilter, barrierearmer Liste und Stimmformular zum Ausprobieren |
+| [`data/`](data/README.md) | Versionierte Graph-Releases für [`0.2.0`](data/releases/0.2.0/) und [`0.1.0`](data/releases/0.1.0/) und drei geprüfte Beispiele für Verknüpfungen mit Verwaltungsleistungen ([`fim-beispiele.json`](data/links/fim-beispiele.json)) |
+| [`apps/explorer`](apps/explorer/) | Interaktiver Graph-Explorer für alle 666 Verbindungen mit Suche, Stichtagsfilter, barrierearmer Liste und Stimmformular zum Ausprobieren |
 | [`apps/demo`](apps/demo/) | Einstiegsseite, Prüfpaket „Mitwirkung“ als Liste und Wachstumsdiagramm, eigene Graphdateien lokal öffnen, interaktiver Standards-Durchlauf |
 | [`apps/reference`](apps/reference/) | Statische Referenzanwendung ohne JavaScript: liest nur einen Release und zeigt, wie sich eine Anwendung bei unbestätigtem Status enthält |
-| [`packages/graph-viewer`](packages/graph-viewer/README.md) u. a. | Wiederverwendbare Preact-Bausteine für Graph-Ansicht, Layout, Verbindungsdetails und Stimmformular ([alle 28 Pakete im Überblick](packages/README.md)) |
+| [`packages/graph-viewer`](packages/graph-viewer/README.md) u. a. | Wiederverwendbare Preact-Bausteine für Graph-Ansicht, Layout, Verbindungsdetails und Stimmformular ([alle Pakete im Überblick](packages/README.md)) |
 
 ### Offene Standards und Anschlussfähigkeit
 
@@ -130,7 +130,7 @@ npm run walkthrough    # synthetischer End-to-End-Durchlauf über Stimmformular 
 npm run check          # Paket-Build, Typprüfung, Offline-Tests, Schema-Validierung und Site-Build
 ```
 
-Die lokale Adresse steht in der Ausgabe (normalerweise `http://localhost:5173`). Wie einzelne Pakete in eigenen Projekten eingebunden werden, beschreibt [`packages/README.md`](packages/README.md).
+Die lokale Adresse steht in der Ausgabe (normalerweise `http://localhost:5173`). Beispiele, Exportbefehle und den Ablauf für Folgesitzungen zeigt [Graph ausprobieren](docs/graph-ausprobieren.md). Wie einzelne Pakete in eigenen Projekten eingebunden werden, beschreibt [`packages/README.md`](packages/README.md).
 
 ---
 

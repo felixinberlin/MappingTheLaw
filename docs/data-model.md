@@ -2,7 +2,7 @@
 
 > **Stand: 01.12.2026.** Ein Glossar, damit Fachleute, Entwicklerinnen und Coding-Agenten dieselben Wörter benutzen. Es erklärt, was die Dinge bedeuten und wo sie heute stehen. Das formale Austauschformat liegt in [`schemas/`](../schemas/README.md) ([Roadmap M1](roadmap.md#m1-werkzeug-und-austauschformat)) und wird mit `npm run validate` gegen alle Beispiele und Releases geprüft.
 
-Jeder Eintrag sagt, wo der Begriff **heute** vorkommt: im veröffentlichten [Release 0.1.0](../data/releases/0.1.0/) (Datenstand 23.11.2026), im Ausgangsbestand, im Explorer (`apps/explorer`), in der Demo (`apps/demo`) oder bisher erst im Schemaentwurf.
+Jeder Eintrag sagt, wo der Begriff **heute** vorkommt: im veröffentlichten [Release 0.2.0](../data/releases/0.2.0/) (Datenstand 02.12.2026), im Ausgangsbestand, im Explorer (`apps/explorer`), in der Demo (`apps/demo`) oder bisher erst im Schemaentwurf.
 
 ## Überblick
 
@@ -29,7 +29,7 @@ Ein Rechtsbegriff, ein Dokument oder ein Verfahrensschritt, z. B. „Versagung /
 { "id": "DEC_REFUSAL_SGBI_66", "label": "Versagung / Entziehung", "definition": "…", "paragraphs": ["66"] }
 ```
 
-Heute: Release 0.1.0 und Explorer (262 Begriffe im aktiven Graphen), Ausgangsbestand (386 Begriffe insgesamt), Demo-Prüfpaket „Mitwirkung“ (18).
+Heute: Release 0.2.0 und Explorer (268 Begriffe). Für 154 Begriffe enthält die Release-Datei eine Gültigkeitsangabe, Ausgangsbestand (386 Begriffe insgesamt), Demo-Prüfpaket „Mitwirkung“ (18).
 
 ### Norm
 
@@ -39,7 +39,7 @@ Eine gesetzliche Vorschrift mit amtlichem Link und **Quellenstand**, dem Tag, an
 { "paragraph": "66", "citation": "§ 66 Abs. 1, 3 SGB I", "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html", "checkedAt": "2026-10-16" }
 ```
 
-Heute: Release 0.1.0 und Explorer (186 Normen, `eli: "unresolved"`, im lokalen SGB-II-Pilot 71 von 186 auf amtliches XML abgebildet), Demo-Prüfpaket „Mitwirkung“ (9).
+Heute: Release 0.2.0 und Explorer (244 Normen mit Gesetzeswortlaut und `eli: "unresolved"`). Der ältere LegalDocML.de-Pilot bezog sich auf 0.1.0, Demo-Prüfpaket „Mitwirkung“ (9).
 
 ### Verbindung (relation)
 
@@ -51,7 +51,7 @@ Eine Aussage aus drei Teilen: Begriff **s** steht in **Beziehung p** zu **o**. S
 
 Als Satz: „Versagung / Entziehung“ setzt „Aufforderung zur Mitwirkung“ voraus.
 
-Heute: Release 0.1.0 und Explorer (668 Verbindungen: 429 zwischen Begriffen und 239 `governed_by`-Zuordnungen zu Normen), Demo-Prüfpaket „Mitwirkung“ (25 zwischen Begriffen + 18 Normzuordnungen).
+Heute: Release 0.2.0 und Explorer (666 Verbindungen: 408 zwischen Begriffen und 258 `governed_by`-Zuordnungen zu Normen), Demo-Prüfpaket „Mitwirkung“ (25 zwischen Begriffen + 18 Normzuordnungen).
 
 ### Beziehungsart (predicate)
 
@@ -86,7 +86,7 @@ Seit wann und bis wann eine Verbindung gilt. Formen im Ausgangsbestand: `atempor
 
 Fundstelle und Quellenstand **für genau diese Verbindung**, etwa „§ 66 Abs. 3 SGB I, Quellenstand 23.11.2026“. Jeder fachliche Einwand braucht einen Beleg.
 
-Heute: **redaktionell noch offen.** Release 0.1.0 führt je Verbindung vorläufige Quellenhinweise (`model_cited` bei 234 Verbindungen, sonst `concept_norm` der beteiligten Begriffe), alle ausdrücklich mit `evidenceStatus: "ausstehend"` gekennzeichnet. Handgeprüfte Belege direkt aus dem amtlichen Gesetzestext entstehen schrittweise je Prüfpaket ([Roadmap M5](roadmap.md#m5-erster-beispiel-release)). Das ist zusammen mit der ausstehenden Fachprüfung die wichtigste inhaltliche Aufgabe.
+Heute: **redaktionell noch offen.** Release 0.2.0 enthält maschinell abgeglichene Zitate zu 591 Verbindungen. Release 0.1.0 führt vorläufige Quellenhinweise (`model_cited` bei 234 Verbindungen, sonst `concept_norm` der beteiligten Begriffe), alle ausdrücklich mit `evidenceStatus: "ausstehend"` gekennzeichnet. Handgeprüfte Belege direkt aus dem amtlichen Gesetzestext entstehen schrittweise je Prüfpaket ([Roadmap M5](roadmap.md#m5-erster-beispiel-release)). Das ist zusammen mit der ausstehenden Fachprüfung die wichtigste inhaltliche Aufgabe.
 
 ### Modellbewertung (model assessment)
 
@@ -112,13 +112,13 @@ Eine geprüfte Person aus Sozialberatung, Anwaltschaft, Wissenschaft oder Verwal
 
 Die Einschätzung einer Fachperson zu einer Verbindung: stimmt so, stimmt nur eingeschränkt, stimmt nicht, andere Beziehung, Enthaltung. Jeder Einwand braucht einen Beleg. Die Stimme hält den Digest der Verbindung fest; ändert sich die Verbindung, ist die Stimme veraltet.
 
-Heute: Schema (`schemas/expert-vote.schema.json`), Statusregeln, Digest, Speicherprüfung und Reihenfolge aus der Git-Historie im Kern (`packages/core`, `npm run votes:check`); wiederverwendbares Stimmformular (`@mappingthelaw/vote-form`) in Demo und Explorer sowie kopfloser Entwurfsgenerator (`@mappingthelaw/vote-form/draft`). Echte Stimmen gibt es noch nicht (`expert-votes.json` in Release 0.1.0 ist leer).
+Heute: Schema (`schemas/expert-vote.schema.json`), Statusregeln, Digest, Speicherprüfung und Reihenfolge aus der Git-Historie im Kern (`packages/core`, `npm run votes:check`); wiederverwendbares Stimmformular (`@mappingthelaw/vote-form`) in Demo und Explorer sowie kopfloser Entwurfsgenerator (`@mappingthelaw/vote-form/draft`). Echte Stimmen gibt es noch nicht (`expert-votes.json` ist in beiden Releases leer).
 
 ### Fachstatus (expert status)
 
 **Berechnet** aus den gültigen, aktuellen Stimmen geprüfter Fachleute: offen, strittig, fachlich bestätigt, fachlich abgelehnt, Korrektur vorgeschlagen. Nie von Hand gesetzt.
 
-Heute: berechnet im Kern (`tallyRelation`) und abgeleitet in `expert-status.json` jedes Releases; Anwendungen wie `apps/reference` fragen `shouldAbstain` und zeigen eine Aussage nur bei einer aktuellen Bestätigung genau dieser Fassung. In Release 0.1.0 stehen alle 668 Verbindungen auf „offen“.
+Heute: berechnet im Kern (`tallyRelation`) und abgeleitet in `expert-status.json` jedes Releases; Anwendungen wie `apps/reference` fragen `shouldAbstain` und zeigen eine Aussage nur bei einer aktuellen Bestätigung genau dieser Fassung. In Release 0.2.0 stehen alle 666 Verbindungen auf „offen“.
 
 ### Prüfprotokoll (trust ledger)
 
@@ -130,7 +130,7 @@ Eine Auswahl von Verbindungen zu einem Thema, die Fachleute in einem Durchgang p
 
 ### Release
 
-Ein versionierter, veröffentlichter Stand aller Daten mit Prüfsummen, Änderungsprotokoll und abgeleitetem Fachstatus. Anwendungen binden einen festen Release ein. Heute: [Release 0.1.0](../data/releases/0.1.0/) ist veröffentlicht (`schemas/release-manifest.schema.json`), samt Exporten nach JSON-LD, CSV, RDF/Turtle/N-Triples, Neo4j/Cypher, DCAT-AP.de und PROV-O (`@mappingthelaw/prov`, `npm run export:prov`).
+Ein versionierter, veröffentlichter Stand aller Daten mit Prüfsummen, Änderungsprotokoll und abgeleitetem Fachstatus. Anwendungen binden einen festen Release ein. Heute: [Release 0.2.0](../data/releases/0.2.0/) ist veröffentlicht (`schemas/release-manifest.schema.json`), samt Exporten nach JSON-LD, CSV, RDF/Turtle/N-Triples, Neo4j/Cypher, DCAT-AP.de und PROV-O (`@mappingthelaw/prov`, `npm run export:prov`).
 
 ## Warum es kein Feld „Wahrheit“ gibt
 

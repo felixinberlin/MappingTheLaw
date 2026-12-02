@@ -3,11 +3,14 @@
 | Dokument | Inhalt |
 | --- | --- |
 | [vision.md](vision.md) | Problem, Idee, erste Domäne, Zielgruppen, Abgrenzung |
+| [graph-ausprobieren.md](graph-ausprobieren.md) | Explorer, Downloads, lokaler Nachbau und kleine Prüfpakete für Folgesitzungen |
 | [data-model.md](data-model.md) | Glossar: Begriff, Norm, Verbindung, Beziehungsart, Beleg, Modellbewertung, Sichtung, Fachstimme, Fachstatus, Release; warum es kein Feld „Wahrheit“ gibt |
 | [model-method.md](model-method.md) | Wie die Modellbewertungen entstanden sind: Agenten, Konsensrunde, gewichtete Fassung, Schwächen |
 | [roadmap.md](roadmap.md) | [Stand und nächste Schritte](roadmap.md#stand-und-nächste-schritte), Rechte an den Quellen, Meilensteine M1–M9 (mit M2b) und Strang F mit Beispielen, offene Entscheidungen E1–E26, Definition of Done |
+| [agent-prompts.md](agent-prompts.md) | Vorlage für kleine Modellprüfungen und archivierte Entwicklungsaufträge |
 | [expert-voting.md](expert-voting.md) | Fachabstimmung: Ablauf, Statusregeln, Datenformat, Datenschutz, Sicherheit (Entwurf) |
 | [reviewer-guide.md](reviewer-guide.md) | Einstieg für freiwillige Fachleute mit Übungseinwänden und amtlichen Fundstellen |
+| [integrations.md](integrations.md) | Überblick über die Standards und Datendownloads |
 | [integrations/fim.md](integrations/fim.md) | FIM: Nutzen für den Graphen, Funktionsweise, drei Beispiele, Grenzen und Anleitung für die Kommandozeile |
 | [integrations/zuordnungen-sssom.md](integrations/zuordnungen-sssom.md) | Begriffs-Zuordnungen als SSSOM 1.0 TSV (`@mappingthelaw/term-links`) |
 | [integrations/eli-legaldocml.md](integrations/eli-legaldocml.md) | ELI, LegalDocML.de-XML-Parser, Fassungsvergleich und reine NeuRIS-Helfer |

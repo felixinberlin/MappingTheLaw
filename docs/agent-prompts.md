@@ -1,6 +1,21 @@
-# Prompts for parallel agents
+# Prompts for graph and development sessions
 
-> **Draft, 28.11.2026.** Work orders for coding agents that work on [roadmap](roadmap.md) milestones at the same time. Each prompt is self-contained: paste the [shared preamble](#shared-preamble) and one task prompt into a fresh agent session.
+## Current graph review prompt
+
+Use the [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen) before choosing a task. The original implementation waves below are retained for context.
+
+```text
+Review only the supplied cases from one topic, three to five per task. Read
+the saved statute wording and compare options A and B before seeing the key.
+For each case return its key, A/B/offen, citation, source date, and one short
+reason. Choose offen if neither option follows from the source. Save the
+completed batch promptly. This is model review. Leave human votes and public
+release files to the integrating session. Spawn no further agents.
+```
+
+## Historical implementation waves
+
+> **Archived plan, 28.11.2026.** Work orders for coding agents that work on [roadmap](roadmap.md) milestones at the same time. Each prompt is self-contained: paste the [shared preamble](#shared-preamble) and one task prompt into a fresh agent session.
 
 ## How to use
 

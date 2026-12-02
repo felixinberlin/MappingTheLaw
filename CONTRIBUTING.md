@@ -2,7 +2,7 @@
 
 Willkommen sind zwei Arten von Beiträgen: **fachliche Prüfung** (Sozialberatung, Sozialrecht) und **technische Weiterentwicklung** (Code, Schemas, Validierung, Dokumentation).
 
-Code, offene Austauschformate und der erste Daten-Release ([0.1.0](data/releases/0.1.0/)) sind da; eine menschliche Fachprüfung steht noch aus. Am meisten helfen derzeit Hinweise auf ungenaue Verbindungen, fehlende Voraussetzungen oder präzisere amtliche Fundstellen. Was als Nächstes ansteht, zeigt die Übersicht in der [README](README.md#wo-wir-stehen-und-was-noch-offen-ist) und im Detail die [Roadmap](docs/roadmap.md#stand-und-nächste-schritte).
+Code, offene Austauschformate und [Daten-Release 0.2.0](data/releases/0.2.0/) stehen bereit. Eine menschliche Fachprüfung steht noch aus. [Graph ausprobieren](docs/graph-ausprobieren.md) zeigt den Einstieg. Am meisten helfen derzeit Hinweise auf ungenaue Verbindungen, fehlende Voraussetzungen oder präzisere amtliche Fundstellen. Was als Nächstes ansteht, zeigt die Übersicht in der [README](README.md#wo-wir-stehen-und-was-noch-offen-ist) und im Detail die [Roadmap](docs/roadmap.md#stand-und-nächste-schritte).
 
 Bitte beachte den [Verhaltenskodex](CODE_OF_CONDUCT.md).
 

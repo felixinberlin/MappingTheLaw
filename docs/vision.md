@@ -41,7 +41,7 @@ Die Grundsicherung für Arbeitsuchende (SGB II) mit den angrenzenden Regeln aus 
 
 ## Was gemeinsam daraus wachsen kann
 
-Das technische Fundament steht offen bereit: Datenmodell, Prüf- und Enthaltungsregeln, ein erster vollständiger Entwurfs-Release (`0.1.0`), interaktive Ansichten und anschlussfähige Austauschformate. Der entscheidende nächste Schritt ist sozial und fachlich, nicht rein technisch.
+Das technische Fundament steht offen bereit: Datenmodell, Prüf- und Enthaltungsregeln, versionierte Entwurfs-Releases bis [`0.2.0`](../data/releases/0.2.0/), interaktive Ansichten und anschlussfähige Austauschformate. Der entscheidende nächste Schritt ist sozial und fachlich, nicht rein technisch.
 
 Wenn Beratungsstellen, Erwerbsloseninitiativen, Fachanwältinnen und Fachanwälte, Law Clinics und Forschungseinrichtungen kleine Themenpakete gegenlesen, entsteht Stück für Stück ein öffentlicher Wissensstamm, den kein einzelnes Team allein pflegen müsste:
 

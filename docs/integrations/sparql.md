@@ -20,6 +20,8 @@ Fünf SPARQL-1.1-Abfragen liegen im Ordner [`queries/`](../../queries/README.md)
 
 `uv run queries/verify.py` prüft alle fünf Abfragen mit **RDFLib 7.6.0** identisch gegen Turtle und JSON-LD, bestätigt den Fachstatus in jeder Antwort und prüft zwei Gegenproben (geänderter Fachstatus und direktes Tripel ohne `rdf:Statement`).
 
+Für Release 0.2.0 vergleicht `MTL_RELEASE=data/releases/0.2.0 uv run queries/verify.py` die Ergebnisse beider Exporte. Die Tabelle und die Beispiele in der Demo bleiben auf 0.1.0 festgelegt.
+
 ## Grenzen
 
 Jede Abfrage liest beschriebene Aussagen (`rdf:Statement`) statt direkter Kanten und nennt den Fachstatus. Modellergebnisse bleiben getrennt. Wir schreiben keine eigene Abfragesprache und planen keinen öffentlichen Abfragedienst.

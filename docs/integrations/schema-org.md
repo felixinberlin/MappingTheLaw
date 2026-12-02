@@ -18,4 +18,4 @@ Ein Begriff ist nicht automatisch eine Verwaltungsleistung: Eine Frist oder ein 
 
 ## Nächster Schritt
 
-Prüfen, ob eine Suchmaschine die Angaben liest. Die Datenseite für Release 0.1.0 bindet dieselben Metadaten ein wie der Download `dataset.json`. Am 30.11.2026 stimmten beide veröffentlichten Dateien mit dem Build überein.
+Prüfen, ob eine Suchmaschine die Angaben liest. Die Datenseiten für 0.1.0 und 0.2.0 binden dieselben Metadaten ein wie der jeweilige Download `dataset.json`. Am 30.11.2026 stimmten beide veröffentlichten Dateien mit dem Build überein.

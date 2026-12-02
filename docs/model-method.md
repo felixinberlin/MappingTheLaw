@@ -2,6 +2,8 @@
 
 > **Stand: 28.11.2026, Daten aus dem Ausgangsbestand mit knownAt 23.11.2026.** Diese Seite beschreibt, was Fachleute vor sich haben, wenn sie eine Verbindung prüfen: einen Entwurf aus Runden mit Sprachmodell-Agenten. **Übereinstimmung von Modellen ist keine Fachprüfung.** Sie zeigt, wo eine Prüfung wahrscheinlich schnell geht und wo sie am meisten bringt.
 
+Diese Seite dokumentiert die ursprüngliche Modellbewertung für 0.1.0. Die [Prüfrunden für 0.2.0](../data/reviews/release-0.2.0/README.md) ergänzen den Gesetzesabgleich und die Entscheidungen der Gegenproben.
+
 Die veröffentlichten Bewertungen beruhen auf einem mit festem Stand ausgewerteten Satz von Modellrunden. Begriffe wie „Verbindung“ und „Modellbewertung“ erklärt das [Datenmodell](data-model.md).
 
 ## Kurz gesagt
@@ -53,7 +55,7 @@ Der Wert 0,8 für `ALMOST_TRUE` ist eine feste Marke, **keine Wahrscheinlichkeit
 
 ### 2. Die gewichtete Fassung
 
-Der Graph, den Mapping the Law zeigt, folgt dem Profil `agents-best-sharp` (eines von acht Profilen im Ausgangsbestand). Es rechnet alle Stimmen gewichtet zusammen:
+Die Ausgangsfassung für Release 0.1.0 folgt dem Profil `agents-best-sharp` (eines von acht Profilen im Ausgangsbestand). Es rechnet alle Stimmen gewichtet zusammen:
 
 - **Gewicht eines Agenten** = Stärke × Aktualität × Abschlag bei gleichem Anbieter × Faktor. Stärke: Stufe 1 = 1, Stufe 2 = 1,5, Stufe 3 = 2. Aktualität: die älteste Runde zählt 0,8, die neueste 1,2. Zwei Agenten desselben Anbieters zählen nicht als zwei unabhängige Meinungen (Abschlag 0,75). Die Gewichte liegen damit zwischen 0,9 (luna-agent) und 2,29 (studio-agent).
 - **Sicherheit:** „hoch“ zählt voll, „mittel“ 0,8, „niedrig“ 0,5.

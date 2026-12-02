@@ -12,11 +12,11 @@ Andere Graphwerkzeuge können den Release ohne eigenen Adapter lesen. RDF ist au
 
 | Befehl | Ausgabe |
 | --- | --- |
-| `npm run --silent export:rdf -- data/releases/0.1.0` | Graph als Turtle |
-| `npm run --silent export:rdf -- data/releases/0.1.0 --format ntriples` | Graph als N-Triples |
+| `npm run --silent export:rdf -- data/releases/0.2.0` | Graph als Turtle |
+| `npm run --silent export:rdf -- data/releases/0.2.0 --format ntriples` | Graph als N-Triples |
 | `npm run --silent export:rdf -- --vocabulary` | Vokabular als Turtle |
 
-Vor der ersten Ausführung die Pakete mit `npm run build:packages` bauen. `uv run packages/release-rdf/test/verify-rdf.py` prüft die Ausgaben danach mit RDFLib 7.6.0:
+Vor der ersten Ausführung die Pakete mit `npm run build:packages` bauen. `uv run packages/release-rdf/test/verify-rdf.py` prüft die Ausgaben für 0.1.0 danach mit RDFLib 7.6.0:
 
 - JSON-LD, Turtle und N-Triples enthalten denselben Graphen (je 17.447 Tripel). Verglichen werden die Graphen, weil namenlose Knoten in jedem Format anders heißen können.
 - Alle 668 Verbindungen haben genau einen Fachstatus. Keine steht zusätzlich als direkte Aussage im Graphen.
@@ -25,7 +25,7 @@ Vor der ersten Ausführung die Pakete mit `npm run build:packages` bauen. `uv ru
 
 JSON-LD und PROV-O verwenden jetzt dieselbe Adresse für `mtl:`: `https://mappingthelaw.org/ns#`. SSSOM nutzt das Kürzel `mtl:` weiterhin für Kennungen unter `https://mappingthelaw.org/id/`. Die vollständigen Adressen unterscheiden sich.
 
-Die Downloads stehen auf der Datenseite und unter `#standards/s6`. Die OpenAPI-Datei beschreibt weiterhin nur die beiden JSON-Downloads.
+Die Downloads stehen auf der Datenseite und unter `#standards/s6`. Die OpenAPI-Datei beschreibt Graph und Datensatzbeschreibung im JSON-Format.
 
 ## Grenzen
 
@@ -36,4 +36,4 @@ Die Downloads stehen auf der Datenseite und unter `#standards/s6`. Die OpenAPI-D
 
 ## Nächster Schritt
 
-Mit SHACL den Aufbau der RDF-Ausgabe prüfen (S7).
+Der [SHACL-Prüflauf](shacl.md) prüft 0.2.0 als Turtle und JSON-LD.

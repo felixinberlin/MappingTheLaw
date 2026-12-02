@@ -35,7 +35,7 @@ Die Regeln prüfen unter anderem:
 Nach `npm run build:packages` prüft `uv run schemas/shacl/verify.py` die Regeln mit pySHACL 0.40.2 und RDFLib 7.6.0:
 
 - Die Regeldateien sind gültiges SHACL.
-- Release 0.1.0 hält als Turtle und als JSON-LD alle Regeln ein. Er enthält noch keine Stimmen. Die Regeln für Stimmen werden deshalb mit erfundenen Stimmen geprüft.
+- Release 0.1.0 und 0.2.0 halten als Turtle und als JSON-LD alle Regeln ein. Für 0.2.0 beim Aufruf `MTL_RELEASE=data/releases/0.2.0` setzen. Beide Releases haben leere Stimmdateien. Die Regeln für Stimmen werden deshalb mit erfundenen Stimmen geprüft.
 - **Jede Regel wird absichtlich verletzt.** Alle 73 Fehler werden gefunden, und keine unbeteiligte Regel schlägt an.
 - **Eine leere oder fremde Datei wird abgelehnt.** Ohne eigene Regeln dafür käme sie durch, weil es nichts zu prüfen gibt.
 - Neun dieser Fehler haben wir auch in die JSON-Dateien eingebaut. `npm run validate` lehnt sie ebenfalls ab.

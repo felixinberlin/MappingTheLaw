@@ -1,6 +1,6 @@
 # JSON-LD
 
-> Stand 30.11.2026 · [Standardsplan (Englisch)](../standards-plan.md)
+> Stand 02.12.2026 · [Standardsplan (Englisch)](../standards-plan.md)
 
 ## Was es dem Graphen bringt
 
@@ -8,7 +8,7 @@ Dieselbe Datei lässt sich als gewöhnliches JSON lesen und mit anderen offenen 
 
 ## Stand
 
-Der Export in `packages/open-data` lässt sich über `npm run --silent export:jsonld -- data/releases/0.1.0` lokal ausführen. RDFLib liest alle 668 Verbindungen mit Richtung, Fachstatus und Belegdatum. Den Prüflauf startet `uv run packages/open-data/test/verify-jsonld.py` nach dem Paket-Build.
+Der Export in `packages/open-data` lässt sich über `npm run --silent export:jsonld -- data/releases/0.2.0` lokal ausführen. RDFLib liest alle 666 Verbindungen mit Richtung, Fachstatus und Belegdatum. Den Prüflauf startet `MTL_RELEASE=data/releases/0.2.0 uv run packages/open-data/test/verify-jsonld.py` nach dem Paket-Build.
 
 Wie die JSON-Standards an einer Verbindung zusammenspielen, zeigt die Demo unter `#standards/json`.
 

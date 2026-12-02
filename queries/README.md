@@ -1,4 +1,4 @@
-# SPARQL-Abfragen zu Release 0.1.0
+# SPARQL-Abfragen für Graph-Releases
 
 Geprüfte SPARQL-1.1-Abfragen auf den RDF-Export von Mapping the Law (`graph.ttl` und `graph.json`).
 
@@ -22,9 +22,10 @@ Geprüfte SPARQL-1.1-Abfragen auf den RDF-Export von Mapping the Law (`graph.ttl
 
 ```sh
 uv run queries/verify.py
+MTL_RELEASE=data/releases/0.2.0 uv run queries/verify.py
 ```
 
-Das Skript prüft mit **RDFLib 7.6.0** offline beide Formate (`graph.ttl` aus `scripts/export-rdf.mjs` und `graph.json` aus `scripts/export-jsonld.mjs`), vergleicht alle Ergebnismengen auf Gleichheit, prüft die erwarteten Zeilenzahlen und ersten Treffer gegen `expected-0.1.0.json` und bestätigt über absichtliche Gegenproben:
+Das Skript prüft mit **RDFLib 7.6.0** offline beide Formate (`graph.ttl` aus `scripts/export-rdf.mjs` und `graph.json` aus `scripts/export-jsonld.mjs`), vergleicht alle Ergebnismengen auf Gleichheit, prüft die aktuellen Statuszählungen gegen die Quelldateien und hält 0.1.0 zusätzlich gegen die erwarteten Ergebnisse in `expected-0.1.0.json` und bestätigt über absichtliche Gegenproben:
 
 1. Eine geänderte `mtl:expertStatus`-Aussage verschiebt die Zählung in `status-summary.rq` und entfernt die Verbindung aus `unreviewed-by-norm.rq`.
 2. Ein direktes Tripel ohne `rdf:Statement` wird von keiner Abfrage zurückgegeben.

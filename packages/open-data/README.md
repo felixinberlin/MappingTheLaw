@@ -37,6 +37,8 @@ console.log(releaseToCypher(release));
 | `releaseToCypher` | Neo4j Cypher | `Concept` and `Norm` uniqueness constraints, idempotent `MERGE` statements, `expertStatus`, `evidenceStatus`, `curatedByProject`, validity, and optional `modelScore` |
 | `dcatCatalog` | DCAT-AP.de 3.0 JSON-LD | Catalogue, dataset and distribution metadata with CC BY 4.0 licence, byte sizes and SHA-256 checksums (`dcatde:contributorID` intentionally omitted) |
 
+The browser downloads and current release checks are described in [Graph ausprobieren](../../docs/graph-ausprobieren.md). Use the canonical release files for statute wording and the model review transcript.
+
 ## Limits and recorded losses (Cypher)
 
 - **Cypher keeps** every relation's `id`, direction, `expertStatus`, `evidenceStatus`, `curatedByProject`, `validityMode`, `validFrom`, `validUntil`, and `modelScore`.

@@ -4,17 +4,11 @@ Datenstand 2. Dezember 2026. Dieser Entwurf erweitert Release 0.1.0 um die
 Brennstoffbeschaffung und um getrennte Prüfwege für Anlieferung, einmaliges
 Einlagern und wiederkehrende persönliche Hilfe. Die Aussagen sind fachlich offen.
 
-Im lokalen Explorer auf **Prüfgraph Brennholz öffnen** klicken. Der Link öffnet
-den Brennstoffbegriff mit seinen Verbindungen. Über die Suche sind auch
-*Einlagern*, *Holztragen* und *Härtefall-Mehrbedarf* erreichbar.
+Release 0.2.0 übernimmt Teile dieses Entwurfs. Im veröffentlichten Explorer lässt
+sich der [Brennstoffbegriff](https://felixinberlin.github.io/MappingTheLaw/explorer/#concept=CONCEPT_SGB2_KD_ONETIME_HEATING) öffnen.
 
-```sh
-npm run dev:explorer
-```
-
-Für den Produktiv-Build steht der Entwurf als lokal importierbare Datei zur
-Verfügung. Nach `npm run build:packages` die Datei erzeugen und im Explorer unter
-**Graph laden** öffnen.
+Für einen Vergleich mit dem ursprünglichen Prüfgraphen nach `npm run build:packages`
+die Datei erzeugen und im Explorer unter **Eigenen Graphen laden** öffnen.
 
 ```sh
 node scripts/brennholz-review.ts > /tmp/brennholz-pruefgraph.json

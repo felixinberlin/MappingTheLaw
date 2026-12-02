@@ -8,7 +8,7 @@ Ein Format, um geprüfte Regeln mit Ausnahmen und Geltungszeit auszutauschen.
 
 ## Stand
 
-Die fachlichen Voraussetzungen, Abbruchgründe und Elementzuordnungen sind in [Kriterien für LegalRuleML-Regeln](../notes/s14-legalruleml-rules.md) beschrieben; ein wohlgeformtes synthetisches OASIS-LegalRuleML-1.0-Beispiel liegt unter [`fixtures/legalruleml/synthetic-example.lrml.xml`](../../fixtures/legalruleml/synthetic-example.lrml.xml) (`test/legalruleml-spec.test.mjs`). Code (`packages/legalruleml`) folgt bewusst noch nicht, weil Release 0.1.0 keine fachlich bestätigten Verbindungen enthält.
+Die fachlichen Voraussetzungen, Abbruchgründe und Elementzuordnungen sind in [Kriterien für LegalRuleML-Regeln](../notes/s14-legalruleml-rules.md) beschrieben; ein wohlgeformtes synthetisches OASIS-LegalRuleML-1.0-Beispiel liegt unter [`fixtures/legalruleml/synthetic-example.lrml.xml`](../../fixtures/legalruleml/synthetic-example.lrml.xml) (`test/legalruleml-spec.test.mjs`). Code (`packages/legalruleml`) folgt bewusst noch nicht, bis fachlich bestätigte Verbindungen vorliegen.
 
 ## Grenzen
 

@@ -2,7 +2,7 @@
 
 > Stand 01.12.2026 · Bauplan: [S14](../standards-plan.md) · Integration: [LegalRuleML](../integrations/legalruleml.md)
 
-LegalRuleML steht am Ende der Standard-Reihe, weil jede Regel eine starke fachliche Aussage über Pflichten, Ausnahmen und Zeitbereiche ausdrückt. Release 0.1.0 enthält noch keine fachlich bestätigten Verbindungen; deshalb entsteht zunächst nur diese Abgrenzung mit einem synthetischen Beispiel. Ein Exportpaket (`packages/legalruleml`) folgt erst, sobald bestätigte Verbindungen und eine fachliche Begleitung vorliegen.
+LegalRuleML steht am Ende der Standard-Reihe, weil jede Regel eine starke fachliche Aussage über Pflichten, Ausnahmen und Zeitbereiche ausdrückt. Die veröffentlichten Releases enthalten noch keine fachlich bestätigten Verbindungen; deshalb entsteht zunächst nur diese Abgrenzung mit einem synthetischen Beispiel. Ein Exportpaket (`packages/legalruleml`) folgt erst, sobald bestätigte Verbindungen und eine fachliche Begleitung vorliegen.
 
 ## Voraussetzungen für eine Regel
 

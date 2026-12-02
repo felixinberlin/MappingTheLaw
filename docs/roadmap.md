@@ -1,12 +1,12 @@
 # Roadmap
 
-> **Entwurf, Stand 01.12.2026.** Alles hier ist ein Plan, kein Versprechen. Entscheidungen, die noch offen sind, stehen als **Vorschlag** in der Tabelle [Offene Entscheidungen](#offene-entscheidungen) und gelten erst, wenn sie dort als entschieden markiert sind. Zahlen aus dem Ausgangsbestand gelten für den Stand 23.11.2026 und wurden am 28.11.2026 aus den Dateien nachgerechnet.
+> **Entwurf, Stand 02.12.2026.** Alles hier ist ein Plan, kein Versprechen. Entscheidungen, die noch offen sind, stehen als **Vorschlag** in der Tabelle [Offene Entscheidungen](#offene-entscheidungen) und gelten erst, wenn sie dort als entschieden markiert sind. Zahlen aus dem Ausgangsbestand gelten für den Stand 23.11.2026 und wurden am 28.11.2026 aus den Dateien nachgerechnet.
 
 Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein endet mit etwas, das man ausführen, testen oder lesen kann. Qualität und Pflegbarkeit gehen vor Umfang (siehe [Vision](vision.md#woran-wir-erfolg-messen)).
 
 ## Stand und nächste Schritte
 
-**Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und Release 0.1.0 sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `668`)**, und echte Stimmen nimmt das Projekt noch nicht an.
+**Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und [Release 0.2.0](../data/releases/0.2.0/) sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `666`)**, und echte Stimmen nimmt das Projekt noch nicht an.
 
 ✅ fertig · 🟡 teilweise · ⬜ nicht begonnen
 
@@ -18,7 +18,7 @@ Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein end
 | **M2b** Gemeinsamer Kern | 🟡 Gemeinsamer Kern und wiederverwendbare Graph-Ansicht verfügbar | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
 | **M4** Offene Standards | 🟡 PROV-O (`@mappingthelaw/prov`), [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI/LegalDocML.de/NeuRIS (Offline-Kern, 71/186 SGB-II-Normen), CSV/JSON-LD/RDF/OWL/SKOS, SHACL, SPARQL (5 Abfragen), CPSV-AP/CCCEV, Neo4j/Cypher (Doppel-Import geprüft), DCAT-AP.de-Export, OpenAPI, LegalRuleML-Spezifikation sowie `#standards`-Durchlauf | weitere Gesetze (SGB I/X), Fassungszeiträume, externer DCAT-AP.de-Validator, Rechte an allen FIM-Links (E25), Festlegung E26 |
-| **M5** Release 0.1.0 | 🟡 veröffentlicht, ganzer Graph | ELI (186 von 186 Normen `unresolved`), geprüfte Belege (0 von 668), dokumentierte Teilprüfung der Rechte (E8), Tag (E7) |
+| **M5** Daten-Releases | 🟡 0.1.0 und 0.2.0 veröffentlicht. In 0.2.0 tragen 591 von 666 Verbindungen maschinell abgeglichene Gesetzeszitate | Fachprüfung, ELI (`unresolved`), Rechteprüfung weiterer Quellen (E8), signierte Tags (E7) |
 | **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
 | **M7** Referenzanwendung | ✅ veröffentlicht in Demo und offline | – |
 | **M8** Rechteprüfung | 🟡 Vorprüfung | Sichtung der markierten Einträge, Freigaben (E8) |
@@ -31,15 +31,16 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 
 1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei) und für Barrierefreiheit (die Größe beim Seitenstart prüft bereits ein Test), dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
 2. **Blind-Modus (M6):** Das Modellergebnis bleibt bis zur Abgabe verborgen. Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute).
-3. **Formular für Zuordnungen zu Normen (M6):** Die 239 Verbindungen zu Normen haben noch keines.
-4. **Fundstellen (M4, M5):** Nach dem XML-Beispiel zu § 59 SGB II amtliche Fassungsverläufe prüfen. Die nächsten Schritte für ELI und SSSOM stehen im [Standardsplan](standards-plan.md).
+3. **Formular für Zuordnungen zu Normen (M6):** Die 258 Verbindungen zu Normen haben noch keines.
+4. **Graphprüfung (M5):** Die [Anleitung](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen) beschreibt den Wiedereinstieg. Für 470 Modellvorschläge der dritten Runde steht die Gegenprobe aus.
+5. **Fundstellen (M4, M5):** Nach dem XML-Beispiel zu § 59 SGB II amtliche Fassungsverläufe prüfen. Die nächsten Schritte für ELI und SSSOM stehen im [Standardsplan](standards-plan.md).
 
 ### Entscheidungen, die etwas aufhalten
 
 | Wofür | Offen |
 | --- | --- |
 | **Echte Stimmen** | Übergabe der Datei (E14), geprüfter Einwilligungstext (E6), Identität der Fachleute (E4), Ablage und Reihenfolge der Stimmen (E3), Quorum (E5), Eingrenzungen (E13) |
-| **Release 0.1.0 abschließen** | Signatur und Tag (E7), Teilprüfung der Rechte (E8) |
+| **Daten-Releases signieren** | Signatur und Tags (E7) |
 | **Mehr als drei FIM-Beispiele veröffentlichen** | Rechte an den Angaben aus dem FIM-Portal (E25) |
 
 Alle Einzelheiten stehen unter [Offene Entscheidungen](#offene-entscheidungen).
@@ -365,6 +366,8 @@ Der [Standardsplan](standards-plan.md) begründet die Auswahl. Für § 59 SGB II
 
 ## M5 Erster Beispiel-Release
 
+**Stand 02.12.2026:** Release [0.2.0](../data/releases/0.2.0/) ergänzt Gesetzeswortlaut, Zitatabgleich und Modell-Gegenproben. Die [Release-Prüfung](../data/reviews/release-0.2.0/README.md) dokumentiert Herkunft, Nachbau und offene Punkte.
+
 **Stand 28.11.2026:** Release [0.1.0](../data/releases/0.1.0/) enthält nach Entscheidung des Maintainers den **gesamten** aktuellen Graphen (262 Begriffe, 186 Normen, 668 Verbindungen), nicht nur das Mitwirkungspaket; das bleibt das kleine Beispiel in der Demo. Belege: Fundstellen, die Modelle für eine Verbindung genannt haben (`model_cited`, 234 Verbindungen), sonst die Normen der Begriffe (`concept_norm`), jeweils mit `evidenceStatus: ausstehend`. Offen bis zum Abschluss: ELI-Kennungen (`unresolved`), signierter Tag (E7), Teilprüfung der Rechte (E8).
 
 **Ziel:** Ein kleiner, rechtlich unbedenklicher Release, den jede Anwendung einbinden kann.
@@ -465,6 +468,8 @@ return { show: true, relation };
 
 **Ziel:** Fachleute und Entwicklerteams können den Graphen erkunden, Belege lesen und abstimmen.
 
+**Stand 02.12.2026:** Der Explorer lädt 0.2.0 und zeigt Wortlaut sowie Belege bei Normen und Verbindungen.
+
 **Stand 29.11.2026:** Die Graph-Ansicht ist als kleine Pakete unter Apache-2.0 verfügbar. `apps/explorer` zeigt damit Release 0.1.0 (alle 668 Verbindungen, auch die zu Normen): Suche, Beziehungsart, Stichtag, Einzelansicht, Liste für Tastatur und Screenreader, Belege, Modellergebnis und Fachstatus in getrennten Zeilen. Die Pakete enthalten nur deutsche Texte; Anwendungen können eigene Übersetzungen übergeben. Cytoscape wird erst mit der Graph-Ansicht geladen. Das Formular gibt es in `apps/demo` und `apps/explorer`: Pflichtangaben je Wahl, Erklärung, lesbare Zusammenfassung und Download der Stimmen-Datei, Link zum [Leitfaden](reviewer-guide.md). Fehler stehen direkt am Feld und in einer verlinkten Übersicht. Demo und Explorer sind eine Website: Verbindungen, Begriffe und Normen führen in den Graphen, Verbindungen und Normen aus dem Graphen zurück in die Liste. Ein Test folgt jedem dieser Links. Der Kern prüft die Angaben. Tests zeigen, dass Verbindungs-ID und Digest mit Release 0.1.0 übereinstimmen (429 Verbindungen zwischen Begriffen; `governed_by`-Verbindungen zu Normen haben noch kein Formular). Das Formular dient zum Ausprobieren. Vor echten Stimmen fehlen der Übergabekanal (E14), die Prüfung des Einwilligungstexts (E6) und die Entscheidungen E4 und E5. Offen sind außerdem der Blind-Modus, die Barrierefreiheits- und Budgetprüfung und ein automatisierter End-to-End-Test.
 
 **Grundlage:** die Graph-Oberfläche (Preact, Design-Tokens), nicht die AI-Studio-Oberfläche. Sie ist nach E15 übernommen. Cytoscape wird erst mit der Graph-Ansicht geladen, und es gibt immer eine Liste zur Karte. Prüfungen für Dateigröße, End-to-End-Verhalten und Barrierefreiheit fehlen noch. Alles, was Briefe, Fälle oder Formulare betrifft, bleibt draußen.
@@ -495,7 +500,7 @@ Fachleute:    Strittig
 
 ## M7 Referenzanwendung
 
-Die Referenzanwendung lässt sich als einzelne HTML-Datei offline öffnen. Sie zeigt zwei Verbindungen aus Release 0.1.0 und enthält sich bei der Mitwirkungsfrage. Das gekennzeichnete Beispiel „Testdaten“ zeigt eine fiktive Regel zur Abgabe eines Übungsnachweises im Jobcenter, die mit synthetischen Stimmen bestätigt wurde.
+Die Referenzanwendung lässt sich als einzelne HTML-Datei offline öffnen. Sie zeigt zwei Verbindungen aus Release 0.2.0 und enthält sich bei der Mitwirkungsfrage. Das gekennzeichnete Beispiel „Testdaten“ zeigt eine fiktive Regel zur Abgabe eines Übungsnachweises im Jobcenter, die mit synthetischen Stimmen bestätigt wurde.
 
 **Ziel:** Zeigen, dass ein Release ohne Server, ohne Konto und ohne KI nutzbar ist.
 
@@ -567,8 +572,8 @@ Zwei Rechtefragen sind zu trennen: die Freigabe durch den Rechteinhaber des Ausg
 1. Eine Beraterin einer Erwerbsloseninitiative wird nach dem Verfahren in [expert-voting.md](expert-voting.md#prüfung-der-fachleute) geprüft und erhält das Pseudonym `exp-4d2a`.
 2. Sie widerspricht im Explorer einer Verbindung mit Beleg.
 3. Ein Maintainer reicht die Stimmen-Datei als Pull Request ein. Die Prüfungen laufen lokal.
-4. Die Verbindung wird korrigiert, der nächste Release `0.2.0` enthält Änderung, Diff und veraltete Stimmen. **(Teil 1)**
-5. Mindestens zwei voneinander unabhängige Anwendungen lesen `0.2.0`. **(Teil 2)**
+4. Die Verbindung wird korrigiert, ein späterer Release enthält Änderung, Diff und veraltete Stimmen. **(Teil 1)**
+5. Mindestens zwei voneinander unabhängige Anwendungen lesen diesen Release. **(Teil 2)**
 
 **Zu Teil 2:** Die Referenzanwendung (M7) stammt vom Projekt selbst und zählt nicht als unabhängig. „Unabhängig“ heißt hier: andere Verantwortliche, anderer Code. Mindestens eine Anwendung muss deshalb von Dritten kommen. Das ist nicht planbar; es wird angestrebt, aber nicht zugesagt, und Teil 1 kann ohne Teil 2 erreicht werden.
 
@@ -607,8 +612,8 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | F2 Prüfpakete | Pakete von 10–20 Verbindungen zu einem Thema. Reihenfolge: zuerst, wo Modelle uneinig waren (`models`, `validity`), dann nach Vernetzung im Graphen (`weightedPageRank` aus `graphMetrics`). `voteCost` und `semanticImpact` eignen sich dafür nicht: Sie beschreiben die Folgekosten einer Änderung und die Auswirkung einer geänderten Quelle. | „Paket Mitwirkung 1: 15 Verbindungen, ca. 45 Minuten“ |
 | F3 Ansprache | Liste der Zielgruppen und ein kurzer Einladungstext | Sozialberatungsstellen und Erwerbsloseninitiativen, Fachanwältinnen und Fachanwälte für Sozialrecht, Lehrstühle und Law Clinics mit Sozialrecht, Wohlfahrtsverbände |
 | F4 Aufnahme | Ablauf: Einladung → [Erklärung zur Stimme](expert-voting.md#erklärung-zur-stimme-entwurf-wird-fachlich-geprüft) → Prüfung der Fachperson → Pseudonym → erstes Paket | Prüfung nach Vier-Augen-Prinzip, sobald es zwei Maintainer gibt (E12) |
-| F5 Anerkennung | Nennung in `CONTRIBUTORS.md` und in Release-Notizen, nur auf Wunsch mit Namen | „Release 0.2.0: geprüft von 4 Fachleuten aus 3 Rollen“ |
-| F6 Rückmeldung | Prüfende sehen, was aus ihren Einwänden wurde | „Ihr Einwand zu § 66 SGB I wurde übernommen, Release 0.2.0“ |
+| F5 Anerkennung | Nennung in `CONTRIBUTORS.md` und in Release-Notizen, nur auf Wunsch mit Namen | „Ein späterer Release: geprüft von 4 Fachleuten aus 3 Rollen“ |
+| F6 Rückmeldung | Prüfende sehen, was aus ihren Einwänden wurde | „Ihr Einwand zu § 66 SGB I wurde übernommen und ist im Release-Diff verlinkt“ |
 
 **Messgrößen**
 
