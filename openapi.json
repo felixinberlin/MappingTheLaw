@@ -2,7 +2,7 @@
   "openapi": "3.1.1",
   "info": {
     "title": "Mapping the Law · Öffentliche Release-Dateien",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "servers": [
     {
@@ -20,151 +20,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "@context": {
-                      "type": "object"
-                    },
-                    "@graph": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "@id": {
-                            "type": "string",
-                            "minLength": 1
-                          },
-                          "@type": {
-                            "enum": [
-                              "skos:ConceptScheme",
-                              "skos:Concept",
-                              "mtl:Norm",
-                              "rdf:Statement"
-                            ]
-                          }
-                        },
-                        "required": [
-                          "@id",
-                          "@type"
-                        ],
-                        "if": {
-                          "properties": {
-                            "@type": {
-                              "const": "rdf:Statement"
-                            }
-                          }
-                        },
-                        "then": {
-                          "type": "object",
-                          "properties": {
-                            "rdf:subject": {
-                              "type": "object",
-                              "properties": {
-                                "@id": {
-                                  "type": "string",
-                                  "minLength": 1
-                                }
-                              },
-                              "required": [
-                                "@id"
-                              ]
-                            },
-                            "rdf:predicate": {
-                              "type": "object",
-                              "properties": {
-                                "@id": {
-                                  "type": "string",
-                                  "minLength": 1
-                                }
-                              },
-                              "required": [
-                                "@id"
-                              ]
-                            },
-                            "rdf:object": {
-                              "type": "object",
-                              "properties": {
-                                "@id": {
-                                  "type": "string",
-                                  "minLength": 1
-                                }
-                              },
-                              "required": [
-                                "@id"
-                              ]
-                            },
-                            "mtl:expertStatus": {
-                              "enum": [
-                                "offen",
-                                "strittig",
-                                "fachlich_bestaetigt",
-                                "fachlich_abgelehnt",
-                                "korrektur_vorgeschlagen"
-                              ]
-                            },
-                            "mtl:evidenceStatus": {
-                              "enum": [
-                                "ausstehend",
-                                "geprueft"
-                              ]
-                            },
-                            "mtl:validityMode": {
-                              "type": "string",
-                              "minLength": 1
-                            },
-                            "mtl:curatedByProject": {
-                              "type": "boolean"
-                            },
-                            "mtl:evidence": {
-                              "type": "array",
-                              "items": {
-                                "type": "object",
-                                "properties": {
-                                  "rdfs:label": {
-                                    "type": "string",
-                                    "minLength": 1
-                                  },
-                                  "mtl:kind": {
-                                    "type": "string",
-                                    "minLength": 1
-                                  },
-                                  "rdfs:seeAlso": {
-                                    "type": "object",
-                                    "properties": {
-                                      "@id": {
-                                        "type": "string",
-                                        "minLength": 1
-                                      }
-                                    },
-                                    "required": [
-                                      "@id"
-                                    ]
-                                  }
-                                },
-                                "required": [
-                                  "rdfs:label",
-                                  "mtl:kind"
-                                ]
-                              }
-                            }
-                          },
-                          "required": [
-                            "rdf:subject",
-                            "rdf:predicate",
-                            "rdf:object",
-                            "mtl:expertStatus",
-                            "mtl:evidenceStatus",
-                            "mtl:validityMode",
-                            "mtl:curatedByProject"
-                          ]
-                        }
-                      }
-                    }
-                  },
-                  "required": [
-                    "@context",
-                    "@graph"
-                  ]
+                  "$ref": "#/components/schemas/ReleaseGraph"
                 }
               }
             }
@@ -185,92 +41,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object",
-                  "properties": {
-                    "@context": {
-                      "type": "object",
-                      "properties": {
-                        "@vocab": {
-                          "const": "https://schema.org/"
-                        }
-                      },
-                      "required": [
-                        "@vocab"
-                      ]
-                    },
-                    "@graph": {
-                      "type": "array",
-                      "items": {
-                        "type": "object",
-                        "properties": {
-                          "@type": {
-                            "enum": [
-                              "Dataset",
-                              "DefinedTermSet",
-                              "Legislation"
-                            ]
-                          },
-                          "@id": {
-                            "type": "string",
-                            "minLength": 1
-                          }
-                        },
-                        "required": [
-                          "@type",
-                          "@id"
-                        ],
-                        "if": {
-                          "properties": {
-                            "@type": {
-                              "const": "Dataset"
-                            }
-                          }
-                        },
-                        "then": {
-                          "type": "object",
-                          "properties": {
-                            "distribution": {
-                              "type": "object",
-                              "properties": {
-                                "@type": {
-                                  "const": "DataDownload"
-                                },
-                                "contentUrl": {
-                                  "type": "string",
-                                  "minLength": 1
-                                },
-                                "encodingFormat": {
-                                  "const": "application/ld+json"
-                                }
-                              },
-                              "required": [
-                                "@type",
-                                "contentUrl",
-                                "encodingFormat"
-                              ]
-                            },
-                            "version": {
-                              "type": "string",
-                              "minLength": 1
-                            },
-                            "license": {
-                              "type": "string",
-                              "minLength": 1
-                            }
-                          },
-                          "required": [
-                            "distribution",
-                            "version",
-                            "license"
-                          ]
-                        }
-                      }
-                    }
-                  },
-                  "required": [
-                    "@context",
-                    "@graph"
-                  ]
+                  "$ref": "#/components/schemas/ReleaseDataset"
                 }
               }
             }
@@ -279,6 +50,287 @@
             "description": "Datei nicht gefunden."
           }
         }
+      }
+    },
+    "/data/releases/0.2.0/graph.json": {
+      "get": {
+        "summary": "Qualifizierter Graph als JSON-LD",
+        "operationId": "getReleaseGraph020",
+        "responses": {
+          "200": {
+            "description": "Qualifizierter Graph als JSON-LD",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReleaseGraph"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Datei nicht gefunden."
+          }
+        }
+      }
+    },
+    "/data/releases/0.2.0/dataset.json": {
+      "get": {
+        "summary": "schema.org-Datensatzbeschreibung als JSON-LD",
+        "operationId": "getReleaseDataset020",
+        "responses": {
+          "200": {
+            "description": "schema.org-Datensatzbeschreibung als JSON-LD",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReleaseDataset"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Datei nicht gefunden."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ReleaseGraph": {
+        "type": "object",
+        "properties": {
+          "@context": {
+            "type": "object"
+          },
+          "@graph": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "@id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "@type": {
+                  "enum": [
+                    "skos:ConceptScheme",
+                    "skos:Concept",
+                    "mtl:Norm",
+                    "rdf:Statement"
+                  ]
+                }
+              },
+              "required": [
+                "@id",
+                "@type"
+              ],
+              "if": {
+                "properties": {
+                  "@type": {
+                    "const": "rdf:Statement"
+                  }
+                }
+              },
+              "then": {
+                "type": "object",
+                "properties": {
+                  "rdf:subject": {
+                    "type": "object",
+                    "properties": {
+                      "@id": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "@id"
+                    ]
+                  },
+                  "rdf:predicate": {
+                    "type": "object",
+                    "properties": {
+                      "@id": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "@id"
+                    ]
+                  },
+                  "rdf:object": {
+                    "type": "object",
+                    "properties": {
+                      "@id": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "@id"
+                    ]
+                  },
+                  "mtl:expertStatus": {
+                    "enum": [
+                      "offen",
+                      "strittig",
+                      "fachlich_bestaetigt",
+                      "fachlich_abgelehnt",
+                      "korrektur_vorgeschlagen"
+                    ]
+                  },
+                  "mtl:evidenceStatus": {
+                    "enum": [
+                      "ausstehend",
+                      "geprueft"
+                    ]
+                  },
+                  "mtl:validityMode": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "mtl:curatedByProject": {
+                    "type": "boolean"
+                  },
+                  "mtl:evidence": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "rdfs:label": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "mtl:kind": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "rdfs:seeAlso": {
+                          "type": "object",
+                          "properties": {
+                            "@id": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "@id"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "rdfs:label",
+                        "mtl:kind"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "rdf:subject",
+                  "rdf:predicate",
+                  "rdf:object",
+                  "mtl:expertStatus",
+                  "mtl:evidenceStatus",
+                  "mtl:validityMode",
+                  "mtl:curatedByProject"
+                ]
+              }
+            }
+          }
+        },
+        "required": [
+          "@context",
+          "@graph"
+        ]
+      },
+      "ReleaseDataset": {
+        "type": "object",
+        "properties": {
+          "@context": {
+            "type": "object",
+            "properties": {
+              "@vocab": {
+                "const": "https://schema.org/"
+              }
+            },
+            "required": [
+              "@vocab"
+            ]
+          },
+          "@graph": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "@type": {
+                  "enum": [
+                    "Dataset",
+                    "DefinedTermSet",
+                    "Legislation"
+                  ]
+                },
+                "@id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "@type",
+                "@id"
+              ],
+              "if": {
+                "properties": {
+                  "@type": {
+                    "const": "Dataset"
+                  }
+                }
+              },
+              "then": {
+                "type": "object",
+                "properties": {
+                  "distribution": {
+                    "type": "object",
+                    "properties": {
+                      "@type": {
+                        "const": "DataDownload"
+                      },
+                      "contentUrl": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "encodingFormat": {
+                        "const": "application/ld+json"
+                      }
+                    },
+                    "required": [
+                      "@type",
+                      "contentUrl",
+                      "encodingFormat"
+                    ]
+                  },
+                  "version": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "license": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "distribution",
+                  "version",
+                  "license"
+                ]
+              }
+            }
+          }
+        },
+        "required": [
+          "@context",
+          "@graph"
+        ]
       }
     }
   }
