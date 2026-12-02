@@ -9,7 +9,7 @@ import {
 import "@mappingthelaw/graph-viewer/viewer.css";
 import { modelBreakdown, modelSummary, validityText } from "@mappingthelaw/package-text";
 import { appliesAt, packageView, unknownAt, type PackageEdge } from "@mappingthelaw/package-view";
-import { RelationFacts } from "@mappingthelaw/relation-details";
+import { NormWording, RelationEvidence, RelationFacts } from "@mappingthelaw/relation-details";
 import "@mappingthelaw/relation-details/relation-details.css";
 import { VotePanel } from "@mappingthelaw/vote-form";
 import "@mappingthelaw/vote-form/vote-form.css";
@@ -37,7 +37,8 @@ function SeeInApp({ href, children }: { href: string | null | undefined; childre
   return href ? <p><a class="see-in-app" href={href}>{children}</a></p> : null;
 }
 
-function NodeDetails({ node, app, fim }: { node: ViewNode; app: AppHrefs | undefined; fim: ExplorerProps["fim"] }) {
+function NodeDetails({ graph, node, app, fim }: { graph: GraphPackage; node: ViewNode; app: AppHrefs | undefined; fim: ExplorerProps["fim"] }) {
+  const norm = node.kind === "norm" ? graph.norms.find(({ paragraph }) => paragraph === node.id) : undefined;
   return (
     <>
       <p>{node.definition ?? (node.kind === "norm" ? "" : "Keine Beschreibung in den Daten.")}</p>
@@ -46,6 +47,7 @@ function NodeDetails({ node, app, fim }: { node: ViewNode; app: AppHrefs | undef
           <a href={node.url} target="_blank" rel="noopener noreferrer">Amtlicher Text (gesetze-im-internet.de, neuer Tab)</a>
         </p>
       )}
+      {norm && <NormWording norm={norm} />}
       {node.kind === "norm" && <SeeInApp href={app?.norm(node.id)}>Verbindungen zu dieser Norm in der Liste ansehen</SeeInApp>}
       {node.kind === "norm" && node.id === "sgb2_59" && fim && (
         <p><a href={lookup.verified.sgb2_59.paragraphHtml}>§ 59 in der eingesehenen amtlichen Fassung</a>. Die Geltung am Quellenstichtag ist offen.</p>
@@ -71,6 +73,7 @@ function EdgeDetails({ graph, edge, app }: { graph: GraphPackage; edge: PackageE
   return (
     <>
       <dl class="facts">
+        {link.evidence && link.evidence.length > 0 && <div><dt>Belege</dt><dd><RelationEvidence rel={link} /></dd></div>}
         {link.normCitation && <div><dt>Genaue Norm</dt><dd>{link.normCitation}</dd></div>}
         <div><dt>Erfasster Zeitraum</dt><dd>{validityText(link.applicability)}</dd></div>
         <div>
@@ -121,7 +124,7 @@ export function Explorer({ graph, app, fim }: ExplorerProps) {
           state={state}
           grouping={view.grouping}
           hint="Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader."
-          nodeDetails={(node) => <NodeDetails node={node} app={app} fim={fim} />}
+          nodeDetails={(node) => <NodeDetails graph={graph} node={node} app={app} fim={fim} />}
           edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} app={app} />}
         />
         <p class="mtl-graph-note">Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.</p>

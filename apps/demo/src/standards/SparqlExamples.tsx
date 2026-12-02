@@ -6,7 +6,7 @@ import unreviewedByNormRq from "../../../../queries/unreviewed-by-norm.rq?raw";
 import conceptChainsToNormRq from "../../../../queries/concept-chains-to-norm.rq?raw";
 import modelDisagreementOpenRq from "../../../../queries/model-disagreement-open.rq?raw";
 import mitwirkungWorklistRq from "../../../../queries/mitwirkung-worklist.rq?raw";
-import { releasePath, releaseVersion } from "./releaseLinks.js";
+import { exampleReleasePath as releasePath, exampleReleaseVersion as releaseVersion } from "./releaseLinks.js";
 
 const queryTexts: Readonly<Record<string, string>> = {
   "status-summary.rq": statusSummaryRq,

@@ -5,6 +5,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { createServer } from "node:http";
 import Ajv2020 from "ajv/dist/2020.js";
+import { readGraphPackage } from "@mappingthelaw/core";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { gzipSync } from "node:zlib";
@@ -67,9 +68,8 @@ describe("built site", () => {
     expect(reference).toContain("Antwort bleibt offen");
     expect(reference).not.toMatch(/<(script|link|iframe)\b/i);
   });
-  it("serves both OpenAPI downloads under a site subpath with schema-valid responses", async () => {
+  it.each([["0.1.0", 668], ["0.2.0", 666]])("serves OpenAPI downloads for %s under a site subpath", async (version, count) => {
     const subpath = "/MappingTheLaw/";
-    const version = "0.1.0";
     const release = `data/releases/${version}/`;
     const files = new Map(["openapi.json", release + "graph.json", release + "dataset.json", release + "index.html"]
       .map(path => [subpath + path, page(path)]));
@@ -84,22 +84,23 @@ describe("built site", () => {
       const contractUrl = new URL(subpath + "openapi.json", origin);
       const contract = await (await fetch(contractUrl)).json();
       const base = new URL(contract.servers[0].url, contractUrl);
-      expect(Object.keys(contract.paths)).toEqual(["/" + release + "graph.json", "/" + release + "dataset.json"]);
+      expect(Object.keys(contract.paths)).toEqual(["0.1.0", "0.2.0"].flatMap((releaseVersion) =>
+        ["graph.json", "dataset.json"].map(file => `/data/releases/${releaseVersion}/${file}`)));
       const documents = new Map();
       const ajv = new Ajv2020();
-      for (const [path, operation] of Object.entries(contract.paths)) {
+      for (const [path, operation] of Object.entries(contract.paths).filter(([path]) => path.startsWith("/" + release))) {
         const response = await fetch(new URL(path.slice(1), base));
         expect(response.status, path).toBe(200);
         const contentType = response.headers.get("content-type");
         expect(Object.keys(operation.get.responses["200"].content)).toContain(contentType);
         const schema = operation.get.responses["200"].content[contentType].schema;
         const data = await response.json();
-        const validate = ajv.compile(schema);
+        const validate = ajv.compile(contract.components.schemas[schema.$ref.split("/").at(-1)]);
         expect(validate(data), JSON.stringify(validate.errors)).toBe(true);
         documents.set(path, data);
       }
       const graph = documents.get("/" + release + "graph.json");
-      expect(graph["@graph"].filter(node => node["@type"] === "rdf:Statement")).toHaveLength(668);
+      expect(graph["@graph"].filter(node => node["@type"] === "rdf:Statement")).toHaveLength(count);
       const cliGraph = execFileSync(process.execPath, ["scripts/export-jsonld.mjs", release], {
         cwd: new URL("..", import.meta.url), encoding: "utf8", maxBuffer: 8 * 1024 * 1024,
       });
@@ -117,8 +118,18 @@ describe("built site", () => {
       await new Promise((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
     }
   });
+  it("provides an offline viewer package with statute wording and open expert status", () => {
+    const path = "data/releases/0.2.0";
+    expect(page(path + "/index.html")).toContain('href="./graph-package.json"');
+    const graph = readGraphPackage(JSON.parse(page(path + "/graph-package.json")));
+    expect(graph.relations.length + graph.normLinks.length).toBe(666);
+    expect(graph.norms.filter(norm => norm.quote)).toHaveLength(244);
+    expect(graph.normLinks.some(link => link.evidence?.some(citation => citation.note))).toBe(true);
+    expect([...graph.relations, ...graph.normLinks].every(relation => relation.expertStatus === "offen")).toBe(true);
+  });
   // One command per test: several in one test can exceed its time limit on a busy computer.
   it.each([
+    ["data/releases/0.2.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.2.0"]],
     ["data/releases/0.1.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.1.0"]],
     ["data/releases/0.1.0/graph.nt", ["scripts/export-rdf.mjs", "data/releases/0.1.0", "--format", "ntriples"]],
     ["vocabulary.ttl", ["scripts/export-rdf.mjs", "--vocabulary"]],

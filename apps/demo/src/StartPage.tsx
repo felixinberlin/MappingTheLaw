@@ -1,3 +1,4 @@
+import { releasePath } from "./standards/releaseLinks.js";
 import anatomySvgUrl from "../../../docs/images/statement-anatomy.svg?url&no-inline";
 import explorerSvgUrl from "../../../docs/images/explorer-widerspruch.svg?url&no-inline";
 import horizonSvgUrl from "../../../docs/images/horizon-roadmap.svg?url&no-inline";
@@ -74,9 +75,9 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
       <section aria-labelledby="graph-preview">
         <h2 id="graph-preview">Blick in den veröffentlichten Graphen</h2>
         <p>
-          Release 0.1.0 umfasst 262 Begriffe, 186 Normen und 668 Verbindungen rund um SGB II, SGB I,
-          SGB X, SGB III und SGG. Im Explorer lässt sich die direkte Nachbarschaft jedes Begriffs und
-          jedes Paragraphen als Karte und als barrierearme Liste lesen:
+          Release 0.2.0 umfasst 268 Begriffe, 244 Normen und 666 Verbindungen. Im Explorer lassen sich
+          die Normen und ihre Verbindungen als Karte oder Liste lesen.
+          {" "}<a href={`./${releasePath}/`}>Daten und Downloads zu Release 0.2.0</a>.
         </p>
         <figure class="start-figure">
           <img
@@ -86,6 +87,7 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
             width={1680}
             height={856}
           />
+          <figcaption>Beispiel-Nachbarschaft aus Release 0.1.0.</figcaption>
         </figure>
       </section>
 

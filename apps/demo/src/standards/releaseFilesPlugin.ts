@@ -2,6 +2,7 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import type { Plugin } from "vite";
+import { releaseToPackage } from "@mappingthelaw/core";
 import { releaseToJsonLd } from "@mappingthelaw/open-data";
 import { toNTriples, toTurtle } from "@mappingthelaw/rdf";
 import { releaseToRdf, vocabularyGraph } from "@mappingthelaw/release-rdf";
@@ -10,7 +11,7 @@ import { pfannkuchen } from "../../../../fixtures/pfannkuchen/vocabulary.ts";
 import { releaseToSchemaOrg } from "@mappingthelaw/schema-org";
 import contract from "../../../../schemas/openapi/release.openapi.json" with { type: "json" };
 import { readExportRelease } from "../../../../scripts/read-export-release.ts";
-import { releaseFiles, releasePath, releaseVersion } from "./releaseLinks.js";
+import { releaseDownloads, releaseFiles, releasePathFor, releaseVersion, releaseVersions } from "./releaseLinks.js";
 
 const site = "https://felixinberlin.github.io/MappingTheLaw/";
 const contentTypes: Record<string, string> = {
@@ -19,15 +20,17 @@ const contentTypes: Record<string, string> = {
 const shapes = (name: string) => readFileSync(new URL(`../../../../schemas/shacl/${name}.shapes.ttl`, import.meta.url), "utf8");
 const json = (value: object) => JSON.stringify(value, null, 2) + "\n";
 
-function landingPage(metadata: string): string {
+function landingPage(version: string, metadata: string): string {
+  const path = releasePathFor(version);
+  const current = version === releaseVersion;
   const embedded = metadata.replaceAll("<", "\\u003c");
   return `<!doctype html>
 <html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Release ${releaseVersion} · Mapping the Law</title>
-  <link rel="canonical" href="${site}${releasePath}/">
+  <title>Release ${version} · Mapping the Law</title>
+  <link rel="canonical" href="${site}${path}/">
   <script type="application/ld+json">${embedded}</script>
   <style>
     :root { color-scheme: light dark; font: 1.0625rem/1.65 system-ui, sans-serif; }
@@ -40,11 +43,16 @@ function landingPage(metadata: string): string {
 <body>
   <nav aria-label="Bereiche"><a href="../../../#standards">← Standards und Anbindungen</a></nav>
   <main>
-    <h1>Mapping the Law · Release ${releaseVersion}</h1>
+    <h1>Mapping the Law · Release ${version}</h1>
     <p>Der Graph verbindet Begriffe und Normen des Sozialrechts. Jede Verbindung behält ihre Richtung, ihre
     Belege und ihren Fachstatus. Die Ergebnisse der Sprachmodelle stehen separat.</p>
+    ${current ? `<p>Fachstatus aller Verbindungen: offen. Der Datensatz enthält Modellbewertungen und
+    maschinell abgeglichene Gesetzeszitate.</p>
+    <p><a href="../../../explorer/">Im Explorer öffnen</a> ·
+    <a href="https://github.com/felixinberlin/MappingTheLaw/tree/main/${path}">Quelldateien und Änderungsprotokoll</a></p>` : ""}
     <h2>Downloads</h2>
     <ul>
+      ${current ? `<li><a href="./graph-package.json" download>Graphpaket für den Explorer</a> mit Gesetzeswortlaut</li>` : ""}
       <li><a href="./graph.json" download>Graph als JSON-LD</a> mit Begriffen, Normen und Verbindungen</li>
       <li><a href="./dataset.json" download>Datensatzbeschreibung mit schema.org</a> im JSON-LD-Format</li>
       <li><a href="../../../openapi.json" download>OpenAPI-Beschreibung</a> der beiden JSON-Downloads</li>
@@ -62,21 +70,30 @@ function landingPage(metadata: string): string {
 }
 
 export function releaseFilesPlugin(): Plugin {
-  function documents(): Record<string, string> {
+  function releaseDocuments(version: string): Record<string, string> {
+    const releasePath = releasePathFor(version);
+    const files = releaseDownloads(releasePath);
     const directory = fileURLToPath(new URL(`../../../../${releasePath}/`, import.meta.url));
     const release = readExportRelease(directory);
-    if (release.manifest.release !== releaseVersion) throw new Error("Release download version differs from the manifest.");
+    if (release.manifest.release !== version) throw new Error("Release download version differs from the manifest.");
     const dataset = json(releaseToSchemaOrg(release, {
       releaseUrl: site + releasePath + "/",
-      downloadUrl: site + releaseFiles.graph,
+      downloadUrl: site + files.graph,
     }));
     const rdf = releaseToRdf(release);
     return {
-      [releaseFiles.landing]: landingPage(dataset),
-      [releaseFiles.graph]: json(releaseToJsonLd(release)),
-      [releaseFiles.dataset]: dataset,
-      [releaseFiles.turtle]: toTurtle(rdf),
-      [releaseFiles.ntriples]: toNTriples(rdf),
+      [files.landing]: landingPage(version, dataset),
+      [files.graph]: json(releaseToJsonLd(release)),
+      [files.dataset]: dataset,
+      [files.turtle]: toTurtle(rdf),
+      [files.ntriples]: toNTriples(rdf),
+      ...(version === releaseVersion ? { [files.viewer]: json(releaseToPackage(release)) } : {}),
+    };
+  }
+
+  function documents(): Record<string, string> {
+    return {
+      ...Object.assign({}, ...releaseVersions.map(releaseDocuments)),
       [releaseFiles.vocabulary]: toTurtle(vocabularyGraph()),
       [releaseFiles.pancakes]: toTurtle(skosToGraph(pfannkuchen)),
       [releaseFiles.releaseShapes]: shapes("release"),
@@ -89,17 +106,19 @@ export function releaseFilesPlugin(): Plugin {
     name: "mappingthelaw-release-downloads",
     apply: (_, { isSsrBuild }) => !isSsrBuild,
     configureServer(server) {
+      const paths = new Set(releaseVersions.map(releasePathFor));
       const files = documents();
       const base = server.config.base;
       server.middlewares.use((request, response, next) => {
         if (request.method !== "GET" && request.method !== "HEAD") return next();
         const [url = "", query = ""] = (request.url ?? "").split(/\?(.*)/s, 2);
-        if (url === base + releasePath) {
+        if (!url.startsWith(base)) return next();
+        const path = url.slice(base.length);
+        if (paths.has(path)) {
           response.writeHead(302, { Location: url + "/" + (query ? "?" + query : "") }).end();
           return;
         }
-        if (!url.startsWith(base)) return next();
-        const file = url === base + releasePath + "/" ? releaseFiles.landing : url.slice(base.length);
+        const file = path.endsWith("/") && paths.has(path.slice(0, -1)) ? path + "index.html" : path;
         if (!Object.hasOwn(files, file)) return next();
         const type = contentTypes[file.slice(file.lastIndexOf(".") + 1)];
         response.setHeader("Content-Type", type + "; charset=utf-8");

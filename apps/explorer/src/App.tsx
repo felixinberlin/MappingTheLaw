@@ -69,8 +69,8 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
       <main class="content explorer">
         <h1>Graph erkunden</h1>
         <p class="note">
-          Den Graphen haben Sprachmodelle erarbeitet, das Projekt hat Teile davon gesichtet. Fachleute haben ihn noch
-          nicht geprüft{source ? <> (Datenstand {formatDate(source.graph.knownAt)})</> : null}.
+          Den Graphen haben Sprachmodelle erarbeitet. Fachleute haben ihn noch nicht geprüft.
+          {source ? <> {source.graph.package} · Datenstand {formatDate(source.graph.knownAt)}.</> : null}
         </p>
         {source && View ? (
           <>

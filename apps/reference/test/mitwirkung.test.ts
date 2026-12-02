@@ -10,14 +10,15 @@ const relation = release.relations.find(({ id }) => id === connection!.id)!;
 const assessment = release.expertStatus.find(({ relationId }) => relationId === relation.id)!;
 
 describe("Fachprüfung der Mitwirkungsfrage", () => {
-  it("reads both open connections and reports the newer source date from release 0.1.0", () => {
-    const entries = mitwirkungQuestion(release);
+  it.each([["0.1.0", "2026-11-22"], ["0.2.0", "2026-12-02"]] as const)(
+    "reads both open connections and reports the newer source date from release %s", (version, newerSourceDate) => {
+    const entries = mitwirkungQuestion(readRelease(version));
     expect(entries).toHaveLength(2);
     for (const entry of entries) {
       expect(entry).toMatchObject({ canAnswer: false, expertDecision: { abstain: true, reason: "offen" } });
     }
     expect(entries[0]?.citations).toContainEqual(expect.objectContaining({
-      quellenstand: "2026-10-11", newerSourceDate: "2026-11-22",
+      quellenstand: "2026-10-11", newerSourceDate,
     }));
   });
 

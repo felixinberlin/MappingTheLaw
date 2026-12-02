@@ -14,7 +14,7 @@ import { releaseToRdf } from "@mappingthelaw/release-rdf";
 import { findPancakes } from "../src/standards/pancakes.js";
 import { rdfExample } from "../src/standards/rdfExcerpt.js";
 import { jsonExample } from "../src/standards/jsonExample.js";
-import { releasePath } from "../src/standards/releaseLinks.js";
+import { exampleReleasePath } from "../src/standards/releaseLinks.js";
 import { standardsPageFromHash } from "../src/standards/routes.js";
 
 const textOf = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
@@ -64,12 +64,12 @@ describe("standards pages", () => {
 
   it("links the three related standards to the same release and their own downloads", () => {
     for (const [page, file] of [
-      ["s3", "data/releases/0.1.0/dataset.json"],
-      ["s5", "data/releases/0.1.0/graph.json"],
+      ["s3", "data/releases/0.2.0/dataset.json"],
+      ["s5", "data/releases/0.2.0/graph.json"],
       ["s13", "openapi.json"],
     ]) {
       const html = renderToString(<StandardsPage page={page} />);
-      expect(html).toContain('href="./data/releases/0.1.0/"');
+      expect(html).toContain('href="./data/releases/0.2.0/"');
       expect(html).toContain('href="#standards/json"');
       expect(html).toContain(`href="./${file}"`);
       expect(textOf(html)).toContain("Unabhängig geprüft");
@@ -77,7 +77,7 @@ describe("standards pages", () => {
   });
 
   it("explains the JSON standards with an unchanged excerpt of one exported relation", () => {
-    const directory = new URL(`../../../${releasePath}/`, import.meta.url).pathname;
+    const directory = new URL(`../../../${exampleReleasePath}/`, import.meta.url).pathname;
     const graph = releaseToJsonLd(readExportRelease(directory)) as { "@graph": Record<string, unknown>[] };
     const exported = graph["@graph"].find(node => node["@id"] === jsonExample["@id"]);
     for (const [key, value] of Object.entries(jsonExample)) expect(exported?.[key], key).toEqual(value);
@@ -91,11 +91,11 @@ describe("standards pages", () => {
   });
 
   it("shows an unchanged excerpt of graph.ttl and offers all RDF files", () => {
-    const directory = new URL(`../../../${releasePath}/`, import.meta.url).pathname;
+    const directory = new URL(`../../../${exampleReleasePath}/`, import.meta.url).pathname;
     expect(toTurtle(releaseToRdf(readExportRelease(directory)))).toContain(`\n${rdfExample}\n`);
     expect(rdfExample).toContain(jsonExample["@id"]);
     const html = renderToString(<StandardsPage page="s6" />);
-    for (const file of ["data/releases/0.1.0/graph.ttl", "data/releases/0.1.0/graph.nt", "vocabulary.ttl"]) expect(html).toContain(`href="./${file}"`);
+    for (const file of ["data/releases/0.2.0/graph.ttl", "data/releases/0.2.0/graph.nt", "vocabulary.ttl"]) expect(html).toContain(`href="./${file}"`);
     expect(textOf(html)).toContain("offenen Fachstatus");
     expect(textOf(html)).toContain("RDF zeigt nicht, ob eine Verbindung fachlich stimmt");
     expect(textOf(html)).toContain("Unabhängig geprüft");

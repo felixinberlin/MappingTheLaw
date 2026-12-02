@@ -76,6 +76,8 @@ export interface PackageNormLink {
   modelAssessment: ModelAssessment;
   curation: "maintainer" | null;
   expertStatus: "offen";
+  evidence?: PackageEvidence[];
+  evidenceStatus?: PackageRelation["evidenceStatus"];
 }
 
 export interface PackageConcept {
@@ -148,7 +150,7 @@ function checkDates(a: Applicability | undefined, where: string, problems: strin
 
 const EVIDENCE_KINDS = new Set(["authored", "model_cited", "concept_norm"]);
 
-function checkEvidence(rel: PackageRelation, where: string, problems: string[]) {
+function checkEvidence(rel: Pick<PackageRelation, "evidence" | "evidenceStatus">, where: string, problems: string[]) {
   if (rel.evidence !== undefined && !Array.isArray(rel.evidence)) {
     problems.push(`${where}: evidence is not a list`);
     return;
@@ -218,6 +220,7 @@ export function readGraphPackage(input: unknown): GraphPackage {
     if (link.normKey !== undefined && !/^[a-z0-9_]+$/.test(link.normKey)) problems.push(`norm link ${link.id}: invalid norm key`);
     if (link.expertStatus !== "offen") problems.push(`norm link ${link.id}: expert status must be "offen" (no expert votes exist)`);
     checkCounts(link.modelAssessment, `norm link ${link.id}`, problems);
+    checkEvidence(link, `norm link ${link.id}`, problems);
   }
 
   if (problems.length > 0) throw new Error(`Invalid sample:\n- ${problems.join("\n- ")}`);
@@ -308,6 +311,14 @@ export function releaseToPackage(release: ReleaseFiles): GraphPackage {
       modelAssessment: assessments.get(r.id) ?? zero,
       curation: r.curation ? ("maintainer" as const) : null,
       expertStatus: "offen" as const,
+      evidence: r.evidence.map((e) => ({
+        kind: e.kind ?? "authored",
+        fundstelle: e.fundstelle,
+        url: e.url ?? null,
+        quellenstand: e.quellenstand,
+        ...(e.note ? { note: e.note } : {}),
+      })),
+      evidenceStatus: r.evidenceStatus,
     };
     if (r.p === "governed_by" && r.o.startsWith("norm:")) {
       const concept = bare(r.s);
@@ -321,8 +332,6 @@ export function releaseToPackage(release: ReleaseFiles): GraphPackage {
       p: r.p,
       o: bare(r.o),
       ...common,
-      evidence: r.evidence.map((e) => ({ kind: e.kind ?? "authored", fundstelle: e.fundstelle, url: e.url ?? null, quellenstand: e.quellenstand, ...(e.note ? { note: e.note } : {}) })),
-      evidenceStatus: r.evidenceStatus,
     });
   }
   // The citation without its parenthetical title: "§ 41a Abs. 3 SGB II (Vorläufige Entscheidung)" → "§ 41a Abs. 3 SGB II".

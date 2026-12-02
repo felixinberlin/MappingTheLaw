@@ -17,7 +17,7 @@ const at = (hash: string) => {
 
 describe("explorer", () => {
   it("shows the whole release", () => {
-    expect(at("")).toContain(`${graph.concepts.length + graph.norms.length} Knoten · 668 Beziehungen`);
+    expect(at("")).toContain(`${graph.concepts.length + graph.norms.length} Knoten · 666 Beziehungen`);
   });
   it("opens every kind of statement from its link, with separate rows for models and experts", () => {
     const relation = at(`#relation=${encodeURIComponent(graph.relations[0]!.id)}`);

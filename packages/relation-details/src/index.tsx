@@ -24,7 +24,7 @@ export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: 
         <div>
           <dt>Belege</dt>
           <dd>
-            <EvidenceFact rel={rel} />
+            <RelationEvidence rel={rel} />
           </dd>
         </div>
         <div>
@@ -119,20 +119,25 @@ function NormList({ norms, hrefs }: { norms: PackageNorm[]; hrefs?: GraphHrefs |
             {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
           </span>
           {hrefs?.norms(norm).map(({ label, href }) => <SeeInGraph key={href} href={href} name={label} />)}
-          {norm.quote && (
-            <details class="norm-wording">
-              <summary>Wortlaut<span class="visually-hidden"> von {norm.citation}</span></summary>
-              <blockquote>{norm.quote}</blockquote>
-            </details>
-          )}
+          <NormWording norm={norm} />
         </li>
       ))}
     </ul>
   );
 }
 
+export function NormWording({ norm }: { norm: PackageNorm }) {
+  if (!norm.quote) return null;
+  return (
+    <details class="norm-wording">
+      <summary>Wortlaut<span class="visually-hidden"> von {norm.citation}</span></summary>
+      <blockquote>{norm.quote}</blockquote>
+    </details>
+  );
+}
+
 /** Citations for the relation, with how far each can be trusted. */
-function EvidenceFact({ rel }: { rel: PackageRelation }) {
+export function RelationEvidence({ rel }: { rel: Pick<PackageRelation, "evidence" | "evidenceStatus"> }) {
   const cited = (rel.evidence ?? []).filter((e) => e.kind === "model_cited");
   const authored = (rel.evidence ?? []).filter((e) => e.kind === "authored");
   const status = rel.evidenceStatus === "geprueft"
@@ -143,7 +148,7 @@ function EvidenceFact({ rel }: { rel: PackageRelation }) {
       {authored.length > 0 && (
         <>
           <p class="sublabel">
-            Am Gesetzestext abgeglichen <span class="muted">(Wortlaut an der Fundstelle gefunden; keine Fachprüfung)</span>
+            Vom Projekt zusammengestellte Belege <span class="muted">(Fachstatus separat)</span>
           </p>
           <EvidenceList items={authored} />
         </>

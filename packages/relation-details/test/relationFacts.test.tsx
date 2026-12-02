@@ -37,7 +37,7 @@ describe("a citation found in the statute text", () => {
   };
   const text = renderToString(<RelationFacts graph={{ ...graph, relations: [checked] }} relation={checked} />).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
   it("shows the quote and never calls the match an expert review", () => {
-    expect(text).toContain("Am Gesetzestext abgeglichen");
+    expect(text).toContain("Vom Projekt zusammengestellte Belege");
     expect(text).toContain("keine Fachprüfung");
     expect(text).toContain("„Wer Sozialleistungen beantragt oder erhält“");
     expect(text).not.toMatch(/\bGeprüft\b/);

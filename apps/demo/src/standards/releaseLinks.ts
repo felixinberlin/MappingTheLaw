@@ -1,12 +1,24 @@
 // SPDX-License-Identifier: Apache-2.0
-export const releaseVersion = "0.1.0";
-export const releasePath = `data/releases/${releaseVersion}`;
-export const releaseFiles = {
+import { release } from "@mappingthelaw/release-data";
+
+export const exampleReleaseVersion = "0.1.0";
+export const releaseVersion = release.version;
+export const releaseVersions = [exampleReleaseVersion, releaseVersion];
+export const releasePathFor = (version: string) => `data/releases/${version}`;
+export const releasePath = releasePathFor(releaseVersion);
+export const exampleReleasePath = releasePathFor(exampleReleaseVersion);
+
+export const releaseDownloads = (releasePath: string) => ({
   landing: `${releasePath}/index.html`,
   graph: `${releasePath}/graph.json`,
   dataset: `${releasePath}/dataset.json`,
   turtle: `${releasePath}/graph.ttl`,
   ntriples: `${releasePath}/graph.nt`,
+  viewer: `${releasePath}/graph-package.json`,
+});
+
+export const releaseFiles = {
+  ...releaseDownloads(releasePath),
   vocabulary: "vocabulary.ttl",
   pancakes: "examples/pfannkuchen.ttl",
   releaseShapes: "shapes/release.shapes.ttl",

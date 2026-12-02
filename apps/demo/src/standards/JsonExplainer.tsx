@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: Apache-2.0
 import { jsonExample } from "./jsonExample.js";
-import { downloadName, releaseFiles, releasePath, releaseVersion } from "./releaseLinks.js";
+import { downloadName, exampleReleaseVersion, releaseFiles, releasePath, releaseVersion } from "./releaseLinks.js";
 
 export function JsonExplainer() {
   return (
     <>
       <p class="lead">Vier Standards bringen eine Verbindung aus dem Graphen in ein anderes Programm. Jeder hat eine eigene Aufgabe.</p>
       <h2>Der Weg einer Verbindung</h2>
-      <p>Das Beispiel aus Release {releaseVersion}: „Mitwirkungspflichten“ ist der weitere Begriff zu „Angabe von Tatsachen“.</p>
+      <p>Das Beispiel aus Release {exampleReleaseVersion}: „Mitwirkungspflichten“ ist der weitere Begriff zu „Angabe von Tatsachen“.</p>
       <ol>
         <li><strong><a href="#standards/s3">schema.org</a> beschreibt den Datensatz.</strong> <code>dataset.json</code> nennt
           Fassung, Lizenz und Download-Adresse des Graphen. Die Datei ist selbst JSON-LD.</li>

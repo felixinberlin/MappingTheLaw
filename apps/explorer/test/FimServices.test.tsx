@@ -6,7 +6,7 @@ import { FimServices } from "../src/FimServices.js";
 
 const { links } = JSON.parse(readFileSync(new URL("../../../data/links/fim-beispiele.json", import.meta.url), "utf8")) as
   { links: { name: string; url: string; norms: { normKey: string }[] }[] };
-const release = new Set(JSON.parse(readFileSync(new URL("../../../data/releases/0.1.0/norms.json", import.meta.url), "utf8")).map((n: { key: string }) => n.key));
+const release = new Set(JSON.parse(readFileSync(new URL("../../../data/releases/0.2.0/norms.json", import.meta.url), "utf8")).map((n: { key: string }) => n.key));
 
 describe("FIM services at a norm of the graph", () => {
   it("shows every example at each of its norms, all of them in the release", () => {
