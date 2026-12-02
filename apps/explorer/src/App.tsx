@@ -2,7 +2,7 @@ import { fimNormOfHash } from "@mappingthelaw/graph-links";
 import { GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
 import "@mappingthelaw/graph-loader/graph-loader.css";
 import { formatDate } from "@mappingthelaw/package-text";
-import { release } from "@mappingthelaw/release-data";
+import { archivedRelease, release } from "@mappingthelaw/release-data";
 import "@mappingthelaw/theme/theme.css";
 import type { ComponentType } from "preact";
 import { useEffect, useState } from "preact/hooks";
@@ -31,13 +31,17 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
   const [View, setView] = useState<ExplorerView>();
   const [app, setApp] = useState<AppHrefs>();
   const [failed, setFailed] = useState(false);
+  const [selectedRelease] = useState(() => {
+    const version = typeof window === "undefined" ? null : new URLSearchParams(window.location.search).get("release");
+    return version === archivedRelease.version ? archivedRelease : release;
+  });
   // Read before the viewer loads: it keeps only its own parts of the address.
   const [fimNorm] = useState(() => (typeof window === "undefined" ? null : fimNormOfHash(window.location.hash)));
 
   // The viewer brings Cytoscape along, so it and the release load after the page frame.
   useEffect(() => {
     let current = true;
-    Promise.all([release.load(), import("./Explorer.js"), loadApp?.()]).then(
+    Promise.all([selectedRelease.load(), import("./Explorer.js"), loadApp?.()]).then(
       ([loaded, view, hrefs]) => {
         if (!current) return;
         setApp(hrefs);
@@ -47,7 +51,7 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
       () => { if (current) setFailed(true); },
     );
     return () => { current = false; };
-  }, []);
+  }, [selectedRelease, loadApp]);
 
   return (
     <div class="page">
@@ -72,9 +76,12 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
           Den Graphen haben Sprachmodelle erarbeitet. Fachleute haben ihn noch nicht geprüft.
           {source ? <> {source.graph.package} · Datenstand {formatDate(source.graph.knownAt)}.</> : null}
         </p>
+        <p>{selectedRelease === archivedRelease
+          ? <a href="./">Release {release.version} öffnen</a>
+          : <a href={`?release=${archivedRelease.version}`}>Archiv: Release {archivedRelease.version} öffnen</a>}</p>
         {source && View ? (
           <>
-            <GraphLoader release={release} source={source} onLoad={setSource} compact />
+            <GraphLoader release={selectedRelease} source={source} onLoad={setSource} compact />
             <View key={sourceKey(source)} graph={source.graph} app={source.kind === "release" ? app : undefined} fim={source.kind === "release" ? { pageUrl: demoUrl && `${demoUrl}#fim`, norm: fimNorm } : undefined} />
           </>
         ) : (

@@ -6,7 +6,7 @@ Release 0.2.0 vom 2. Dezember 2026 enthält 268 Begriffe, 244 Normen und 666 Ver
 
 1. Im [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) nach „Kostensenkung“ suchen oder den [Begriff für einmalige Heizkosten](https://felixinberlin.github.io/MappingTheLaw/explorer/#concept=CONCEPT_SGB2_KD_ONETIME_HEATING) öffnen.
 2. Eine Verbindung auswählen. Die Detailansicht zeigt Belege mit Quellenstand, Geltungszeitraum, Modellbewertung und Fachstatus. Bei einer Norm lässt sich der gespeicherte Wortlaut aufklappen. Ein Stichtag filtert nach den erfassten Zeiträumen der Verbindungen. Der gespeicherte Gesetzeswortlaut gehört zum Quellenstand des Releases.
-3. Das [Mitwirkungspaket](https://felixinberlin.github.io/MappingTheLaw/#paket) bietet einen kleineren Einstieg und ein Übungsformular. In der [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) lässt sich nachvollziehen, warum bei offenem Fachstatus die Antwort ausbleibt.
+3. Das [Mitwirkungspaket](https://felixinberlin.github.io/MappingTheLaw/#paket) bietet einen kleineren Einstieg und ein Übungsformular. Seine Links öffnen die dazugehörige Fassung 0.1.0 im Explorer. In der [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) lässt sich nachvollziehen, warum bei offenem Fachstatus die Antwort ausbleibt.
 
 Die [Datenseite für 0.2.0](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/) bietet JSON-LD, Turtle und N-Triples. Für **Eigenen Graphen laden** im Explorer eignet sich `graph-package.json`. Der Browser verarbeitet diese Datei lokal. Für Anwendungen sind die [versionierten Quelldateien](../data/releases/0.2.0/) maßgeblich. Dort stehen auch Gültigkeit der Begriffe, Quellenregister und SHA-256-Prüfsummen.
 

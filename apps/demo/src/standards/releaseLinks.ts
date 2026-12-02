@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
-import { release } from "@mappingthelaw/release-data";
+import { archivedRelease, release } from "@mappingthelaw/release-data";
 
-export const exampleReleaseVersion = "0.1.0";
+export const exampleReleaseVersion = archivedRelease.version;
 export const releaseVersion = release.version;
 export const releaseVersions = [exampleReleaseVersion, releaseVersion];
 export const releasePathFor = (version: string) => `data/releases/${version}`;

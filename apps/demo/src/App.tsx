@@ -1,7 +1,7 @@
 import { graphLinks, listTarget, pageOfHash } from "@mappingthelaw/graph-links";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { ComponentType } from "preact";
-import { release } from "@mappingthelaw/release-data";
+import { archivedRelease, release } from "@mappingthelaw/release-data";
 import { exampleSource, GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
 import { FimPage } from "./fim/FimPage.js";
 import { DiagramView } from "./diagram/DiagramView.js";
@@ -66,6 +66,9 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
     () => (source.kind === "example" || source.kind === "release" ? graphLinks(source.graph, source.kind) : undefined),
     [source],
   );
+  const packageExplorerUrl = source.kind === "example"
+    ? `${EXPLORER_URL}?release=${archivedRelease.version}`
+    : EXPLORER_URL;
   const main = useRef<HTMLElement>(null);
   const firstRender = useRef(true);
 
@@ -101,7 +104,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
 
       <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>
         {(route === "paket" || route === "diagramm") && <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} compact />}
-        {route === "paket" && <PackageView key={`${describeKey(source)}${hash}`} sample={source.graph} target={target} links={links} explorerUrl={EXPLORER_URL} />}
+        {route === "paket" && <PackageView key={`${describeKey(source)}${hash}`} sample={source.graph} target={target} links={links} explorerUrl={packageExplorerUrl} />}
         {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
         {route === "fim" && <FimPage explorerUrl={EXPLORER_URL} />}
         {route === "standards" && <StandardsRoute page={standardsPageFromHash(hash) ?? ""} />}

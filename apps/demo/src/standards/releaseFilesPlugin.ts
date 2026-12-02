@@ -48,8 +48,9 @@ function landingPage(version: string, metadata: string): string {
     Belege und ihren Fachstatus. Die Ergebnisse der Sprachmodelle stehen separat.</p>
     ${current ? `<p>Fachstatus aller Verbindungen: offen. Der Datensatz enthält Modellbewertungen und
     maschinell abgeglichene Gesetzeszitate.</p>
-    <p><a href="../../../explorer/">Im Explorer öffnen</a> ·
-    <a href="https://github.com/felixinberlin/MappingTheLaw/tree/main/${path}">Quelldateien und Änderungsprotokoll</a></p>` : ""}
+    ` : ""}
+    <p><a href="../../../explorer/${current ? "" : `?release=${version}`}">Im Explorer öffnen</a> ·
+    <a href="https://github.com/felixinberlin/MappingTheLaw/tree/main/${path}">Quelldateien und Änderungsprotokoll</a></p>
     <h2>Downloads</h2>
     <ul>
       ${current ? `<li><a href="./graph-package.json" download>Graphpaket für den Explorer</a> mit Gesetzeswortlaut</li>` : ""}
