@@ -1,0 +1,1911 @@
+{
+  "sha256": "77e1996dd0c29afab1ba4a62cb8658dbdda068ed2d2790edac7ff2a1dae132d7",
+  "edition": "2026-07-01",
+  "source": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2955/2026-07-01/1/deu/2026-07-14/regelungstext-verkuendung-1.xml",
+  "steps": {
+    "1": {
+      "label": "Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende",
+      "element": ""
+    },
+    "2": {
+      "label": "§ 1 Aufgabe und Ziel der Grundsicherung für Arbeitsuchende",
+      "element": "art-z1"
+    },
+    "3": {
+      "label": "§ 2 Grundsatz des Forderns",
+      "element": "art-z2"
+    },
+    "4": {
+      "label": "§ 3 Leistungsgrundsätze",
+      "element": "art-z3"
+    },
+    "5": {
+      "label": "§ 3a Vorrang der Vermittlung",
+      "element": "art-z3a"
+    },
+    "6": {
+      "label": "§ 4 Leistungsformen",
+      "element": "art-z4"
+    },
+    "7": {
+      "label": "§ 5 Verhältnis zu anderen Leistungen",
+      "element": "art-z5"
+    },
+    "8": {
+      "label": "§ 6 Träger der Grundsicherung für Arbeitsuchende",
+      "element": "art-z6"
+    },
+    "9": {
+      "label": "§ 6a Zugelassene kommunale Träger",
+      "element": "art-z6a"
+    },
+    "10": {
+      "label": "§ 6b Rechtsstellung der zugelassenen kommunalen Träger",
+      "element": "art-z6b"
+    },
+    "11": {
+      "label": "§ 6c Personalübergang bei Zulassung weiterer kommunaler Träger und bei Beendigung der Trägerschaft",
+      "element": "art-z6c"
+    },
+    "12": {
+      "label": "§ 6d Jobcenter",
+      "element": "art-z6d"
+    },
+    "13": {
+      "label": "§ 7 Leistungsberechtigte",
+      "element": "art-z7"
+    },
+    "14": {
+      "label": "§ 7a Altersgrenze",
+      "element": "art-z7a"
+    },
+    "15": {
+      "label": "§ 7b Erreichbarkeit",
+      "element": "art-z7b"
+    },
+    "16": {
+      "label": "§ 8 Erwerbsfähigkeit",
+      "element": "art-z8"
+    },
+    "17": {
+      "label": "§ 9 Hilfebedürftigkeit",
+      "element": "art-z9"
+    },
+    "18": {
+      "label": "§ 10 Zumutbarkeit",
+      "element": "art-z10"
+    },
+    "19": {
+      "label": "§ 11 Zu berücksichtigendes Einkommen",
+      "element": "art-z11"
+    },
+    "20": {
+      "label": "§ 11a Nicht zu berücksichtigendes Einkommen",
+      "element": "art-z11a"
+    },
+    "21": {
+      "label": "§ 11b Absetzbeträge",
+      "element": "art-z11b"
+    },
+    "22": {
+      "label": "§ 12 Zu berücksichtigendes Vermögen",
+      "element": "art-z12"
+    },
+    "23": {
+      "label": "§ 12a Vorrangige Leistungen",
+      "element": "art-z12a"
+    },
+    "24": {
+      "label": "§ 13 Verordnungsermächtigung",
+      "element": "art-z13"
+    },
+    "25": {
+      "label": "§ 14 Grundsatz des Förderns",
+      "element": "art-z14"
+    },
+    "26": {
+      "label": "§ 15 Potenzialanalyse und Kooperationsplan",
+      "element": "art-z15"
+    },
+    "27": {
+      "label": "§ 15a Verpflichtung",
+      "element": "art-z15a"
+    },
+    "28": {
+      "label": "§ 16 Leistungen zur Eingliederung",
+      "element": "art-z16"
+    },
+    "29": {
+      "label": "§ 16a Kommunale Eingliederungsleistungen",
+      "element": "art-z16a"
+    },
+    "30": {
+      "label": "§ 16b Einstiegsgeld",
+      "element": "art-z16b"
+    },
+    "31": {
+      "label": "§ 16c Leistungen zur Eingliederung von Selbständigen",
+      "element": "art-z16c"
+    },
+    "32": {
+      "label": "§ 16d Arbeitsgelegenheiten",
+      "element": "art-z16d"
+    },
+    "33": {
+      "label": "§ 16e Eingliederung von Langzeitleistungsbeziehenden",
+      "element": "art-z16e"
+    },
+    "34": {
+      "label": "§ 16f Freie Förderung",
+      "element": "art-z16f"
+    },
+    "35": {
+      "label": "§ 16g Förderung bei Wegfall der Hilfebedürftigkeit",
+      "element": "art-z16g"
+    },
+    "36": {
+      "label": "§ 16h Förderung schwer zu erreichender junger Menschen",
+      "element": "art-z16h"
+    },
+    "37": {
+      "label": "§ 16i Teilhabe am Arbeitsmarkt",
+      "element": "art-z16i"
+    },
+    "38": {
+      "label": "§ 16j (weggefallen)",
+      "element": "art-z16j"
+    },
+    "39": {
+      "label": "§ 16k Ganzheitliche Betreuung",
+      "element": "art-z16k"
+    },
+    "40": {
+      "label": "§ 17 Einrichtungen und Dienste für Leistungen zur Eingliederung",
+      "element": "art-z17"
+    },
+    "41": {
+      "label": "§ 18 Örtliche Zusammenarbeit",
+      "element": "art-z18"
+    },
+    "42": {
+      "label": "§ 18a Zusammenarbeit mit den für die Arbeitsförderung zuständigen Stellen",
+      "element": "art-z18a"
+    },
+    "43": {
+      "label": "§ 18b Kooperationsausschuss",
+      "element": "art-z18b"
+    },
+    "44": {
+      "label": "§ 18c Bund-Länder-Ausschuss",
+      "element": "art-z18c"
+    },
+    "45": {
+      "label": "§ 18d Örtlicher Beirat",
+      "element": "art-z18d"
+    },
+    "46": {
+      "label": "§ 18e Beauftragte für Chancengleichheit am Arbeitsmarkt",
+      "element": "art-z18e"
+    },
+    "47": {
+      "label": "§ 19 Grundsicherungsgeld und Leistungen für Bildung und Teilhabe",
+      "element": "art-z19"
+    },
+    "48": {
+      "label": "§ 20 Regelbedarf zur Sicherung des Lebensunterhalts",
+      "element": "art-z20"
+    },
+    "49": {
+      "label": "§ 21 Mehrbedarfe",
+      "element": "art-z21"
+    },
+    "50": {
+      "label": "§ 22 Bedarfe für Unterkunft und Heizung",
+      "element": "art-z22"
+    },
+    "51": {
+      "label": "§ 22a Satzungsermächtigung",
+      "element": "art-z22a"
+    },
+    "52": {
+      "label": "§ 22b Inhalt der Satzung",
+      "element": "art-z22b"
+    },
+    "53": {
+      "label": "§ 22c Datenerhebung, -auswertung und -überprüfung",
+      "element": "art-z22c"
+    },
+    "54": {
+      "label": "§ 23 Besonderheiten beim Grundsicherungsgeld für nicht erwerbsfähige Leistungsberechtigte",
+      "element": "art-z23"
+    },
+    "55": {
+      "label": "§ 24 Abweichende Erbringung von Leistungen",
+      "element": "art-z24"
+    },
+    "56": {
+      "label": "§ 25 Leistungen bei medizinischer Rehabilitation der Rentenversicherung und bei Anspruch auf Verletztengeld aus der Unfallversicherung",
+      "element": "art-z25"
+    },
+    "57": {
+      "label": "§ 26 Zuschüsse zu Beiträgen zur Krankenversicherung und Pflegeversicherung",
+      "element": "art-z26"
+    },
+    "58": {
+      "label": "§ 27 Leistungen für Auszubildende",
+      "element": "art-z27"
+    },
+    "59": {
+      "label": "§ 28 Bedarfe für Bildung und Teilhabe",
+      "element": "art-z28"
+    },
+    "60": {
+      "label": "§ 29 Erbringung der Leistungen für Bildung und Teilhabe",
+      "element": "art-z29"
+    },
+    "61": {
+      "label": "§ 30 Berechtigte Selbsthilfe",
+      "element": "art-z30"
+    },
+    "62": {
+      "label": "§ 31 Pflichtverletzungen",
+      "element": "art-z31"
+    },
+    "63": {
+      "label": "§ 31a Rechtsfolgen bei Pflichtverletzungen",
+      "element": "art-z31a"
+    },
+    "64": {
+      "label": "§ 31b Beginn und Dauer der Minderung",
+      "element": "art-z31b"
+    },
+    "65": {
+      "label": "§ 32 Meldeversäumnisse",
+      "element": "art-z32"
+    },
+    "66": {
+      "label": "§ 33 Übergang von Ansprüchen",
+      "element": "art-z33"
+    },
+    "67": {
+      "label": "§ 34 Ersatzansprüche bei sozialwidrigem Verhalten",
+      "element": "art-z34"
+    },
+    "68": {
+      "label": "§ 34a Ersatzansprüche für rechtswidrig erbrachte Leistungen",
+      "element": "art-z34a"
+    },
+    "69": {
+      "label": "§ 34b Erstattungsanspruch bei Doppelleistungen",
+      "element": "art-z34b"
+    },
+    "70": {
+      "label": "§ 34c Ersatzansprüche nach sonstigen Vorschriften",
+      "element": "art-z34c"
+    },
+    "71": {
+      "label": "§ 35 (weggefallen)",
+      "element": "art-z35"
+    },
+    "72": {
+      "label": "§ 36 Örtliche Zuständigkeit",
+      "element": "art-z36"
+    },
+    "73": {
+      "label": "§ 36a Kostenerstattung bei Aufenthalt im Frauenhaus",
+      "element": "art-z36a"
+    },
+    "74": {
+      "label": "§ 37 Antragserfordernis",
+      "element": "art-z37"
+    },
+    "75": {
+      "label": "§ 38 Vertretung der Bedarfsgemeinschaft",
+      "element": "art-z38"
+    },
+    "76": {
+      "label": "§ 39 Sofortige Vollziehbarkeit",
+      "element": "art-z39"
+    },
+    "77": {
+      "label": "§ 40 Anwendung von Verfahrensvorschriften",
+      "element": "art-z40"
+    },
+    "78": {
+      "label": "§ 40a Erstattungsanspruch",
+      "element": "art-z40a"
+    },
+    "79": {
+      "label": "§ 41 Berechnung der Leistungen und Bewilligungszeitraum",
+      "element": "art-z41"
+    },
+    "80": {
+      "label": "§ 41a Vorläufige Entscheidung",
+      "element": "art-z41a"
+    },
+    "81": {
+      "label": "§ 42 Fälligkeit, Auszahlung und Unpfändbarkeit der Leistungen",
+      "element": "art-z42"
+    },
+    "82": {
+      "label": "§ 42a Darlehen",
+      "element": "art-z42a"
+    },
+    "83": {
+      "label": "§ 43 Aufrechnung",
+      "element": "art-z43"
+    },
+    "84": {
+      "label": "§ 43a Verteilung von Teilzahlungen",
+      "element": "art-z43a"
+    },
+    "85": {
+      "label": "§ 44 Veränderung von Ansprüchen",
+      "element": "art-z44"
+    },
+    "86": {
+      "label": "§ 44a Feststellung von Erwerbsfähigkeit und Hilfebedürftigkeit",
+      "element": "art-z44a"
+    },
+    "87": {
+      "label": "§ 44b Gemeinsame Einrichtung",
+      "element": "art-z44b"
+    },
+    "88": {
+      "label": "§ 44c Trägerversammlung",
+      "element": "art-z44c"
+    },
+    "89": {
+      "label": "§ 44d Geschäftsführerin, Geschäftsführer",
+      "element": "art-z44d"
+    },
+    "90": {
+      "label": "§ 44e Verfahren bei Meinungsverschiedenheit über die Weisungszuständigkeit",
+      "element": "art-z44e"
+    },
+    "91": {
+      "label": "§ 44f Bewirtschaftung von Bundesmitteln",
+      "element": "art-z44f"
+    },
+    "92": {
+      "label": "§ 44g Zuweisung von Tätigkeiten bei der gemeinsamen Einrichtung",
+      "element": "art-z44g"
+    },
+    "93": {
+      "label": "§ 44h Personalvertretung",
+      "element": "art-z44h"
+    },
+    "94": {
+      "label": "§ 44i Schwerbehindertenvertretung; Jugend- und Auszubildendenvertretung",
+      "element": "art-z44i"
+    },
+    "95": {
+      "label": "§ 44j Gleichstellungsbeauftragte",
+      "element": "art-z44j"
+    },
+    "96": {
+      "label": "§ 44k Stellenbewirtschaftung",
+      "element": "art-z44k"
+    },
+    "97": {
+      "label": "§ 45 (weggefallen)",
+      "element": "art-z45"
+    },
+    "98": {
+      "label": "§ 46 Finanzierung aus Bundesmitteln",
+      "element": "art-z46"
+    },
+    "99": {
+      "label": "§ 47 Aufsicht",
+      "element": "art-z47"
+    },
+    "100": {
+      "label": "§ 48 Aufsicht über die zugelassenen kommunalen Träger",
+      "element": "art-z48"
+    },
+    "101": {
+      "label": "§ 48a Vergleich der Leistungsfähigkeit",
+      "element": "art-z48a"
+    },
+    "102": {
+      "label": "§ 48b Zielvereinbarungen",
+      "element": "art-z48b"
+    },
+    "103": {
+      "label": "§ 49 Innenrevision",
+      "element": "art-z49"
+    },
+    "104": {
+      "label": "§ 50 Datenübermittlung",
+      "element": "art-z50"
+    },
+    "105": {
+      "label": "§ 50a Speicherung, Veränderung, Nutzung, Übermittlung, Einschränkung der Verarbeitung oder Löschung von Daten für die Ausbildungsvermittlung",
+      "element": "art-z50a"
+    },
+    "106": {
+      "label": "§ 50b Zentral verwaltete Verfahren der Informationstechnik",
+      "element": "art-z50b"
+    },
+    "107": {
+      "label": "§ 51 Verarbeitung von Sozialdaten durch nicht-öffentliche Stellen",
+      "element": "art-z51"
+    },
+    "108": {
+      "label": "§ 51a Kundennummer",
+      "element": "art-z51a"
+    },
+    "109": {
+      "label": "§ 51b Verarbeitung von Daten durch die Träger der Grundsicherung für Arbeitsuchende",
+      "element": "art-z51b"
+    },
+    "110": {
+      "label": "§ 51c (weggefallen)",
+      "element": "art-z51c"
+    },
+    "111": {
+      "label": "§ 52 Automatisierter Datenabgleich",
+      "element": "art-z52"
+    },
+    "112": {
+      "label": "§ 52a Überprüfung von Daten",
+      "element": "art-z52a"
+    },
+    "113": {
+      "label": "§ 53 Statistik und Übermittlung statistischer Daten",
+      "element": "art-z53"
+    },
+    "114": {
+      "label": "§ 53a Arbeitslose",
+      "element": "art-z53a"
+    },
+    "115": {
+      "label": "§ 54 (weggefallen)",
+      "element": "art-z54"
+    },
+    "116": {
+      "label": "§ 55 Wirkungsforschung",
+      "element": "art-z55"
+    },
+    "117": {
+      "label": "§ 56 Anzeige- und Bescheinigungspflicht bei Arbeitsunfähigkeit",
+      "element": "art-z56"
+    },
+    "118": {
+      "label": "§ 57 Auskunftspflicht von Arbeitgebern",
+      "element": "art-z57"
+    },
+    "119": {
+      "label": "§ 58 Einkommensbescheinigung",
+      "element": "art-z58"
+    },
+    "120": {
+      "label": "§ 59 Meldepflicht",
+      "element": "art-z59"
+    },
+    "121": {
+      "label": "§ 60 Auskunfts-, Mitwirkungs- und Nachweispflicht Dritter",
+      "element": "art-z60"
+    },
+    "122": {
+      "label": "§ 61 Auskunftspflichten bei Leistungen zur Eingliederung in Arbeit",
+      "element": "art-z61"
+    },
+    "123": {
+      "label": "§ 62 Schadenersatz",
+      "element": "art-z62"
+    },
+    "124": {
+      "label": "§ 62a Haftung des Arbeitgebers",
+      "element": "art-z62a"
+    },
+    "125": {
+      "label": "§ 63 Bußgeldvorschriften",
+      "element": "art-z63"
+    },
+    "126": {
+      "label": "§ 63a (weggefallen)",
+      "element": "art-z63a"
+    },
+    "127": {
+      "label": "§ 63b (weggefallen)",
+      "element": "art-z63b"
+    },
+    "128": {
+      "label": "§ 64 Zuständigkeit und Zusammenarbeit mit anderen Behörden",
+      "element": "art-z64"
+    },
+    "129": {
+      "label": "§ 64a Unterstützung durch die Bundesagentur bei der Bekämpfung von organisiertem Leistungsmissbrauch",
+      "element": "art-z64a"
+    },
+    "130": {
+      "label": "§ 65 Übergangsregelungen aus Anlass des Zwölften Gesetzes zur Änderung des Zweiten Buches Sozialgesetzbuch und anderer Gesetze – Einführung eines Bürgergeldes",
+      "element": "art-z65"
+    },
+    "131": {
+      "label": "§ 65a Übergangsregelung aus Anlass des Dreizehnten Gesetzes zur Änderung des Zweiten Buches Sozialgesetzbuch und anderer Gesetze",
+      "element": "art-z65a"
+    },
+    "132": {
+      "label": "§ 65b (weggefallen)",
+      "element": "art-z65b"
+    },
+    "133": {
+      "label": "§ 65c (weggefallen)",
+      "element": "art-z65c"
+    },
+    "134": {
+      "label": "§ 65d Übermittlung von Daten",
+      "element": "art-z65d"
+    },
+    "135": {
+      "label": "§ 65e Übergangsregelung zur Aufrechnung",
+      "element": "art-z65e"
+    },
+    "136": {
+      "label": "§ 66 Rechtsänderungen bei Leistungen zur Eingliederung in Arbeit",
+      "element": "art-z66"
+    },
+    "137": {
+      "label": "§ 66a Übergangsregelung aus Anlass des Haushaltsfinanzierungsgesetzes 2024",
+      "element": "art-z66a"
+    },
+    "138": {
+      "label": "§ 67 Vereinfachtes Verfahren für den Zugang zu sozialer Sicherung aus Anlass der COVID-19-Pandemie; Verordnungsermächtigung",
+      "element": "art-z67"
+    },
+    "139": {
+      "label": "§ 68 Abweichende Leistungserbringung in Gemeinschaftsunterkünften",
+      "element": "art-z68"
+    },
+    "140": {
+      "label": "§ 69 Übergangsregelung zum Freibetrag für Grundrentenzeiten und vergleichbare Zeiten",
+      "element": "art-z69"
+    },
+    "141": {
+      "label": "§ 70 Einmalzahlung aus Anlass der COVID-19-Pandemie",
+      "element": "art-z70"
+    },
+    "142": {
+      "label": "§ 71 Kinderfreizeitbonus und weitere Regelung aus Anlass der COVID-19-Pandemie",
+      "element": "art-z71"
+    },
+    "143": {
+      "label": "§ 72 Sofortzuschlag",
+      "element": "art-z72"
+    },
+    "144": {
+      "label": "§ 73 Einmalzahlung für den Monat Juli 2022",
+      "element": "art-z73"
+    },
+    "145": {
+      "label": "§ 74 Ansprüche von Ausländerinnen und Ausländern mit einer Fiktionsbescheinigung",
+      "element": "art-z74"
+    },
+    "146": {
+      "label": "§ 75 (weggefallen)",
+      "element": "art-z75"
+    },
+    "147": {
+      "label": "§ 76 Gesetz zur Weiterentwicklung der Organisation der Grundsicherung für Arbeitsuchende",
+      "element": "art-z76"
+    },
+    "148": {
+      "label": "§ 77 (weggefallen)",
+      "element": "art-z77"
+    },
+    "149": {
+      "label": "§ 78 (weggefallen)",
+      "element": "art-z78"
+    },
+    "150": {
+      "label": "§ 79 Achtes Gesetz zur Änderung des Zweiten Buches Sozialgesetzbuch – Ergänzung personalrechtlicher Bestimmungen",
+      "element": "art-z79"
+    },
+    "151": {
+      "label": "§ 80 (weggefallen)",
+      "element": "art-z80"
+    },
+    "152": {
+      "label": "§ 81 (weggefallen)",
+      "element": "art-z81"
+    },
+    "153": {
+      "label": "§ 82 Gesetz zur Förderung der beruflichen Weiterbildung im Strukturwandel und zur Weiterentwicklung der Ausbildungsförderung",
+      "element": "art-z82"
+    },
+    "154": {
+      "label": "§ 83 Übergangsregelung aus Anlass des Gesetzes zur Ermittlung der Regelbedarfe und zur Änderung des Zwölften Buches Sozialgesetzbuch sowie weiterer Gesetze",
+      "element": "art-z83"
+    },
+    "155": {
+      "label": "§ 84 (weggefallen)",
+      "element": "art-z84"
+    },
+    "156": {
+      "label": "§ 85 Übergangsregelung aus Anlass des Wohngeld-Plus-Gesetzes",
+      "element": "art-z85"
+    },
+    "157": {
+      "label": "§ 86 Zweites Haushaltsfinanzierungsgesetz 2024",
+      "element": "art-z86"
+    },
+    "158": {
+      "label": "Kapitel 1 Fördern und Fordern",
+      "element": "hauptteil-n1_kapitel-n1"
+    },
+    "159": {
+      "label": "Kapitel 2 Anspruchsvoraussetzungen",
+      "element": "hauptteil-n1_kapitel-n2"
+    },
+    "160": {
+      "label": "Kapitel 3 Leistungen",
+      "element": "hauptteil-n1_kapitel-n3"
+    },
+    "161": {
+      "label": "Abschnitt 1 Leistungen zur Eingliederung in Arbeit",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n1"
+    },
+    "162": {
+      "label": "Abschnitt 2 Leistungen zur Sicherung des Lebensunterhalts",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n2"
+    },
+    "163": {
+      "label": "Unterabschnitt 1 Leistungsanspruch",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n2_uabschnitt-n1"
+    },
+    "164": {
+      "label": "Unterabschnitt 2 Grundsicherungsgeld",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n2_uabschnitt-n2"
+    },
+    "165": {
+      "label": "Unterabschnitt 3 Abweichende Leistungserbringung und weitere Leistungen",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n2_uabschnitt-n3"
+    },
+    "166": {
+      "label": "Unterabschnitt 4 Leistungen für Bildung und Teilhabe",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n2_uabschnitt-n4"
+    },
+    "167": {
+      "label": "Unterabschnitt 5 Leistungsminderungen",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n2_uabschnitt-n5"
+    },
+    "168": {
+      "label": "Unterabschnitt 6 Verpflichtungen Anderer",
+      "element": "hauptteil-n1_kapitel-n3_abschnitt-n2_uabschnitt-n6"
+    },
+    "169": {
+      "label": "Kapitel 4 Gemeinsame Vorschriften für Leistungen",
+      "element": "hauptteil-n1_kapitel-n4"
+    },
+    "170": {
+      "label": "Abschnitt 1 Zuständigkeit und Verfahren",
+      "element": "hauptteil-n1_kapitel-n4_abschnitt-n1"
+    },
+    "171": {
+      "label": "Abschnitt 2 Einheitliche Entscheidung",
+      "element": "hauptteil-n1_kapitel-n4_abschnitt-n2"
+    },
+    "172": {
+      "label": "Kapitel 5 Finanzierung und Aufsicht",
+      "element": "hauptteil-n1_kapitel-n5"
+    },
+    "173": {
+      "label": "Kapitel 6 Datenverarbeitung und datenschutzrechtliche Verantwortung",
+      "element": "hauptteil-n1_kapitel-n6"
+    },
+    "174": {
+      "label": "Kapitel 7 Statistik und Forschung",
+      "element": "hauptteil-n1_kapitel-n7"
+    },
+    "175": {
+      "label": "Kapitel 8 Mitwirkungspflichten",
+      "element": "hauptteil-n1_kapitel-n8"
+    },
+    "176": {
+      "label": "Kapitel 9 Straf- und Bußgeldvorschriften",
+      "element": "hauptteil-n1_kapitel-n9"
+    },
+    "177": {
+      "label": "Kapitel 10 Bekämpfung von Leistungsmissbrauch",
+      "element": "hauptteil-n1_kapitel-n10"
+    },
+    "178": {
+      "label": "Kapitel 11 Übergangs- und Schlussvorschriften",
+      "element": "hauptteil-n1_kapitel-n11"
+    }
+  },
+  "articles": {
+    "1": [
+      [
+        "1",
+        "158",
+        "2"
+      ]
+    ],
+    "2": [
+      [
+        "1",
+        "158",
+        "3"
+      ]
+    ],
+    "3": [
+      [
+        "1",
+        "158",
+        "4"
+      ]
+    ],
+    "4": [
+      [
+        "1",
+        "158",
+        "6"
+      ]
+    ],
+    "5": [
+      [
+        "1",
+        "158",
+        "7"
+      ]
+    ],
+    "6": [
+      [
+        "1",
+        "158",
+        "8"
+      ]
+    ],
+    "7": [
+      [
+        "1",
+        "159",
+        "13"
+      ]
+    ],
+    "8": [
+      [
+        "1",
+        "159",
+        "16"
+      ]
+    ],
+    "9": [
+      [
+        "1",
+        "159",
+        "17"
+      ]
+    ],
+    "10": [
+      [
+        "1",
+        "159",
+        "18"
+      ]
+    ],
+    "11": [
+      [
+        "1",
+        "159",
+        "19"
+      ]
+    ],
+    "12": [
+      [
+        "1",
+        "159",
+        "22"
+      ]
+    ],
+    "13": [
+      [
+        "1",
+        "159",
+        "24"
+      ]
+    ],
+    "14": [
+      [
+        "1",
+        "160",
+        "161",
+        "25"
+      ]
+    ],
+    "15": [
+      [
+        "1",
+        "160",
+        "161",
+        "26"
+      ]
+    ],
+    "16": [
+      [
+        "1",
+        "160",
+        "161",
+        "28"
+      ]
+    ],
+    "17": [
+      [
+        "1",
+        "160",
+        "161",
+        "40"
+      ]
+    ],
+    "18": [
+      [
+        "1",
+        "160",
+        "161",
+        "41"
+      ]
+    ],
+    "19": [
+      [
+        "1",
+        "160",
+        "162",
+        "163",
+        "47"
+      ]
+    ],
+    "20": [
+      [
+        "1",
+        "160",
+        "162",
+        "164",
+        "48"
+      ]
+    ],
+    "21": [
+      [
+        "1",
+        "160",
+        "162",
+        "164",
+        "49"
+      ]
+    ],
+    "22": [
+      [
+        "1",
+        "160",
+        "162",
+        "164",
+        "50"
+      ]
+    ],
+    "23": [
+      [
+        "1",
+        "160",
+        "162",
+        "164",
+        "54"
+      ]
+    ],
+    "24": [
+      [
+        "1",
+        "160",
+        "162",
+        "165",
+        "55"
+      ]
+    ],
+    "25": [
+      [
+        "1",
+        "160",
+        "162",
+        "165",
+        "56"
+      ]
+    ],
+    "26": [
+      [
+        "1",
+        "160",
+        "162",
+        "165",
+        "57"
+      ]
+    ],
+    "27": [
+      [
+        "1",
+        "160",
+        "162",
+        "165",
+        "58"
+      ]
+    ],
+    "28": [
+      [
+        "1",
+        "160",
+        "162",
+        "166",
+        "59"
+      ]
+    ],
+    "29": [
+      [
+        "1",
+        "160",
+        "162",
+        "166",
+        "60"
+      ]
+    ],
+    "30": [
+      [
+        "1",
+        "160",
+        "162",
+        "166",
+        "61"
+      ]
+    ],
+    "31": [
+      [
+        "1",
+        "160",
+        "162",
+        "167",
+        "62"
+      ]
+    ],
+    "32": [
+      [
+        "1",
+        "160",
+        "162",
+        "167",
+        "65"
+      ]
+    ],
+    "33": [
+      [
+        "1",
+        "160",
+        "162",
+        "168",
+        "66"
+      ]
+    ],
+    "34": [
+      [
+        "1",
+        "160",
+        "162",
+        "168",
+        "67"
+      ]
+    ],
+    "35": [
+      [
+        "1",
+        "160",
+        "162",
+        "168",
+        "71"
+      ]
+    ],
+    "36": [
+      [
+        "1",
+        "169",
+        "170",
+        "72"
+      ]
+    ],
+    "37": [
+      [
+        "1",
+        "169",
+        "170",
+        "74"
+      ]
+    ],
+    "38": [
+      [
+        "1",
+        "169",
+        "170",
+        "75"
+      ]
+    ],
+    "39": [
+      [
+        "1",
+        "169",
+        "170",
+        "76"
+      ]
+    ],
+    "40": [
+      [
+        "1",
+        "169",
+        "170",
+        "77"
+      ]
+    ],
+    "41": [
+      [
+        "1",
+        "169",
+        "170",
+        "79"
+      ]
+    ],
+    "42": [
+      [
+        "1",
+        "169",
+        "170",
+        "81"
+      ]
+    ],
+    "43": [
+      [
+        "1",
+        "169",
+        "170",
+        "83"
+      ]
+    ],
+    "44": [
+      [
+        "1",
+        "169",
+        "170",
+        "85"
+      ]
+    ],
+    "45": [
+      [
+        "1",
+        "169",
+        "171",
+        "97"
+      ]
+    ],
+    "46": [
+      [
+        "1",
+        "172",
+        "98"
+      ]
+    ],
+    "47": [
+      [
+        "1",
+        "172",
+        "99"
+      ]
+    ],
+    "48": [
+      [
+        "1",
+        "172",
+        "100"
+      ]
+    ],
+    "49": [
+      [
+        "1",
+        "172",
+        "103"
+      ]
+    ],
+    "50": [
+      [
+        "1",
+        "173",
+        "104"
+      ]
+    ],
+    "51": [
+      [
+        "1",
+        "173",
+        "107"
+      ]
+    ],
+    "52": [
+      [
+        "1",
+        "173",
+        "111"
+      ]
+    ],
+    "53": [
+      [
+        "1",
+        "174",
+        "113"
+      ]
+    ],
+    "54": [
+      [
+        "1",
+        "174",
+        "115"
+      ]
+    ],
+    "55": [
+      [
+        "1",
+        "174",
+        "116"
+      ]
+    ],
+    "56": [
+      [
+        "1",
+        "175",
+        "117"
+      ]
+    ],
+    "57": [
+      [
+        "1",
+        "175",
+        "118"
+      ]
+    ],
+    "58": [
+      [
+        "1",
+        "175",
+        "119"
+      ]
+    ],
+    "59": [
+      [
+        "1",
+        "175",
+        "120"
+      ]
+    ],
+    "60": [
+      [
+        "1",
+        "175",
+        "121"
+      ]
+    ],
+    "61": [
+      [
+        "1",
+        "175",
+        "122"
+      ]
+    ],
+    "62": [
+      [
+        "1",
+        "175",
+        "123"
+      ]
+    ],
+    "63": [
+      [
+        "1",
+        "176",
+        "125"
+      ]
+    ],
+    "64": [
+      [
+        "1",
+        "177",
+        "128"
+      ]
+    ],
+    "65": [
+      [
+        "1",
+        "178",
+        "130"
+      ]
+    ],
+    "66": [
+      [
+        "1",
+        "178",
+        "136"
+      ]
+    ],
+    "67": [
+      [
+        "1",
+        "178",
+        "138"
+      ]
+    ],
+    "68": [
+      [
+        "1",
+        "178",
+        "139"
+      ]
+    ],
+    "69": [
+      [
+        "1",
+        "178",
+        "140"
+      ]
+    ],
+    "70": [
+      [
+        "1",
+        "178",
+        "141"
+      ]
+    ],
+    "71": [
+      [
+        "1",
+        "178",
+        "142"
+      ]
+    ],
+    "72": [
+      [
+        "1",
+        "178",
+        "143"
+      ]
+    ],
+    "73": [
+      [
+        "1",
+        "178",
+        "144"
+      ]
+    ],
+    "74": [
+      [
+        "1",
+        "178",
+        "145"
+      ]
+    ],
+    "75": [
+      [
+        "1",
+        "178",
+        "146"
+      ]
+    ],
+    "76": [
+      [
+        "1",
+        "178",
+        "147"
+      ]
+    ],
+    "77": [
+      [
+        "1",
+        "178",
+        "148"
+      ]
+    ],
+    "78": [
+      [
+        "1",
+        "178",
+        "149"
+      ]
+    ],
+    "79": [
+      [
+        "1",
+        "178",
+        "150"
+      ]
+    ],
+    "80": [
+      [
+        "1",
+        "178",
+        "151"
+      ]
+    ],
+    "81": [
+      [
+        "1",
+        "178",
+        "152"
+      ]
+    ],
+    "82": [
+      [
+        "1",
+        "178",
+        "153"
+      ]
+    ],
+    "83": [
+      [
+        "1",
+        "178",
+        "154"
+      ]
+    ],
+    "84": [
+      [
+        "1",
+        "178",
+        "155"
+      ]
+    ],
+    "85": [
+      [
+        "1",
+        "178",
+        "156"
+      ]
+    ],
+    "86": [
+      [
+        "1",
+        "178",
+        "157"
+      ]
+    ],
+    "3a": [
+      [
+        "1",
+        "158",
+        "5"
+      ]
+    ],
+    "6a": [
+      [
+        "1",
+        "158",
+        "9"
+      ]
+    ],
+    "6b": [
+      [
+        "1",
+        "158",
+        "10"
+      ]
+    ],
+    "6c": [
+      [
+        "1",
+        "158",
+        "11"
+      ]
+    ],
+    "6d": [
+      [
+        "1",
+        "158",
+        "12"
+      ]
+    ],
+    "7a": [
+      [
+        "1",
+        "159",
+        "14"
+      ]
+    ],
+    "7b": [
+      [
+        "1",
+        "159",
+        "15"
+      ]
+    ],
+    "11a": [
+      [
+        "1",
+        "159",
+        "20"
+      ]
+    ],
+    "11b": [
+      [
+        "1",
+        "159",
+        "21"
+      ]
+    ],
+    "12a": [
+      [
+        "1",
+        "159",
+        "23"
+      ]
+    ],
+    "15a": [
+      [
+        "1",
+        "160",
+        "161",
+        "27"
+      ]
+    ],
+    "16a": [
+      [
+        "1",
+        "160",
+        "161",
+        "29"
+      ]
+    ],
+    "16b": [
+      [
+        "1",
+        "160",
+        "161",
+        "30"
+      ]
+    ],
+    "16c": [
+      [
+        "1",
+        "160",
+        "161",
+        "31"
+      ]
+    ],
+    "16d": [
+      [
+        "1",
+        "160",
+        "161",
+        "32"
+      ]
+    ],
+    "16e": [
+      [
+        "1",
+        "160",
+        "161",
+        "33"
+      ]
+    ],
+    "16f": [
+      [
+        "1",
+        "160",
+        "161",
+        "34"
+      ]
+    ],
+    "16g": [
+      [
+        "1",
+        "160",
+        "161",
+        "35"
+      ]
+    ],
+    "16h": [
+      [
+        "1",
+        "160",
+        "161",
+        "36"
+      ]
+    ],
+    "16i": [
+      [
+        "1",
+        "160",
+        "161",
+        "37"
+      ]
+    ],
+    "16j": [
+      [
+        "1",
+        "160",
+        "161",
+        "38"
+      ]
+    ],
+    "16k": [
+      [
+        "1",
+        "160",
+        "161",
+        "39"
+      ]
+    ],
+    "18a": [
+      [
+        "1",
+        "160",
+        "161",
+        "42"
+      ]
+    ],
+    "18b": [
+      [
+        "1",
+        "160",
+        "161",
+        "43"
+      ]
+    ],
+    "18c": [
+      [
+        "1",
+        "160",
+        "161",
+        "44"
+      ]
+    ],
+    "18d": [
+      [
+        "1",
+        "160",
+        "161",
+        "45"
+      ]
+    ],
+    "18e": [
+      [
+        "1",
+        "160",
+        "161",
+        "46"
+      ]
+    ],
+    "22a": [
+      [
+        "1",
+        "160",
+        "162",
+        "164",
+        "51"
+      ]
+    ],
+    "22b": [
+      [
+        "1",
+        "160",
+        "162",
+        "164",
+        "52"
+      ]
+    ],
+    "22c": [
+      [
+        "1",
+        "160",
+        "162",
+        "164",
+        "53"
+      ]
+    ],
+    "31a": [
+      [
+        "1",
+        "160",
+        "162",
+        "167",
+        "63"
+      ]
+    ],
+    "31b": [
+      [
+        "1",
+        "160",
+        "162",
+        "167",
+        "64"
+      ]
+    ],
+    "34a": [
+      [
+        "1",
+        "160",
+        "162",
+        "168",
+        "68"
+      ]
+    ],
+    "34b": [
+      [
+        "1",
+        "160",
+        "162",
+        "168",
+        "69"
+      ]
+    ],
+    "34c": [
+      [
+        "1",
+        "160",
+        "162",
+        "168",
+        "70"
+      ]
+    ],
+    "36a": [
+      [
+        "1",
+        "169",
+        "170",
+        "73"
+      ]
+    ],
+    "40a": [
+      [
+        "1",
+        "169",
+        "170",
+        "78"
+      ]
+    ],
+    "41a": [
+      [
+        "1",
+        "169",
+        "170",
+        "80"
+      ]
+    ],
+    "42a": [
+      [
+        "1",
+        "169",
+        "170",
+        "82"
+      ]
+    ],
+    "43a": [
+      [
+        "1",
+        "169",
+        "170",
+        "84"
+      ]
+    ],
+    "44a": [
+      [
+        "1",
+        "169",
+        "171",
+        "86"
+      ]
+    ],
+    "44b": [
+      [
+        "1",
+        "169",
+        "171",
+        "87"
+      ]
+    ],
+    "44c": [
+      [
+        "1",
+        "169",
+        "171",
+        "88"
+      ]
+    ],
+    "44d": [
+      [
+        "1",
+        "169",
+        "171",
+        "89"
+      ]
+    ],
+    "44e": [
+      [
+        "1",
+        "169",
+        "171",
+        "90"
+      ]
+    ],
+    "44f": [
+      [
+        "1",
+        "169",
+        "171",
+        "91"
+      ]
+    ],
+    "44g": [
+      [
+        "1",
+        "169",
+        "171",
+        "92"
+      ]
+    ],
+    "44h": [
+      [
+        "1",
+        "169",
+        "171",
+        "93"
+      ]
+    ],
+    "44i": [
+      [
+        "1",
+        "169",
+        "171",
+        "94"
+      ]
+    ],
+    "44j": [
+      [
+        "1",
+        "169",
+        "171",
+        "95"
+      ]
+    ],
+    "44k": [
+      [
+        "1",
+        "169",
+        "171",
+        "96"
+      ]
+    ],
+    "48a": [
+      [
+        "1",
+        "172",
+        "101"
+      ]
+    ],
+    "48b": [
+      [
+        "1",
+        "172",
+        "102"
+      ]
+    ],
+    "50a": [
+      [
+        "1",
+        "173",
+        "105"
+      ]
+    ],
+    "50b": [
+      [
+        "1",
+        "173",
+        "106"
+      ]
+    ],
+    "51a": [
+      [
+        "1",
+        "173",
+        "108"
+      ]
+    ],
+    "51b": [
+      [
+        "1",
+        "173",
+        "109"
+      ]
+    ],
+    "51c": [
+      [
+        "1",
+        "173",
+        "110"
+      ]
+    ],
+    "52a": [
+      [
+        "1",
+        "173",
+        "112"
+      ]
+    ],
+    "53a": [
+      [
+        "1",
+        "174",
+        "114"
+      ]
+    ],
+    "62a": [
+      [
+        "1",
+        "175",
+        "124"
+      ]
+    ],
+    "63a": [
+      [
+        "1",
+        "176",
+        "126"
+      ]
+    ],
+    "63b": [
+      [
+        "1",
+        "176",
+        "127"
+      ]
+    ],
+    "64a": [
+      [
+        "1",
+        "177",
+        "129"
+      ]
+    ],
+    "65a": [
+      [
+        "1",
+        "178",
+        "131"
+      ]
+    ],
+    "65b": [
+      [
+        "1",
+        "178",
+        "132"
+      ]
+    ],
+    "65c": [
+      [
+        "1",
+        "178",
+        "133"
+      ]
+    ],
+    "65d": [
+      [
+        "1",
+        "178",
+        "134"
+      ]
+    ],
+    "65e": [
+      [
+        "1",
+        "178",
+        "135"
+      ]
+    ],
+    "66a": [
+      [
+        "1",
+        "178",
+        "137"
+      ]
+    ]
+  }
+}
