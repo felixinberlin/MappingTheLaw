@@ -13,8 +13,11 @@ import { NormWording, RelationEvidence, RelationFacts } from "@mappingthelaw/rel
 import "@mappingthelaw/relation-details/relation-details.css";
 import { VotePanel } from "@mappingthelaw/vote-form";
 import "@mappingthelaw/vote-form/vote-form.css";
-import { useMemo } from "preact/hooks";
 import lookup from "../../../docs/notes/federal-norm-lookup.json" with { type: "json" };
+import { pathsForProvision, type StatuteIndex } from "@mappingthelaw/ruml";
+import passageUrl from "@mappingthelaw/ruml/sgb2-2026-07-01.html?url";
+import sgb2Index from "@mappingthelaw/ruml/sgb2-ruml.json" with { type: "json" };
+import { useMemo, useState } from "preact/hooks";
 import { FimServices } from "./FimServices.js";
 
 /** What differs from the viewer's own words: lines show a recorded period, boxes show laws. */
@@ -106,6 +109,18 @@ export interface ExplorerProps {
 export function Explorer({ graph, app, fim }: ExplorerProps) {
   const view = useMemo(() => packageView(graph), [graph]);
   const state = useGraphView<PackageEdge>({ edges: view.edges, allNodes: view.nodes, predicates: view.predicates, holdsAt: appliesAt });
+  const [showPaths, setShowPaths] = useState(false);
+  const [choice, setChoice] = useState({ anchor: "", index: 0 });
+  const norm = state.node?.kind === "norm" ? graph.norms.find(n => n.paragraph === state.node?.id) : undefined;
+  const index: StatuteIndex = sgb2Index;
+  const paths = pathsForProvision(index, "sgb_2", norm?.url);
+  const anchor = state.selection?.kind === "node" ? state.selection.id : "";
+  const selected = choice.anchor === anchor ? choice.index : 0;
+  const steps = (paths[selected] ?? []).map(id => {
+    const step = index.steps[id]!;
+    return { label: step.label, href: passageUrl + (step.element ? "#" + encodeURIComponent(step.element) : "") };
+  });
+  const path = showPaths && steps.length ? { anchor, steps, label: "RUML-Gesetzespfad" } : undefined;
   const unknown = state.validAt ? unknownAt(view.edges, state.validAt) : 0;
   return (
     <GraphTextContext.Provider value={explorerText}>
@@ -123,8 +138,20 @@ export function Explorer({ graph, app, fim }: ExplorerProps) {
         <GraphWorkspace
           state={state}
           grouping={view.grouping}
+          path={path}
           hint="Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader."
-          nodeDetails={(node) => <NodeDetails graph={graph} node={node} app={app} fim={fim} />}
+          nodeDetails={(node) => <>
+            <label><input type="checkbox" checked={showPaths} onChange={event => setShowPaths(event.currentTarget.checked)} /> RUML-Pfade einblenden</label>
+            {showPaths && (steps.length ? <section>
+              <h3>RUML-Gesetzespfad</h3>
+              <p>Zuordnung zum Paragrafen · RUML-Fassung {index.edition} · Quellenprüfung im Graphen {norm?.checkedAt ?? "unbekannt"}</p>
+              {paths.length > 1 && <label>Pfad <select value={selected} onChange={event => setChoice({ anchor, index: Number(event.currentTarget.value) })}>
+                {paths.map((_, i) => <option value={i} key={i}>{i + 1}</option>)}
+              </select></label>}
+              <ol>{steps.map(step => <li key={step.href}><a href={step.href} target="_blank" rel="noopener noreferrer">{step.label}</a></li>)}</ol>
+            </section> : <p>Für diesen Knoten gibt es keinen zugeordneten RUML-Gesetzespfad.</p>)}
+            <NodeDetails graph={graph} node={node} app={app} fim={fim} />
+          </>}
           edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} app={app} />}
         />
         <p class="mtl-graph-note">Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.</p>

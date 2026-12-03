@@ -56,3 +56,12 @@
 .mtl-graph-filters:has(> .mtl-graph-filters-fields:only-child) { grid-template-columns: minmax(0, 1fr); }
 .mtl-graph-icon { flex: none; vertical-align: -.15em; margin-inline: .3rem; }
 .mtl-graph-sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+.mtl-canvas-frame { position: relative; min-width: 0; overflow: hidden; }
+.mtl-graph-fullscreen .mtl-canvas-frame { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 320px; }
+.mtl-path-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; color: var(--law); }
+.mtl-path-overlay path { fill: none; stroke: currentColor; stroke-width: 3; stroke-dasharray: 6 4; }
+.mtl-path-overlay circle { fill: currentColor; }
+.mtl-path-overlay a { pointer-events: auto; }
+.mtl-path-overlay rect { fill: var(--surface); stroke: var(--law); }
+.mtl-path-overlay span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); font: 600 12px/25px system-ui; }

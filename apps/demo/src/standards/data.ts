@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Structured German overview data for the #standards page: current state, open gates, evolution (S1-S14), and ecosystem links.
+// Structured German overview data for the #standards page: current state, open gates, evolution (S1-S15), and ecosystem links.
 
 export type StatusKey = "published" | "verified-example" | "verified-pilot" | "verified-build" | "tested" | "draft" | "planned";
 
@@ -126,6 +126,14 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         today: "Drei gold-Beispiele öffentlich im Graphen und unter #fim; CLI mit XRepository-Abgleich und Feldvorschlägen in packages/fim.",
         nextStep: "Nutzungsrechte mit FITKO und GK_FIM klären (E25), dann freigegebene Schemata und Felder für eine erste Leistung prüfen.",
         evolution: "Leistungen (XZuFi) -> geprüfte Felder (XDatenfelder) -> Abläufe (XProzess) -> Hinweise bei geänderten Katalogständen.",
+      },
+      {
+        id: "S15",
+        name: "RUML 1.0 – Gesetzespfade",
+        status: "tested",
+        today: "Der Explorer verknüpft die 114 SGB-II-Normeinträge aus Release 0.2.0 mit den zugehörigen Paragrafen der RUML-Fassung vom 1. Juli 2026. Das Datum dieser Fassung und das Prüfdatum der Graphquelle sind getrennt sichtbar.",
+        nextStep: "Bei einer weiteren Fassung prüfen, welche Textstellen und Gliederungspfade sich geändert haben.",
+        evolution: "Weitere Gesetzbücher lassen sich anbinden, sobald ihre Pfade und Textverweise geprüft sind.",
       },
       {
         id: "S4",

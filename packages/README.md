@@ -52,6 +52,7 @@ Small packages with one job each. Dependencies only go in one direction, and a c
 | [`gii`](gii/README.md) | Reads the statute XML of gesetze-im-internet.de: paragraphs, Absätze, sentences, quotes | – |
 | [`eli`](eli/README.md) | Finds citations in a parsed law | `core`, `legaldocml` |
 | [`neuris`](neuris/README.md) | Pure offline NeuRIS allowlist, Hydra, article HTML, and normenkette helpers | – |
+| [`ruml`](ruml/README.md) | Resolves RUML statute paths against their embedded source edition | – |
 | [`fim`](fim/README.md) | Links FIM services to norms | `core` |
 | `fim-examples` | The three published FIM examples | – |
 | [`term-links`](term-links/README.md) | Links to other vocabularies with their review status, as SSSOM | `core` |

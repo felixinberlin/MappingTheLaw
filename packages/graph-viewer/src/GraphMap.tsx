@@ -6,7 +6,11 @@ import { useGraphText } from "./text.js";
 import type { GraphViewState } from "./useGraphView.js";
 import { ViewerIcon } from "./ViewerIcon.js";
 
+import { useState } from "preact/hooks";
+import { PathOverlay, type GraphPath } from "./PathOverlay.js";
+
 export interface GraphMapProps {
+  path?: GraphPath | undefined;
   state: GraphViewState;
   grouping?: GraphGrouping | undefined;
   /** Attaches a tool of the application to the canvas; see GraphCanvas. */
@@ -52,8 +56,9 @@ function GraphLegend({ predicates }: { predicates: readonly string[] }) {
   );
 }
 
-export function GraphMap({ state, grouping, onCanvas, fullscreen }: GraphMapProps) {
+export function GraphMap({ state, grouping, onCanvas, fullscreen, path }: GraphMapProps) {
   const text = useGraphText();
+  const [canvas, setCanvas] = useState<Parameters<CanvasHook>[0]>();
   const labels = {
     canvas: text("canvas"),
     group: (group: { kind: string; name: string }) => text(group.kind === "norm" ? `laws.${group.name}` : `groups.${group.name}`),
@@ -62,6 +67,7 @@ export function GraphMap({ state, grouping, onCanvas, fullscreen }: GraphMapProp
   return (
     <div class="mtl-graph-map">
       <GraphToolbar state={state} {...(fullscreen ? { fullscreen } : {})} />
+      <div class="mtl-canvas-frame">
       <GraphCanvas
         nodes={state.model.nodes}
         edges={state.model.edges}
@@ -72,12 +78,17 @@ export function GraphMap({ state, grouping, onCanvas, fullscreen }: GraphMapProp
         arrangement={state.arrangement}
         {...(grouping ? { grouping } : {})}
         focus={state.focus}
-        {...(onCanvas ? { onCanvas } : {})}
+        onCanvas={(cy) => {
+          setCanvas(cy);
+          return onCanvas?.(cy) ?? (() => {});
+        }}
         onFocus={(key) => {
           state.setFocus(key);
           state.select(key ? { kind: "node", id: key } : null);
         }}
       />
+      {canvas && path && <PathOverlay canvas={canvas} path={path} />}
+      </div>
       {!state.model.edges.length && <p class="mtl-graph-empty">{text("empty")}</p>}
       <GraphLegend predicates={state.predicates} />
     </div>

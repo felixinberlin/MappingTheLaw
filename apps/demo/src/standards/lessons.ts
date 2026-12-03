@@ -72,6 +72,11 @@ export const lessons: Readonly<Record<string, Lesson>> = {
     example: "Die OpenAPI-Datei zeigt die Adressen für Graph und Datensatzbeschreibung und benennt die Felder in beiden Antworten.",
     links: [{ label: "OpenAPI-Spezifikation", href: "https://spec.openapis.org/oas/latest.html" }],
   },
+  S15: {
+    purpose: "RUML beschreibt Regeln als verknüpfte Knoten und kann jeden Schritt mit einer Textstelle verbinden. Im Explorer nutzen wir diese Verweise, um vom Graphen in die Gliederung einer bestimmten Gesetzesfassung zu wechseln.",
+    example: "Öffne § 7 SGB II und wähle „RUML-Pfade einblenden“. Neben den Graphverbindungen erscheint der Pfad vom SGB II über Kapitel 2 „Anspruchsvoraussetzungen“ zu § 7 „Leistungsberechtigte“. Ein Klick auf das Kapitel öffnet seinen Anfang im mitgelieferten Gesetzestext. So kannst du auch offline die benachbarten Vorschriften lesen.",
+    links: [{ label: "§ 7 SGB II im Explorer öffnen", href: "./explorer/#norm=sgb2_7" }],
+  },
   S14: {
     purpose: "Regeln mit Bedingungen, Ausnahmen und Geltungsbereich ausdrücken.",
     example: "In einem erfundenen Verfahren gilt eine Nachweisanforderung bis zu einem Stichtag. Eine Ausnahme greift, wenn der Nachweis bereits vorliegt. Eine Regelbeschreibung hält fest, wann welche Bedingung Vorrang hat.",

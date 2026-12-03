@@ -104,7 +104,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
           <section>
             <h2>Weiterlesen</h2>
             <ul>
-              <li><a href="#standards/durchlauf">Im synthetischen Gesamtdurchlauf mit 34 Teststimmen ansehen</a></li>
+              {item.id !== "S15" && <li><a href="#standards/durchlauf">Im synthetischen Gesamtdurchlauf mit 34 Teststimmen ansehen</a></li>}
               {item.id === "S4" && <li><a href={lookup.verified.sgb2_59.paragraphHtml}>Amtliche Fassung öffnen</a></li>}
               {lesson.links.map(link => <li key={link.href}><a href={link.href}>{link.label}</a></li>)}
               {capability?.link && !lesson.links.some(link => link.href === capability.link?.href) && (
@@ -121,7 +121,7 @@ export function StandardsPage({ page = "" }: { page?: string }) {
         <WalkthroughPage />
       ) : (
         <>
-          <p class="lead">Wie wir Gesetze identifizieren, Graphdaten austauschen und ihre Herkunft nachvollziehbar machen.</p>
+          <p class="lead">Welche Vorschrift meint eine Verbindung im Graphen, wo steht sie im Gesetz und wer hat die Aussage geprüft? Hier zeigen wir die Formate hinter diesen Fragen. Mit RUML kannst du im Explorer den Weg von einem Paragrafen zu seinem Kapitel verfolgen. Weitere Standards machen die Quellen, den Prüfstand und die Graphdaten für andere Anwendungen lesbar.</p>
           {STANDARD_LAYERS.map(layer => (
             <section class="standards-layer" key={layer.id} aria-labelledby={layer.id}>
               <h2 id={layer.id}>{layer.title}</h2>

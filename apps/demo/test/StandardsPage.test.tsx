@@ -22,12 +22,12 @@ const textOf = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, "
 describe("standards pages", () => {
   const overview = renderToString(<StandardsPage />);
 
-  it("links from the overview to all 14 educational pages", () => {
+  it("links from the overview to all 15 educational pages", () => {
     const app = renderToString(<App initialRoute="standards" />);
     expect(app).toMatch(/href="#standards"[^>]*aria-current="page"/);
     expect(routeFromHash("#standards")).toBe("standards");
     const items = STANDARD_LAYERS.flatMap(layer => layer.items);
-    expect(items).toHaveLength(14);
+    expect(items).toHaveLength(15);
     for (const { id, name } of items) {
       const page = id.toLowerCase();
       const hash = `#standards/${page}`;
@@ -43,7 +43,14 @@ describe("standards pages", () => {
       expect(text).not.toMatch(/rechtssicher|garantiert|verifiziert/i);
     }
     expect(overview).not.toContain("Geänderte Relation");
-    expect(routeFromHash("#standards/s15")).toBe("start");
+    expect(routeFromHash("#standards/s16")).toBe("start");
+  });
+
+  it("leads from RUML to the norm used in the offline edition example", () => {
+    const page = renderToString(<StandardsPage page="s15" />);
+    expect(page).toContain('href="./explorer/#norm=sgb2_7"');
+    expect(textOf(page)).toContain("RUML-Pfade einblenden");
+    expect(page).not.toContain('href="#standards/durchlauf"');
   });
 
   it("labels published examples and completed example or pilot checks", () => {

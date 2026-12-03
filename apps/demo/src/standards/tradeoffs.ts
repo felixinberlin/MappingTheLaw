@@ -71,6 +71,11 @@ export const tradeoffs: Readonly<Record<string, Comparison>> = {
     with: "OpenAPI kann Pfade und Formate in einer maschinenlesbaren Beschreibung zusammenführen.",
     consumers: "Wer gelegentlich eine Datei braucht, kann sie direkt laden. Eine maschinenlesbare Schnittstellenbeschreibung hilft bei regelmäßigen automatisierten Abrufen.",
   },
+  S15: {
+    without: "Eine Graphverbindung führt zu § 7 SGB II. Wer wissen will, in welchem Kapitel er steht, muss die passende Gesetzesfassung heraussuchen.",
+    with: "Der ausgewählte Paragraf bleibt im Graphen sichtbar. Die gestrichelte Linie ergänzt seinen Platz im Gesetz. Dieser Pfad zeigt die Gliederung des Textes. Ob jemand die Voraussetzungen des § 7 erfüllt, erfordert eine eigene Prüfung.",
+    consumers: "Andere Anwendungen können dieselben Pfade und Textverweise über das Paket @mappingthelaw/ruml auslesen.",
+  },
   S14: {
     without: "Der Graph hält Aussagen, Quellen und Prüfstände fest. Ausführbare Regeln bleiben in der Fachsoftware.",
     with: "LegalRuleML kann geprüfte formale Regeln mit Bedingungen, Ausnahmen und zeitlichem Geltungsbereich austauschbar machen.",
