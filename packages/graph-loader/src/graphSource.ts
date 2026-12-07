@@ -5,6 +5,7 @@
 // applications use. Pure: no DOM, no network; the file never leaves the
 // browser.
 
+import { t } from "./text.js";
 import { readGraphFile, type GraphPackage } from "@mappingthelaw/core";
 import { formatDate } from "@mappingthelaw/package-text";
 
@@ -34,7 +35,7 @@ export function loadGraphText(text: string, fileName: string, current: GraphSour
   try {
     value = JSON.parse(text);
   } catch {
-    return { ok: false, problems: ["Die Datei ist kein gültiges JSON."] };
+    return { ok: false, problems: [t("invalidJson")] };
   }
   try {
     const result = readGraphFile(value, current.base);
@@ -53,7 +54,7 @@ export function loadGraphText(text: string, fileName: string, current: GraphSour
     return {
       ok: false,
       problems: problems.length > MAX_PROBLEMS
-        ? [...problems.slice(0, MAX_PROBLEMS), `… und ${problems.length - MAX_PROBLEMS} weitere Probleme.`]
+        ? [...problems.slice(0, MAX_PROBLEMS), t("moreProblems", { n: problems.length - MAX_PROBLEMS })]
         : problems,
     };
   }
@@ -62,12 +63,14 @@ export function loadGraphText(text: string, fileName: string, current: GraphSour
 /** One line that says what is on screen. */
 export function describeSource(source: GraphSource): string {
   const { graph } = source;
-  const size = `${graph.relations.length} Verbindungen, ${graph.normLinks.length} Zuordnungen zu Normen, ${graph.concepts.length} Begriffe, Datenstand ${formatDate(graph.knownAt)}`;
-  if (source.kind === "example") return `Beispiel „${graph.package}“ (${graph.scope}) · ${size}`;
-  if (source.kind === "release") return `Gesamter Graph, ${graph.package} · ${size}`;
+  const size = t("size", {
+    relations: graph.relations.length, normLinks: graph.normLinks.length, concepts: graph.concepts.length, date: formatDate(graph.knownAt),
+  });
+  if (source.kind === "example") return t("example", { name: graph.package, scope: graph.scope, size });
+  if (source.kind === "release") return t("release", { name: graph.package, size });
   if (source.kind === "edition") {
-    const missing = source.notInGraph ? ` · ${source.notInGraph} Aussagen der Fassung fehlen im Graphen` : "";
-    return `Fassung aus ${source.fileName} auf „${source.base.package}“ · ${size}${missing}`;
+    const missing = source.notInGraph ? t("editionMissing", { n: source.notInGraph }) : "";
+    return t("edition", { file: source.fileName ?? "", name: source.base.package, size, missing });
   }
-  return `Eigener Graph „${graph.package}“ aus ${source.fileName} · ${size}`;
+  return t("file", { name: graph.package, file: source.fileName ?? "", size });
 }

@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import { useRef, useState } from "preact/hooks";
+import { t } from "./text.js";
 import { describeSource, loadGraphText, type GraphSource } from "./graphSource.js";
 
 /** A published release the application can open. */
@@ -29,7 +30,7 @@ export function GraphLoader({ release, source, onLoad, onReset, compact = false 
       onLoad(await release.load());
       setProblems([]);
     } catch (error) {
-      setProblems([`Der Release konnte nicht geladen werden: ${error instanceof Error ? error.message : String(error)}`]);
+      setProblems([t("releaseFailed", { error: error instanceof Error ? error.message : String(error) })]);
     } finally {
       setLoadingRelease(false);
     }
@@ -48,14 +49,14 @@ export function GraphLoader({ release, source, onLoad, onReset, compact = false 
   };
 
   return (
-    <section class={compact ? "graph-loader compact" : "graph-loader"} aria-label="Angezeigter Graph">
-      {!compact && <h2>Eigenen Graphen laden</h2>}
+    <section class={compact ? "graph-loader compact" : "graph-loader"} aria-label={t("region")}>
+      {!compact && <h2>{t("heading")}</h2>}
       <p class="graph-source" role="status">
         {describeSource(source)}
       </p>
       <div class="graph-actions">
         <label class="control file-control">
-          Graph laden
+          {t("load")}
           <input
             ref={input}
             type="file"
@@ -66,26 +67,23 @@ export function GraphLoader({ release, source, onLoad, onReset, compact = false 
         </label>
         {source.kind !== "release" && (
           <button type="button" class="control" onClick={openRelease} disabled={loadingRelease}>
-            {loadingRelease ? "Lädt …" : `Gesamten Graphen laden (Release ${release.version})`}
+            {loadingRelease ? t("loading") : t("loadRelease", { version: release.version })}
           </button>
         )}
         {onReset && source.kind !== "example" && (
           <button type="button" class="control" onClick={() => { setProblems([]); onReset(); }}>
-            Beispiel wiederherstellen
+            {t("reset")}
           </button>
         )}
       </div>
       {!compact && (
         <p class="muted">
-          Der gesamte Graph kommt aus dem veröffentlichten Release. Ein Graph-Paket (zum Beispiel ein Export aus dem
-          eigenen Wissensstand) ersetzt das Beispiel; eine Fassung
-          (Snapshot) wählt aus dem geladenen Graphen die Aussagen aus, die sie enthält. Die Datei bleibt in Ihrem
-          Browser. Nichts wird hochgeladen.
+          {t("explain")}
         </p>
       )}
       {problems.length > 0 && (
         <div class="graph-problems" role="alert">
-          <p>Die Datei wurde nicht geladen:</p>
+          <p>{t("notLoaded")}</p>
           <ul>
             {problems.map((problem) => (
               <li key={problem}>{problem}</li>

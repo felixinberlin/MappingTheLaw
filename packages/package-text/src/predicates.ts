@@ -6,6 +6,8 @@
 // 28.11.2026), described here in the project's own words. Each type is one
 // meaning; none is transitive and nothing is inferred from it.
 
+import { ownPredicateWords } from "./text.js";
+
 export interface PredicateInfo {
   /** Short label for lists, e.g. "setzt voraus". */
   short: string;
@@ -111,6 +113,10 @@ export const PREDICATES = {
 
 export type KnownPredicate = keyof typeof PREDICATES;
 
+/** The type's info, in the words the application set (setPackageText), German otherwise. */
 export function predicateInfo(p: string): PredicateInfo | undefined {
-  return Object.hasOwn(PREDICATES, p) ? PREDICATES[p as KnownPredicate] : undefined;
+  if (!Object.hasOwn(PREDICATES, p)) return undefined;
+  const info: PredicateInfo = PREDICATES[p as KnownPredicate];
+  const own = ownPredicateWords(p);
+  return own ? { ...info, ...own } : info;
 }

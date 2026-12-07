@@ -6,15 +6,16 @@ import type { PackageRelation } from "@mappingthelaw/core";
 import { formatDate, predicateLabel, PREDICATES } from "@mappingthelaw/package-text";
 import type { ComponentChildren } from "preact";
 import { useEffect, useRef, useState } from "preact/hooks";
-import { draftVote, EMPTY_FORM, PROBLEM_LABELS, STATEMENT_TEXT, type Choice, type DraftProblem, type VoteForm } from "./draft.js";
+import { problemText, t } from "./text.js";
+import { draftVote, EMPTY_FORM, STATEMENT_TEXT, type Choice, type DraftProblem, type VoteForm } from "./draft.js";
 import { fieldOf, inFieldOrder, type Field } from "./fields.js";
 
 type ShownChoice = Exclude<Choice, "enthalten">;
-const CHOICES: { value: ShownChoice; label: string; hint: string; icon: string }[] = [
-  { value: "zustimmen", label: "Stimmt so", hint: "Die Aussage trifft zu.", icon: "m3 8.5 3.2 3.2L13 5" },
-  { value: "eingrenzen", label: "Stimmt nur eingeschränkt", hint: "Sie gilt nur unter Bedingungen. Mit Beleg.", icon: "M2.5 3.5h11L9.5 8.5v4l-3-1.5v-2.5z" },
-  { value: "ablehnen", label: "Stimmt nicht", hint: "Die Aussage trifft nicht zu. Mit Beleg.", icon: "m4 4 8 8m0-8-8 8" },
-  { value: "alternative", label: "Andere Beziehung", hint: "Die Begriffe hängen anders zusammen. Mit Beleg.", icon: "M3 5.5h9m-3-3 3 3-3 3M13 10.5H4m3-3-3 3 3 3" },
+const CHOICES: { value: ShownChoice; label: () => string; hint: () => string; icon: string }[] = [
+  { value: "zustimmen", label: () => t("agree"), hint: () => t("agreeHint"), icon: "m3 8.5 3.2 3.2L13 5" },
+  { value: "eingrenzen", label: () => t("limit"), hint: () => t("limitHint"), icon: "M2.5 3.5h11L9.5 8.5v4l-3-1.5v-2.5z" },
+  { value: "ablehnen", label: () => t("reject"), hint: () => t("rejectHint"), icon: "m4 4 8 8m0-8-8 8" },
+  { value: "alternative", label: () => t("alternative"), hint: () => t("alternativeHint"), icon: "M3 5.5h9m-3-3 3 3-3 3M13 10.5H4m3-3-3 3 3 3" },
 ];
 
 export const GUIDE_URL = "https://github.com/felixinberlin/MappingTheLaw/blob/main/docs/reviewer-guide.md";
@@ -69,7 +70,7 @@ export function VotePanel({ rel, idPrefix, initiallyOpen = false }: Props) {
   return (
     <div class="vote-open">
       <button ref={opener} type="button" class="vote-primary" aria-expanded="false" onClick={() => setOpen(true)}>
-        Diese Verbindung einschätzen
+        {t("open")}
       </button>
     </div>
   );
@@ -106,26 +107,25 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
 
   const errors = (field: Field) => {
     const own = of(field);
-    return own.length > 0 ? <p class="vote-error" id={id(`${field}-error`)}>{own.map((p) => PROBLEM_LABELS[p]).join(" ")}</p> : null;
+    return own.length > 0 ? <p class="vote-error" id={id(`${field}-error`)}>{own.map(problemText).join(" ")}</p> : null;
   };
 
   return (
     <form class="vote-form" id={id("form")} aria-labelledby={id("title")} onSubmit={submit} noValidate>
       <div class="vote-head">
-        <h4 id={id("title")} ref={heading} tabIndex={-1}>Ihre Einschätzung</h4>
-        <span class="vote-trial">Zum Ausprobieren</span>
+        <h4 id={id("title")} ref={heading} tabIndex={-1}>{t("title")}</h4>
+        <span class="vote-trial">{t("trial")}</span>
       </div>
       <p class="vote-intro">
-        Echte Stimmen nimmt das Projekt noch nicht an. Es wird nichts gesendet; am Ende entsteht eine Datei auf Ihrem
-        Gerät.{" "}
+        {t("intro")}{" "}
         <a href={GUIDE_URL} target="_blank" rel="noopener noreferrer">
-          Leitfaden: eine Verbindung prüfen (GitHub, neuer Tab)
+          {t("guide")}
         </a>
       </p>
 
       {problems.length > 0 && (
         <div class="vote-summary" ref={summary} tabIndex={-1}>
-          <p>{problems.length === 1 ? "Eine Angabe fehlt noch oder passt nicht:" : `${problems.length} Angaben fehlen noch oder passen nicht:`}</p>
+          <p>{problems.length === 1 ? t("problemOne") : t("problemMany", { n: problems.length })}</p>
           <ul>
             {problems.map((p) => (
               <li key={p}>
@@ -134,7 +134,7 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
                   e.preventDefault();
                   document.getElementById(id(fieldOf(p, form)))?.focus();
                 }}>
-                  {PROBLEM_LABELS[p]}
+                  {problemText(p)}
                 </a>
               </li>
             ))}
@@ -143,7 +143,7 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
       )}
 
       <fieldset class="vote-choices" {...described("choice")}>
-        <legend>Was meinen Sie zu dieser Aussage?</legend>
+        <legend>{t("question")}</legend>
         <div class="vote-cards">
           {CHOICES.map((choice, index) => (
             <label key={choice.value} class={`vote-card vote-card-${choice.value}`}>
@@ -151,8 +151,8 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
                 checked={form.choice === choice.value} onChange={() => set("choice", choice.value)} />
               <ChoiceIcon path={choice.icon} />
               <span class="vote-card-text">
-                <strong>{choice.label}</strong>
-                <span class="muted">{choice.hint}</span>
+                <strong>{choice.label()}</strong>
+                <span class="muted">{choice.hint()}</span>
               </span>
             </label>
           ))}
@@ -162,7 +162,7 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
 
       {form.choice === "eingrenzen" && (
         <div class="vote-field">
-          <label for={id("scope")}>Wofür gilt die Aussage nur? <Required /></label>
+          <label for={id("scope")}>{t("scope")} <Required /></label>
           <textarea id={id("scope")} rows={2} value={form.scopeNote} {...described("scope")}
             onInput={(e) => set("scopeNote", e.currentTarget.value)} />
           {errors("scope")}
@@ -171,10 +171,10 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
 
       {form.choice === "alternative" && (
         <div class="vote-field">
-          <label for={id("predicate")}>Welche Beziehung stimmt stattdessen? <Required /></label>
+          <label for={id("predicate")}>{t("predicate")} <Required /></label>
           <select id={id("predicate")} value={form.alternativePredicate} {...described("predicate")}
             onChange={(e) => set("alternativePredicate", e.currentTarget.value)}>
-            <option value="">bitte wählen</option>
+            <option value="">{t("choose")}</option>
             {Object.keys(PREDICATES).filter((p) => p !== rel.p).map((p) => (
               <option key={p} value={p}>{predicateLabel(p)}</option>
             ))}
@@ -185,13 +185,13 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
 
       <div class="vote-citation">
         <div class="vote-field">
-          <label for={id("fundstelle")}>Fundstelle {objection ? <Required /> : <Optional />}</label>
-          <input id={id("fundstelle")} type="text" placeholder="§ 66 Abs. 3 SGB I" value={form.fundstelle} {...described("fundstelle")}
+          <label for={id("fundstelle")}>{t("citation")} {objection ? <Required /> : <Optional />}</label>
+          <input id={id("fundstelle")} type="text" placeholder={t("citationExample")} value={form.fundstelle} {...described("fundstelle")}
             onInput={(e) => set("fundstelle", e.currentTarget.value)} />
           {errors("fundstelle")}
         </div>
         <div class="vote-field">
-          <label for={id("quellenstand")}>Quellenstand {objection ? <Required /> : <Optional />}</label>
+          <label for={id("quellenstand")}>{t("sourceDate")} {objection ? <Required /> : <Optional />}</label>
           <input id={id("quellenstand")} type="date" value={form.quellenstand} {...described("quellenstand")}
             onInput={(e) => set("quellenstand", e.currentTarget.value)} />
           {errors("quellenstand")}
@@ -199,7 +199,7 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
       </div>
 
       <div class="vote-field">
-        <label for={id("comment")}>Anmerkung <Optional>optional, keine Angaben aus Einzelfällen</Optional></label>
+        <label for={id("comment")}>{t("comment")} <Optional>{t("commentHint")}</Optional></label>
         <textarea id={id("comment")} rows={2} value={form.comment} {...described("comment")}
           onInput={(e) => set("comment", e.currentTarget.value)} />
         {errors("comment")}
@@ -207,18 +207,18 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
 
       <div class="vote-citation">
         <div class="vote-field">
-          <label for={id("expert")}>Pseudonym <Required /></label>
+          <label for={id("expert")}>{t("pseudonym")} <Required /></label>
           <input id={id("expert")} type="text" placeholder="exp-test" value={form.expertId} autoComplete="off" {...described("expert")}
             onInput={(e) => set("expertId", e.currentTarget.value)} />
           {errors("expert")}
         </div>
         <div class="vote-field">
-          <label for={id("confidence")}>Sicherheit <Optional /></label>
+          <label for={id("confidence")}>{t("confidence")} <Optional /></label>
           <select id={id("confidence")} value={form.confidence} onChange={(e) => set("confidence", e.currentTarget.value as VoteForm["confidence"])}>
-            <option value="">keine Angabe</option>
-            <option value="hoch">hoch</option>
-            <option value="mittel">mittel</option>
-            <option value="niedrig">niedrig</option>
+            <option value="">{t("noAnswer")}</option>
+            <option value="hoch">{t("high")}</option>
+            <option value="mittel">{t("medium")}</option>
+            <option value="niedrig">{t("low")}</option>
           </select>
         </div>
       </div>
@@ -227,14 +227,20 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
         <label class="vote-statement">
           <input id={id("statement")} type="checkbox" checked={form.statementAccepted} {...described("statement")}
             onChange={(e) => set("statementAccepted", e.currentTarget.checked)} />
-          <span>{STATEMENT_TEXT}</span>
+          <span>{t("statement") || STATEMENT_TEXT}</span>
         </label>
+        {t("statement") && (
+          <details class="vote-original" lang="de">
+            <summary>{t("statementOriginal")}</summary>
+            <p>{STATEMENT_TEXT}</p>
+          </details>
+        )}
         {errors("statement")}
       </div>
 
       <div class="vote-actions">
-        <button type="submit" class="vote-primary">Stimme erzeugen</button>
-        <button type="button" class="vote-secondary" onClick={onClose}>Nicht mein Fachgebiet</button>
+        <button type="submit" class="vote-primary">{t("create")}</button>
+        <button type="button" class="vote-secondary" onClick={onClose}>{t("notMyField")}</button>
       </div>
 
       {file && <VoteResult file={file} panel={result} />}
@@ -242,19 +248,19 @@ function VoteFormView({ rel, idPrefix, onClose }: { rel: PackageRelation; idPref
   );
 }
 
-const Required = () => <span class="vote-hint">Pflicht</span>;
-const Optional = ({ children = "optional" }: { children?: ComponentChildren }) => <span class="vote-hint">{children}</span>;
+const Required = () => <span class="vote-hint">{t("required")}</span>;
+const Optional = ({ children }: { children?: ComponentChildren }) => <span class="vote-hint">{children ?? t("optional")}</span>;
 
 function VoteResult({ file, panel }: { file: CreatedFile; panel: { current: HTMLDivElement | null } }) {
   const { form } = file;
   const rows: [string, string][] = [
-    ["Einschätzung", CHOICES.find((c) => c.value === form.choice)?.label ?? ""],
-    ["Gilt nur", form.choice === "eingrenzen" ? form.scopeNote : ""],
-    ["Stattdessen", form.choice === "alternative" ? predicateLabel(form.alternativePredicate) : ""],
-    ["Beleg", form.fundstelle && `${form.fundstelle}${form.quellenstand ? `, Stand ${formatDate(form.quellenstand)}` : ""}`],
-    ["Anmerkung", form.comment],
-    ["Sicherheit", form.confidence],
-    ["Pseudonym", form.expertId],
+    [t("recapChoice"), CHOICES.find((c) => c.value === form.choice)?.label() ?? ""],
+    [t("recapScope"), form.choice === "eingrenzen" ? form.scopeNote : ""],
+    [t("recapInstead"), form.choice === "alternative" ? predicateLabel(form.alternativePredicate) : ""],
+    [t("recapEvidence"), form.fundstelle && (form.quellenstand ? t("recapDate", { citation: form.fundstelle, date: formatDate(form.quellenstand) }) : form.fundstelle)],
+    [t("comment"), form.comment],
+    [t("confidence"), form.confidence ? t(({ hoch: "high", mittel: "medium", niedrig: "low" } as const)[form.confidence]) : ""],
+    [t("pseudonym"), form.expertId],
   ];
   const download = () => {
     const url = URL.createObjectURL(new Blob([file.text], { type: "application/json" }));
@@ -266,19 +272,18 @@ function VoteResult({ file, panel }: { file: CreatedFile; panel: { current: HTML
   };
   return (
     <div class="vote-file" ref={panel} tabIndex={-1}>
-      <h5>Ihre Datei ist fertig</h5>
+      <h5>{t("ready")}</h5>
       <dl class="vote-recap">
         {rows.filter(([, value]) => value.trim()).map(([label, value]) => (
           <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
         ))}
       </dl>
-      <button type="button" class="vote-primary" onClick={download}>Datei herunterladen</button>
+      <button type="button" class="vote-primary" onClick={download}>{t("download")}</button>
       <p>
-        Nichts wurde gesendet oder gespeichert. Die Datei zeigt, wie eine Stimme aussieht. Der vertrauliche Weg zur
-        Übergabe und der geprüfte Einwilligungstext fehlen noch; bitte reichen Sie sie nicht öffentlich ein.
+        {t("nothingSent")}
       </p>
       <details>
-        <summary>Inhalt von <strong>{file.name}</strong></summary>
+        <summary>{t("fileContent")} <strong>{file.name}</strong></summary>
         <pre class="vote-preview">{file.text}</pre>
       </details>
     </div>

@@ -4,6 +4,7 @@
 
 import type { Applicability, GraphPackage, ModelAssessment, PackageNorm, PackageRelation } from "@mappingthelaw/core";
 import { predicateInfo } from "./predicates.js";
+import { packageText } from "./text.js";
 
 export function predicateLabel(p: string): string {
   return predicateInfo(p)?.short ?? p;
@@ -15,23 +16,23 @@ export function conceptLabel(sample: GraphPackage, id: string): string {
 
 /** The statement experts judge, as one German sentence with quoted labels. */
 export function statement(sample: GraphPackage, rel: PackageRelation): string {
-  const s = `„${conceptLabel(sample, rel.s)}“`;
-  const o = `„${conceptLabel(sample, rel.o)}“`;
-  const template = predicateInfo(rel.p)?.sentence ?? `{s} – ${rel.p} – {o}.`;
+  const s = packageText("quoted", { label: conceptLabel(sample, rel.s) });
+  const o = packageText("quoted", { label: conceptLabel(sample, rel.o) });
+  const template = predicateInfo(rel.p)?.sentence ?? packageText("unknownSentence", { p: rel.p });
   return template.replace("{s}", s).replace("{o}", o);
 }
 
 export function formatDate(iso: string): string {
-  const [y, m, d] = iso.split("-");
-  return `${d}.${m}.${y}`;
+  const [y = "", m = "", d = ""] = iso.split("-");
+  return packageText("date", { d, m, y });
 }
 
 export function validityText(a: Applicability): string {
-  if (a.mode === "atemporal") return "ohne Zeitgrenzen im Datensatz";
-  if (a.from && a.until) return `vom ${formatDate(a.from)} bis ${formatDate(a.until)}`;
-  if (a.from) return `seit ${formatDate(a.from)}`;
-  if (a.until) return `bis ${formatDate(a.until)}`;
-  return "Zeitraum nicht erfasst";
+  if (a.mode === "atemporal") return packageText("atemporal");
+  if (a.from && a.until) return packageText("fromUntil", { from: formatDate(a.from), until: formatDate(a.until) });
+  if (a.from) return packageText("since", { from: formatDate(a.from) });
+  if (a.until) return packageText("until", { until: formatDate(a.until) });
+  return packageText("periodMissing");
 }
 
 /** Support: direct agreement plus agreement carried over from a neighbouring question. */
@@ -45,18 +46,18 @@ export function modelsDisagree(m: ModelAssessment): boolean {
 }
 
 export function modelSummary(m: ModelAssessment): string {
-  if (m.answered === 0) return `Keine Antwort von ${m.asked} gefragten Modellen`;
-  return `${modelSupport(m)} von ${m.answered} antwortenden Modellen stimmen zu`;
+  if (m.answered === 0) return packageText("noAnswer", { asked: m.asked });
+  return packageText("support", { support: modelSupport(m), answered: m.answered });
 }
 
 /** Breakdown, e.g. "2 stimmen direkt zu · 7 über eine Nachbarfrage · 1 ohne Antwort". */
 export function modelBreakdown(m: ModelAssessment): string {
-  const parts = [`${m.agree} ${m.agree === 1 ? "stimmt" : "stimmen"} direkt zu`];
-  if (m.carried > 0) parts.push(`${m.carried} über eine Nachbarfrage`);
-  if (m.reject > 0) parts.push(`${m.reject} ${m.reject === 1 ? "lehnt" : "lehnen"} ab`);
-  if (m.counterProposal > 0) parts.push(`${m.counterProposal} ${m.counterProposal === 1 ? "Gegenvorschlag" : "Gegenvorschläge"}`);
+  const parts = [packageText(m.agree === 1 ? "agreeOne" : "agreeMany", { n: m.agree })];
+  if (m.carried > 0) parts.push(packageText("carried", { n: m.carried }));
+  if (m.reject > 0) parts.push(packageText(m.reject === 1 ? "rejectOne" : "rejectMany", { n: m.reject }));
+  if (m.counterProposal > 0) parts.push(packageText(m.counterProposal === 1 ? "counterOne" : "counterMany", { n: m.counterProposal }));
   const silent = m.asked - m.answered;
-  if (silent > 0) parts.push(`${silent} ohne Antwort`);
+  if (silent > 0) parts.push(packageText("silent", { n: silent }));
   return parts.join(" · ");
 }
 

@@ -2,6 +2,7 @@
 // Shows one relation of a graph package. It never turns model results or
 // curation into an expert status.
 import type { GraphPackage, PackageNorm, PackageRelation } from "@mappingthelaw/core";
+import { t } from "./text.js";
 import { formatDate, modelBreakdown, modelSummary, normsFor, statement, validityText } from "@mappingthelaw/package-text";
 
 /** Addresses for "Im Graph ansehen"; left out where there is no graph to open. */
@@ -9,6 +10,8 @@ export interface GraphHrefs {
   concept: (id: string) => string;
   norms: (norm: PackageNorm) => { label: string; href: string }[];
 }
+
+export { germanRelationDetailsText, setRelationDetailsText, type RelationDetailsText } from "./text.js";
 
 /** The statement and its facts. Model result, curation and expert status stay separate rows. */
 export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: GraphPackage; relation: PackageRelation; hrefs?: GraphHrefs | undefined }) {
@@ -22,18 +25,18 @@ export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: 
       <p class="statement">{statement(sample, rel)}</p>
       <dl class="facts">
         <div>
-          <dt>Belege</dt>
+          <dt>{t("evidence")}</dt>
           <dd>
             <RelationEvidence rel={rel} />
           </dd>
         </div>
         <div>
-          <dt>Normen</dt>
+          <dt>{t("norms")}</dt>
           <dd>
             {norms.governing.length > 0 && (
               <>
                 <p class="sublabel">
-                  Geregelt in <span class="muted">(Zuordnung aus den Daten, keine Fachprüfung)</span>
+                  {t("governedIn")} <span class="muted">{t("fromDataNoReview")}</span>
                 </p>
                 <NormList norms={norms.governing} hrefs={hrefs} />
               </>
@@ -41,43 +44,43 @@ export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: 
             {norms.other.length > 0 &&
               (norms.governing.length > 0 ? (
                 <details class="more-norms">
-                  <summary>Weitere Paragraphen zu diesen Begriffen ({norms.other.length})</summary>
+                  <summary>{t("moreParagraphs", { n: norms.other.length })}</summary>
                   <NormList norms={norms.other} hrefs={hrefs} />
                 </details>
               ) : (
                 <>
-                  <p class="sublabel">Paragraphen zu diesen Begriffen</p>
+                  <p class="sublabel">{t("paragraphs")}</p>
                   <NormList norms={norms.other} hrefs={hrefs} />
                 </>
               ))}
           </dd>
         </div>
         <div>
-          <dt>Erfasster Zeitraum</dt>
+          <dt>{t("period")}</dt>
           <dd>{validityText(rel.applicability)}</dd>
         </div>
         <div>
-          <dt>Modelle</dt>
+          <dt>{t("models")}</dt>
           <dd>
-            {modelSummary(rel.modelAssessment)} <span class="muted">(keine Fachprüfung)</span>
+            {modelSummary(rel.modelAssessment)} <span class="muted">{t("noExpertReview")}</span>
             <br />
             <span class="muted">{modelBreakdown(rel.modelAssessment)}</span>
           </dd>
         </div>
         <div>
-          <dt>Sichtung</dt>
+          <dt>{t("curation")}</dt>
           <dd>
-            {rel.curation === "maintainer" ? "vom Projekt gesichtet" : "noch nicht gesichtet"}{" "}
-            <span class="muted">(keine Fachprüfung)</span>
+            {rel.curation === "maintainer" ? t("curated") : t("notCurated")}{" "}
+            <span class="muted">{t("noExpertReview")}</span>
           </dd>
         </div>
         <div>
-          <dt>Fachstatus</dt>
+          <dt>{t("expertStatus")}</dt>
           <dd>
             <span class="mark" aria-hidden="true">
               ●
             </span>{" "}
-            offen · noch keine Stimmen von Fachleuten
+            {t("openStatus")}
           </dd>
         </div>
       </dl>
@@ -89,7 +92,7 @@ export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: 
                 {concept.label}
                 {hrefs && <SeeInGraph href={hrefs.concept(concept.id)} name={concept.label} />}
               </dt>
-              <dd>{concept.definition ?? "Keine Beschreibung in den Daten."}</dd>
+              <dd>{concept.definition ?? t("noDefinition")}</dd>
             </div>
           ))}
         </dl>
@@ -107,7 +110,7 @@ function NormList({ norms, hrefs }: { norms: PackageNorm[]; hrefs?: GraphHrefs |
             <a href={norm.url} target="_blank" rel="noopener noreferrer">
               {norm.citation}
               {norm.title ? ` – ${norm.title}` : ""}
-              <span class="visually-hidden"> (öffnet gesetze-im-internet.de in neuem Fenster)</span>
+              <span class="visually-hidden">{t("opensGii")}</span>
             </a>
           ) : (
             <span>
@@ -116,7 +119,7 @@ function NormList({ norms, hrefs }: { norms: PackageNorm[]; hrefs?: GraphHrefs |
             </span>
           )}{" "}
           <span class="muted">
-            {norm.checkedAt ? `Quellenstand ${formatDate(norm.checkedAt)}` : "Quellenstand nicht erfasst"}
+            {norm.checkedAt ? t("sourceDate", { date: formatDate(norm.checkedAt) }) : t("sourceDateMissing")}
           </span>
           {hrefs?.norms(norm).map(({ label, href }) => <SeeInGraph key={href} href={href} name={label} />)}
           <NormWording norm={norm} />
@@ -130,7 +133,7 @@ export function NormWording({ norm }: { norm: PackageNorm }) {
   if (!norm.quote) return null;
   return (
     <details class="norm-wording">
-      <summary>Wortlaut<span class="visually-hidden"> von {norm.citation}</span></summary>
+      <summary>{t("wording")}<span class="visually-hidden">{t("wordingOf", { citation: norm.citation })}</span></summary>
       <blockquote>{norm.quote}</blockquote>
     </details>
   );
@@ -141,14 +144,14 @@ export function RelationEvidence({ rel }: { rel: Pick<PackageRelation, "evidence
   const cited = (rel.evidence ?? []).filter((e) => e.kind === "model_cited");
   const authored = (rel.evidence ?? []).filter((e) => e.kind === "authored");
   const status = rel.evidenceStatus === "geprueft"
-    ? "Geprüfter Beleg vorhanden."
-    : "Kein geprüfter Beleg; die Prüfung steht aus.";
+    ? t("checkedEvidence")
+    : t("uncheckedEvidence");
   return (
     <>
       {authored.length > 0 && (
         <>
           <p class="sublabel">
-            Vom Projekt zusammengestellte Belege <span class="muted">(Fachstatus separat)</span>
+            {t("authored")} <span class="muted">{t("statusSeparate")}</span>
           </p>
           <EvidenceList items={authored} />
         </>
@@ -156,12 +159,12 @@ export function RelationEvidence({ rel }: { rel: Pick<PackageRelation, "evidence
       {cited.length > 0 ? (
         <>
           <p class="sublabel">
-            Von Modellen für diese Verbindung genannt <span class="muted">(keine Fachprüfung)</span>
+            {t("cited")} <span class="muted">{t("noExpertReview")}</span>
           </p>
           <EvidenceList items={cited} />
         </>
       ) : (
-        authored.length === 0 && <p class="muted">Für diese Verbindung ist keine Fundstelle genannt; siehe die Normen zu den Begriffen.</p>
+        authored.length === 0 && <p class="muted">{t("noCitation")}</p>
       )}
       <span class="muted">{status}</span>
     </>
@@ -176,12 +179,12 @@ function EvidenceList({ items }: { items: NonNullable<PackageRelation["evidence"
           {item.url ? (
             <a href={item.url} target="_blank" rel="noopener noreferrer">
               {item.fundstelle}
-              <span class="visually-hidden"> (öffnet gesetze-im-internet.de in neuem Fenster)</span>
+              <span class="visually-hidden">{t("opensGii")}</span>
             </a>
           ) : (
             <span>{item.fundstelle}</span>
           )}{" "}
-          <span class="muted">{item.quellenstand ? `Quellenstand ${formatDate(item.quellenstand)}` : "Quellenstand nicht erfasst"}</span>
+          <span class="muted">{item.quellenstand ? t("sourceDate", { date: formatDate(item.quellenstand) }) : t("sourceDateMissing")}</span>
           {item.note && <blockquote class="evidence-note">{item.note}</blockquote>}
         </li>
       ))}
@@ -197,7 +200,7 @@ export function SeeInGraph({ href, name }: { href: string; name: string }) {
         <path d="m5 5 6 1.5M4.5 6l3 5.5M11.5 8 9 11.5" />
         <circle cx="3.5" cy="4" r="1.8" /><circle cx="12.5" cy="6.5" r="1.8" /><circle cx="8" cy="13" r="1.8" />
       </svg>
-      Im Graph ansehen<span class="visually-hidden">: {name}</span>
+      {t("seeInGraph")}<span class="visually-hidden">: {name}</span>
     </a>
   );
 }
