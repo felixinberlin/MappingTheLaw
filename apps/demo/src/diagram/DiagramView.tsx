@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { formatDate } from "@mappingthelaw/package-text";
+import { pick } from "@mappingthelaw/explorer/language";
 import type { Sample } from "../sample/types.js";
 import { diagramCaption, diagramTitle } from "./caption.js";
 import { COLORS, DiagramSvg } from "./DiagramSvg.js";
@@ -23,16 +24,16 @@ export function DiagramView(props: Props) {
     return (
       <>
         <p class="back">
-          <a href="#paket">← Als Liste ansehen</a>
+          <a href="#paket">{pick("← Als Liste ansehen", "← See as a list")}</a>
         </p>
-        <h1 tabIndex={-1}>Diagramm „{props.sample.package}“</h1>
+        <h1 tabIndex={-1}>{pick(`Diagramm „${props.sample.package}“`, `Diagram “${props.sample.package}”`)}</h1>
         <div class="note" role="status">
           <p>
-            Dieser Graph hat {size} Verbindungen und Zuordnungen. Ab {DIAGRAM_LIMIT} wird das Diagramm sehr dicht und
-            schwer lesbar; die Liste ist dafür die bessere Ansicht.
+            {pick(`Dieser Graph hat ${size} Verbindungen und Zuordnungen. Ab ${DIAGRAM_LIMIT} wird das Diagramm sehr dicht und schwer lesbar; die Liste ist dafür die bessere Ansicht.`,
+              `This graph has ${size} relations and links. From ${DIAGRAM_LIMIT} on, the diagram gets very dense and hard to read; the list is the better view for it.`)}
           </p>
           <button type="button" class="control" onClick={() => setShowAnyway(true)}>
-            Trotzdem anzeigen
+            {pick("Trotzdem anzeigen", "Show anyway")}
           </button>
         </div>
       </>
@@ -94,23 +95,22 @@ function DiagramCanvas({ sample, initialStep }: Props) {
   return (
     <>
       <p class="back">
-        <a href="#paket">← Als Liste ansehen</a>
+        <a href="#paket">{pick("← Als Liste ansehen", "← See as a list")}</a>
       </p>
-      <h1 tabIndex={-1}>Diagramm „{sample.package}“</h1>
+      <h1 tabIndex={-1}>{pick(`Diagramm „${sample.package}“`, `Diagram “${sample.package}”`)}</h1>
       <p class="lead">
-        {sample.scope} · Datenstand {formatDate(sample.knownAt)}
+        {sample.scope} · {pick("Datenstand", "data as of")} {formatDate(sample.knownAt)}
       </p>
       <p class="note">
-        Das Diagramm wird aus denselben Daten erzeugt wie die Liste: jede Linie ist genau eine Verbindung
-        oder Zuordnung aus den Daten. Die Schritte folgen der Struktur des Graphen vom am stärksten
-        verbundenen Begriff aus, nicht einer Zeitachse.
+        {pick("Das Diagramm wird aus denselben Daten erzeugt wie die Liste: jede Linie ist genau eine Verbindung oder Zuordnung aus den Daten. Die Schritte folgen der Struktur des Graphen vom am stärksten verbundenen Begriff aus, nicht einer Zeitachse.",
+          "The diagram is made from the same data as the list: every line is exactly one relation or link from the data. The steps follow the structure of the graph from the most connected term outwards, not a timeline.")}
       </p>
 
-      <div class="diagram-controls" role="group" aria-label="Aufbau des Diagramms">
+      <div class="diagram-controls" role="group" aria-label={pick("Aufbau des Diagramms", "Building up the diagram")}>
         <button type="button" class="control" onClick={() => go(0)} disabled={step === 0}>
-          Von vorn
+          {pick("Von vorn", "From the start")}
         </button>
-        <button type="button" class="control" onClick={() => go(step - 1)} disabled={step === 0} aria-label="Einen Schritt zurück">
+        <button type="button" class="control" onClick={() => go(step - 1)} disabled={step === 0} aria-label={pick("Einen Schritt zurück", "One step back")}>
           ◀
         </button>
         <button
@@ -119,14 +119,14 @@ function DiagramCanvas({ sample, initialStep }: Props) {
           onClick={togglePlay}
           aria-pressed={playing}
         >
-          {playing ? "Anhalten" : "Abspielen"}
+          {playing ? pick("Anhalten", "Pause") : pick("Abspielen", "Play")}
         </button>
-        <button type="button" class="control" onClick={() => go(step + 1)} disabled={step === total} aria-label="Einen Schritt vor">
+        <button type="button" class="control" onClick={() => go(step + 1)} disabled={step === total} aria-label={pick("Einen Schritt vor", "One step forward")}>
           ▶
         </button>
         <label class="step-slider">
           <span>
-            Schritt {step} von {total}
+            {pick(`Schritt ${step} von ${total}`, `Step ${step} of ${total}`)}
           </span>
           <input
             type="range"
@@ -137,14 +137,14 @@ function DiagramCanvas({ sample, initialStep }: Props) {
           />
         </label>
         <button type="button" class="control" onClick={() => setFit(!fit)} aria-pressed={!fit}>
-          {fit ? "Originalgröße" : "An Breite anpassen"}
+          {fit ? pick("Originalgröße", "Original size") : pick("An Breite anpassen", "Fit to width")}
         </button>
         <button type="button" class="control" onClick={download}>
-          Als SVG herunterladen
+          {pick("Als SVG herunterladen", "Download as SVG")}
         </button>
       </div>
 
-      <div class="diagram-scroll" tabIndex={0} role="region" aria-label="Diagramm, seitlich scrollbar">
+      <div class="diagram-scroll" tabIndex={0} role="region" aria-label={pick("Diagramm, seitlich scrollbar", "Diagram, scrolls sideways")}>
         <DiagramSvg
           diagram={diagram}
           nodes={visible.nodes}
@@ -160,23 +160,23 @@ function DiagramCanvas({ sample, initialStep }: Props) {
 
       <ul class="diagram-legend">
         <li>
-          <span class="swatch" style={{ background: COLORS.normFill, borderColor: COLORS.normStroke }} /> Paragraph
+          <span class="swatch" style={{ background: COLORS.normFill, borderColor: COLORS.normStroke }} /> {pick("Paragraph", "Section")}
         </li>
         <li>
-          <span class="swatch round" style={{ background: COLORS.conceptFill, borderColor: COLORS.conceptStroke }} /> Begriff
+          <span class="swatch round" style={{ background: COLORS.conceptFill, borderColor: COLORS.conceptStroke }} /> {pick("Begriff", "Term")}
         </li>
         <li>
-          <span class="line" style={{ borderColor: COLORS.edge }} /> Verbindung (Pfeil von Subjekt zu Objekt; ohne Pfeil:
-          gilt in beide Richtungen)
+          <span class="line" style={{ borderColor: COLORS.edge }} /> {pick("Verbindung (Pfeil von Subjekt zu Objekt; ohne Pfeil: gilt in beide Richtungen)",
+            "Relation (arrow from subject to object; without an arrow: applies both ways)")}
         </li>
         <li>
-          <span class="line thick" style={{ borderColor: COLORS.disagree }} /> Modelle uneinig
+          <span class="line thick" style={{ borderColor: COLORS.disagree }} /> {pick("Modelle uneinig", "Models disagree")}
         </li>
         <li>
-          <span class="line dashed" style={{ borderColor: COLORS.normLink }} /> ist geregelt in (Begriff → Paragraph)
+          <span class="line dashed" style={{ borderColor: COLORS.normLink }} /> {pick("ist geregelt in (Begriff → Paragraph)", "is governed by (term → section)")}
         </li>
         <li>
-          <span class="line thick" style={{ borderColor: COLORS.latest }} /> zuletzt hinzugekommen
+          <span class="line thick" style={{ borderColor: COLORS.latest }} /> {pick("zuletzt hinzugekommen", "added last")}
         </li>
       </ul>
     </>

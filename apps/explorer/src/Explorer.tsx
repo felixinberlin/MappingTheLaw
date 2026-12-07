@@ -19,16 +19,24 @@ import passageUrl from "@mappingthelaw/ruml/sgb2-2026-07-01.html?url";
 import sgb2Index from "@mappingthelaw/ruml/sgb2-ruml.json" with { type: "json" };
 import { useMemo, useState } from "preact/hooks";
 import { FimServices } from "./FimServices.js";
+import { englishGraphText, isEnglish, pick } from "./language.js";
 
 /** What differs from the viewer's own words: lines show a recorded period, boxes show laws. */
-const OWN_TEXT: Readonly<Record<string, string>> = {
+const OWN_TEXT: Readonly<Record<string, string>> = isEnglish ? {
+  agreed: "Period recorded",
+  unsettled: "Period not recorded",
+  arrangeGroups: "Arrange by laws",
+  legalDate: "Reference date (optional)",
+  "groups.OTHER": "No assigned provision",
+} : {
   agreed: "Zeitraum erfasst",
   unsettled: "Zeitraum nicht erfasst",
   arrangeGroups: "Nach Gesetzen ordnen",
   legalDate: "Stichtag (optional)",
   "groups.OTHER": "Ohne zugeordnete Norm",
 };
-export const explorerText: GraphText = (key, params) => (Object.hasOwn(OWN_TEXT, key) ? OWN_TEXT[key]! : germanText(key, params));
+const baseText: GraphText = isEnglish ? englishGraphText : germanText;
+export const explorerText: GraphText = (key, params) => (Object.hasOwn(OWN_TEXT, key) ? OWN_TEXT[key]! : baseText(key, params));
 
 /** Addresses back into the list of the demo; null where it does not show the relation or norm. */
 export interface AppHrefs {
@@ -44,29 +52,31 @@ function NodeDetails({ graph, node, app, fim }: { graph: GraphPackage; node: Vie
   const norm = node.kind === "norm" ? graph.norms.find(({ paragraph }) => paragraph === node.id) : undefined;
   return (
     <>
-      <p>{node.definition ?? (node.kind === "norm" ? "" : "Keine Beschreibung in den Daten.")}</p>
+      <p>{node.definition ?? (node.kind === "norm" ? "" : pick("Keine Beschreibung in den Daten.", "No description in the data."))}</p>
       {node.url && (
         <p>
-          <a href={node.url} target="_blank" rel="noopener noreferrer">Amtlicher Text (gesetze-im-internet.de, neuer Tab)</a>
+          <a href={node.url} target="_blank" rel="noopener noreferrer">{pick("Amtlicher Text (gesetze-im-internet.de, neuer Tab)", "Official text (gesetze-im-internet.de, new tab, German)")}</a>
         </p>
       )}
       {norm && <NormWording norm={norm} />}
-      {node.kind === "norm" && <SeeInApp href={app?.norm(node.id)}>Verbindungen zu dieser Norm in der Liste ansehen</SeeInApp>}
+      {node.kind === "norm" && <SeeInApp href={app?.norm(node.id)}>{pick("Verbindungen zu dieser Norm in der Liste ansehen", "See the relations of this provision in the list")}</SeeInApp>}
       {node.kind === "norm" && node.id === "sgb2_59" && fim && (
-        <p><a href={lookup.verified.sgb2_59.paragraphHtml}>§ 59 in der eingesehenen amtlichen Fassung</a>. Die Geltung am Quellenstichtag ist offen.</p>
+        <p><a href={lookup.verified.sgb2_59.paragraphHtml}>{pick("§ 59 in der eingesehenen amtlichen Fassung", "§ 59 in the official version consulted (German)")}</a>. {pick("Die Geltung am Quellenstichtag ist offen.", "Whether it applied on the source date is open.")}</p>
       )}
       {node.kind === "norm" && fim && <FimServices normKey={node.id} pageUrl={fim.pageUrl} arrive={fim.norm === node.id} />}
     </>
   );
 }
 
+const NO_REVIEW = () => pick("(keine Fachprüfung)", "(no expert review)");
+
 function EdgeDetails({ graph, edge, app }: { graph: GraphPackage; edge: PackageEdge; app: AppHrefs | undefined }) {
   if (edge.relation) {
     return (
       <>
-        <SeeInApp href={app?.relation(edge.relation.id)}>In der Liste ansehen</SeeInApp>
+        <SeeInApp href={app?.relation(edge.relation.id)}>{pick("In der Liste ansehen", "See in the list")}</SeeInApp>
         <RelationFacts graph={graph} relation={edge.relation} />
-        <h3>Einschätzung</h3>
+        <h3>{pick("Einschätzung", "Assessment")}</h3>
         {/* The key empties the form for another relation, so no answer moves to the wrong one. */}
         <VotePanel key={edge.taskKey} rel={edge.relation} idPrefix="explorer-vote" />
       </>
@@ -76,24 +86,24 @@ function EdgeDetails({ graph, edge, app }: { graph: GraphPackage; edge: PackageE
   return (
     <>
       <dl class="facts">
-        {link.evidence && link.evidence.length > 0 && <div><dt>Belege</dt><dd><RelationEvidence rel={link} /></dd></div>}
-        {link.normCitation && <div><dt>Genaue Norm</dt><dd>{link.normCitation}</dd></div>}
-        <div><dt>Erfasster Zeitraum</dt><dd>{validityText(link.applicability)}</dd></div>
+        {link.evidence && link.evidence.length > 0 && <div><dt>{pick("Belege", "Evidence")}</dt><dd><RelationEvidence rel={link} /></dd></div>}
+        {link.normCitation && <div><dt>{pick("Genaue Norm", "Exact provision")}</dt><dd>{link.normCitation}</dd></div>}
+        <div><dt>{pick("Erfasster Zeitraum", "Recorded period")}</dt><dd>{validityText(link.applicability)}</dd></div>
         <div>
-          <dt>Modelle</dt>
+          <dt>{pick("Modelle", "Models")}</dt>
           <dd>
-            {modelSummary(link.modelAssessment)} <span class="muted">(keine Fachprüfung)</span>
+            {modelSummary(link.modelAssessment)} <span class="muted">{NO_REVIEW()}</span>
             <br />
             <span class="muted">{modelBreakdown(link.modelAssessment)}</span>
           </dd>
         </div>
         <div>
-          <dt>Sichtung</dt>
-          <dd>{link.curation === "maintainer" ? "vom Projekt gesichtet" : "noch nicht gesichtet"} <span class="muted">(keine Fachprüfung)</span></dd>
+          <dt>{pick("Sichtung", "Screening")}</dt>
+          <dd>{link.curation === "maintainer" ? pick("vom Projekt gesichtet", "screened by the project") : pick("noch nicht gesichtet", "not yet screened")} <span class="muted">{NO_REVIEW()}</span></dd>
         </div>
-        <div><dt>Fachstatus</dt><dd>offen · noch keine Stimmen von Fachleuten</dd></div>
+        <div><dt>{pick("Fachstatus", "Expert status")}</dt><dd>{pick("offen · noch keine Stimmen von Fachleuten", "open · no votes from experts yet")}</dd></div>
       </dl>
-      <p class="muted">Für Zuordnungen zu Normen gibt es noch kein Formular.</p>
+      <p class="muted">{pick("Für Zuordnungen zu Normen gibt es noch kein Formular.", "There is no form yet for links to provisions.")}</p>
     </>
   );
 }
@@ -120,7 +130,7 @@ export function Explorer({ graph, app, fim }: ExplorerProps) {
     const step = index.steps[id]!;
     return { label: step.label, href: passageUrl + (step.element ? "#" + encodeURIComponent(step.element) : "") };
   });
-  const path = showPaths && steps.length ? { anchor, steps, label: "RUML-Gesetzespfad" } : undefined;
+  const path = showPaths && steps.length ? { anchor, steps, label: pick("RUML-Gesetzespfad", "RUML statute path") } : undefined;
   const unknown = state.validAt ? unknownAt(view.edges, state.validAt) : 0;
   return (
     <GraphTextContext.Provider value={explorerText}>
@@ -128,8 +138,8 @@ export function Explorer({ graph, app, fim }: ExplorerProps) {
         <GraphFilters state={state}>
           {state.validAt && (
             <p class="mtl-graph-note" role="status">
-              Gezeigt wird nur, was laut den Daten am Stichtag gilt. Bei {unknown} Verbindungen des Graphen ist der
-              Zeitraum unbekannt; sie fehlen in dieser Ansicht.
+              {pick(`Gezeigt wird nur, was laut den Daten am Stichtag gilt. Bei ${unknown} Verbindungen des Graphen ist der Zeitraum unbekannt; sie fehlen in dieser Ansicht.`,
+                `Only what applies on the reference date according to the data is shown. For ${unknown} relations of the graph the period is unknown; they are missing from this view.`)}
             </p>
           )}
         </GraphFilters>
@@ -139,22 +149,23 @@ export function Explorer({ graph, app, fim }: ExplorerProps) {
           state={state}
           grouping={view.grouping}
           path={path}
-          hint="Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader."
+          hint={pick("Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader.",
+            "Choose a term, a provision or a relation. A double click puts a term in the centre. Below the map everything is also available as a list, for keyboard and screen reader.")}
           nodeDetails={(node) => <>
-            <label><input type="checkbox" checked={showPaths} onChange={event => setShowPaths(event.currentTarget.checked)} /> RUML-Pfade einblenden</label>
+            <label><input type="checkbox" checked={showPaths} onChange={event => setShowPaths(event.currentTarget.checked)} /> {pick("RUML-Pfade einblenden", "Show RUML paths")}</label>
             {showPaths && (steps.length ? <section>
-              <h3>RUML-Gesetzespfad</h3>
-              <p>Zuordnung zum Paragrafen · RUML-Fassung {index.edition} · Quellenprüfung im Graphen {norm?.checkedAt ?? "unbekannt"}</p>
-              {paths.length > 1 && <label>Pfad <select value={selected} onChange={event => setChoice({ anchor, index: Number(event.currentTarget.value) })}>
+              <h3>{pick("RUML-Gesetzespfad", "RUML statute path")}</h3>
+              <p>{pick("Zuordnung zum Paragrafen", "Assigned to the section")} · {pick("RUML-Fassung", "RUML edition")} {index.edition} · {pick("Quellenprüfung im Graphen", "source check in the graph")} {norm?.checkedAt ?? pick("unbekannt", "unknown")}</p>
+              {paths.length > 1 && <label>{pick("Pfad", "Path")} <select value={selected} onChange={event => setChoice({ anchor, index: Number(event.currentTarget.value) })}>
                 {paths.map((_, i) => <option value={i} key={i}>{i + 1}</option>)}
               </select></label>}
               <ol>{steps.map(step => <li key={step.href}><a href={step.href} target="_blank" rel="noopener noreferrer">{step.label}</a></li>)}</ol>
-            </section> : <p>Für diesen Knoten gibt es keinen zugeordneten RUML-Gesetzespfad.</p>)}
+            </section> : <p>{pick("Für diesen Knoten gibt es keinen zugeordneten RUML-Gesetzespfad.", "There is no RUML statute path assigned to this node.")}</p>)}
             <NodeDetails graph={graph} node={node} app={app} fim={fim} />
           </>}
           edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} app={app} />}
         />
-        <p class="mtl-graph-note">Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.</p>
+        <p class="mtl-graph-note">{pick("Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.", "Thicker lines have more model support. That is neither a probability nor an expert review.")}</p>
         <GraphAccessibleList state={state} />
       </section>
     </GraphTextContext.Provider>

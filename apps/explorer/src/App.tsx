@@ -8,6 +8,7 @@ import type { ComponentType } from "preact";
 import { useEffect, useState } from "preact/hooks";
 import type { AppHrefs, ExplorerProps } from "./Explorer.js";
 import licensesUrl from "./third-party-licenses.txt?url&no-inline";
+import { isEnglish, otherLanguage, otherLanguageHref, pick } from "./language.js";
 import "./styles.css";
 
 type ExplorerView = ComponentType<ExplorerProps>;
@@ -25,6 +26,9 @@ export interface AppProps {
 }
 
 export type { AppHrefs };
+
+/** German law, German data: said once on every English page. */
+export const EN_DATA_NOTE = "The interface is in English; terms, provisions and quotations come from German law and stay in German.";
 
 export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
   const [source, setSource] = useState<GraphSource>();
@@ -58,39 +62,44 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
       <header class="topbar">
         <a class="brand" href={demoUrl ?? "#"}>Mapping the Law</a>
         {demoUrl ? (
-          <nav class="site-nav" aria-label="Bereiche">
-            <a href={`${demoUrl}#paket`}>Verbindungen</a>
-            <a href={`${demoUrl}#diagramm`}>Diagramm</a>
+          <nav class="site-nav" aria-label={pick("Bereiche", "Sections")}>
+            <a href={`${demoUrl}#paket`}>{pick("Verbindungen", "Relations")}</a>
+            <a href={`${demoUrl}#diagramm`}>{pick("Diagramm", "Diagram")}</a>
             <a href="#" aria-current="page">Graph</a>
             <a href={`${demoUrl}#fim`}>FIM</a>
-            {referenceUrl && <a href={referenceUrl}>Referenzanwendung</a>}
+            {referenceUrl && <a href={referenceUrl}>{pick("Referenzanwendung", "Reference app")}</a>}
             <a href={`${demoUrl}#standards`}>Standards</a>
           </nav>
         ) : (
           <span class="badge">Explorer</span>
         )}
+        <a class="language-switch" href={otherLanguageHref()} lang={otherLanguage.lang} hreflang={otherLanguage.lang}>{otherLanguage.label}</a>
       </header>
       <main class="content explorer">
-        <h1>Graph erkunden</h1>
+        <h1>{pick("Graph erkunden", "Explore the graph")}</h1>
         <p class="note">
-          Den Graphen haben Sprachmodelle erarbeitet. Fachleute haben ihn noch nicht geprüft.
-          {source ? <> {source.graph.package} · Datenstand {formatDate(source.graph.knownAt)}.</> : null}
+          {pick("Den Graphen haben Sprachmodelle erarbeitet. Fachleute haben ihn noch nicht geprüft.",
+            "Language models built this graph. Experts have not reviewed it yet.")}
+          {source ? <> {source.graph.package} · {pick("Datenstand", "data as of")} {formatDate(source.graph.knownAt)}.</> : null}
         </p>
         <p>{selectedRelease === archivedRelease
-          ? <a href="./">Release {release.version} öffnen</a>
-          : <a href={`?release=${archivedRelease.version}`}>Archiv: Release {archivedRelease.version} öffnen</a>}</p>
+          ? <a href="./">{pick(`Release ${release.version} öffnen`, `Open release ${release.version}`)}</a>
+          : <a href={`?release=${archivedRelease.version}`}>{pick(`Archiv: Release ${archivedRelease.version} öffnen`, `Archive: open release ${archivedRelease.version}`)}</a>}</p>
         {source && View ? (
           <>
             <GraphLoader release={selectedRelease} source={source} onLoad={setSource} compact />
             <View key={sourceKey(source)} graph={source.graph} app={source.kind === "release" ? app : undefined} fim={source.kind === "release" ? { pageUrl: demoUrl && `${demoUrl}#fim`, norm: fimNorm } : undefined} />
           </>
         ) : (
-          <p role="status">{failed ? "Der Graph konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Der Graph wird geladen …"}</p>
+          <p role="status">{failed
+            ? pick("Der Graph konnte nicht geladen werden. Bitte laden Sie die Seite neu.", "The graph could not be loaded. Please reload the page.")
+            : pick("Der Graph wird geladen …", "Loading the graph …")}</p>
         )}
       </main>
       <footer class="footer">
-        <p>Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.</p>
-        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0, ausgenommen Angaben aus FIM · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
+        <p>{pick("Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.", "General legal information, not legal advice for an individual case.")}</p>
+        {isEnglish && <p>{EN_DATA_NOTE}</p>}
+        <p>{pick("Code: Apache-2.0 · Daten und Texte: CC BY 4.0, ausgenommen Angaben aus FIM", "Code: Apache-2.0 · Data and texts: CC BY 4.0, except information from FIM")} · <a href={licensesUrl}>{pick("Lizenzen der Bibliotheken", "Library licences")}</a></p>
       </footer>
     </div>
   );

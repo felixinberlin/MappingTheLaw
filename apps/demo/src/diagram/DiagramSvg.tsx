@@ -1,4 +1,5 @@
 import type { Ref } from "preact";
+import { pick } from "@mappingthelaw/explorer/language";
 import type { Diagram, DiagramEdge, DiagramNode } from "./layout.js";
 import { LAYOUT } from "./layout.js";
 
@@ -56,7 +57,8 @@ export function DiagramSvg({ diagram, nodes, edges, latest, linked, fit, title, 
     >
       <title id="diagram-title">{title}</title>
       <desc id="diagram-desc">
-        {`${concepts} Begriffe, ${relations} Verbindungen zwischen Begriffen und ${links} Zuordnungen zu Paragraphen. ${caption}`}
+        {pick(`${concepts} Begriffe, ${relations} Verbindungen zwischen Begriffen und ${links} Zuordnungen zu Paragraphen. ${caption}`,
+          `${concepts} terms, ${relations} relations between terms and ${links} links to sections. ${caption}`)}
       </desc>
       <defs>
         {(["edge", "disagree", "latest"] as const).map((kind) => (

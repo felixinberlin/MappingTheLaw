@@ -4,6 +4,7 @@ import type { Sample, SampleNorm, SampleRelation } from "../sample/types.js";
 import { relationsOfNorm, type GraphLinks, type ListTarget } from "@mappingthelaw/graph-links";
 import { RelationFacts, SeeInGraph } from "@mappingthelaw/relation-details";
 import { VotePanel } from "@mappingthelaw/vote-form";
+import { pick } from "@mappingthelaw/explorer/language";
 import {
   conceptLabel,
   formatDate,
@@ -26,9 +27,9 @@ interface Props {
 }
 
 const dateLabels: Record<ApplicabilityAtDate, string> = {
-  applies: "Im Zeitraum",
-  does_not_apply: "Außerhalb des Zeitraums",
-  unknown: "Zeitraum unbekannt",
+  applies: pick("Im Zeitraum", "Within the period"),
+  does_not_apply: pick("Außerhalb des Zeitraums", "Outside the period"),
+  unknown: pick("Zeitraum unbekannt", "Period unknown"),
 };
 
 export function PackageView({ sample, initiallyOpen = [], initialDate = "", target = null, links, explorerUrl = "./explorer/" }: Props) {
@@ -67,31 +68,30 @@ export function PackageView({ sample, initiallyOpen = [], initialDate = "", targ
   return (
     <>
       <p class="back">
-        <a href="#">← Zur Startseite</a>
+        <a href="#">{pick("← Zur Startseite", "← To the start page")}</a>
       </p>
-      <h1 tabIndex={-1}>Prüfpaket „{sample.package}“</h1>
+      <h1 tabIndex={-1}>{pick(`Prüfpaket „${sample.package}“`, `Review package “${sample.package}”`)}</h1>
       <p class="lead">
-        {sample.scope} · {relations.length} Verbindungen · Datenstand {formatDate(sample.knownAt)}
+        {sample.scope} · {relations.length} {pick("Verbindungen", "relations")} · {pick("Datenstand", "data as of")} {formatDate(sample.knownAt)}
       </p>
-      <p class="note">{sample.note}</p>
+      <p class="note" lang="de">{sample.note}</p>
       <p>
         <a class="button" href={explorerUrl}>
-          Graph ansehen
+          {pick("Graph ansehen", "See the graph")}
         </a>{" "}
         <a class="button secondary" href="#diagramm">
-          Als Diagramm ansehen
+          {pick("Als Diagramm ansehen", "See as a diagram")}
         </a>
       </p>
 
-      <h2>Verbindungen</h2>
+      <h2>{pick("Verbindungen", "Relations")}</h2>
       <p class="summary">
-        Bei {disagreeing} von {relations.length} Verbindungen sind sich die Modelle uneinig. Sie stehen
-        oben, weil dort eine fachliche Prüfung am meisten bringt. Öffnen Sie eine Verbindung, um ihre
-        Angaben zu sehen.
+        {pick(`Bei ${disagreeing} von ${relations.length} Verbindungen sind sich die Modelle uneinig. Sie stehen oben, weil dort eine fachliche Prüfung am meisten bringt. Öffnen Sie eine Verbindung, um ihre Angaben zu sehen.`,
+          `The models disagree on ${disagreeing} of ${relations.length} relations. They come first, because an expert review helps most there. Open a relation to see its details.`)}
       </p>
 
       <div class="date-review">
-        <label for="review-date">Stichtag</label>
+        <label for="review-date">{pick("Stichtag", "Reference date")}</label>
         <input
           id="review-date"
           ref={dateField}
@@ -106,28 +106,30 @@ export function PackageView({ sample, initiallyOpen = [], initialDate = "", targ
             setDate("");
             dateField.current?.focus();
           }}>
-            Datum löschen
+            {pick("Datum löschen", "Clear date")}
           </button>
         )}
         <p id="date-review-note" class="muted">
-          Der Stichtag wertet die Zeitangaben im Datensatz aus.
+          {pick("Der Stichtag wertet die Zeitangaben im Datensatz aus.", "The reference date evaluates the time information in the data.")}
         </p>
         <p class="date-results" role="status">
           {byId.size > 0 && (
-            <>{counts.applies} im Zeitraum · {counts.does_not_apply} außerhalb · {counts.unknown} unbekannt</>
+            <>{counts.applies} {pick("im Zeitraum", "within")} · {counts.does_not_apply} {pick("außerhalb", "outside")} · {counts.unknown} {pick("unbekannt", "unknown")}</>
           )}
         </p>
       </div>
 
       {normShown !== null && (
         <p class="note" ref={notice} tabIndex={-1}>
-          {relations.length > 0 ? `Verbindungen zu ${normName(sample, normShown)}. ` : "Zu dieser Norm gibt es in diesem Graphen keine Verbindungen. "}
-          <a href="#paket">Alle Verbindungen zeigen</a>
+          {relations.length > 0
+            ? pick(`Verbindungen zu ${normName(sample, normShown)}. `, `Relations of ${normName(sample, normShown)}. `)
+            : pick("Zu dieser Norm gibt es in diesem Graphen keine Verbindungen. ", "This graph has no relations for this provision. ")}
+          <a href="#paket">{pick("Alle Verbindungen zeigen", "Show all relations")}</a>
         </p>
       )}
       {target && "relation" in target && !found && (
         <p class="note" ref={notice} tabIndex={-1}>
-          Diese Verbindung ist im angezeigten Graphen nicht enthalten.
+          {pick("Diese Verbindung ist im angezeigten Graphen nicht enthalten.", "This relation is not in the graph shown.")}
         </p>
       )}
       <div ref={list}>
@@ -185,13 +187,13 @@ function RelationItem({ sample, rel, panelId, isOpen, dateStatus, onToggle, isTa
             <span class="mark" aria-hidden="true">
               ●
             </span>
-            offen
+            {pick("offen", "open")}
           </span>
           <span class="triple">
             {conceptLabel(sample, rel.s)} <span class="predicate">{predicateLabel(rel.p)}</span>{" "}
             {conceptLabel(sample, rel.o)}
           </span>
-          {disagree && <span class="flag">Modelle uneinig</span>}
+          {disagree && <span class="flag">{pick("Modelle uneinig", "Models disagree")}</span>}
           {dateStatus && <span class="date-status">{dateLabels[dateStatus]}</span>}
         </button>
       </h3>

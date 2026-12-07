@@ -83,3 +83,6 @@
 .fim-services h3 {
   margin: 0;
 }
+
+/* Link to the same page in the other language. */
+.language-switch { margin-left: auto; font-weight: 600; }

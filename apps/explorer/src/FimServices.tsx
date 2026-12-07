@@ -5,6 +5,7 @@ import { FIM_GOLD } from "@mappingthelaw/fim";
 import { fimExamples, fimExamplesForNorm } from "@mappingthelaw/fim-examples";
 import { formatDate } from "@mappingthelaw/package-text";
 import { useEffect, useRef } from "preact/hooks";
+import { pick } from "./language.js";
 
 export interface FimServicesProps {
   normKey: string;
@@ -29,22 +30,22 @@ export function FimServices({ normKey, pageUrl, arrive }: FimServicesProps) {
   if (services.length === 0) return null;
   return (
     <section class="fim-services" aria-labelledby="fim-services" tabIndex={-1} ref={box}>
-      <h3 id="fim-services">Verwaltungsleistung laut FIM <span class="muted">(Beispiel)</span></h3>
-      <p>FIM nennt diesen Paragraphen als Rechtsgrundlage für:</p>
+      <h3 id="fim-services">{pick("Verwaltungsleistung laut FIM", "Administrative service according to FIM")} <span class="muted">{pick("(Beispiel)", "(example)")}</span></h3>
+      <p>{pick("FIM nennt diesen Paragraphen als Rechtsgrundlage für:", "FIM names this section as the legal basis for:")}</p>
       <ul>
         {services.map((service) => (
           <li key={service.key}>
-            <a href={service.url} target="_blank" rel="noopener noreferrer">{service.name} (FIM-Portal, neuer Tab)</a>
-            {service.releaseStatus === FIM_GOLD && <span class="muted"> · Status in FIM: gold</span>}
-            {service.norms.some((norm) => norm.normKey === normKey && norm.inRange) && <span class="muted"> · im genannten Bereich</span>}
+            <a href={service.url} target="_blank" rel="noopener noreferrer">{service.name} {pick("(FIM-Portal, neuer Tab)", "(FIM portal, new tab, German)")}</a>
+            {service.releaseStatus === FIM_GOLD && <span class="muted"> · {pick("Status in FIM: gold", "status in FIM: gold")}</span>}
+            {service.norms.some((norm) => norm.normKey === normKey && norm.inRange) && <span class="muted"> · {pick("im genannten Bereich", "within the stated range")}</span>}
           </li>
         ))}
       </ul>
       <p class="muted">
-        Angabe von FIM, abgerufen am {formatDate(fimExamples.retrievedAt)}. Keine Verbindung im Graphen, keine
-        Fachprüfung und kein Hinweis auf einen Anspruch.
+        {pick(`Angabe von FIM, abgerufen am ${formatDate(fimExamples.retrievedAt)}. Keine Verbindung im Graphen, keine Fachprüfung und kein Hinweis auf einen Anspruch.`,
+          `Information from FIM, retrieved ${formatDate(fimExamples.retrievedAt)}. Not a relation in the graph, no expert review and no indication of an entitlement.`)}
       </p>
-      {pageUrl && <p><a class="see-in-app" href={pageUrl}>Wie FIM und Graph zusammenpassen</a></p>}
+      {pageUrl && <p><a class="see-in-app" href={pageUrl}>{pick("Wie FIM und Graph zusammenpassen", "How FIM and the graph fit together")}</a></p>}
     </section>
   );
 }

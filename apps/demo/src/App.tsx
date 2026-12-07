@@ -10,6 +10,8 @@ import { sample } from "./sample/index.js";
 import { standardsPageFromHash } from "./standards/routes.js";
 import { StartPage } from "./StartPage.js";
 import licensesUrl from "@mappingthelaw/explorer/third-party-licenses.txt?url&no-inline";
+import { EN_DATA_NOTE } from "@mappingthelaw/explorer";
+import { isEnglish, otherLanguage, otherLanguageHref, pick } from "@mappingthelaw/explorer/language";
 import "@mappingthelaw/theme/theme.css";
 import "./styles.css";
 import "@mappingthelaw/graph-loader/graph-loader.css";
@@ -31,8 +33,10 @@ function StandardsRoute({ page }: { page: string }) {
   }, []);
   return Page ? <Page page={page} /> : (
     <>
-      <h1 tabIndex={-1}>Standards und Anbindungen</h1>
-      <p role="status">{failed ? "Die Standardsseite konnte nicht geladen werden. Bitte laden Sie die Seite neu." : "Die Standardsseite wird geladen …"}</p>
+      <h1 tabIndex={-1}>{pick("Standards und Anbindungen", "Standards and connections")}</h1>
+      <p role="status">{failed
+        ? pick("Die Standardsseite konnte nicht geladen werden. Bitte laden Sie die Seite neu.", "The standards page could not be loaded. Please reload the page.")
+        : pick("Die Standardsseite wird geladen …", "Loading the standards page …")}</p>
     </>
   );
 }
@@ -91,15 +95,16 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
         <a class="brand" href="#">
           Mapping the Law
         </a>
-        <nav class="site-nav" aria-label="Bereiche">
-          <a href="#paket" aria-current={route === "paket" ? "page" : undefined}>Verbindungen</a>
-          <a href="#diagramm" aria-current={route === "diagramm" ? "page" : undefined}>Diagramm</a>
+        <nav class="site-nav" aria-label={pick("Bereiche", "Sections")}>
+          <a href="#paket" aria-current={route === "paket" ? "page" : undefined}>{pick("Verbindungen", "Relations")}</a>
+          <a href="#diagramm" aria-current={route === "diagramm" ? "page" : undefined}>{pick("Diagramm", "Diagram")}</a>
           <a href={EXPLORER_URL}>Graph</a>
           <a href="#fim" aria-current={route === "fim" ? "page" : undefined}>FIM</a>
-          <a href="./reference/">Referenzanwendung</a>
+          <a href="./reference/">{pick("Referenzanwendung", "Reference app")}</a>
           <a href="#standards" aria-current={route === "standards" ? "page" : undefined}>Standards</a>
         </nav>
         <span class="badge">Demo</span>
+        <a class="language-switch" href={otherLanguageHref()} lang={otherLanguage.lang} hreflang={otherLanguage.lang}>{otherLanguage.label}</a>
       </header>
 
       <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>
@@ -117,8 +122,9 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
       </main>
 
       <footer class="footer">
-        <p>Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.</p>
-        <p>Code: Apache-2.0 · Daten und Texte: CC BY 4.0, ausgenommen Angaben aus FIM · <a href={licensesUrl}>Lizenzen der Bibliotheken</a></p>
+        <p>{pick("Allgemeine Rechtsinformation, keine Rechtsberatung im Einzelfall.", "General legal information, not legal advice for an individual case.")}</p>
+        {isEnglish && <p>{EN_DATA_NOTE}</p>}
+        <p>{pick("Code: Apache-2.0 · Daten und Texte: CC BY 4.0, ausgenommen Angaben aus FIM", "Code: Apache-2.0 · Data and texts: CC BY 4.0, except information from FIM")} · <a href={licensesUrl}>{pick("Lizenzen der Bibliotheken", "Library licences")}</a></p>
       </footer>
     </div>
   );
