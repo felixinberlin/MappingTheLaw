@@ -54,7 +54,7 @@ main                                      the published story
 ## Packages
 
 Small packages with one job each, dependencies in one direction only (a cycle stops the build). Texts are German;
-translations belong to the applications that need them. What comes from Jobcenter-Hilfe is moved, not copied: released
+translations belong to the applications that need them (each package with interface text takes them through a `set…Text` function or, for the viewer, `GraphTextContext`). The site (demo, explorer) also has an English interface: its words live in `apps/explorer/src/language.ts` and next to the German in the pages (`pick(de, en)`); the data stays German (E21). What comes from Jobcenter-Hilfe is moved, not copied: released
 here, then removed there, with the same behaviour proven before and after. Jobcenter-Hilfe and `knowledge` link these
 packages, so keep this checkout on a branch that contains them (`future-main` or `main`) and rebuild them after
 switching. Prepare commits for `main` in a worktree.

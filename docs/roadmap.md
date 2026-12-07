@@ -655,7 +655,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 ### Barrierefreiheit und Sprachen
 
 - Oberflächen zielen auf WCAG 2.2 AA (Orientierung an BITV 2.0); automatisierte Prüfungen ersetzen die manuelle nicht.
-- Deutsch ist die Sprache der Daten. Auch die Oberflächen und Pakete hier enthalten nur deutsche Texte (E21). Die Graph-Ansicht nimmt Texte einer Anwendung entgegen; die Übersetzungen liegen dort.
+- Deutsch ist die Sprache der Daten. Die Pakete enthalten deutsche Texte; jedes Paket mit Oberflächentext nimmt Texte einer Anwendung entgegen (Graph-Ansicht über `GraphTextContext`, die übrigen über `set…Text`). Die Website (Demo und Explorer) gibt es auf Deutsch und Englisch; die englischen Texte liegen in `apps/explorer/src/language.ts` und bei den Seiten (E21, geändert am 07.12.2026). Offen: Standards-Seiten, Referenzanwendung und die Abbildungen in `docs/images/`.
 
 ### Sprachregeln
 
@@ -688,7 +688,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | E18 | Skripte der Modellrunden | Später öffentlich machen, damit die Methode vollständig nachvollziehbar ist; bis dahin beschreibt `docs/model-method.md` sie | Strang F | offen |
 | E19 | Rechtswerte (`rechtswerte` im Ausgangsbestand) | Vorerst privat; späterer Kandidat für den Kern | – | offen |
 | E20 | Was enthält ein archivierter Release (Zenodo)? | Abgeleiteten Fachstatus und Zählungen je Rolle, keine einzelnen Stimmen-Dateien; so bleibt ein Widerruf im Repository umsetzbar | erster DOI | offen |
-| E21 | Sprachen | Mapping the Law enthält nur deutsche Texte. Übersetzungen gehören zu den Anwendungen, die sie brauchen; sie können eigene Texte übergeben. | M6 | **entschieden** (29.11.2026) |
+| E21 | Sprachen | Daten und Pakete bleiben deutsch; Pakete nehmen Texte einer Anwendung entgegen. Die Website (Demo, Explorer) hat zusätzlich eine englische Oberfläche (`?lang=en`); Begriffe, Normen und Zitate bleiben deutsch. | M6 | **entschieden** (29.11.2026, geändert 07.12.2026: englische Oberfläche der Website) |
 | E22 | Wo wird der Explorer veröffentlicht? | Neben der Demo auf GitHub Pages, unter `/explorer/` | Explorer online | **entschieden** (29.11.2026) |
 | E23 | Wie hält eine Stimme fest, dass sie blind entstand? | Feld in der Stimmen-Datei (Schema), beim Erzeugen gesetzt; es ändert den Fachstatus nicht | Blind-Modus | offen |
 | E24 | Werkzeug für automatische Browser-Prüfungen | Playwright als Entwicklungswerkzeug, nicht Teil der Pakete | automatische Browser-Prüfungen (M6) | offen |
