@@ -2,9 +2,11 @@
 
 **Don't just map the law. Make the map trustworthy.**
 
+**Deutsch** · [English](README.en.md)
+
 Mapping the Law ist eine offene Infrastruktur für Rechtswissen im deutschen Sozialrecht: ein Wissensgraph, der Gesetzesnormen, Bescheide, Formulare und Verfahrensschritte miteinander verbindet. Jede Verbindung soll ihre Quelle und ihren Geltungszeitraum tragen. Fachleute aus Sozialberatung, Anwaltschaft, Wissenschaft und Verwaltung können jede einzelne Aussage prüfen, eingrenzen oder mit Beleg bestreiten. Versionierte, maschinenlesbare Releases stehen unter offener Lizenz für jede Anwendung bereit — damit kein Projekt dasselbe Wissen im Verborgenen neu erschließen muss und digitale Hilfen ehrlich zeigen, worauf sie sich stützen.
 
-*English:* **Mapping the Law** is open civic infrastructure for German social law (`SGB II`, `SGB I`, `SGB X`, `SGB III`, `SGG`). Instead of burying legal assumptions in app code or trusting opaque AI answers, it models atomic statements between legal concepts and statutory norms, keeps LLM drafts strictly separate from human specialist review, preserves minority objections with mandatory citations, and publishes reproducible open releases (`CC BY 4.0` / `Apache-2.0`) that tell downstream tools both **what applies** and **when to abstain**.
+*English:* the whole README is also available [in English](README.en.md). Demo and explorer have an English interface (`?lang=en`); the data stays German.
 
 **[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.2.0 herunterladen](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/)** · **[Dokumentation](docs/README.md)**
 
@@ -70,7 +72,7 @@ Transparenz gehört zum Kern des Projekts: Alles, was bereits geprüft läuft, u
 | --- | --- | --- |
 | **Graph & Belege** | [Release 0.2.0](data/releases/0.2.0/) mit amtlichem Wortlaut, Zitatabgleich, Modellprüfungen und maschinenlesbarem Diff (`CC BY 4.0`) | Redaktionell gegen den amtlichen Gesetzestext geprüfte Einzelbelege je Verbindung (beginnend mit `§§ 60–67 SGB I`), Rechteprüfung weiterer Quellbestände (`M8`, `E8`) |
 | **Fachprüfung & Gemeinschaft** | Deterministische Status- und Quorumregeln (`@mappingthelaw/core`), Stimmformular in Demo & Explorer, [Prüfleitfaden](docs/reviewer-guide.md) mit Übungsfällen | Rechtlich geprüfter Einwilligungstext (`E6`), vertraulicher Übergabeweg für Stimmdateien (`E14`), verbindliches Quorum (`E5`), Gewinnung der ersten Prüfenden ([Strang F](docs/roadmap.md#strang-f-freiwillige-fachleute)) |
-| **Oberflächen & Nachnutzung** | [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/), [Demo](https://felixinberlin.github.io/MappingTheLaw/), statische [Referenzanwendung](apps/reference/) mit `shouldAbstain()`, wiederverwendbare Pakete ([packages/README.md](packages/README.md)) | Formular für `governed_by`-Normzuordnungen, Blind-Modus ohne sichtbare Modellwerte für unabhängige Stichproben (`E23`), automatisierte Browser- und Screenreader-Prüfungen (`M6`, `E24`) |
+| **Oberflächen & Nachnutzung** | [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/), [Demo](https://felixinberlin.github.io/MappingTheLaw/) (Oberfläche Deutsch und Englisch), statische [Referenzanwendung](apps/reference/) mit `shouldAbstain()`, wiederverwendbare Pakete ([packages/README.md](packages/README.md)) | Formular für `governed_by`-Normzuordnungen, Blind-Modus ohne sichtbare Modellwerte für unabhängige Stichproben (`E23`), automatisierte Browser- und Screenreader-Prüfungen (`M6`, `E24`) |
 | **Amtliche Quellen & Standards** | Offline-Parser und Prüfer für `LegalDocML.de` / `ELI` (71/186 SGB-II-Normen im lokalen Pilot), 3 freigegebene `FIM`-Beispiele, geprüfte Exporte für JSON-LD, CSV, RDF/SHACL, SPARQL, PROV-O, Cypher, CPSV-AP/CCCEV, DCAT-AP.de und OpenAPI | LegalDocML.de-Fassungsverläufe weiterer Bücher (`SGB I`, `SGB X`), Rechteklärung für den vollständigen `FIM`-Katalog (`E25`), signierter Release-Tag `data-v0.1.0` (`E7`) |
 
 ---
@@ -100,7 +102,7 @@ Das Projekt besteht aus kleinen, zyklenfreien Paketen ohne versteckte Abhängigk
 | [`apps/explorer`](apps/explorer/) | Interaktiver Graph-Explorer für alle 666 Verbindungen mit Suche, Stichtagsfilter, barrierearmer Liste und Stimmformular zum Ausprobieren |
 | [`apps/demo`](apps/demo/) | Einstiegsseite, Prüfpaket „Mitwirkung“ als Liste und Wachstumsdiagramm, eigene Graphdateien lokal öffnen, interaktiver Standards-Durchlauf |
 | [`apps/reference`](apps/reference/) | Statische Referenzanwendung ohne JavaScript: liest nur einen Release und zeigt, wie sich eine Anwendung bei unbestätigtem Status enthält |
-| [`packages/graph-viewer`](packages/graph-viewer/README.md) u. a. | Wiederverwendbare Preact-Bausteine für Graph-Ansicht, Layout, Verbindungsdetails und Stimmformular ([alle Pakete im Überblick](packages/README.md)) |
+| [`packages/graph-viewer`](packages/graph-viewer/README.md) u. a. | Wiederverwendbare Preact-Bausteine für Graph-Ansicht, Layout, Verbindungsdetails und Stimmformular ([alle Pakete im Überblick](packages/README.md)). Sie bringen deutsche Texte mit und übernehmen für andere Sprachen die Texte der Anwendung |
 
 ### Offene Standards und Anschlussfähigkeit
 
