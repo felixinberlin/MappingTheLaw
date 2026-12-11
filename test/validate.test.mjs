@@ -182,4 +182,77 @@ describe("ELI markers in a release", () => {
     add(markersFor(norms.slice(1)));
     expect(run(validateScript, ["--root", dir]).stdout).toContain(`${norms.length - 1} markers for ${norms.length} norms`);
   });
+
+  it("rejects a summary that does not match the markers", () => {
+    const markers = markersFor(norms);
+    add({ ...markers, summary: { ...markers.summary, unresolved: norms.length - 1, quoteFound: 1 } });
+    const { status, stdout } = run(validateScript, ["--root", dir]);
+    expect(status).toBe(1);
+    expect(stdout).toContain(`summary.unresolved is ${norms.length - 1}, the markers give ${norms.length}`);
+    expect(stdout).toContain("summary.quoteFound is 1, the markers give 0");
+  });
+
+  describe("a matched marker", () => {
+    const sha256 = "a".repeat(64);
+    const expressionEli = "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu";
+    const source = {
+      sha256,
+      workEli: "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+      expressionEli,
+      expressionDate: "2026-04-16",
+      manifestationEli: null,
+      abbreviations: ["SGB II"],
+      articles: 1,
+    };
+    const withMatch = (match) => {
+      const markers = markersFor(norms);
+      const [first, ...rest] = markers.markers;
+      const matched = {
+        ...first,
+        status: "exact_absatz",
+        reason: "Absatz found",
+        quote: "not_checked",
+        sourceSha256: sha256,
+        expressionEli,
+        articleElementId: "art-z7",
+        elementId: "art-z7_abs-z1",
+        matchedGranularity: "absatz",
+        repealed: false,
+        ...match,
+      };
+      return {
+        ...markers,
+        sources: [source],
+        summary: { ...markers.summary, exactAbsatz: 1, unresolved: norms.length - 1 },
+        markers: [matched, ...rest],
+      };
+    };
+    const problemsWith = (match) => {
+      add(withMatch(match));
+      return run(validateScript, ["--root", dir]);
+    };
+
+    it("passes when it fits its file and article", () => {
+      const result = problemsWith({});
+      expect(result.status, result.stdout).toBe(0);
+    });
+
+    it("rejects a version other than its file's", () => {
+      const result = problemsWith({ expressionEli: "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-07-01/1/deu" });
+      expect(result.status).toBe(1);
+      expect(result.stdout).toContain("names another version than its file");
+    });
+
+    it("rejects an element outside its article", () => {
+      const result = problemsWith({ elementId: "art-z70_abs-z1" });
+      expect(result.status).toBe(1);
+      expect(result.stdout).toContain("names an element outside its article");
+    });
+
+    it("rejects a granularity that does not fit the element", () => {
+      const result = problemsWith({ matchedGranularity: "paragraph" });
+      expect(result.status).toBe(1);
+      expect(result.stdout).toContain("granularity that does not fit its element");
+    });
+  });
 });

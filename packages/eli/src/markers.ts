@@ -4,11 +4,12 @@
 // files and passes their SHA-256, so the same inputs always give the same markers.
 //
 // A marker is an address with a check, not a review. It never fills `eli` in norms.json: how an ELI for a single
-// provision is written, and whether the RIS metadata may be published, are still open (docs/integrations/eli-legaldocml.md).
+// provision is written is still open. Publishing ELIs, element IDs and checksums is decided (E27,
+// docs/integrations/eli-legaldocml.md).
 
 import { excerptFragments, missingFragments } from "@mappingthelaw/core";
 import type { LegalDocMlDocument } from "@mappingthelaw/legaldocml";
-import { resolveNormsAcrossCorpus, type EliMatchedGranularity, type EliMatchStatus } from "./resolve.js";
+import { resolveNormsAcrossCorpus, type EliMatchedGranularity } from "./resolve.js";
 
 export const ELI_MARKERS_FORMAT = "mapping-the-law-eli-markers-v1";
 
@@ -37,20 +38,31 @@ export interface EliMarkerSource {
   readonly articles: number;
 }
 
-export interface EliMarker {
+/** A norm found in a file: exact_paragraph, exact_absatz or coarser_match. Mirrors `matchedMarker` in the schema. */
+export interface EliMatchedMarker {
   readonly key: string;
   readonly fundstelle: string;
-  readonly status: EliMatchStatus;
+  readonly status: "exact_paragraph" | "exact_absatz" | "coarser_match";
   readonly reason: string;
   readonly quote: EliQuoteCheck;
-  /** Only for a match (exact_paragraph, exact_absatz, coarser_match). */
-  readonly sourceSha256?: string;
-  readonly expressionEli?: string;
-  readonly articleElementId?: string;
-  readonly elementId?: string;
-  readonly matchedGranularity?: EliMatchedGranularity;
-  readonly repealed?: boolean;
+  readonly sourceSha256: string;
+  readonly expressionEli: string;
+  readonly articleElementId: string;
+  readonly elementId: string;
+  readonly matchedGranularity: EliMatchedGranularity;
+  readonly repealed: boolean;
 }
+
+/** A norm without an address: ambiguous or unresolved. Mirrors `openMarker` in the schema. */
+export interface EliOpenMarker {
+  readonly key: string;
+  readonly fundstelle: string;
+  readonly status: "ambiguous" | "unresolved";
+  readonly reason: string;
+  readonly quote: "not_checked";
+}
+
+export type EliMarker = EliMatchedMarker | EliOpenMarker;
 
 export interface EliMarkersSummary {
   readonly norms: number;
@@ -74,7 +86,6 @@ export interface EliMarkersFile {
 
 const SHA256 = /^[0-9a-f]{64}$/;
 const RELEASE = /^\d+\.\d+\.\d+$/;
-const MATCHED: ReadonlySet<EliMatchStatus> = new Set(["exact_paragraph", "exact_absatz", "coarser_match"]);
 
 function compareText(a: string, b: string): number {
   return a < b ? -1 : a > b ? 1 : 0;
@@ -131,19 +142,24 @@ export function buildEliMarkers(
   );
 
   const markers: EliMarker[] = report.results.map((result) => {
-    const base = { key: result.key, fundstelle: result.fundstelle, status: result.status, reason: result.reason };
-    if (!MATCHED.has(result.status) || !result.expressionEli || !result.elementId) {
-      return { ...base, quote: "not_checked" as const };
+    const base = { key: result.key, fundstelle: result.fundstelle, reason: result.reason };
+    if (result.status === "ambiguous" || result.status === "unresolved") {
+      return { ...base, status: result.status, quote: "not_checked" as const };
     }
-    const text = texts.get(result.expressionEli)?.get(result.elementId);
+    const { expressionEli, articleElementId, elementId, matchedGranularity } = result;
+    const sourceSha256 = expressionEli && digestByExpression.get(expressionEli);
+    if (!expressionEli || !sourceSha256 || !articleElementId || !elementId || !matchedGranularity) {
+      throw new Error(`The match for ${result.key} lacks its file, article, element or granularity.`);
+    }
     return {
       ...base,
-      quote: checkQuote(quotes.get(result.key), text),
-      sourceSha256: digestByExpression.get(result.expressionEli)!,
-      expressionEli: result.expressionEli,
-      ...(result.articleElementId ? { articleElementId: result.articleElementId } : {}),
-      elementId: result.elementId,
-      ...(result.matchedGranularity ? { matchedGranularity: result.matchedGranularity } : {}),
+      status: result.status,
+      quote: checkQuote(quotes.get(result.key), texts.get(expressionEli)?.get(elementId)),
+      sourceSha256,
+      expressionEli,
+      articleElementId,
+      elementId,
+      matchedGranularity,
       repealed: result.repealed === true,
     };
   });

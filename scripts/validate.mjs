@@ -188,6 +188,32 @@ function checkEliMarkers(dir, shown, manifest, norms) {
     else if (fundstelle.get(m.key) !== m.fundstelle) problems.push(`${shown}/${name}: ${m.key} has another citation than norms.json`);
   }
   if (keys.length !== fundstelle.size) problems.push(`${shown}/${name}: ${keys.length} markers for ${fundstelle.size} norms`);
-  const sources = new Set(markers.sources.map((s) => s.sha256));
-  for (const m of markers.markers) if (m.sourceSha256 && !sources.has(m.sourceSha256)) problems.push(`${shown}/${name}: ${m.key} names a file not listed in sources`);
+  const sources = new Map(markers.sources.map((s) => [s.sha256, s]));
+  for (const m of markers.markers) {
+    if (!m.sourceSha256) continue;
+    const source = sources.get(m.sourceSha256);
+    if (!source) problems.push(`${shown}/${name}: ${m.key} names a file not listed in sources`);
+    else if (source.expressionEli !== m.expressionEli) problems.push(`${shown}/${name}: ${m.key} names another version than its file`);
+    if (m.elementId !== m.articleElementId && !m.elementId.startsWith(`${m.articleElementId}_`)) {
+      problems.push(`${shown}/${name}: ${m.key} names an element outside its article`);
+    }
+    if ((m.matchedGranularity === "paragraph") !== (m.elementId === m.articleElementId)) {
+      problems.push(`${shown}/${name}: ${m.key} has a granularity that does not fit its element`);
+    }
+  }
+  const count = (test) => markers.markers.filter(test).length;
+  const expected = {
+    norms: markers.markers.length,
+    exactParagraph: count((m) => m.status === "exact_paragraph"),
+    exactAbsatz: count((m) => m.status === "exact_absatz"),
+    coarserMatch: count((m) => m.status === "coarser_match"),
+    ambiguous: count((m) => m.status === "ambiguous"),
+    unresolved: count((m) => m.status === "unresolved"),
+    quoteFound: count((m) => m.quote === "found"),
+    quoteNotFound: count((m) => m.quote === "not_found"),
+    quoteNotChecked: count((m) => m.quote === "not_checked"),
+  };
+  for (const [field, value] of Object.entries(expected)) {
+    if (markers.summary[field] !== value) problems.push(`${shown}/${name}: summary.${field} is ${markers.summary[field]}, the markers give ${value}`);
+  }
 }
