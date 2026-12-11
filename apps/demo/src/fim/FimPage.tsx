@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Explains why FIM is connected to the graph, how, and why only examples are shown.
-import { pick } from "@mappingthelaw/explorer/language";
+import type { ComponentChildren } from "preact";
+import { dataLang, pick } from "@mappingthelaw/explorer/language";
 import { FIM_GOLD } from "@mappingthelaw/fim";
 import { graphFimHash, listLinks } from "@mappingthelaw/graph-links";
 import { graphSelectionHash } from "@mappingthelaw/graph-model";
@@ -54,7 +55,7 @@ function MiniGraph({ example, explorerUrl }: { example: FimExample; explorerUrl:
           <span class="fim-kind">{example.conceptCount === 1 ? pick("Begriff im Graphen", "Term in the graph") : pick("Begriffe im Graphen", "Terms in the graph")}</span>
           <ul>
             {example.concepts.map((concept) => (
-              <li key={concept.id}><a href={inGraph("concept", concept.id)}>{concept.label}</a></li>
+              <li key={concept.id}><a href={inGraph("concept", concept.id)} lang={dataLang}>{concept.label}</a></li>
             ))}
           </ul>
           {more > 0 && <span class="muted">{pick(`und ${more} weitere`, `and ${more} more`)}</span>}
@@ -65,15 +66,15 @@ function MiniGraph({ example, explorerUrl }: { example: FimExample; explorerUrl:
         </div>
         <div class="fim-node fim-norm">
           <span class="fim-kind">{pick("Norm", "Provision")}</span>
-          <a href={inGraph("norm", example.normKey)}>{example.citation}</a>
+          <a href={inGraph("norm", example.normKey)} lang={dataLang}>{example.citation}</a>
         </div>
         <div class="fim-edge fim-says">
           <span>{pick("Rechtsgrundlage laut FIM", "Legal basis according to FIM")}</span>
-          <small>{example.fimCitation}</small>
+          <small lang={dataLang}>{example.fimCitation}</small>
         </div>
         <div class="fim-node">
           <span class="fim-kind">{pick("Leistung in FIM", "Service in FIM")}</span>
-          <a href={service.url}>{service.name}</a>
+          <a href={service.url} lang={dataLang}>{service.name}</a>
           <span class="muted">{pick("Schlüssel", "Key")} {service.key}</span>
           {service.releaseStatus === FIM_GOLD && <span class="muted">{pick("Status in FIM: gold (fachlich freigegeben)", "status in FIM: gold (approved by the subject authority)")}</span>}
         </div>
@@ -94,8 +95,8 @@ export function FimPage({ explorerUrl = "./explorer/" }: { explorerUrl?: string 
       <section aria-labelledby="fim-why">
         <h2 id="fim-why">{pick("Warum FIM?", "Why FIM?")}</h2>
         <p>
-          <strong>FIM</strong> {pick("steht für Föderales Informationsmanagement. Damit beschreiben Bund, Länder und Kommunen ihre Leistungen, Formulare und Abläufe einheitlich. Unser Graph beschreibt, wie Begriffe und Normen des Sozialrechts zusammenhängen.",
-            "stands for Föderales Informationsmanagement (federal information management). With it, the federal government, the states and the municipalities describe their services, forms and processes in one way. Our graph describes how the terms and provisions of social law fit together.")}{" "}
+          <strong>FIM</strong> {pick<ComponentChildren>("steht für Föderales Informationsmanagement. Damit beschreiben Bund, Länder und Kommunen ihre Leistungen, Formulare und Abläufe einheitlich. Unser Graph beschreibt, wie Begriffe und Normen des Sozialrechts zusammenhängen.",
+            <>stands for <span lang="de">Föderales Informationsmanagement</span> (federal information management). With it, the federal government, the states and the municipalities describe their services, forms and processes in one way. Our graph describes how the terms and provisions of social law fit together.</>)}{" "}
           <strong>{pick("Beide nennen Paragraphen. Darüber lassen sie sich verbinden.", "Both name sections. That is how they can be linked.")}</strong>
         </p>
         <dl class="legend fim-compare">

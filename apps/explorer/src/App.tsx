@@ -8,7 +8,7 @@ import type { ComponentType } from "preact";
 import { useEffect, useState } from "preact/hooks";
 import type { AppHrefs, ExplorerProps } from "./Explorer.js";
 import licensesUrl from "./third-party-licenses.txt?url&no-inline";
-import { isEnglish, otherLanguage, otherLanguageHref, pick } from "./language.js";
+import { isEnglish, otherLanguage, otherLanguageHref, pick, refreshLanguageHref } from "./language.js";
 import "./styles.css";
 
 type ExplorerView = ComponentType<ExplorerProps>;
@@ -67,13 +67,13 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
             <a href={`${demoUrl}#diagramm`}>{pick("Diagramm", "Diagram")}</a>
             <a href="#" aria-current="page">Graph</a>
             <a href={`${demoUrl}#fim`}>FIM</a>
-            {referenceUrl && <a href={referenceUrl}>{pick("Referenzanwendung", "Reference app")}</a>}
-            <a href={`${demoUrl}#standards`}>Standards</a>
+            {referenceUrl && <a href={referenceUrl} hreflang="de">{pick("Referenzanwendung", "Reference app (German)")}</a>}
+            <a href={`${demoUrl}#standards`} hreflang={isEnglish ? "de" : undefined}>{pick("Standards", "Standards (German)")}</a>
           </nav>
         ) : (
           <span class="badge">Explorer</span>
         )}
-        <a class="language-switch" href={otherLanguageHref()} lang={otherLanguage.lang} hreflang={otherLanguage.lang}>{otherLanguage.label}</a>
+        <a class="language-switch" href={otherLanguageHref()} lang={otherLanguage.lang} hreflang={otherLanguage.lang} onPointerDown={refreshLanguageHref} onFocus={refreshLanguageHref} onClick={refreshLanguageHref}>{otherLanguage.label}</a>
       </header>
       <main class="content explorer">
         <h1>{pick("Graph erkunden", "Explore the graph")}</h1>

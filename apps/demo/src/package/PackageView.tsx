@@ -4,7 +4,7 @@ import type { Sample, SampleNorm, SampleRelation } from "../sample/types.js";
 import { relationsOfNorm, type GraphLinks, type ListTarget } from "@mappingthelaw/graph-links";
 import { RelationFacts, SeeInGraph } from "@mappingthelaw/relation-details";
 import { VotePanel } from "@mappingthelaw/vote-form";
-import { pick } from "@mappingthelaw/explorer/language";
+import { dataLang, pick } from "@mappingthelaw/explorer/language";
 import {
   conceptLabel,
   formatDate,
@@ -190,8 +190,8 @@ function RelationItem({ sample, rel, panelId, isOpen, dateStatus, onToggle, isTa
             {pick("offen", "open")}
           </span>
           <span class="triple">
-            {conceptLabel(sample, rel.s)} <span class="predicate">{predicateLabel(rel.p)}</span>{" "}
-            {conceptLabel(sample, rel.o)}
+            <span lang={dataLang}>{conceptLabel(sample, rel.s)}</span> <span class="predicate">{predicateLabel(rel.p)}</span>{" "}
+            <span lang={dataLang}>{conceptLabel(sample, rel.o)}</span>
           </span>
           {disagree && <span class="flag">{pick("Modelle uneinig", "Models disagree")}</span>}
           {dateStatus && <span class="date-status">{dateLabels[dateStatus]}</span>}

@@ -1,4 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
+// The data (terms, provisions, quotations) is German on every page: it carries lang="de",
+// so screen readers read it in German also when the words around it are English.
 // Shows one relation of a graph package. It never turns model results or
 // curation into an expert status.
 import type { GraphPackage, PackageNorm, PackageRelation } from "@mappingthelaw/core";
@@ -89,10 +91,10 @@ export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: 
           {concepts.map((concept) => (
             <div key={concept.id}>
               <dt>
-                {concept.label}
+                <span lang="de">{concept.label}</span>
                 {hrefs && <SeeInGraph href={hrefs.concept(concept.id)} name={concept.label} />}
               </dt>
-              <dd>{concept.definition ?? t("noDefinition")}</dd>
+              <dd lang={concept.definition ? "de" : undefined}>{concept.definition ?? t("noDefinition")}</dd>
             </div>
           ))}
         </dl>
@@ -108,12 +110,11 @@ function NormList({ norms, hrefs }: { norms: PackageNorm[]; hrefs?: GraphHrefs |
         <li key={norm.paragraph}>
           {norm.url ? (
             <a href={norm.url} target="_blank" rel="noopener noreferrer">
-              {norm.citation}
-              {norm.title ? ` – ${norm.title}` : ""}
+              <span lang="de">{norm.citation}{norm.title ? ` – ${norm.title}` : ""}</span>
               <span class="visually-hidden">{t("opensGii")}</span>
             </a>
           ) : (
-            <span>
+            <span lang="de">
               {norm.citation}
               {norm.title ? ` – ${norm.title}` : ""}
             </span>
@@ -134,7 +135,7 @@ export function NormWording({ norm }: { norm: PackageNorm }) {
   return (
     <details class="norm-wording">
       <summary>{t("wording")}<span class="visually-hidden">{t("wordingOf", { citation: norm.citation })}</span></summary>
-      <blockquote>{norm.quote}</blockquote>
+      <blockquote lang="de">{norm.quote}</blockquote>
     </details>
   );
 }
@@ -178,14 +179,14 @@ function EvidenceList({ items }: { items: NonNullable<PackageRelation["evidence"
         <li key={`${item.kind}|${item.fundstelle}|${item.note ?? ""}`}>
           {item.url ? (
             <a href={item.url} target="_blank" rel="noopener noreferrer">
-              {item.fundstelle}
+              <span lang="de">{item.fundstelle}</span>
               <span class="visually-hidden">{t("opensGii")}</span>
             </a>
           ) : (
-            <span>{item.fundstelle}</span>
+            <span lang="de">{item.fundstelle}</span>
           )}{" "}
           <span class="muted">{item.quellenstand ? t("sourceDate", { date: formatDate(item.quellenstand) }) : t("sourceDateMissing")}</span>
-          {item.note && <blockquote class="evidence-note">{item.note}</blockquote>}
+          {item.note && <blockquote class="evidence-note" lang="de">{item.note}</blockquote>}
         </li>
       ))}
     </ul>
@@ -200,7 +201,7 @@ export function SeeInGraph({ href, name }: { href: string; name: string }) {
         <path d="m5 5 6 1.5M4.5 6l3 5.5M11.5 8 9 11.5" />
         <circle cx="3.5" cy="4" r="1.8" /><circle cx="12.5" cy="6.5" r="1.8" /><circle cx="8" cy="13" r="1.8" />
       </svg>
-      {t("seeInGraph")}<span class="visually-hidden">: {name}</span>
+      {t("seeInGraph")}<span class="visually-hidden">: <span lang="de">{name}</span></span>
     </a>
   );
 }

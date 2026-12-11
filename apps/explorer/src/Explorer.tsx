@@ -19,7 +19,7 @@ import passageUrl from "@mappingthelaw/ruml/sgb2-2026-07-01.html?url";
 import sgb2Index from "@mappingthelaw/ruml/sgb2-ruml.json" with { type: "json" };
 import { useMemo, useState } from "preact/hooks";
 import { FimServices } from "./FimServices.js";
-import { englishGraphText, isEnglish, pick } from "./language.js";
+import { dataLang, englishGraphText, isEnglish, pick } from "./language.js";
 
 /** What differs from the viewer's own words: lines show a recorded period, boxes show laws. */
 const OWN_TEXT: Readonly<Record<string, string>> = isEnglish ? {
@@ -147,6 +147,7 @@ export function Explorer({ graph, app, fim }: ExplorerProps) {
         <GraphStepper state={state} />
         <GraphWorkspace
           state={state}
+          labelLang={dataLang}
           grouping={view.grouping}
           path={path}
           hint={pick("Wählen Sie einen Begriff, eine Norm oder eine Verbindung. Ein Doppelklick stellt einen Begriff in die Mitte. Unter der Karte gibt es alles auch als Liste, für Tastatur und Screenreader.",
@@ -159,14 +160,14 @@ export function Explorer({ graph, app, fim }: ExplorerProps) {
               {paths.length > 1 && <label>{pick("Pfad", "Path")} <select value={selected} onChange={event => setChoice({ anchor, index: Number(event.currentTarget.value) })}>
                 {paths.map((_, i) => <option value={i} key={i}>{i + 1}</option>)}
               </select></label>}
-              <ol>{steps.map(step => <li key={step.href}><a href={step.href} target="_blank" rel="noopener noreferrer">{step.label}</a></li>)}</ol>
+              <ol>{steps.map(step => <li key={step.href}><a href={step.href} target="_blank" rel="noopener noreferrer" lang={dataLang}>{step.label}</a></li>)}</ol>
             </section> : <p>{pick("Für diesen Knoten gibt es keinen zugeordneten RUML-Gesetzespfad.", "There is no RUML statute path assigned to this node.")}</p>)}
             <NodeDetails graph={graph} node={node} app={app} fim={fim} />
           </>}
           edgeDetails={(edge) => <EdgeDetails graph={graph} edge={edge} app={app} />}
         />
         <p class="mtl-graph-note">{pick("Stärkere Linien haben mehr Modellunterstützung. Das ist keine Wahrscheinlichkeit und keine Fachprüfung.", "Thicker lines have more model support. That is neither a probability nor an expert review.")}</p>
-        <GraphAccessibleList state={state} />
+        <GraphAccessibleList state={state} labelLang={dataLang} />
       </section>
     </GraphTextContext.Provider>
   );

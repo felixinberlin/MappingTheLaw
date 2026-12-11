@@ -32,6 +32,17 @@ export function otherLanguageHref(): string {
   return url.search + url.hash;
 }
 
+/**
+ * Brings the switch link up to date just before it is used: the explorer changes the
+ * address with history.replaceState, which fires no event a render could follow.
+ */
+export function refreshLanguageHref(event: Event): void {
+  (event.currentTarget as Element | null)?.setAttribute("href", otherLanguageHref());
+}
+
+/** Language of the data (terms, provisions, quotations), where it differs from the page. */
+export const dataLang: "de" | undefined = isEnglish ? "de" : undefined;
+
 /** The link to the other language, in that language. */
 export const otherLanguage = isEnglish
   ? { label: "Deutsch", lang: "de" }
@@ -240,8 +251,8 @@ const GRAPH_EN: Readonly<Record<string, string>> = {
   "predicateNames.close_match": "Similar meaning",
   "predicateNames.exact_match": "Same term",
   "predicateNames.identifies": "Identifies",
-  "predicateNames.evidence_for": "Proves",
-  "predicateNames.exception_to": "Excludes",
+  "predicateNames.evidence_for": "Can prove",
+  "predicateNames.exception_to": "Exception to",
   unavailable: "This term or relation is not in the current graph.",
   stepper: "Step through the relations",
   previous: "Previous",
