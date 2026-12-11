@@ -1,11 +1,11 @@
 {
   "format": "mappingthelaw-sample-v0",
-  "package": "Release 0.2.0",
+  "package": "Release 0.3.0",
   "scope": "sgb2-grundsicherung",
-  "knownAt": "2026-12-02",
+  "knownAt": "2026-12-11",
   "source": {
     "repository": "Mapping the Law release",
-    "commit": "0.2.0"
+    "commit": "0.3.0"
   },
   "note": "Ergebnis der Modellrunden und der Sichtung durch das Projekt. Fachleute haben diese Verbindungen noch nicht geprüft.",
   "concepts": [
