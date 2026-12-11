@@ -13,6 +13,11 @@ enthält die Gliederungsüberschriften, Elementadressen, amtliche XML-Quelle
 und Fassung. Beim Import wird zusätzlich die SHA-256-Prüfsumme der
 unveränderten Eingabedatei gespeichert.
 
+Die XML-Quelle ist die Angabe aus der RUML-Datei. Für die Fassung
+01.07.2026 liefert die RIS-API unter dieser Adresse seit spätestens
+11.12.2026 `404` ([ELI-Abfrage](../../docs/integrations/eli-legaldocml.md#eli-marker)).
+Die Pfade bleiben nutzbar; ELI-Marker stützen sich nicht auf sie.
+
 ```sh
 npm run build -w @mappingthelaw/ruml
 node scripts/import-ruml.mjs /pfad/sgb-2_2026-07-01.ruml.json > packages/ruml/data/sgb2-ruml.json

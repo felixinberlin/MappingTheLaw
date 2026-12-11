@@ -27,6 +27,12 @@ Die Pakete [`@mappingthelaw/legaldocml`](../../packages/legaldocml/README.md), [
 
 **Probelauf (11.12.2026, lokal, nicht veröffentlicht):** Release 0.2.0 gegen die amtlichen RIS-Dateien, die eine Person für SGB II (`2026-04-16/2`), SGG (`2026-10-22/1`), SGB XII (`2026-07-24/1`) und GrusiGV (`2026-04-16/1`) gespeichert hat: 137 von 244 Normen zugeordnet (`48` `exact_paragraph`, `35` `exact_absatz`, `54` `coarser_match`, `0` `ambiguous`), bei allen 137 steht das Zitat im zugeordneten Element. Die übrigen 107 Normen betreffen Gesetze, die das RIS-Portal in der Testphase noch nicht in aktueller Fassung anbietet (unter anderem SGB I, III, X).
 
+**API-Abfrage (11.12.2026, acht Anfragen nach E27):**
+
+- **SGB I, III und X** fehlen in `/v1/legislation`, auch bei Suche nach Titel und Untertitel. Die 107 offenen Normen bleiben offen, bis NeuRIS diese Gesetze anbietet.
+- **SGB II:** Die neueste Fassung in der API ist `2026-04-16/2`, die Fassung der Marker von 0.3.0. Der Gesetze-im-Internet-Text, aus dem die Zitate stammen (Stand 28.10.2026), nennt dasselbe Änderungsgesetz als letzte Änderung (G v. 16.4.2026 I Nr. 107). Marker und Zitate beziehen sich also auf denselben Rechtsstand.
+- **Nicht mehr erreichbar:** Die Adresse `…/2003/s2955/2026-07-01/1/deu/2026-07-14/regelungstext-verkuendung-1.xml` (SGB II, Fassung 01.07.2026), die die RUML-Datei des Explorers als Quelle nennt, liefert `404`; ebenso die SGB-I-Adresse `…/1975/s3015/2026-07-29/1/deu/2026-07-28/…`. Eine in RUML eingebettete Fassung ist deshalb keine Quelle für Marker; Marker stützen sich nur auf Dateien, die die API ausliefert.
+
 ## Rechte und Abruf
 
 **Veröffentlichen (entschieden am 11.12.2026, [E27](../roadmap.md#offene-entscheidungen)):** ELI-Kennungen, Element-Kennungen (eIds) und SHA-256-Prüfsummen dürfen in Releases stehen. Sie sind Tatsachenangaben zu amtlichen Werken, die keinen Urheberrechtsschutz genießen (§ 5 Abs. 1 UrhG). NeuRIS stellt die Daten öffentlich bereit (§ 2 Abs. 1 Nr. 3 DNG); sie dürfen für jeden Zweck genutzt werden (§ 4 Abs. 1 DNG), und öffentliche Stellen berufen sich nicht auf das Recht des Datenbankherstellers nach § 87b UrhG (§ 2 Abs. 5 DNG). Das Projekt spiegelt kein vollständiges XML-Korpus und keine Rechte Dritter. Sobald NeuRIS Nutzungsbedingungen veröffentlicht (§ 4 Abs. 3 DNG, etwa zur Quellenangabe), prüfen wir sie erneut.
