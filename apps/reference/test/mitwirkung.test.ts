@@ -10,7 +10,7 @@ const relation = release.relations.find(({ id }) => id === connection!.id)!;
 const assessment = release.expertStatus.find(({ relationId }) => relationId === relation.id)!;
 
 describe("Fachprüfung der Mitwirkungsfrage", () => {
-  it.each([["0.1.0", "2026-11-22"], ["0.2.0", "2026-12-02"]] as const)(
+  it.each([["0.1.0", "2026-11-22"], ["0.2.0", "2026-12-02"], ["0.3.0", "2026-12-02"]] as const)(
     "reads both open connections and reports the newer source date from release %s", (version, newerSourceDate) => {
     const entries = mitwirkungQuestion(readRelease(version));
     expect(entries).toHaveLength(2);

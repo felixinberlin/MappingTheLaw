@@ -68,7 +68,7 @@ describe("built site", () => {
     expect(reference).toContain("Antwort bleibt offen");
     expect(reference).not.toMatch(/<(script|link|iframe)\b/i);
   });
-  it.each([["0.1.0", 668], ["0.2.0", 666]])("serves OpenAPI downloads for %s under a site subpath", async (version, count) => {
+  it.each([["0.1.0", 668], ["0.2.0", 666], ["0.3.0", 666]])("serves OpenAPI downloads for %s under a site subpath", async (version, count) => {
     const subpath = "/MappingTheLaw/";
     const release = `data/releases/${version}/`;
     const files = new Map(["openapi.json", release + "graph.json", release + "dataset.json", release + "index.html"]
@@ -84,7 +84,7 @@ describe("built site", () => {
       const contractUrl = new URL(subpath + "openapi.json", origin);
       const contract = await (await fetch(contractUrl)).json();
       const base = new URL(contract.servers[0].url, contractUrl);
-      expect(Object.keys(contract.paths)).toEqual(["0.1.0", "0.2.0"].flatMap((releaseVersion) =>
+      expect(Object.keys(contract.paths)).toEqual(["0.1.0", "0.2.0", "0.3.0"].flatMap((releaseVersion) =>
         ["graph.json", "dataset.json"].map(file => `/data/releases/${releaseVersion}/${file}`)));
       const documents = new Map();
       const ajv = new Ajv2020();
@@ -119,7 +119,7 @@ describe("built site", () => {
     }
   });
   it("provides an offline viewer package with statute wording and open expert status", () => {
-    const path = "data/releases/0.2.0";
+    const path = "data/releases/0.3.0";
     expect(page(path + "/index.html")).toContain('href="./graph-package.json"');
     const graph = readGraphPackage(JSON.parse(page(path + "/graph-package.json")));
     expect(graph.relations.length + graph.normLinks.length).toBe(666);
@@ -129,6 +129,7 @@ describe("built site", () => {
   });
   // One command per test: several in one test can exceed its time limit on a busy computer.
   it.each([
+    ["data/releases/0.3.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.3.0"]],
     ["data/releases/0.2.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.2.0"]],
     ["data/releases/0.1.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.1.0"]],
     ["data/releases/0.1.0/graph.nt", ["scripts/export-rdf.mjs", "data/releases/0.1.0", "--format", "ntriples"]],
@@ -138,6 +139,13 @@ describe("built site", () => {
     expect(page(file)).toBe(execFileSync(process.execPath, command, {
       cwd: new URL("..", import.meta.url), encoding: "utf8", maxBuffer: 8 * 1024 * 1024, stdio: ["ignore", "pipe", "pipe"],
     }));
+  });
+  it("ships the ELI markers of 0.3.0 byte for byte and links them only there", () => {
+    expect(page("data/releases/0.3.0/eli-markers.json")).toBe(readFileSync(new URL("../data/releases/0.3.0/eli-markers.json", import.meta.url), "utf8"));
+    expect(page("data/releases/0.3.0/index.html")).toContain('href="./eli-markers.json"');
+    expect(page("data/releases/0.2.0/index.html")).not.toContain("eli-markers");
+    expect(page("data/releases/0.2.0/index.html")).not.toContain("explorer/");
+    expect(page("data/releases/0.1.0/index.html")).toContain('href="../../../explorer/?release=0.1.0"');
   });
   it("includes the SHACL rules and links all RDF files from the release page", () => {
     const release = "data/releases/0.1.0";

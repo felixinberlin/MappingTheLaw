@@ -11,7 +11,8 @@ import { pfannkuchen } from "../../../../fixtures/pfannkuchen/vocabulary.ts";
 import { releaseToSchemaOrg } from "@mappingthelaw/schema-org";
 import contract from "../../../../schemas/openapi/release.openapi.json" with { type: "json" };
 import { readExportRelease } from "../../../../scripts/read-export-release.ts";
-import { releaseDownloads, releaseFiles, releasePathFor, releaseVersion, releaseVersions } from "./releaseLinks.js";
+import { existsSync } from "node:fs";
+import { exampleReleaseVersion, releaseDownloads, releaseFiles, releasePathFor, releaseVersion, releaseVersions } from "./releaseLinks.js";
 
 const site = "https://felixinberlin.github.io/MappingTheLaw/";
 const contentTypes: Record<string, string> = {
@@ -20,9 +21,10 @@ const contentTypes: Record<string, string> = {
 const shapes = (name: string) => readFileSync(new URL(`../../../../schemas/shacl/${name}.shapes.ttl`, import.meta.url), "utf8");
 const json = (value: object) => JSON.stringify(value, null, 2) + "\n";
 
-function landingPage(version: string, metadata: string): string {
+function landingPage(version: string, metadata: string, eliMarkers: boolean): string {
   const path = releasePathFor(version);
   const current = version === releaseVersion;
+  const explorer = current ? "" : version === exampleReleaseVersion ? `?release=${version}` : null;
   const embedded = metadata.replaceAll("<", "\\u003c");
   return `<!doctype html>
 <html lang="de">
@@ -49,12 +51,13 @@ function landingPage(version: string, metadata: string): string {
     ${current ? `<p>Fachstatus aller Verbindungen: offen. Der Datensatz enthält Modellbewertungen und
     maschinell abgeglichene Gesetzeszitate.</p>
     ` : ""}
-    <p><a href="../../../explorer/${current ? "" : `?release=${version}`}">Im Explorer öffnen</a> ·
-    <a href="https://github.com/felixinberlin/MappingTheLaw/tree/main/${path}">Quelldateien und Änderungsprotokoll</a></p>
+    <p>${explorer === null ? "" : `<a href="../../../explorer/${explorer}">Im Explorer öffnen</a> ·
+    `}    <a href="https://github.com/felixinberlin/MappingTheLaw/tree/main/${path}">Quelldateien und Änderungsprotokoll</a></p>
     <h2>Downloads</h2>
     <ul>
       ${current ? `<li><a href="./graph-package.json" download>Graphpaket für den Explorer</a> mit Gesetzeswortlaut</li>` : ""}
       <li><a href="./graph.json" download>Graph als JSON-LD</a> mit Begriffen, Normen und Verbindungen</li>
+      ${eliMarkers ? `<li><a href="./eli-markers.json" download>ELI-Marker</a>: je Norm Fassung und Element in der amtlichen RIS-Datei mit Zitatprüfung</li>` : ""}
       <li><a href="./dataset.json" download>Datensatzbeschreibung mit schema.org</a> im JSON-LD-Format</li>
       <li><a href="../../../openapi.json" download>OpenAPI-Beschreibung</a> der beiden JSON-Downloads</li>
       <li>Derselbe Graph als RDF: <a href="./graph.ttl" download>Turtle</a> (gut lesbar) oder
@@ -82,8 +85,10 @@ export function releaseFilesPlugin(): Plugin {
       downloadUrl: site + files.graph,
     }));
     const rdf = releaseToRdf(release);
+    const markers = existsSync(directory + "eli-markers.json") ? readFileSync(directory + "eli-markers.json", "utf8") : null;
     return {
-      [files.landing]: landingPage(version, dataset),
+      [files.landing]: landingPage(version, dataset, markers !== null),
+      ...(markers === null ? {} : { [`${releasePath}/eli-markers.json`]: markers }),
       [files.graph]: json(releaseToJsonLd(release)),
       [files.dataset]: dataset,
       [files.turtle]: toTurtle(rdf),

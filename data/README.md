@@ -21,7 +21,7 @@ Ein Release enthält den Graphen, Modellbewertungen und Belege. Zu den Belegarte
 | `sources.json`, `review.json` (ab 0.2.0) | Gesetzesquellen und Ergebnisse der Modellprüfung |
 | `eli-markers.json` (ab 0.3.0) | je Norm Fassung (ELI), Element und SHA-256 der amtlichen RIS-Datei sowie die Zitatprüfung ([Schema](../schemas/eli-markers.schema.json)) |
 
-Die [Datenseite](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/) bietet Exporte und ein Explorer-Paket. [Graph ausprobieren](../docs/graph-ausprobieren.md) beschreibt den Einstieg.
+Die [Datenseite](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.3.0/) bietet Exporte und ein Explorer-Paket. [Graph ausprobieren](../docs/graph-ausprobieren.md) beschreibt den Einstieg.
 
 **Verknüpfungen:** [links/fim-beispiele.json](links/fim-beispiele.json) zeigt an drei FIM-Leistungen, wie FIM und Graph über einen gemeinsamen Paragraphen zusammenhängen. Enthalten sind Schlüssel, Name, Freigabestatus, Link und zugeordnete Normen. Die Lizenz der Releases gilt für diese Angaben aus dem FIM-Portal nicht. Alle Links sind nicht enthalten, solange die Rechte ungeklärt sind (E25). Wie man lokal weitere Links erzeugt, steht in der [Anleitung](../docs/integrations/fim.md#auf-dem-eigenen-rechner-arbeiten).
 

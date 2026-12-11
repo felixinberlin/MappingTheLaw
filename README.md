@@ -8,7 +8,7 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen im deutschen Soz
 
 *English:* the whole README is also available [in English](README.en.md). Demo and explorer have an English interface (`?lang=en`); the data stays German.
 
-**[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.2.0 herunterladen](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/)** · **[Dokumentation](docs/README.md)**
+**[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.3.0 herunterladen](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.3.0/)** · **[Dokumentation](docs/README.md)**
 
 > **Release 0.2.0 (02.12.2026)** enthält 268 Begriffe, 244 Normen und 666 Verbindungen. 591 Verbindungen tragen ein maschinell im amtlichen Gesetzestext wiedergefundenes Zitat. Alle 666 stehen fachlich auf „offen“. Die Referenzanwendung enthält sich bei der Mitwirkungsfrage. [Was sich verbessert hat](data/reviews/release-0.2.0/README.md) · [Graph lokal ausprobieren](docs/graph-ausprobieren.md)
 >

@@ -93,6 +93,48 @@
           }
         }
       }
+    },
+    "/data/releases/0.3.0/graph.json": {
+      "get": {
+        "summary": "Qualifizierter Graph als JSON-LD",
+        "operationId": "getReleaseGraph030",
+        "responses": {
+          "200": {
+            "description": "Qualifizierter Graph als JSON-LD",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReleaseGraph"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Datei nicht gefunden."
+          }
+        }
+      }
+    },
+    "/data/releases/0.3.0/dataset.json": {
+      "get": {
+        "summary": "schema.org-Datensatzbeschreibung als JSON-LD",
+        "operationId": "getReleaseDataset030",
+        "responses": {
+          "200": {
+            "description": "schema.org-Datensatzbeschreibung als JSON-LD",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReleaseDataset"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Datei nicht gefunden."
+          }
+        }
+      }
     }
   },
   "components": {

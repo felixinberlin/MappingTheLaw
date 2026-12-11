@@ -93,15 +93,15 @@ describe("the demo with a loaded graph", () => {
 });
 
 describe("the whole graph from the release", () => {
-  it("loads release 0.2.0 through the core and shows all its relations", async () => {
+  it("loads release 0.3.0 through the core and shows all its relations", async () => {
     const { release } = await import("@mappingthelaw/release-data");
     const source = await release.load();
     expect(source.kind).toBe("release");
     expect(source.graph.relations.length + source.graph.normLinks.length).toBe(666);
-    expect(describeSource(source)).toContain("Gesamter Graph, Release 0.2.0");
+    expect(describeSource(source)).toContain("Gesamter Graph, Release 0.3.0");
   });
 
   it("offers the release on the start page", () => {
-    expect(renderToString(<App initialRoute="start" />)).toContain("Gesamten Graphen laden (Release 0.2.0)");
+    expect(renderToString(<App initialRoute="start" />)).toContain("Gesamten Graphen laden (Release 0.3.0)");
   });
 });

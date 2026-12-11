@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import type { ReferenceRelease } from "./mitwirkung.ts";
 
-export function readRelease(version: "0.1.0" | "0.2.0" = "0.2.0"): ReferenceRelease {
+export function readRelease(version: "0.1.0" | "0.2.0" | "0.3.0" = "0.3.0"): ReferenceRelease {
   const folder = new URL(`../../../data/releases/${version}/`, import.meta.url);
   const read = (file: string) => JSON.parse(readFileSync(new URL(file, folder), "utf8"));
   return {
