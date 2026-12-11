@@ -79,9 +79,9 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
       <section aria-labelledby="graph-preview">
         <h2 id="graph-preview">{pick("Blick in den veröffentlichten Graphen", "A look into the published graph")}</h2>
         <p>
-          {pick("Release 0.2.0 umfasst 268 Begriffe, 244 Normen und 666 Verbindungen. Im Explorer lassen sich die Normen und ihre Verbindungen als Karte oder Liste lesen.",
-            "Release 0.2.0 has 268 terms, 244 provisions and 666 relations. In the explorer the provisions and their relations can be read as a map or a list.")}
-          {" "}<a href={`./${releasePath}/`}>{pick("Daten und Downloads zu Release 0.2.0", "Data and downloads for release 0.2.0")}</a>.
+          {pick("Release 0.3.0 umfasst 268 Begriffe, 244 Normen und 666 Verbindungen; für 137 Normen nennt es Fassung und Stelle im amtlichen RIS-Text. Im Explorer lassen sich die Normen und ihre Verbindungen als Karte oder Liste lesen.",
+            "Release 0.3.0 has 268 terms, 244 provisions and 666 relations; for 137 provisions it names the version and place in the official RIS text. In the explorer the provisions and their relations can be read as a map or a list.")}
+          {" "}<a href={`./${releasePath}/`}>{pick("Daten und Downloads zu Release 0.3.0", "Data and downloads for release 0.3.0")}</a>.
         </p>
         <figure class="start-figure">
           <img

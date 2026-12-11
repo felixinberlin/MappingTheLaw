@@ -71,12 +71,12 @@ describe("standards pages", () => {
 
   it("links the three related standards to the same release and their own downloads", () => {
     for (const [page, file] of [
-      ["s3", "data/releases/0.2.0/dataset.json"],
-      ["s5", "data/releases/0.2.0/graph.json"],
+      ["s3", "data/releases/0.3.0/dataset.json"],
+      ["s5", "data/releases/0.3.0/graph.json"],
       ["s13", "openapi.json"],
     ]) {
       const html = renderToString(<StandardsPage page={page} />);
-      expect(html).toContain('href="./data/releases/0.2.0/"');
+      expect(html).toContain('href="./data/releases/0.3.0/"');
       expect(html).toContain('href="#standards/json"');
       expect(html).toContain(`href="./${file}"`);
       expect(textOf(html)).toContain("Unabhängig geprüft");
@@ -102,7 +102,7 @@ describe("standards pages", () => {
     expect(toTurtle(releaseToRdf(readExportRelease(directory)))).toContain(`\n${rdfExample}\n`);
     expect(rdfExample).toContain(jsonExample["@id"]);
     const html = renderToString(<StandardsPage page="s6" />);
-    for (const file of ["data/releases/0.2.0/graph.ttl", "data/releases/0.2.0/graph.nt", "vocabulary.ttl"]) expect(html).toContain(`href="./${file}"`);
+    for (const file of ["data/releases/0.3.0/graph.ttl", "data/releases/0.3.0/graph.nt", "vocabulary.ttl"]) expect(html).toContain(`href="./${file}"`);
     expect(textOf(html)).toContain("offenen Fachstatus");
     expect(textOf(html)).toContain("RDF zeigt nicht, ob eine Verbindung fachlich stimmt");
     expect(textOf(html)).toContain("Unabhängig geprüft");
