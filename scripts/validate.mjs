@@ -149,6 +149,7 @@ function checkRelease(dir) {
     if (!relationIds.has(v.relationId)) problems.push(`${shown}/expert-votes.json: ${v.id} for unknown relation`);
     if (!expertIds.has(v.expertId)) problems.push(`${shown}/expert-votes.json: ${v.id} from unknown expert`);
   }
+  checkEliMarkers(dir, shown, manifest, norms);
   const statusIds = new Set(status.map((s) => s.relationId));
   if (statusIds.size !== relationIds.size || [...relationIds].some((id) => !statusIds.has(id))) {
     problems.push(`${shown}/expert-status.json: must list every relation exactly once`);
@@ -158,3 +159,35 @@ function checkRelease(dir) {
 for (const line of problems) console.log(line);
 console.log(`Checked ${checked} document(s): ${problems.length === 0 ? "all valid" : `${problems.length} problem(s)`}.`);
 process.exitCode = problems.length === 0 ? 0 : 1;
+
+/** Optional ELI markers: listed in the manifest, valid, for this release, and exactly one marker per norm. */
+function checkEliMarkers(dir, shown, manifest, norms) {
+  const name = "eli-markers.json";
+  const file = join(dir, name);
+  if (!existsSync(file)) return;
+  if (!Object.hasOwn(manifest.files ?? {}, name)) problems.push(`${shown}/${name}: not listed in the manifest`);
+  let markers;
+  try {
+    markers = JSON.parse(readFileSync(file, "utf8"));
+  } catch {
+    problems.push(`${shown}/${name}: not valid JSON`);
+    return;
+  }
+  checked += 1;
+  const validate = validator("eli-markers");
+  if (!validate(markers)) {
+    problems.push(...describeErrors(validate.errors).map((e) => `${shown}/${name} (eli-markers): ${e}`));
+    return;
+  }
+  if (markers.release !== manifest.release) problems.push(`${shown}/${name}: markers of release ${markers.release}, not ${manifest.release}`);
+  const fundstelle = new Map(norms.map((n) => [n.key, n.fundstelle]));
+  const keys = markers.markers.map((m) => m.key);
+  if (new Set(keys).size !== keys.length) problems.push(`${shown}/${name}: duplicate norm keys`);
+  for (const m of markers.markers) {
+    if (!fundstelle.has(m.key)) problems.push(`${shown}/${name}: unknown norm ${m.key}`);
+    else if (fundstelle.get(m.key) !== m.fundstelle) problems.push(`${shown}/${name}: ${m.key} has another citation than norms.json`);
+  }
+  if (keys.length !== fundstelle.size) problems.push(`${shown}/${name}: ${keys.length} markers for ${fundstelle.size} norms`);
+  const sources = new Set(markers.sources.map((s) => s.sha256));
+  for (const m of markers.markers) if (m.sourceSha256 && !sources.has(m.sourceSha256)) problems.push(`${shown}/${name}: ${m.key} names a file not listed in sources`);
+}

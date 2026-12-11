@@ -3,6 +3,7 @@
 // synthetic data only.
 
 import { execFileSync, spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -139,5 +140,46 @@ describe("npm run votes:check", () => {
     const result = check();
     expect(result.status).toBe(0);
     expect(result.stdout).toContain("0 vote(s)");
+  });
+});
+
+describe("ELI markers in a release", () => {
+  const release = "data/releases/0.2.0";
+  let norms;
+  beforeEach(() => {
+    cpSync(join(repoRoot, "schemas"), join(dir, "schemas"), { recursive: true });
+    cpSync(join(repoRoot, release), join(dir, release), { recursive: true });
+    norms = JSON.parse(readFileSync(join(dir, release, "norms.json"), "utf8"));
+  });
+  const markersFor = (list, releaseNumber = "0.2.0") => ({
+    format: "mapping-the-law-eli-markers-v1",
+    release: releaseNumber,
+    sources: [],
+    summary: { norms: list.length, exactParagraph: 0, exactAbsatz: 0, coarserMatch: 0, ambiguous: 0, unresolved: list.length, quoteFound: 0, quoteNotFound: 0, quoteNotChecked: list.length },
+    markers: list.map((n) => ({ key: n.key, fundstelle: n.fundstelle, status: "unresolved", reason: "No file", quote: "not_checked" })),
+  });
+  const add = (markers, listed = true) => {
+    const text = `${JSON.stringify(markers, null, 2)}\n`;
+    write(`${release}/eli-markers.json`, text);
+    if (!listed) return;
+    const manifest = JSON.parse(readFileSync(join(dir, release, "manifest.json"), "utf8"));
+    const digest = createHash("sha256").update(text).digest("hex");
+    manifest.files["eli-markers.json"] = `sha256:${digest}`;
+    write(`${release}/manifest.json`, manifest);
+  };
+
+  it("accepts one marker per norm, listed in the manifest", () => {
+    add(markersFor(norms));
+    const result = run(validateScript, ["--root", dir]);
+    expect(result.status, result.stdout).toBe(0);
+  });
+
+  it("rejects markers that are not listed, belong to another release or miss a norm", () => {
+    add(markersFor(norms), false);
+    expect(run(validateScript, ["--root", dir]).stdout).toContain("eli-markers.json: not listed in the manifest");
+    add(markersFor(norms, "0.3.0"));
+    expect(run(validateScript, ["--root", dir]).stdout).toContain("markers of release 0.3.0, not 0.2.0");
+    add(markersFor(norms.slice(1)));
+    expect(run(validateScript, ["--root", dir]).stdout).toContain(`${norms.length - 1} markers for ${norms.length} norms`);
   });
 });
