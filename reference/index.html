@@ -480,6 +480,27 @@ h1:focus:not(:focus-visible) {
   font-size: 1.15rem;
 }
 
+.checklist {
+  margin-block-start: 1.25rem;
+  padding-block-start: 0.6rem;
+  border-block-start: 1px solid var(--color-border);
+}
+
+.checklist h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+.open-questions li + li {
+  margin-block-start: 0.4rem;
+}
+
+.open-questions span {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
 .reference-footer {
   border-block-start: 1px solid var(--color-border);
   padding-block: 1rem;
@@ -591,6 +612,13 @@ h1:focus:not(:focus-visible) {
     <span class="meta">Quellenstand <time datetime="2026-11-20">20.11.2026</time></span>
     
   </li></ul>
+    <section class="checklist" aria-labelledby="checklist-title">
+      <h3 id="checklist-title">Was für den Übungsnachweis noch fehlt</h3>
+      <p>Testregel: Ein Übungsnachweis ist vollständig mit Deckblatt, Abgabedatum und Unterschrift oder Stempel.
+        Angegeben: Deckblatt „Nur Übung“. Ergebnis: <strong>offen</strong>.</p>
+      <p>Noch zu klären, das Wichtigste zuerst:</p>
+      <ol class="open-questions"><li>Abgabedatum<span>Diese Angabe kann allein das Ergebnis entscheiden.</span></li><li>Unterschrift<span>Diese Angabe kann „Unterschrift oder Stempel“ entscheiden.</span></li><li>Stempel<span>Diese Angabe kann „Unterschrift oder Stempel“ entscheiden.</span></li></ol>
+    </section>
   </aside>
   </main>
   <footer class="wrap reference-footer">
