@@ -140,7 +140,7 @@ export const STANDARD_LAYERS: StandardLayer[] = [
         name: "ELI & LegalDocML.de",
         status: "verified-pilot",
         today: "Einzelbeleg für § 59 SGB II (art-z59), Offline-Abgleich der gespeicherten SGB-II-XML-Datei für alle 71 SGB-II-Normen, gesetzesübergreifende Korpus-Auflösung, Fassungsvergleich (diffLegalDocMlVersions) und reine Offline-NeuRIS-Parser in @mappingthelaw/neuris; das Release 0.1.0 bleibt noch „unresolved“.",
-        nextStep: "Gespeicherte XML-Dateien für SGB I, SGB III und SGB X einlesen, zeitliche Fassungszeiträume prüfen, RIS-robots.txt und Metadatenrechte sowie XML-Profilprüfung (GPL-3.0-Schema) klären.",
+        nextStep: "Gespeicherte XML-Dateien für SGB I, SGB III und SGB X einlesen, zeitliche Fassungszeiträume prüfen, die Schreibweise einer ELI für einzelne Vorschriften festlegen sowie die XML-Profilprüfung (GPL-3.0-Schema) klären.",
         evolution: "Weitere Sozialgesetzbücher -> automatischer Abgleich von Fassungsunterschieden -> Änderungshinweise für betroffene Relationen.",
       },
       {

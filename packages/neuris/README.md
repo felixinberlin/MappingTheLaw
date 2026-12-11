@@ -40,6 +40,6 @@ console.log({ url, candidateKeys: parsed?.candidateKeys, matchedNormKeys: links[
 
 ## Boundaries & governance
 
-- **No network calls inside the package:** respects `robots.txt` (`Disallow: /` on RIS testphase/docs hosts) by staying 100% offline.
+- **No network calls inside the package:** it stays 100% offline. Scripts that fetch from the documented API follow the access rule in [ELI und LegalDocML.de](../../docs/integrations/eli-legaldocml.md#rechte-und-abruf) (decision E27).
 - **No status authority:** court decision links are informational context only and never alter `expertStatus`, human votes, or `shouldAbstain`.
 - **Retirements:** uses `/v1/rechtsprechung` exclusively (`/v1/case-law` was retired by BMJ/DigitalService).

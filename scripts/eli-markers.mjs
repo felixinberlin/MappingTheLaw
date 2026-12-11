@@ -5,8 +5,8 @@
 //   npm run eli:markers -- --release data/releases/0.2.0 --xml-dir <folder of saved RIS XML> --out <file outside the repository>
 //
 // Writes eli-markers.json (schemas/eli-markers.schema.json): per norm the matched element, the file's SHA-256 and
-// whether the norm's quote is in that element. It never changes the release. While the rights to the RIS metadata
-// are not settled, the result is for local work only, so it is never written into data/releases.
+// whether the norm's quote is in that element. It never changes a release: a published release stays as it is, and a
+// new release takes the markers through the release process, so this command never writes into data/releases.
 
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
@@ -59,7 +59,7 @@ function main() {
   const out = realPath(resolve(values.out));
   const releases = realPath(join(ROOT, "data", "releases"));
   if (`${out}${sep}`.startsWith(`${releases}${sep}`)) {
-    throw new Error("The rights to the RIS metadata are not settled: the markers must not be written into data/releases.");
+    throw new Error("A published release never changes: the markers must not be written into data/releases.");
   }
   const markers = eliMarkersForRelease(resolve(values.release), resolve(values["xml-dir"]));
   writeFileSync(out, `${JSON.stringify(markers, null, 2)}\n`);

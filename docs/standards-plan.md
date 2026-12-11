@@ -1,6 +1,6 @@
 # Standards und mögliche Anbindungen
 
-Release 0.2.0 verwendet amtliche XML-Dateien von Gesetze im Internet. ELI bleibt `unresolved`. Für RIS bleiben Zugang und Rechteklärung offen. Die [Release-Prüfung](../data/reviews/release-0.2.0/README.md) dokumentiert den Gesetzesabgleich und die Modell-Gegenproben.
+Release 0.2.0 verwendet amtliche XML-Dateien von Gesetze im Internet. ELI bleibt `unresolved`. Für RIS sind Zugang und Rechte entschieden ([E27](roadmap.md#offene-entscheidungen)): ELI-Kennungen, Element-Kennungen und Prüfsummen dürfen veröffentlicht werden; Programme nutzen die dokumentierte NeuRIS-API mit höchstens einer Anfrage pro Sekunde. Die [Release-Prüfung](../data/reviews/release-0.2.0/README.md) dokumentiert den Gesetzesabgleich und die Modell-Gegenproben.
 
 Die Standards helfen, Fundstellen genauer zu bezeichnen, Graphdaten auszutauschen und ihre Herkunft zu prüfen. Jeder Schritt soll mit einem kleinen, nachvollziehbaren Beispiel beginnen.
 
@@ -45,6 +45,7 @@ Die Standards helfen, Fundstellen genauer zu bezeichnen, Graphdaten auszutausche
 The official XML inspected offline identifies the SGB II work, the expression dated 2026-04-16 and § 59 as `art-z59`. In an offline SGB II pilot run (`npm run eli:pilot`), `@mappingthelaw/legaldocml` and `@mappingthelaw/eli` match 71 of 186 Release 0.1.0 norms (31 exact paragraph, 27 exact Absatz, 13 coarser, 0 ambiguous; 115 non-SGB-II norms unresolved). The provision's temporal metadata does not supply a usable validity interval. The graph links to the inspected version as an additional source. Release 0.1.0 retains its existing ELI values.
 
 - [x] Confirm the identifiers of the one inspected example and run an offline SGB II pilot against Release 0.1.0.
-- [ ] Save and verify SGB I / SGB X XML files, obtain official version history for source dates, and clarify XML profile validation (GPL-3.0) and publication rights.
+- [x] Decide publication rights and access (E27, 11.12.2026): ELIs, element IDs and checksums may be published; programs may use the documented NeuRIS API at most once per second. Re-check once NeuRIS publishes terms of use.
+- [ ] Save and verify SGB I / SGB X XML files once RIS offers them, obtain official version history for source dates, and clarify XML profile validation (GPL-3.0).
 - [x] Test an independent SSSOM reader (`sssom-py`) with a synthetic fixture before publishing reviewed mappings. See the [fixture and verifier](../fixtures/synthetic-standards/README.md).
 - [x] Exercise the full synthetic end-to-end standards walkthrough (`npm run walkthrough`, UI under `#standards/durchlauf` in the demo) from vote drafts through SHACL, SPARQL, PROV-O, CPSV-AP/CCCEV, DCAT-AP.de, ELI/NeuRIS, and LegalRuleML gates. See [`fixtures/synthetic-walkthrough/README.md`](../fixtures/synthetic-walkthrough/README.md).
