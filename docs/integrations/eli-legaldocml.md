@@ -23,7 +23,7 @@ Die Pakete [`@mappingthelaw/legaldocml`](../../packages/legaldocml/README.md), [
 - **Zitatprüfung:** `found`, wenn jedes wörtliche Stück des Zitats in genau diesem Element steht; `not_found`, wenn eine Person nachsehen soll; `not_checked` ohne verwendbares Zitat oder ohne Treffer.
 - **Eine Fassung je Gesetz:** Liegen zwei Dateien desselben Gesetzes vor, bricht der Befehl ab. So mischt ein Release keine Fassungen.
 - **Nicht gespeichert:** GUIDs (sie unterscheiden sich zwischen zwei RIS-Dokumenten mit demselben Wortlaut), Portal-Links und Gesetzestext.
-- **Nicht in `data/releases`:** Ein veröffentlichtes Release bleibt unverändert; der Befehl schreibt dort nicht hinein, und `norms.json` behält `eli: "unresolved"`. Ein neues Release übernimmt die Marker über den Release-Ablauf.
+- **Nicht in `data/releases`:** Ein veröffentlichtes Release bleibt unverändert; der Befehl schreibt dort nicht hinein, und `norms.json` behält `eli: "unresolved"`. Ein neues Release übernimmt die Marker über seinen Builder: [Release 0.3.0](../../data/reviews/release-0.3.0/README.md) enthält sie für den Graphen von 0.2.0.
 
 **Probelauf (11.12.2026, lokal, nicht veröffentlicht):** Release 0.2.0 gegen die amtlichen RIS-Dateien, die eine Person für SGB II (`2026-04-16/2`), SGG (`2026-10-22/1`), SGB XII (`2026-07-24/1`) und GrusiGV (`2026-04-16/1`) gespeichert hat: 137 von 244 Normen zugeordnet (`48` `exact_paragraph`, `35` `exact_absatz`, `54` `coarser_match`, `0` `ambiguous`), bei allen 137 steht das Zitat im zugeordneten Element. Die übrigen 107 Normen betreffen Gesetze, die das RIS-Portal in der Testphase noch nicht in aktueller Fassung anbietet (unter anderem SGB I, III, X).
 
@@ -39,4 +39,4 @@ Das RIS-Portal ist in der Testphase; sein Datenbestand ist unvollständig, und K
 
 ## Nächster Schritt
 
-Festlegen, wie eine ELI für eine einzelne Vorschrift geschrieben wird; erst dann kann ein neues Release `eli` aus den Markern befüllen. Weitere Gesetze (insbesondere SGB I, SGB III und SGB X) über manuell gespeicherte amtliche Dateien prüfen, Fassungszeiträume mit den Gültigkeitsdaten der Relationen abgleichen sowie die Profilvalidierung gegen das RIS-Schema (GPL-3.0) klären, bevor ein späteres Release ELIs befüllt.
+Festlegen, wie eine ELI für eine einzelne Vorschrift geschrieben wird; erst dann kann ein Release `eli` in `norms.json` aus den Markern befüllen (in 0.3.0 bleibt es `unresolved`). Weitere Gesetze (insbesondere SGB I, SGB III und SGB X) über manuell gespeicherte amtliche Dateien prüfen, Fassungszeiträume mit den Gültigkeitsdaten der Relationen abgleichen sowie die Profilvalidierung gegen das RIS-Schema (GPL-3.0) klären, bevor ein späteres Release ELIs befüllt.

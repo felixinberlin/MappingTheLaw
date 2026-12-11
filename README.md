@@ -11,6 +11,8 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen im deutschen Soz
 **[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.2.0 herunterladen](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/)** · **[Dokumentation](docs/README.md)**
 
 > **Release 0.2.0 (02.12.2026)** enthält 268 Begriffe, 244 Normen und 666 Verbindungen. 591 Verbindungen tragen ein maschinell im amtlichen Gesetzestext wiedergefundenes Zitat. Alle 666 stehen fachlich auf „offen“. Die Referenzanwendung enthält sich bei der Mitwirkungsfrage. [Was sich verbessert hat](data/reviews/release-0.2.0/README.md) · [Graph lokal ausprobieren](docs/graph-ausprobieren.md)
+>
+> **Release 0.3.0 (11.12.2026)** übernimmt diesen Graphen unverändert und nennt für 137 der 244 Normen Fassung (ELI) und Element in der amtlichen RIS-Datei; jedes geprüfte Zitat steht dort. [ELI-Marker](data/reviews/release-0.3.0/README.md)
 
 ---
 

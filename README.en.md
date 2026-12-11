@@ -9,6 +9,8 @@ Mapping the Law is open infrastructure for legal knowledge in German social law:
 **[Open the graph explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/?lang=en)** · **[Interactive demo & review package](https://felixinberlin.github.io/MappingTheLaw/?lang=en)** · **[Reference app](https://felixinberlin.github.io/MappingTheLaw/reference/)** (German) · **[Download release 0.2.0](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/)** · **[Documentation](docs/README.md)** (German)
 
 > **Release 0.2.0 (2 December 2026)** contains 268 terms, 244 provisions and 666 relations. For 591 relations a quotation was found automatically in the official statute text. All 666 have the expert status "open". The reference app abstains on the question of the duty to cooperate. [What has improved](data/reviews/release-0.2.0/README.md) (German) · [Try the graph locally](docs/graph-ausprobieren.md) (German)
+>
+> **Release 0.3.0 (11 December 2026)** keeps this graph unchanged and adds, for 137 of the 244 provisions, the version (ELI) and element in the official RIS file; every checked quotation is found there. [ELI markers](data/reviews/release-0.3.0/README.md) (German)
 
 **Language.** The data is German: terms, provisions, quotations and most documentation come from German law and stay German. The demo and the explorer have an English interface (`?lang=en`, or the "English" link at the top right). The standards pages, the reference app and the figures are still German.
 

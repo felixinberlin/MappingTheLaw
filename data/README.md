@@ -4,6 +4,7 @@ Versionierte Releases des Graphen im offenen Austauschformat (`schemas/`). Lizen
 
 | Release | Inhalt | Stand |
 | --- | --- | --- |
+| [0.3.0](releases/0.3.0/) | Graph von 0.2.0 unverändert, dazu ELI-Marker: für 137 von 244 Normen Fassung und Element in der amtlichen RIS-Datei mit Zitatprüfung ([Bau](reviews/release-0.3.0/README.md)). | Datenstand 11.12.2026 |
 | [0.2.0](releases/0.2.0/) | 268 Begriffe, 244 Normen, 666 Verbindungen. Gesetzeswortlaut, Zitatabgleich und dokumentierte Modellprüfungen. | Datenstand 02.12.2026 |
 | [0.1.0](releases/0.1.0/) | gesamter Graph: 262 Begriffe, 186 Normen, 668 Verbindungen | Datenstand 23.11.2026 |
 
@@ -18,12 +19,13 @@ Ein Release enthält den Graphen, Modellbewertungen und Belege. Zu den Belegarte
 | `expert-status.json` | abgeleitet: Fachstatus und Digest je Verbindung |
 | `CHANGELOG.md`, `RIGHTS.md`, `diff-from-*.json` | Änderungen, Rechte, maschinenlesbarer Diff |
 | `sources.json`, `review.json` (ab 0.2.0) | Gesetzesquellen und Ergebnisse der Modellprüfung |
+| `eli-markers.json` (ab 0.3.0) | je Norm Fassung (ELI), Element und SHA-256 der amtlichen RIS-Datei sowie die Zitatprüfung ([Schema](../schemas/eli-markers.schema.json)) |
 
 Die [Datenseite](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.2.0/) bietet Exporte und ein Explorer-Paket. [Graph ausprobieren](../docs/graph-ausprobieren.md) beschreibt den Einstieg.
 
 **Verknüpfungen:** [links/fim-beispiele.json](links/fim-beispiele.json) zeigt an drei FIM-Leistungen, wie FIM und Graph über einen gemeinsamen Paragraphen zusammenhängen. Enthalten sind Schlüssel, Name, Freigabestatus, Link und zugeordnete Normen. Die Lizenz der Releases gilt für diese Angaben aus dem FIM-Portal nicht. Alle Links sind nicht enthalten, solange die Rechte ungeklärt sind (E25). Wie man lokal weitere Links erzeugt, steht in der [Anleitung](../docs/integrations/fim.md#auf-dem-eigenen-rechner-arbeiten).
 
-Mit `npm run validate` lassen sich Schemas, Prüfsummen und Verweise prüfen. Der [Bau von 0.2.0](reviews/release-0.2.0/README.md#lokal-nachbauen-und-prüfen) verwendet die gespeicherten Gesetzesfassungen und die Entscheidungen der Prüfrunden. Ein allgemeines Release kann aus einem Paket von `scripts/sample-from-knowledge.mjs --all` gebaut werden.
+Mit `npm run validate` lassen sich Schemas, Prüfsummen und Verweise prüfen. Der [Bau von 0.3.0](reviews/release-0.3.0/README.md#lokal-nachbauen-und-prüfen) ergänzt die ELI-Marker aus vier RIS-Dateien. Der [Bau von 0.2.0](reviews/release-0.2.0/README.md#lokal-nachbauen-und-prüfen) verwendet die gespeicherten Gesetzesfassungen und die Entscheidungen der Prüfrunden. Ein allgemeines Release kann aus einem Paket von `scripts/sample-from-knowledge.mjs --all` gebaut werden.
 
 - **Mit geklärten Rechten:** `node scripts/build-release.mjs --package <graph.json> --release <x.y.z> --rights cc-by-4.0 --rights-file <RIGHTS.md>`. Die Datei sagt, wer welche Rechte freigegeben hat. Das Skript übernimmt sie unverändert und schreibt nie selbst eine Freigabe.
 - **Nur für die eigene Arbeit:** `node scripts/build-release.mjs --package <graph.json> --release <x.y.z> --rights not-cleared --out <Ordner>`. Das Ergebnis hat ein eigenes Format und keine Lizenz. Es darf nicht in `data/releases` liegen, und die Exporte lehnen es ab. Ansehen ist möglich. Die Markierung verhindert Versehen. Sie ist kein Schutz vor absichtlichen Änderungen.
