@@ -3358,11 +3358,20 @@
     h1 { line-height: 1.2; }
     h2 { margin-top: 2rem; }
     li + li { margin-top: .65rem; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding-bottom: .75rem; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
   </style>
 </head>
 <body>
-  <nav aria-label="Bereiche"><a href="../../../#standards">← Standards und Anbindungen</a></nav>
+  <nav class="site-nav" aria-label="Bereiche">
+    <a href="../../../#paket">Verbindungen</a>
+    <a href="../../../#diagramm">Diagramm</a>
+    <a href="../../../explorer/">Graph</a>
+    <a href="../../../#fim">FIM</a>
+    <a href="../../../reference/">Referenzanwendung</a>
+    <a href="../../../#standards">Standards</a>
+  </nav>
   <main>
+    <p><a href="../../../#standards">← Standards und Anbindungen</a></p>
     <h1>Mapping the Law · Release 0.3.0</h1>
     <p>Der Graph verbindet Begriffe und Normen des Sozialrechts. Jede Verbindung behält ihre Richtung, ihre
     Belege und ihren Fachstatus. Die Ergebnisse der Sprachmodelle stehen separat.</p>
