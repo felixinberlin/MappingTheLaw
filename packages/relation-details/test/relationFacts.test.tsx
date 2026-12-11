@@ -44,3 +44,18 @@ describe("a citation found in the statute text", () => {
     expect(text).toContain("Kein geprüfter Beleg");
   });
 });
+
+describe("language of the data", () => {
+  const checked: PackageRelation = {
+    ...relation,
+    evidence: [{ kind: "authored", fundstelle: "§ 60 SGB I", url: null, quellenstand: null, note: "„Wer Sozialleistungen beantragt“" }],
+  };
+  const html = renderToString(<RelationFacts graph={{ ...graph, relations: [checked] }} relation={checked} />);
+  it("marks terms, descriptions, citations and quotations as German, and only them", () => {
+    expect(html).toContain('<span lang="de">Frist</span>');
+    expect(html).toContain('<dd lang="de">Ein Zeitraum.</dd>');
+    expect(html).toContain('<span lang="de">§ 60 SGB I</span>');
+    expect(html).toContain('<blockquote class="evidence-note" lang="de">„Wer Sozialleistungen beantragt“</blockquote>');
+    expect(html).not.toMatch(/<dd lang="de">[^<]*Keine Beschreibung/);
+  });
+});

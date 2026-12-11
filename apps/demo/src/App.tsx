@@ -11,7 +11,7 @@ import { standardsPageFromHash } from "./standards/routes.js";
 import { StartPage } from "./StartPage.js";
 import licensesUrl from "@mappingthelaw/explorer/third-party-licenses.txt?url&no-inline";
 import { EN_DATA_NOTE } from "@mappingthelaw/explorer";
-import { isEnglish, otherLanguage, otherLanguageHref, pick } from "@mappingthelaw/explorer/language";
+import { dataLang, isEnglish, otherLanguage, otherLanguageHref, pick, refreshLanguageHref } from "@mappingthelaw/explorer/language";
 import "@mappingthelaw/theme/theme.css";
 import "./styles.css";
 import "@mappingthelaw/graph-loader/graph-loader.css";
@@ -31,7 +31,12 @@ function StandardsRoute({ page }: { page: string }) {
     );
     return () => { active = false; };
   }, []);
-  return Page ? <Page page={page} /> : (
+  return Page ? (
+    <>
+      {isEnglish && <p class="note">This page is available in German only.</p>}
+      <div lang={dataLang}><Page page={page} /></div>
+    </>
+  ) : (
     <>
       <h1 tabIndex={-1}>{pick("Standards und Anbindungen", "Standards and connections")}</h1>
       <p role="status">{failed
@@ -100,11 +105,11 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
           <a href="#diagramm" aria-current={route === "diagramm" ? "page" : undefined}>{pick("Diagramm", "Diagram")}</a>
           <a href={EXPLORER_URL}>Graph</a>
           <a href="#fim" aria-current={route === "fim" ? "page" : undefined}>FIM</a>
-          <a href="./reference/">{pick("Referenzanwendung", "Reference app")}</a>
-          <a href="#standards" aria-current={route === "standards" ? "page" : undefined}>Standards</a>
+          <a href="./reference/" hreflang="de">{pick("Referenzanwendung", "Reference app (German)")}</a>
+          <a href="#standards" aria-current={route === "standards" ? "page" : undefined} hreflang={isEnglish ? "de" : undefined}>{pick("Standards", "Standards (German)")}</a>
         </nav>
         <span class="badge">Demo</span>
-        <a class="language-switch" href={otherLanguageHref()} lang={otherLanguage.lang} hreflang={otherLanguage.lang}>{otherLanguage.label}</a>
+        <a class="language-switch" href={otherLanguageHref()} lang={otherLanguage.lang} hreflang={otherLanguage.lang} onPointerDown={refreshLanguageHref} onFocus={refreshLanguageHref} onClick={refreshLanguageHref}>{otherLanguage.label}</a>
       </header>
 
       <main class={route === "diagramm" ? "content wide" : "content"} ref={main}>

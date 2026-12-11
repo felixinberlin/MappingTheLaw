@@ -1,5 +1,5 @@
 import type { Ref } from "preact";
-import { pick } from "@mappingthelaw/explorer/language";
+import { dataLang, pick } from "@mappingthelaw/explorer/language";
 import type { Diagram, DiagramEdge, DiagramNode } from "./layout.js";
 import { LAYOUT } from "./layout.js";
 
@@ -166,6 +166,7 @@ function NodeBox({ node, faded }: { node: DiagramNode; faded: boolean }) {
         font-weight={isNorm ? 700 : 600}
         text-anchor="middle"
         fill={COLORS.text}
+        lang={dataLang}
       >
         {node.lines.map((line, i) => (
           <tspan key={i} x={node.x + node.w / 2} dy={i === 0 ? 0 : LAYOUT.lineHeight}>

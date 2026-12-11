@@ -5,7 +5,7 @@ import { FIM_GOLD } from "@mappingthelaw/fim";
 import { fimExamples, fimExamplesForNorm } from "@mappingthelaw/fim-examples";
 import { formatDate } from "@mappingthelaw/package-text";
 import { useEffect, useRef } from "preact/hooks";
-import { pick } from "./language.js";
+import { dataLang, pick } from "./language.js";
 
 export interface FimServicesProps {
   normKey: string;
@@ -35,7 +35,7 @@ export function FimServices({ normKey, pageUrl, arrive }: FimServicesProps) {
       <ul>
         {services.map((service) => (
           <li key={service.key}>
-            <a href={service.url} target="_blank" rel="noopener noreferrer">{service.name} {pick("(FIM-Portal, neuer Tab)", "(FIM portal, new tab, German)")}</a>
+            <a href={service.url} target="_blank" rel="noopener noreferrer"><span lang={dataLang}>{service.name}</span> {pick("(FIM-Portal, neuer Tab)", "(FIM portal, new tab, German)")}</a>
             {service.releaseStatus === FIM_GOLD && <span class="muted"> · {pick("Status in FIM: gold", "status in FIM: gold")}</span>}
             {service.norms.some((norm) => norm.normKey === normKey && norm.inRange) && <span class="muted"> · {pick("im genannten Bereich", "within the stated range")}</span>}
           </li>
