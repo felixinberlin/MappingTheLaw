@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import { describe, expect, it } from "vitest";
-import { fictionalJobcenter } from "../src/fictional.ts";
+import { fictionalJobcenter, practiceChecklist } from "../src/fictional.ts";
 import { readRelease } from "../src/release.ts";
 import { renderReference } from "../src/render.ts";
 
@@ -11,6 +11,18 @@ describe("Statische Referenzanwendung", () => {
       canAnswer: true,
       expertDecision: { abstain: false },
       citations: [{ fundstelle: "Fiktiver Übungsablauf, Schritt 1" }],
+    });
+  });
+
+  it("asks for what is still missing in the invented rule, the most decisive first", () => {
+    expect(practiceChecklist()).toEqual({
+      given: ["Deckblatt „Nur Übung“"],
+      result: "unknown",
+      questions: [
+        { label: "Abgabedatum", decides: "result" },
+        { label: "Unterschrift", decides: "part", part: "Unterschrift oder Stempel" },
+        { label: "Stempel", decides: "part", part: "Unterschrift oder Stempel" },
+      ],
     });
   });
 
@@ -30,6 +42,10 @@ describe("Statische Referenzanwendung", () => {
     expect(exampleSection).toContain("Fiktives Jobcenter");
     expect(exampleSection).toContain("Fachlich bestätigt");
     expect(exampleSection).toContain("Die Abgabe eines Übungsnachweises setzt ein Deckblatt mit der Aufschrift „Nur Übung“ voraus.");
+    expect(releaseSection).not.toContain("Noch zu klären");
+    expect(exampleSection).toContain("Was für den Übungsnachweis noch fehlt");
+    expect(exampleSection).toContain("Ergebnis: <strong>offen</strong>");
+    expect(exampleSection).toMatch(/<li>Abgabedatum<span>Diese Angabe kann allein das Ergebnis entscheiden\.<\/span><\/li><li>Unterschrift<span>Diese Angabe kann „Unterschrift oder Stempel“ entscheiden\.<\/span>/);
     expect(page).toContain("<style>body { color: black }</style>");
     expect(page).not.toMatch(/<(script|link|iframe)\b/i);
   });

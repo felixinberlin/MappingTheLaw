@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 import { formatDate, PREDICATES, validityText } from "@mappingthelaw/package-text";
 import type { AbstentionDecision } from "@mappingthelaw/core";
-import { fictionalJobcenter } from "./fictional.ts";
+import { fictionalJobcenter, practiceChecklist, type PracticeQuestion } from "./fictional.ts";
 import { mitwirkungQuestion, type ReferenceRelease } from "./mitwirkung.ts";
 
 type Connection = ReturnType<typeof mitwirkungQuestion>[number];
@@ -94,7 +94,27 @@ function example() {
     <p class="meta">Fiktives Jobcenter · ${practice.approvals} simulierte Zustimmungen</p>
     <div class="example-result">${content}</div>
     <ul class="citations">${practice.citations.map(citation).join("")}</ul>
+    ${checklist()}
   </aside>`;
+}
+
+const RESULT_TEXT = { true: "vollständig", false: "nicht vollständig", unknown: "offen" } as const;
+
+function openQuestion({ label, decides, part }: PracticeQuestion) {
+  const note = decides === "result" ? "Diese Angabe kann allein das Ergebnis entscheiden."
+    : decides === "part" && part ? `Diese Angabe kann „${part}“ entscheiden.` : "";
+  return `<li>${escapeHtml(label)}${note ? `<span>${escapeHtml(note)}</span>` : ""}</li>`;
+}
+
+function checklist() {
+  const { given, result, questions } = practiceChecklist();
+  return `<section class="checklist" aria-labelledby="checklist-title">
+      <h3 id="checklist-title">Was für den Übungsnachweis noch fehlt</h3>
+      <p>Testregel: Ein Übungsnachweis ist vollständig mit Deckblatt, Abgabedatum und Unterschrift oder Stempel.
+        Angegeben: ${given.map(escapeHtml).join(", ")}. Ergebnis: <strong>${RESULT_TEXT[result]}</strong>.</p>
+      ${questions.length ? `<p>Noch zu klären, das Wichtigste zuerst:</p>
+      <ol class="open-questions">${questions.map(openQuestion).join("")}</ol>` : ""}
+    </section>`;
 }
 
 function header(siteNavigation: boolean) {
