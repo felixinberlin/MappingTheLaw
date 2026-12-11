@@ -64,6 +64,7 @@ describe("built site", () => {
       "/MappingTheLaw/explorer/",
       "/MappingTheLaw/#fim",
       "/MappingTheLaw/reference/",
+      "/MappingTheLaw/#standards",
     ]);
     expect(reference).toContain("Antwort bleibt offen");
     expect(reference).not.toMatch(/<(script|link|iframe)\b/i);

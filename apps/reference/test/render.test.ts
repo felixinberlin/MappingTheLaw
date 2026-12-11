@@ -49,4 +49,17 @@ describe("Statische Referenzanwendung", () => {
     expect(page).toContain("<style>body { color: black }</style>");
     expect(page).not.toMatch(/<(script|link|iframe)\b/i);
   });
+
+  it("lists every section of the site menu, in the demo's order", () => {
+    const page = renderReference(readRelease(), "", { siteNavigation: true });
+    const menu = page.match(/<nav class="site-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? "";
+    expect([...menu.matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(([, href, label]) => [href, label])).toEqual([
+      ["../#paket", "Verbindungen"],
+      ["../#diagramm", "Diagramm"],
+      ["../explorer/", "Graph"],
+      ["../#fim", "FIM"],
+      ["./", "Referenzanwendung"],
+      ["../#standards", "Standards"],
+    ]);
+  });
 });

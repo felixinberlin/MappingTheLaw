@@ -126,6 +126,7 @@ function header(siteNavigation: boolean) {
       <a href="../explorer/">Graph</a>
       <a href="../#fim">FIM</a>
       <a href="./" aria-current="page">Referenzanwendung</a>
+      <a href="../#standards">Standards</a>
     </nav>
   </header>` : `<header class="reference-header">
     <div class="wrap header-inner">
