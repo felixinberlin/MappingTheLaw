@@ -1,0 +1,51 @@
+{
+  "format": "mapping-the-law-eli-markers-v1",
+  "release": "0.3.0",
+  "sources": [
+    {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "workEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955",
+      "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+      "expressionDate": "2026-04-16",
+      "manifestationEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu/2026-07-14/regelungstext-1.xml",
+      "abbreviations": [
+        "SGB 2",
+        "SGB II"
+      ],
+      "articles": 2
+    }
+  ],
+  "summary": {
+    "norms": 2,
+    "exactParagraph": 0,
+    "exactAbsatz": 1,
+    "coarserMatch": 0,
+    "ambiguous": 0,
+    "unresolved": 1,
+    "quoteFound": 1,
+    "quoteNotFound": 0,
+    "quoteNotChecked": 1
+  },
+  "markers": [
+    {
+      "key": "sgb2_11",
+      "fundstelle": "§ 11 Abs. 1 SGB II",
+      "status": "exact_absatz",
+      "reason": "Exact Absatz match",
+      "quote": "found",
+      "sourceSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expressionEli": "https://www.ris.bund.de/eli/bund/bgbl-1/2003/s2955/2026-04-16/2/deu",
+      "articleElementId": "art-z11",
+      "elementId": "art-z11_abs-z1",
+      "matchedGranularity": "absatz",
+      "repealed": false
+    },
+    {
+      "key": "sgb3_45",
+      "fundstelle": "§ 45 SGB III",
+      "status": "unresolved",
+      "reason": "No parsed LegalDocML statute in corpus matched this norm",
+      "quote": "not_checked"
+    }
+  ]
+}

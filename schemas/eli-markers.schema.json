@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mappingthelaw.org/schemas/eli-markers.schema.json",
+  "title": "ELI markers of a release's norms",
+  "description": "Where each norm stands in an official LegalDocML.de file a person saved, and whether its quote is in that element. An address with a check, not a review; it never changes norms.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "release",
+    "sources",
+    "summary",
+    "markers"
+  ],
+  "properties": {
+    "format": {
+      "const": "mapping-the-law-eli-markers-v1"
+    },
+    "release": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "norms",
+        "exactParagraph",
+        "exactAbsatz",
+        "coarserMatch",
+        "ambiguous",
+        "unresolved",
+        "quoteFound",
+        "quoteNotFound",
+        "quoteNotChecked"
+      ],
+      "properties": {
+        "norms": {
+          "$ref": "#/$defs/count"
+        },
+        "exactParagraph": {
+          "$ref": "#/$defs/count"
+        },
+        "exactAbsatz": {
+          "$ref": "#/$defs/count"
+        },
+        "coarserMatch": {
+          "$ref": "#/$defs/count"
+        },
+        "ambiguous": {
+          "$ref": "#/$defs/count"
+        },
+        "unresolved": {
+          "$ref": "#/$defs/count"
+        },
+        "quoteFound": {
+          "$ref": "#/$defs/count"
+        },
+        "quoteNotFound": {
+          "$ref": "#/$defs/count"
+        },
+        "quoteNotChecked": {
+          "$ref": "#/$defs/count"
+        }
+      }
+    },
+    "markers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/marker"
+      }
+    }
+  },
+  "$defs": {
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "eli": {
+      "type": "string",
+      "pattern": "^https://www\\.ris\\.bund\\.de/eli/"
+    },
+    "elementId": {
+      "type": "string",
+      "pattern": "^art-[^\\s#]+$"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sha256",
+        "workEli",
+        "expressionEli",
+        "expressionDate",
+        "manifestationEli",
+        "abbreviations",
+        "articles"
+      ],
+      "properties": {
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "workEli": {
+          "$ref": "#/$defs/eli"
+        },
+        "expressionEli": {
+          "$ref": "#/$defs/eli"
+        },
+        "expressionDate": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "manifestationEli": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/eli"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "abbreviations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "articles": {
+          "$ref": "#/$defs/count"
+        }
+      }
+    },
+    "marker": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/matchedMarker"
+        },
+        {
+          "$ref": "#/$defs/openMarker"
+        }
+      ]
+    },
+    "matchedMarker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "fundstelle",
+        "status",
+        "reason",
+        "quote",
+        "sourceSha256",
+        "expressionEli",
+        "articleElementId",
+        "elementId",
+        "matchedGranularity",
+        "repealed"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "fundstelle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "exact_paragraph",
+            "exact_absatz",
+            "coarser_match"
+          ]
+        },
+        "quote": {
+          "enum": [
+            "found",
+            "not_found",
+            "not_checked"
+          ]
+        },
+        "sourceSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "expressionEli": {
+          "$ref": "#/$defs/eli"
+        },
+        "articleElementId": {
+          "$ref": "#/$defs/elementId"
+        },
+        "elementId": {
+          "$ref": "#/$defs/elementId"
+        },
+        "matchedGranularity": {
+          "enum": [
+            "paragraph",
+            "absatz"
+          ]
+        },
+        "repealed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "openMarker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "fundstelle",
+        "status",
+        "reason",
+        "quote"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "fundstelle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "ambiguous",
+            "unresolved"
+          ]
+        },
+        "quote": {
+          "const": "not_checked"
+        }
+      }
+    }
+  }
+}
