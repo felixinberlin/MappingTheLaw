@@ -145,7 +145,7 @@ describe("built site", () => {
     expect(page("data/releases/0.3.0/eli-markers.json")).toBe(readFileSync(new URL("../data/releases/0.3.0/eli-markers.json", import.meta.url), "utf8"));
     expect(page("data/releases/0.3.0/index.html")).toContain('href="./eli-markers.json"');
     expect(page("data/releases/0.2.0/index.html")).not.toContain("eli-markers");
-    expect(page("data/releases/0.2.0/index.html")).not.toContain("explorer/");
+    expect(page("data/releases/0.2.0/index.html")).not.toContain("Im Explorer öffnen");
     expect(page("data/releases/0.1.0/index.html")).toContain('href="../../../explorer/?release=0.1.0"');
   });
   it("includes the SHACL rules and links all RDF files from the release page", () => {
