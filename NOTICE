@@ -14,7 +14,9 @@ sozialrecht-knowledge (fimSchemaOrgAdapter.ts) and rebuilt for SSSOM 1.0.
 The Cypher export in packages/open-data was written anew after an idea in the
 MIT-licensed AI Studio prototype. The RDF export in packages/rdf and
 packages/release-rdf and the rules in schemas/shacl were written anew after a
-comparison with the same prototype.
+comparison with the same prototype. The three-valued rule evaluation in
+packages/ruml (decision.ts) was written anew after the letter engine of the
+same prototype.
 Third-party libraries in the built explorer (cytoscape, cytoscape-fcose,
 cose-base, layout-base, preact, all MIT) are listed with their licences in
 apps/explorer/src/third-party-licenses.txt.

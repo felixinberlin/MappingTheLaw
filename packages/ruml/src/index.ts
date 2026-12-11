@@ -68,3 +68,4 @@ export function pathsForProvision(index: StatuteIndex, statuteDirectory: string,
   const match = /^https:\/\/www\.gesetze-im-internet\.de\/([a-z0-9_]+)\/__(\d+[a-z]*)\.html$/.exec(url ?? '');
   return match && match[1] === statuteDirectory ? index.articles[match[2]!] ?? [] : [];
 }
+export * from './decision.js';

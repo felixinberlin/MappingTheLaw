@@ -47,3 +47,29 @@ Der Export `@mappingthelaw/ruml/sgb2-2026-07-01.html` enthält den
 offline lesbaren Text dieser Fassung. In Vite liefert ein Import mit
 `?url` die Adresse der mitgebauten Datei. Für einen Pfadschritt hängt der
 Explorer dessen URL-kodierte Elementkennung als Fragment an.
+
+## Entscheidungen auswerten
+
+`evaluate` wertet einen RUML-Regelbaum (`rulemap`) dreiwertig aus: wahr,
+falsch oder unbestimmt (`'true'`, `'false'`, `'unknown'`; starke Kleene-Logik). Blätter erhalten ihren Wert aus
+den Angaben; fehlt eine Angabe, bleibt das Blatt unbestimmt. Ausgewertet werden
+`AND`, `OR`, `NOT_AND` und `NOT_OR`. `XOR`, `DELEGATED` und andere Operatoren
+ergeben unbestimmt.
+
+`openLeaves` nennt die unbestimmten Blätter, deren Antwort das Ergebnis noch
+ändern kann. Blätter unter einem schon entschiedenen Knoten fallen weg.
+`nextQuestions` ordnet sie: Gewicht 2, wenn eine Antwort die Wurzel entscheidet,
+1, wenn sie den Knoten direkt darüber entscheidet. So fragt eine Anwendung nur,
+was noch zählt, und das Wichtigste zuerst.
+
+```ts
+import { nextQuestions } from "@mappingthelaw/ruml";
+
+const map = { nodes: {
+  "1": { operator: "AND", children: ["2", "3"] },
+  "2": { label: "Zuständigkeit" },
+  "3": { label: "Betrag" },
+} };
+console.log(nextQuestions(map, {}));               // Zuständigkeit und Betrag, je Gewicht 2
+console.log(nextQuestions(map, { "2": "false" })); // []: das Ergebnis steht fest
+```
