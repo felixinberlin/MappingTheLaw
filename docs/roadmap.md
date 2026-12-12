@@ -4,6 +4,18 @@
 
 Mapping the Law entsteht in kleinen, prüfbaren Schritten. Jeder Meilenstein endet mit etwas, das man ausführen, testen oder lesen kann. Qualität und Pflegbarkeit gehen vor Umfang (siehe [Vision](vision.md#woran-wir-erfolg-messen)).
 
+## Offene Forschungsfragen
+
+Forschungsstand 12.12.2026. Mapping the Law entwickelt offene Infrastruktur, um Recht zu verstehen, darzustellen und zu überprüfen. Der [Versuch zu Gesetzesänderungen](../experiments/amendments/README.md) untersucht eine mögliche Anwendung. Aus ihm folgt keine Festlegung auf eine bestimmte Architektur. Die bisherigen Meilensteine behalten ihren eigenen Zeitstand.
+
+1. **Wissenschaftlichen Nutzen des Graphen prüfen.** Für jede Hypothese vorab Vergleichsverfahren, Widerlegungskriterium und unabhängige Stichprobe festlegen. Neben Gesetzesänderungen auch die Wiederverwendung von Fachprüfungen und die Herkunft einzelner Aussagen untersuchen. Die [Versuche H1 bis H3](notes/review-transfer.md) liefern erste Gegenbeispiele.
+2. **Fehlermaskierung untersuchen.** Die Befunde zu Fristen mit der Forschung zu Fehlerfortpflanzung, Testorakeln und Mutationstests abgleichen. Vorhersagen, wann ein falscher Zwischenwert am Ende unsichtbar bleibt. Diese Vorhersagen an neuen Fällen prüfen.
+3. **Freie Testverfahren entwickeln.** Quellen, synthetische Fallpaare und erwartete Zwischenwerte unabhängig vom jeweiligen Programm beschreiben. Mit und ohne Graph ausführbare Beispiele bereitstellen.
+4. **Einfachere Verfahren als Maßstab nutzen.** Bei gleichen Quellen und Fällen den Graphen mit datierten Testfällen, Textvergleich und bestehender Prüfliste vergleichen. Übersehene kritische Änderungen, Fehlalarme, Enthaltungen und Zeitaufwand einschließlich Pflege getrennt ausweisen. Bei Gleichstand die einfachere Methode bevorzugen.
+5. **Interoperabilität untersuchen.** An begrenzten Beispielen prüfen, welche Zeitrollen, Ausnahmen und offenen Fragen bei der Übertragung über ELI, LegalDocML.de oder LegalRuleML erhalten bleiben. Für Lean 4 gesondert untersuchen, welche formalen Aussagen beweisbar sind und welche Auslegung als Annahme eingeht.
+6. **Unabhängige Replikation ermöglichen.** Protokolle, Versionen, Prüfsummen, Ausführungsanleitungen und negative Ergebnisse erhalten. Explorative und vorab festgelegte Vergleiche getrennt auswerten. Änderungen am Kern erst nach Prüfung gegen unabhängige Beispiele erwägen.
+7. **Offene Forschung unterstützen.** Hochschulgruppen für Rechtsinformatik, Softwaretests und formale Methoden, öffentliche Forschungsprogramme und Fördermöglichkeiten für freie Software identifizieren. Eignung nach unabhängiger Replikation, offener Veröffentlichung und langfristiger Nachnutzbarkeit beurteilen.
+
 ## Stand und nächste Schritte
 
 **Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und [Release 0.2.0](../data/releases/0.2.0/) sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `666`)**, und echte Stimmen nimmt das Projekt noch nicht an.

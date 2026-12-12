@@ -7,6 +7,8 @@
 | [graph-weiterentwickeln.md](graph-weiterentwickeln.md) | Korrektur begründen, lokal testen, Menschen und Modelle einbinden und zum nächsten Release beitragen |
 | [data-model.md](data-model.md) | Glossar: Begriff, Norm, Verbindung, Beziehungsart, Beleg, Modellbewertung, Sichtung, Fachstimme, Fachstatus, Release; warum es kein Feld „Wahrheit“ gibt |
 | [model-method.md](model-method.md) | Wie die Modellbewertungen entstanden sind: Agenten, Konsensrunde, gewichtete Fassung, Schwächen |
+| [Review transfer](notes/review-transfer.md) | Forschungsnotiz und ausführbarer Test zu Übergangsregeln, Fachstimmen und Prüfprioritäten (Englisch) |
+| [Reformtests](../experiments/amendments/README.md) | Sechs externe Projekte, ausführbare Vergleiche zu Freibeträgen, Unterkunft und Fristen (Englisch) |
 | [roadmap.md](roadmap.md) | [Stand und nächste Schritte](roadmap.md#stand-und-nächste-schritte), Rechte an den Quellen, Meilensteine M1–M9 (mit M2b) und Strang F mit Beispielen, offene Entscheidungen E1–E26, Definition of Done |
 | [agent-prompts.md](agent-prompts.md) | Vorlage für kleine Modellprüfungen und archivierte Entwicklungsaufträge |
 | [expert-voting.md](expert-voting.md) | Fachabstimmung: Ablauf, Statusregeln, Datenformat, Datenschutz, Sicherheit (Entwurf) |
