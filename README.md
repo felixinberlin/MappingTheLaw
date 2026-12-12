@@ -8,11 +8,15 @@ Mapping the Law ist eine offene Infrastruktur für Rechtswissen im deutschen Soz
 
 *English:* the whole README is also available [in English](README.en.md). Demo and explorer have an English interface (`?lang=en`); the data stays German.
 
-**[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.3.0 herunterladen](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.3.0/)** · **[Dokumentation](docs/README.md)**
+**[Graph-Explorer öffnen](https://felixinberlin.github.io/MappingTheLaw/explorer/)** · **[Interaktive Demo & Prüfpaket](https://felixinberlin.github.io/MappingTheLaw/)** · **[Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/)** · **[Release 0.5.0 herunterladen](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.5.0/)** · **[Dokumentation](docs/README.md)**
 
 > **Release 0.2.0 (02.12.2026)** enthält 268 Begriffe, 244 Normen und 666 Verbindungen. 591 Verbindungen tragen ein maschinell im amtlichen Gesetzestext wiedergefundenes Zitat. Alle 666 stehen fachlich auf „offen“. Die Referenzanwendung enthält sich bei der Mitwirkungsfrage. [Was sich verbessert hat](data/reviews/release-0.2.0/README.md) · [Graph lokal ausprobieren](docs/graph-ausprobieren.md)
 >
 > **Release 0.3.0 (11.12.2026)** übernimmt diesen Graphen unverändert und nennt für 137 der 244 Normen Fassung (ELI) und Element in der amtlichen RIS-Datei; jedes geprüfte Zitat steht dort. [ELI-Marker](data/reviews/release-0.3.0/README.md)
+>
+> **Release 0.4.0 (12.12.2026)** schärft den Graphen in zwei Prüfrunden: „hängt zusammen mit“ sinkt von 221 auf 141 Verbindungen, 55 neue Verbindungen (davon 13 für zuvor isolierte Begriffe und Lücken) sowie 35 Normen kommen hinzu, und eine weitere Modellstimme ist gezählt. Jede Änderung hat eine blinde Gegenprobe und ein Fragment aus dem Gesetzestext. Alle 713 Verbindungen bleiben fachlich „offen“. [Prüfrunden](data/reviews/release-0.4.0/README.md)
+>
+> **Release 0.5.0 (12.12.2026)** verbindet 269 Begriffe und 279 Normen. Eine blinde Gegenprobe bestätigte fünf genauere und 17 neue Verbindungen. 136 der 730 Verbindungen bleiben thematisch. Alle sind fachlich offen. [Entscheidungen und Belege](data/reviews/release-0.5.0/README.md)
 
 ---
 
@@ -33,7 +37,7 @@ Wer einen Bescheid vom Jobcenter erhält, mit einer Frist ringt oder in einer Be
 
 ### 1. Nachbarschaft im Explorer: *Widerspruch gegen einen Verwaltungsakt*
 
-Im [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) lässt sich der gesamte Release `0.2.0` durchsuchen, nach Stichtag und Beziehungsart filtern und rund um jeden Begriff oder Paragraphen erkunden — wahlweise als interaktive Karte oder als barrierearme Liste für Tastatur und Screenreader.
+Im [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) lässt sich der gesamte Release `0.5.0` durchsuchen, nach Stichtag und Beziehungsart filtern und rund um jeden Begriff oder Paragraphen erkunden — wahlweise als interaktive Karte oder als barrierearme Liste für Tastatur und Screenreader.
 
 ![Echte Nachbarschaft aus Release 0.1.0 rund um „Widerspruch gegen einen Verwaltungsakt“ mit 17 direkten Verbindungen](docs/images/explorer-widerspruch.svg)
 
@@ -72,7 +76,7 @@ Transparenz gehört zum Kern des Projekts: Alles, was bereits geprüft läuft, u
 
 | Bereich | Heute vorhanden | Offen für die nächsten Schritte |
 | --- | --- | --- |
-| **Graph & Belege** | [Release 0.2.0](data/releases/0.2.0/) mit amtlichem Wortlaut, Zitatabgleich, Modellprüfungen und maschinenlesbarem Diff (`CC BY 4.0`) | Redaktionell gegen den amtlichen Gesetzestext geprüfte Einzelbelege je Verbindung (beginnend mit `§§ 60–67 SGB I`), Rechteprüfung weiterer Quellbestände (`M8`, `E8`) |
+| **Graph & Belege** | [Release 0.5.0](data/releases/0.5.0/) mit amtlichem Wortlaut, Zitatabgleich, Modellprüfungen und maschinenlesbarem Diff (`CC BY 4.0`) | Redaktionell gegen den amtlichen Gesetzestext geprüfte Einzelbelege je Verbindung (beginnend mit `§§ 60–67 SGB I`), Rechteprüfung weiterer Quellbestände (`M8`, `E8`) |
 | **Fachprüfung & Gemeinschaft** | Deterministische Status- und Quorumregeln (`@mappingthelaw/core`), Stimmformular in Demo & Explorer, [Prüfleitfaden](docs/reviewer-guide.md) mit Übungsfällen | Rechtlich geprüfter Einwilligungstext (`E6`), vertraulicher Übergabeweg für Stimmdateien (`E14`), verbindliches Quorum (`E5`), Gewinnung der ersten Prüfenden ([Strang F](docs/roadmap.md#strang-f-freiwillige-fachleute)) |
 | **Oberflächen & Nachnutzung** | [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/), [Demo](https://felixinberlin.github.io/MappingTheLaw/) (Oberfläche Deutsch und Englisch), statische [Referenzanwendung](apps/reference/) mit `shouldAbstain()`, wiederverwendbare Pakete ([packages/README.md](packages/README.md)) | Formular für `governed_by`-Normzuordnungen, Blind-Modus ohne sichtbare Modellwerte für unabhängige Stichproben (`E23`), automatisierte Browser- und Screenreader-Prüfungen (`M6`, `E24`) |
 | **Amtliche Quellen & Standards** | Offline-Parser und Prüfer für `LegalDocML.de` / `ELI` (71/186 SGB-II-Normen im lokalen Pilot), 3 freigegebene `FIM`-Beispiele, geprüfte Exporte für JSON-LD, CSV, RDF/SHACL, SPARQL, PROV-O, Cypher, CPSV-AP/CCCEV, DCAT-AP.de und OpenAPI | LegalDocML.de-Fassungsverläufe weiterer Bücher (`SGB I`, `SGB X`), Rechteklärung für den vollständigen `FIM`-Katalog (`E25`), signierter Release-Tag `data-v0.1.0` (`E7`) |
@@ -100,8 +104,8 @@ Das Projekt besteht aus kleinen, zyklenfreien Paketen ohne versteckte Abhängigk
 | --- | --- |
 | [`packages/core`](packages/core/README.md) | Datenfreier Kern: Graphmodell, Status- und Abstimmungsregeln, `shouldAbstain`, Zitationsparser (`§ 59 SGB II i. V. m. …`), Stichtagsabfrage, Drift-Erkennung und Sprachprüfung |
 | [`schemas/`](schemas/README.md) | Offenes Austauschformat in JSON Schema Draft 2020-12 (Begriffe, Normen, Verbindungen, Belege, Modellbewertungen, Fachstimmen, Register, Release-Manifest) |
-| [`data/`](data/README.md) | Versionierte Graph-Releases für [`0.2.0`](data/releases/0.2.0/) und [`0.1.0`](data/releases/0.1.0/) und drei geprüfte Beispiele für Verknüpfungen mit Verwaltungsleistungen ([`fim-beispiele.json`](data/links/fim-beispiele.json)) |
-| [`apps/explorer`](apps/explorer/) | Interaktiver Graph-Explorer für alle 666 Verbindungen mit Suche, Stichtagsfilter, barrierearmer Liste und Stimmformular zum Ausprobieren |
+| [`data/`](data/README.md) | Versionierte Graph-Releases von [`0.1.0`](data/releases/0.1.0/) bis [`0.5.0`](data/releases/0.5.0/) und drei geprüfte Beispiele für Verknüpfungen mit Verwaltungsleistungen ([`fim-beispiele.json`](data/links/fim-beispiele.json)) |
+| [`apps/explorer`](apps/explorer/) | Interaktiver Graph-Explorer für alle 730 Verbindungen mit Suche, Stichtagsfilter, barrierearmer Liste und Stimmformular zum Ausprobieren |
 | [`apps/demo`](apps/demo/) | Einstiegsseite, Prüfpaket „Mitwirkung“ als Liste und Wachstumsdiagramm, eigene Graphdateien lokal öffnen, interaktiver Standards-Durchlauf |
 | [`apps/reference`](apps/reference/) | Statische Referenzanwendung ohne JavaScript: liest nur einen Release und zeigt, wie sich eine Anwendung bei unbestätigtem Status enthält |
 | [`packages/graph-viewer`](packages/graph-viewer/README.md) u. a. | Wiederverwendbare Preact-Bausteine für Graph-Ansicht, Layout, Verbindungsdetails und Stimmformular ([alle Pakete im Überblick](packages/README.md)). Sie bringen deutsche Texte mit und übernehmen für andere Sprachen die Texte der Anwendung |

@@ -1,6 +1,6 @@
 # Runde 6 · Modellprüfung zu 0.4.0
 
-**Votum vom 12.12.2026** · Ich würde sechs der 141 Verbindungen vom Typ `related_to` schärfen, 106 als thematische Nachbarschaften behalten und mich bei 29 enthalten. Außerdem schlage ich 17 neue Verbindungen zwischen Begriffen und eine Normzuordnung vor. Die Gegenprobe steht aus.
+**Votum vom 12.12.2026** · Ich würde sechs der 141 Verbindungen vom Typ `related_to` schärfen, 106 als thematische Nachbarschaften behalten und mich bei 29 enthalten. Außerdem schlage ich 17 neue Verbindungen zwischen Begriffen und eine Normzuordnung vor. Die Vorschau unten enthält alle Entwürfe. Die [blinde Gegenprobe für 0.5.0](../release-0.5.0/README.md) bestätigte fünf Änderungen und 17 Ergänzungen.
 
 | Merkmal | [0.4.0](../../releases/0.4.0/) | Vorschau mit allen 24 Vorschlägen |
 | --- | ---: | ---: |

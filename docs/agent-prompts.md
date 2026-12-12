@@ -2,15 +2,21 @@
 
 ## Current graph review prompt
 
-Use the [graph contribution guide](graph-weiterentwickeln.md) and [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen) before choosing a task. The original implementation waves below are retained for context.
+Use the [graph contribution guide](graph-weiterentwickeln.md), [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen), and the [0.5.0 review method](../data/reviews/release-0.5.0/README.md) before choosing a task. The original implementation waves below are retained for context.
+
+- For focused topical checks: supply 3–5 cases per task.
+- For batch blind A/B checks (as in rounds 4 and 5): order options A and B from `SHA-256(key)`, include the full enclosing `Absatz` wording (not just single sentences from `unitText`) in `statutes`, isolate the reviewer from `data/releases/*` and `data/reviews/*`, and require an exact verbatim consecutive `fragment` (≥ 4 words, no `...`) from the shown statute text.
 
 ```text
-Review only the supplied cases from one topic, three to five per task. Read
-the saved statute wording and compare options A and B before seeing the key.
-For each case return its key, A/B/offen, citation, source date, and one short
-reason. Choose offen if neither option follows from the source. Save the
-completed batch promptly. This is model review. Leave human votes and public
-release files to the integrating session. Spawn no further agents.
+Read ONLY the supplied batch file (do not inspect data/releases/* or data/reviews/*).
+Compare options A and B objectively against the concept definitions, validity
+periods, and the full statute excerpts shown in each case before any key lookup.
+For each case return its case id, A/B/offen, exact fundstelle, an exact verbatim
+consecutive fragment (at least 4 words, no ellipsis) from the shown statute text
+(or "" when statutes is empty or choice is offen), and one short factual German
+sentence explaining why. Choose offen if neither option follows from the text.
+This is model review. Leave human votes and public release files to the
+integrating session. Spawn no further agents.
 ```
 
 ## Historical implementation waves

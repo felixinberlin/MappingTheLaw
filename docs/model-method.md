@@ -2,7 +2,7 @@
 
 > **Stand: 28.11.2026, Daten aus dem Ausgangsbestand mit knownAt 23.11.2026.** Diese Seite beschreibt, was Fachleute vor sich haben, wenn sie eine Verbindung prüfen: einen Entwurf aus Runden mit Sprachmodell-Agenten. **Übereinstimmung von Modellen ist keine Fachprüfung.** Sie zeigt, wo eine Prüfung wahrscheinlich schnell geht und wo sie am meisten bringt.
 
-Diese Seite dokumentiert die ursprüngliche Modellbewertung für 0.1.0. Die [Prüfrunden für 0.2.0](../data/reviews/release-0.2.0/README.md) ergänzen den Gesetzesabgleich und die Entscheidungen der Gegenproben.
+Diese Seite dokumentiert die ursprüngliche Modellbewertung für 0.1.0. Die [Prüfrunden für 0.2.0](../data/reviews/release-0.2.0/README.md) ergänzen den Gesetzesabgleich und die Entscheidungen der Gegenproben. Für 0.4.0 kam [eine weitere Stimme und eine blinde Gegenprobe](../data/reviews/release-0.4.0/README.md) hinzu (siehe unten). [Runde 6 für 0.5.0](../data/reviews/release-0.5.0/README.md) umfasst ein Votum zu allen 141 thematischen Verbindungen und eine blinde Gegenprobe zu 24 Vorschlägen aus derselben Modellfamilie.
 
 Die veröffentlichten Bewertungen beruhen auf einem mit festem Stand ausgewerteten Satz von Modellrunden. Begriffe wie „Verbindung“ und „Modellbewertung“ erklärt das [Datenmodell](data-model.md).
 
@@ -65,6 +65,14 @@ Die Ausgangsfassung für Release 0.1.0 folgt dem Profil `agents-best-sharp` (ein
 - **Bänder:** ab 0,85 heißt eine Verbindung im Ausgangsbestand `verified`, ab 0,6 `supported`, ab 0,3 `uncertain`. Mapping the Law nennt das obere Band `model_high`, weil „verified“ nach einer Fachprüfung klingt.
 
 Der Wert ordnet Verbindungen danach, wie viel Modellunterstützung sie haben. Er ist keine Wahrscheinlichkeit und keine Rechtsprüfung.
+
+## Spätere Stimmen
+
+| Agent | Modell laut Daten | Abgestimmt am | gezählt in | Hinweis |
+| --- | --- | --- | --- | --- |
+| graph-studio-full-stack-audit-v1 | experimentelles graph-studio (AI Studio) | 12.12.2026 | 0.4.0 | nicht blind: 642 von 666 Stimmen folgen der Prüfrunde von 0.2.0 |
+
+Die Stimme erhöht nur die Zähler in `model-assessments.json`: Zustimmung, Ablehnung, Gegenvorschlag oder nur „gefragt“. `score` und `band` bleiben beim Wert von 0.1.0. Gegenvorschläge zählen nur als Vorschläge; übernommen wird eine Änderung erst nach blinder Gegenprobe und Zitatabgleich ([Prüfrunde 0.4.0](../data/reviews/release-0.4.0/README.md)).
 
 ## Wie eine Runde die nächste verbessert
 

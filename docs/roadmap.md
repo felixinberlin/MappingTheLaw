@@ -18,7 +18,7 @@ Forschungsstand 12.12.2026. Mapping the Law entwickelt offene Infrastruktur, um 
 
 ## Stand und nächste Schritte
 
-**Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und [Release 0.2.0](../data/releases/0.2.0/) sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `666`)**, und echte Stimmen nimmt das Projekt noch nicht an.
+**Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und [Release 0.5.0](../data/releases/0.5.0/) sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `730`)**, und echte Stimmen nimmt das Projekt noch nicht an.
 
 ✅ fertig · 🟡 teilweise · ⬜ nicht begonnen
 
@@ -30,7 +30,7 @@ Forschungsstand 12.12.2026. Mapping the Law entwickelt offene Infrastruktur, um 
 | **M2b** Gemeinsamer Kern | 🟡 Gemeinsamer Kern und wiederverwendbare Graph-Ansicht verfügbar | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
 | **M4** Offene Standards | 🟡 PROV-O (`@mappingthelaw/prov`), [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI/LegalDocML.de/NeuRIS (Offline-Kern, 71/186 SGB-II-Normen), CSV/JSON-LD/RDF/OWL/SKOS, SHACL, SPARQL (5 Abfragen), CPSV-AP/CCCEV, Neo4j/Cypher (Doppel-Import geprüft), DCAT-AP.de-Export, OpenAPI, LegalRuleML-Spezifikation sowie `#standards`-Durchlauf | weitere Gesetze (SGB I/X), Fassungszeiträume, externer DCAT-AP.de-Validator, Rechte an allen FIM-Links (E25), Festlegung E26 |
-| **M5** Daten-Releases | 🟡 0.1.0 und 0.2.0 veröffentlicht. In 0.2.0 tragen 591 von 666 Verbindungen maschinell abgeglichene Gesetzeszitate | Fachprüfung, ELI (`unresolved`), Rechteprüfung weiterer Quellen (E8), signierte Tags (E7) |
+| **M5** Daten-Releases | 🟡 0.1.0 bis 0.5.0 veröffentlicht. 730 Verbindungen, 150 Normen mit ELI-Markern | Fachprüfung, ELI (`unresolved`), Rechteprüfung weiterer Quellen (E8), signierte Tags (E7) |
 | **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
 | **M7** Referenzanwendung | ✅ veröffentlicht in Demo und offline | – |
 | **M8** Rechteprüfung | 🟡 Vorprüfung | Sichtung der markierten Einträge, Freigaben (E8) |
@@ -44,7 +44,7 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei) und für Barrierefreiheit (die Größe beim Seitenstart prüft bereits ein Test), dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
 2. **Blind-Modus (M6):** Das Modellergebnis bleibt bis zur Abgabe verborgen. Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute).
 3. **Formular für Zuordnungen zu Normen (M6):** Die 258 Verbindungen zu Normen haben noch keines.
-4. **Graphprüfung (M5):** Die [Anleitung](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen) beschreibt den Wiedereinstieg. Für 470 Modellvorschläge der dritten Runde steht die Gegenprobe aus.
+4. **Graphprüfung (M5)** · [Runde 6](../data/reviews/release-0.5.0/README.md) verbindet die Weiterbildungsprämie mit der geförderten Weiterbildung. Von 730 Verbindungen bleiben 136 thematisch. Offen sind die Trennung von Bezeichnung und Vorlage bei Beweismitteln, der Zeitraum des Antrags zur Direktzahlung, Attestkosten, die Versagungsbegriffe, der Zyklus um Verwaltungsakt und Widerspruch sowie 470 Gegenproben aus Runde 3. [Leitfaden](graph-weiterentwickeln.md) · [Downloads](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.5.0/)
 5. **Fundstellen (M4, M5):** Nach dem XML-Beispiel zu § 59 SGB II amtliche Fassungsverläufe prüfen. Die nächsten Schritte für ELI und SSSOM stehen im [Standardsplan](standards-plan.md).
 
 ### Entscheidungen, die etwas aufhalten
