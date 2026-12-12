@@ -1,0 +1,1943 @@
+{
+  "round": "pruefrunde-2026-12-12-runde-5",
+  "date": "2026-12-12",
+  "method": "Gezielte Nachschärfung von related_to, Strukturkonsistenz (Anlage EK/EKS, BA-Zustimmung) und Anbindung isolierter Begriffe; blinde Gegenprobe durch zwei Subagenten mit Fassung A und B in einer Reihenfolge aus dem SHA-256 des Schlüssels.",
+  "proposals": [
+    {
+      "key": "r5:rel:sha256:e8f3da347f8f1001712f5d47179d299ed9692fe109ed12e0db1ca868534f0504",
+      "kind": "remove",
+      "base": "rel:sha256:e8f3da347f8f1001712f5d47179d299ed9692fe109ed12e0db1ca868534f0504",
+      "reason": "Zwischen denselben Begriffen besteht bereits eine „ist gleichbedeutend mit“-Verbindung (exact_match).",
+      "note": "Beide Begriffe bezeichnen dieselbe Zustimmung der Bundesagentur für Arbeit; neben exact_match ist close_match widersprüchlich und redundant.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:e670f190e5bb0bc79928bd0854a97b527508b3383523c7a973c83986618f8af9",
+      "kind": "change",
+      "base": "rel:sha256:e670f190e5bb0bc79928bd0854a97b527508b3383523c7a973c83986618f8af9",
+      "proposal": {
+        "s": "concept:income.selfemployment.eks__ROW_274",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_BETRIEBSEINNAHMEN_EKS",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Die Anlage EKS ist der Vordruck, mit dem die Betriebseinnahmen angegeben und belegt werden.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:c66f41bfa67d1893316d5e271f46fca962a79b1fae4fd746edac7aee16577476",
+      "kind": "change",
+      "base": "rel:sha256:c66f41bfa67d1893316d5e271f46fca962a79b1fae4fd746edac7aee16577476",
+      "proposal": {
+        "s": "concept:CONCEPT_ANLAGE_EK",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_EK_BRUTTO",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Anlage EK ist das Formular zur Angabe und zum Nachweis des monatlichen Bruttoeinkommens.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:d5bdc718e88ca91d26ca5723d0abf42747ce73767b5ead2cee791effc822cf3e",
+      "kind": "change",
+      "base": "rel:sha256:d5bdc718e88ca91d26ca5723d0abf42747ce73767b5ead2cee791effc822cf3e",
+      "proposal": {
+        "s": "concept:CONCEPT_ANLAGE_EK",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_SONSTIGE_EINNAHMEN",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Anlage EK ist das Formular zur Angabe und zum Nachweis sonstiger Sozialleistungen und Einnahmen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:df6c8767ec2c806eae54b53c93db79736956048922ac72f19d01c41ed8311f36",
+      "kind": "change",
+      "base": "rel:sha256:df6c8767ec2c806eae54b53c93db79736956048922ac72f19d01c41ed8311f36",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 50 Abs. 3 Satz 2 SGB X",
+      "fragment": "mit der Aufhebung des Verwaltungsaktes verbunden werden",
+      "note": "Die Festsetzung des Erstattungsbetrags soll mit der Aufhebung verbunden werden und ist Bestandteil des Aufhebungs- und Erstattungsbescheids.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:98c41e44c41f871df74f5e152359416d4f79ad0e224cb98e3aabf89d77fa118d",
+      "kind": "change",
+      "base": "rel:sha256:98c41e44c41f871df74f5e152359416d4f79ad0e224cb98e3aabf89d77fa118d",
+      "proposal": {
+        "s": "concept:HOECHSTGRENZE_MINDERUNG__ROW_130",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 31a Abs. 4 Satz 1 SGB II",
+      "fragment": "Leistungsminderungen bei wiederholten Pflichtverletzungen",
+      "note": "Die Begrenzung auf 30 Prozent ist gesetzlicher Bestandteil der Regelung über die Leistungsminderung.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:02d0c8fc2ac5653434d68fb49de391aae4cf1c8e1951b8d7b2ce8d8f06ab3439",
+      "kind": "change",
+      "base": "rel:sha256:02d0c8fc2ac5653434d68fb49de391aae4cf1c8e1951b8d7b2ce8d8f06ab3439",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA",
+        "p": "triggers",
+        "o": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 50 Abs. 3 Satz 1 SGB X",
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Der Erstattungsanspruch bei Leistungen ohne Verwaltungsakt löst die schriftliche Festsetzung durch Verwaltungsakt aus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:f8fefa6816b10eab45792dd757403228fa8f5c12868dcb61ac7efcd759ff4513",
+      "kind": "change",
+      "base": "rel:sha256:f8fefa6816b10eab45792dd757403228fa8f5c12868dcb61ac7efcd759ff4513",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+        "p": "triggers",
+        "o": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 50 Abs. 3 Satz 1 SGB X",
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Die Erstattungspflicht nach Aufhebung eines Verwaltungsakts löst die schriftliche Festsetzung des Erstattungsanspruchs aus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:0da9a3c2d342dfaa97b7c97ad4682aa0e5e3760d305cd960f47050331c9cda01",
+      "kind": "change",
+      "base": "rel:sha256:0da9a3c2d342dfaa97b7c97ad4682aa0e5e3760d305cd960f47050331c9cda01",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 50 Abs. 3 Satz 2 SGB X",
+      "fragment": "sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden",
+      "note": "Die Erstattung nach aufgehobenem Verwaltungsakt löst regelmäßig den kombinierten Aufhebungs- und Erstattungsbescheid aus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:8f160cc462ee1a84e988a67498f414a6032bd4e3e729330ce572718c05f83683",
+      "kind": "change",
+      "base": "rel:sha256:8f160cc462ee1a84e988a67498f414a6032bd4e3e729330ce572718c05f83683",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS4_VERJAEHRUNG",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 50 Abs. 4 Satz 1 SGB X",
+      "fragment": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+      "note": "Die vierjährige Verjährung nach § 50 Abs. 4 SGB X setzt die Unanfechtbarkeit des Festsetzungsbescheids voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:75a0771e7793abdf327e8d1c3e05e8f5fd49fb58928784889125dccdf2201673",
+      "kind": "change",
+      "base": "rel:sha256:75a0771e7793abdf327e8d1c3e05e8f5fd49fb58928784889125dccdf2201673",
+      "proposal": {
+        "s": "concept:RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA",
+        "p": "part_of",
+        "o": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 45 Abs. 1 Satz 1 SGB X",
+      "fragment": "darf er, auch nachdem er unanfechtbar geworden ist, nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden",
+      "note": "Die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsakts ist ein Teilbereich des Aufhebungs- und Erstattungsverfahrens.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:4bf60a4bca7b87523ddf6edab65b48266c92db7823a2b6e7380bfbd43fa98433",
+      "kind": "change",
+      "base": "rel:sha256:4bf60a4bca7b87523ddf6edab65b48266c92db7823a2b6e7380bfbd43fa98433",
+      "proposal": {
+        "s": "concept:RUECKNAHMEFRIST_EIN_JAHR",
+        "p": "requires",
+        "o": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 45 Abs. 4 Satz 2 SGB X",
+      "fragment": "Die Behörde muss dies innerhalb eines Jahres seit Kenntnis der Tatsachen tun, welche die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes für die Vergangenheit rechtfertigen.",
+      "note": "Die Ein-Jahres-Frist nach § 45 Abs. 4 Satz 2 SGB X setzt die Rücknahme eines begünstigenden Verwaltungsakts voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:4c2ce5b3fa242858b0f866a078e13b0caadebc9beb0611774425fe971f87b6a7",
+      "kind": "change",
+      "base": "rel:sha256:4c2ce5b3fa242858b0f866a078e13b0caadebc9beb0611774425fe971f87b6a7",
+      "proposal": {
+        "s": "concept:SONDERREGELUNG_330_SGB_III",
+        "p": "exception_to",
+        "o": "concept:RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 330 Abs. 2 SGB III",
+      "fragment": "Liegen die in § 45 Abs. 2 Satz 3 des Zehnten Buches genannten Voraussetzungen für die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes vor, ist dieser auch mit Wirkung für die Vergangenheit zurückzunehmen.",
+      "note": "§ 330 Abs. 2 SGB III schließt das Rücknahmeermessen aus und bildet damit eine Sonderregelung (Ausnahme) zur allgemeinen Ermessensentscheidung nach § 45 SGB X.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:40e1efb934aec96a9e54f3287e63bd2e01ecd8eaf02f3e3f5ac4e0e56478426f",
+      "kind": "change",
+      "base": "rel:sha256:40e1efb934aec96a9e54f3287e63bd2e01ecd8eaf02f3e3f5ac4e0e56478426f",
+      "proposal": {
+        "s": "concept:BOESGLAEUBIGKEIT_AUSSCSHLUSS_VERTRAUENSSCHUTZ",
+        "p": "triggers",
+        "o": "concept:RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 45 Abs. 4 Satz 1 SGB X",
+      "fragment": "Nur in den Fällen von Absatz 2 Satz 3 und Absatz 3 Satz 2 wird der Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen.",
+      "note": "Der Ausschluss des Vertrauensschutzes nach § 45 Abs. 2 Satz 3 SGB X ermöglicht und löst die rückwirkende Rücknahme des Verwaltungsakts aus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:3e0b9dc50f015b881b8ef16e0f483bcd4ff0ae6e3e6077e5d51fbfb2c7e9dcd2",
+      "kind": "change",
+      "base": "rel:sha256:3e0b9dc50f015b881b8ef16e0f483bcd4ff0ae6e3e6077e5d51fbfb2c7e9dcd2",
+      "proposal": {
+        "s": "concept:CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE",
+        "p": "triggers",
+        "o": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 48 Abs. 1 Satz 2 SGB X",
+      "fragment": "Der Verwaltungsakt soll mit Wirkung vom Zeitpunkt der Änderung der Verhältnisse aufgehoben werden",
+      "note": "Eine wesentliche Änderung der Verhältnisse kann die Aufhebung mit Wirkung für die Vergangenheit und damit die Erstattung nach § 50 Abs. 1 SGB X auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:071e693cab9a420b62159727752ad93f431cabfe8c955b792133a95e5cd969e1",
+      "kind": "change",
+      "base": "rel:sha256:071e693cab9a420b62159727752ad93f431cabfe8c955b792133a95e5cd969e1",
+      "proposal": {
+        "s": "concept:DECISION_FICTION_SGB2_41A",
+        "p": "exception_to",
+        "o": "concept:DECISION_FINAL_SGB2_41A",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 5 Satz 1 SGB II",
+      "fragment": "Ergeht innerhalb eines Jahres nach Ablauf des Bewilligungszeitraums keine abschließende Entscheidung nach Absatz 3, gelten die vorläufig bewilligten Leistungen als abschließend festgesetzt.",
+      "note": "Die Endgültigkeitsfiktion nach einem Jahr ersetzt ausnahmsweise den Erlass einer abschließenden Entscheidung nach § 41a Abs. 3 SGB II.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:3b81ed7328b280a9da088e80b7c9ccfc39a1dcf9d55d989ac1ed0c8c15d77ec6",
+      "kind": "change",
+      "base": "rel:sha256:3b81ed7328b280a9da088e80b7c9ccfc39a1dcf9d55d989ac1ed0c8c15d77ec6",
+      "proposal": {
+        "s": "concept:DECISION_FICTION_SGB2_41A",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 5 Satz 1 SGB II",
+      "fragment": "Ergeht innerhalb eines Jahres nach Ablauf des Bewilligungszeitraums keine abschließende Entscheidung nach Absatz 3, gelten die vorläufig bewilligten Leistungen als abschließend festgesetzt.",
+      "note": "Die Endgültigkeitsfiktion greift abweichend vom Regelfall der abschließenden Festsetzung nach vorläufiger Bewilligung.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:a944760e3d4ee8af1cb1fe51f359a591ae7c5f6b1bfaa6d00c5a80906dc6373d",
+      "kind": "change",
+      "base": "rel:sha256:a944760e3d4ee8af1cb1fe51f359a591ae7c5f6b1bfaa6d00c5a80906dc6373d",
+      "proposal": {
+        "s": "concept:REQUEST_FINAL_DECISION_SGB2_41A",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt",
+      "note": "Der Antrag auf abschließende Entscheidung setzt eine vorangegangene vorläufige Bewilligung von Leistungen voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:e72cc0c015bb446f7478077ca6ed4cc385a5b5d45a8443873ae9b0eca5bcb5d8",
+      "kind": "change",
+      "base": "rel:sha256:e72cc0c015bb446f7478077ca6ed4cc385a5b5d45a8443873ae9b0eca5bcb5d8",
+      "proposal": {
+        "s": "concept:PRECLUSION_EVIDENCE_SGB2_41A",
+        "p": "requires",
+        "o": "concept:WARNING_PRECLUSION_SGB2_41A",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 3 SGB II",
+      "fragment": "trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach",
+      "note": "Der Ausschluss nachträglicher Nachweise setzt eine vorangegangene schriftliche Belehrung über die Rechtsfolgen voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:2583dbd0567495f3f339844868e6ca48fb106c7ff0442759ad7a165a41d69c12",
+      "kind": "change",
+      "base": "rel:sha256:2583dbd0567495f3f339844868e6ca48fb106c7ff0442759ad7a165a41d69c12",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_VORLAEUFIGKEITSENTSCHEIDUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 41a Abs. 7 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen kann vorläufig entschieden werden, wenn 1. die Vereinbarkeit einer Vorschrift dieses Buches",
+      "note": "Die vorläufige Entscheidung wegen anhängiger Verfahren bei BVerfG, EuGH oder BSG ist ein Unterfall der vorläufigen Bewilligung nach § 41a SGB II.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:2b8fb366918b3ed54d0bcf5fac1c39461ee1af26587a222fd8438df2152f937d",
+      "kind": "change",
+      "base": "rel:sha256:2b8fb366918b3ed54d0bcf5fac1c39461ee1af26587a222fd8438df2152f937d",
+      "proposal": {
+        "s": "concept:DECISION_TEMPORARY_SGB2_41A",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_VORLAEUFIGKEITSENTSCHEIDUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 7 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen kann vorläufig entschieden werden, wenn 1. die Vereinbarkeit einer Vorschrift dieses Buches",
+      "note": "Die Vorläufigkeitsentscheidung bei Grundsatzverfahren ist ein besonderer Fall der vorläufigen Entscheidung nach § 41a SGB II.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:4ac14bfb9564f9bc88b5b598f9939a4188f5249988baf0ab105b88e00751bf51",
+      "kind": "change",
+      "base": "rel:sha256:4ac14bfb9564f9bc88b5b598f9939a4188f5249988baf0ab105b88e00751bf51",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+        "p": "triggers",
+        "o": "concept:CONCEPT_ERSTATTUNGSPFLICHT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 41a Abs. 6 Satz 3 SGB II",
+      "fragment": "Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten",
+      "note": "Eine vorläufige Bewilligung kann bei Überzahlungen nach abschließender Festsetzung eine Erstattungspflicht auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:359f26375b6b8022e258c5b779cd9a0be974b7ee8e4b6e9da4ee1c74725bbe46",
+      "kind": "change",
+      "base": "rel:sha256:359f26375b6b8022e258c5b779cd9a0be974b7ee8e4b6e9da4ee1c74725bbe46",
+      "proposal": {
+        "s": "concept:REQUEST_FINAL_DECISION_SGB2_41A",
+        "p": "triggers",
+        "o": "concept:REQUEST_INFORMATION_SGB2_41A",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 2 SGB II",
+      "fragment": "die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen",
+      "note": "Ein Antrag auf abschließende Entscheidung kann die Aufforderung zum Nachweis der leistungserheblichen Tatsachen auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:2e651ef37c1abc8d7aa30d370b676bbd90ac2b6e1a5043caa2a6dea31e551fbc",
+      "kind": "change",
+      "base": "rel:sha256:2e651ef37c1abc8d7aa30d370b676bbd90ac2b6e1a5043caa2a6dea31e551fbc",
+      "proposal": {
+        "s": "concept:REQUEST_INFORMATION_SGB2_41A",
+        "p": "triggers",
+        "o": "concept:DECISION_FINAL_SGB2_41A",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 3 SGB II",
+      "fragment": "setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest",
+      "note": "Die Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums bereitet die abschließende Entscheidung vor und löst diese aus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:bc58ac41d9618ad36e6e32718d513de79ec65a7605fb490827aa9e775f993f0e",
+      "kind": "change",
+      "base": "rel:sha256:bc58ac41d9618ad36e6e32718d513de79ec65a7605fb490827aa9e775f993f0e",
+      "proposal": {
+        "s": "concept:REQUEST_INFORMATION_SGB2_41A",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 3 SGB II",
+      "fragment": "setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest",
+      "note": "Die Mitwirkungsaufforderung nach § 41a Abs. 3 Satz 2 SGB II führt zur abschließenden Festsetzung nach vorläufiger Bewilligung.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:d176540b888aff21b79e7e9a40e1eea292f20c3d1b32e484ee975f33a484d72b",
+      "kind": "change",
+      "base": "rel:sha256:d176540b888aff21b79e7e9a40e1eea292f20c3d1b32e484ee975f33a484d72b",
+      "proposal": {
+        "s": "concept:DECISION_FINAL_SGB2_41A",
+        "p": "triggers",
+        "o": "concept:APPEAL_REVIEWDOC_SGB2_41A",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 5 SGB II",
+      "fragment": "spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen",
+      "note": "Gegen die abschließende Entscheidung können Widerspruch oder Überprüfungsantrag eingelegt werden.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:126b0beec9c97ddac76b3bab185c0bf9716a8f54e191bd7d03934d8465a8042d",
+      "kind": "change",
+      "base": "rel:sha256:126b0beec9c97ddac76b3bab185c0bf9716a8f54e191bd7d03934d8465a8042d",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG",
+        "p": "triggers",
+        "o": "concept:APPEAL_REVIEWDOC_SGB2_41A",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 5 SGB II",
+      "fragment": "spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen",
+      "note": "Eine abschließende Festsetzung nach vorläufiger Bewilligung kann Widerspruch oder einen Überprüfungsantrag auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:6b888b50a4adac05c97d5f4c5e04b08725f31cad3cfbc530dd61064e90715fca",
+      "kind": "change",
+      "base": "rel:sha256:6b888b50a4adac05c97d5f4c5e04b08725f31cad3cfbc530dd61064e90715fca",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+        "p": "triggers",
+        "o": "concept:APPEAL_REVIEWDOC_SGB2_41A",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 84 Abs. 1 Satz 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "note": "Gegen eine vorläufige Bewilligung als Verwaltungsakt kann Widerspruch eingelegt werden.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:d253ad5a32a4f776bff5775568ef751cda04a7a876f8dee6e0196c370c9287bf",
+      "kind": "change",
+      "base": "rel:sha256:d253ad5a32a4f776bff5775568ef751cda04a7a876f8dee6e0196c370c9287bf",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_AUFHEBUNG_VERSAGUNG_NACHGEHOLT",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "citation": "§ 5 Abs. 3 Satz 5 SGB II",
+      "fragment": "Wird die Mitwirkung gegenüber dem anderen Träger nachgeholt, ist die Versagung oder Entziehung rückwirkend aufzuheben.",
+      "note": "Die rückwirkende Aufhebung nach § 5 Abs. 3 Satz 5 SGB II setzt eine vorangegangene Aufforderung und Versagung im Verfahren nach § 5 Abs. 3 SGB II voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:a95b326b987d35e846ad200df3bd4cc5fd9685f4cc9c14dd99a6a602c6936374",
+      "kind": "change",
+      "base": "rel:sha256:a95b326b987d35e846ad200df3bd4cc5fd9685f4cc9c14dd99a6a602c6936374",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_AUFHEBUNG_VERSAGUNG_NACHGEHOLT",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_HINWEIS_VERSAGUNG_FOLGEN",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "citation": "§ 5 Abs. 3 Satz 4 SGB II",
+      "fragment": "Eine Entziehung oder Versagung nach Satz 3 ist nur möglich, wenn die leistungsberechtigte Person vom zuständigen Leistungsträger nach diesem Buch zuvor schriftlich auf diese Folgen hingewiesen wurde.",
+      "note": "Die vorangegangene Versagung, die nach § 5 Abs. 3 Satz 5 SGB II aufgehoben wird, setzt den schriftlichen Hinweis nach Satz 4 voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:11edfec7fd6e4769dbd2e0b4b5c245a86a7865ff03a438936786060eb5406743",
+      "kind": "change",
+      "base": "rel:sha256:11edfec7fd6e4769dbd2e0b4b5c245a86a7865ff03a438936786060eb5406743",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_AUFHEBUNG_VERSAGUNG_NACHGEHOLT",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_NACHHOLUNG_MITWIRKUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 5 Abs. 3 Satz 5 SGB II",
+      "fragment": "Wird die Mitwirkung gegenüber dem anderen Träger nachgeholt, ist die Versagung oder Entziehung rückwirkend aufzuheben.",
+      "note": "Anders als die Ermessensentscheidung nach § 67 SGB I schreibt § 5 Abs. 3 Satz 5 SGB II die rückwirkende Aufhebung zwingend vor.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:8b2ee72ef37577500f2b64c32bae532709304c51e13dbf38b88e186728110828",
+      "kind": "change",
+      "base": "rel:sha256:8b2ee72ef37577500f2b64c32bae532709304c51e13dbf38b88e186728110828",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen",
+      "note": "Die Einlegung von Rechtsbehelfen für eine leistungsberechtigte Person setzt die gesetzliche Prozessstandschaft des Jobcenters voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:ec6a32a0f81752e78b6edb3ed784c7c83c5b03cc677787f4b1bb49d60948bdd3",
+      "kind": "change",
+      "base": "rel:sha256:ec6a32a0f81752e78b6edb3ed784c7c83c5b03cc677787f4b1bb49d60948bdd3",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ERSATZW_ANTRAGSTELLUNG_JC",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen",
+      "note": "Mit der ersatzweisen Antragstellung durch das Jobcenter tritt die verfahrensrechtliche Stellung nach § 5 Abs. 3 SGB II ein.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:eb30d5e3b3931d55d265730707d5957a82bba4a26fec344ea29220f1d34388c0",
+      "kind": "change",
+      "base": "rel:sha256:eb30d5e3b3931d55d265730707d5957a82bba4a26fec344ea29220f1d34388c0",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 12a Satz 1 SGB II",
+      "fragment": "Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Anspruch zu nehmen und die dafür erforderlichen Anträge zu stellen",
+      "note": "Ein möglicher Anspruch auf volle Erwerbsminderungsrente kann als vorrangige Leistung die Aufforderung zur Antragstellung durch das Jobcenter auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:5bb742fcfeb1b556277e7e6b65a478ae4f76bc937382b96839f324bcef5a2c90",
+      "kind": "change",
+      "base": "rel:sha256:5bb742fcfeb1b556277e7e6b65a478ae4f76bc937382b96839f324bcef5a2c90",
+      "proposal": {
+        "s": "concept:CONCEPT_REQUEST_NON_AVAILABILITY",
+        "p": "requires",
+        "o": "concept:CONCEPT_LOCAL_PRESENCE_REQUIREMENT",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "citation": "§ 7b Abs. 2 Satz 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte, die nicht erreichbar sind, erhalten nur dann Leistungen, wenn für den Aufenthalt außerhalb des näheren Bereichs ein wichtiger Grund vorliegt und das Jobcenter dem Aufenthalt außerhalb des näheren Bereichs zugestimmt hat.",
+      "note": "Der Antrag auf Zustimmung zur Nichterreichbarkeit knüpft an die grundsätzliche Erreichbarkeitspflicht nach § 7b SGB II an.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:ba5681ba3ab8e9078d4396fdb2f7a0a636e8f4df5b9f6e987e8a6df3c9538166",
+      "kind": "change",
+      "base": "rel:sha256:ba5681ba3ab8e9078d4396fdb2f7a0a636e8f4df5b9f6e987e8a6df3c9538166",
+      "proposal": {
+        "s": "concept:CONCEPT_LOSS_OF_BENEFIT_CLAIM",
+        "p": "requires",
+        "o": "concept:CONCEPT_LOCAL_PRESENCE_REQUIREMENT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 7b Abs. 1 Satz 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Leistungen, wenn sie erreichbar sind.",
+      "note": "Der Wegfall des Leistungsanspruchs wegen ungenehmigter Abwesenheit setzt die Erreichbarkeitspflicht nach § 7b SGB II voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:5444353f1baafff312e521f3a0de305a5accbd7fc3bcd41472971d48f13d7316",
+      "kind": "change",
+      "base": "rel:sha256:5444353f1baafff312e521f3a0de305a5accbd7fc3bcd41472971d48f13d7316",
+      "proposal": {
+        "s": "concept:KDU_UMZUGSKOSTEN",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 22 Abs. 6 Satz 1 SGB II",
+      "fragment": "Wohnungsbeschaffungskosten und Umzugskosten können bei vorheriger Zusicherung durch den bis zum Umzug örtlich zuständigen kommunalen Träger als Bedarf anerkannt werden",
+      "note": "Die Anerkennung von Umzugs- und Wohnungsbeschaffungskosten setzt regelmäßig die vorherige Zusicherung voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:7ab2ea40501a536e097fb91c462047d722afbd7f2ab627e934c14f97bdfc79cf",
+      "kind": "change",
+      "base": "rel:sha256:7ab2ea40501a536e097fb91c462047d722afbd7f2ab627e934c14f97bdfc79cf",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_COST_REDUCTION",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 22 Abs. 6 Satz 2 SGB II",
+      "fragment": "Die Zusicherung soll erteilt werden, wenn der Umzug durch den kommunalen Träger veranlasst oder aus anderen Gründen notwendig ist",
+      "note": "Ein Kostensenkungsverfahren kann einen vom Träger veranlassten Umzug und damit die Erteilung einer Umzugszusicherung auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:ac1377838965408486c39a8cb9089cab5c5a80f38e4fa3eb81f7afe32783d5ed",
+      "kind": "change",
+      "base": "rel:sha256:ac1377838965408486c39a8cb9089cab5c5a80f38e4fa3eb81f7afe32783d5ed",
+      "proposal": {
+        "s": "concept:ANLAGE_KDU",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_SGB2_KDU_GARAGE_STELLPLATZ",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Mit der Anlage KDU werden Angaben zu Garagen- und Stellplatzkosten als Unterkunftskosten gemacht.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:e56fbb3db902c12bdad3122338cd7a7f815779bfca51a57c503100529d2e6654",
+      "kind": "change",
+      "base": "rel:sha256:e56fbb3db902c12bdad3122338cd7a7f815779bfca51a57c503100529d2e6654",
+      "proposal": {
+        "s": "concept:ANLAGE_KDU",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_SGB2_KDU_PRIVATHAFTPFLICHT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Mit der Anlage KDU werden auch mietvertraglich geforderte Privathaftpflichtprämien als Unterkunftskosten angegeben.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:fb799f3431c1d86d7106daf733ef514cb8df6cd046916d5ec747a1378ccbba4e",
+      "kind": "change",
+      "base": "rel:sha256:fb799f3431c1d86d7106daf733ef514cb8df6cd046916d5ec747a1378ccbba4e",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+        "p": "triggers",
+        "o": "concept:UNTAETIGKEITSKLAGE",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 88 Abs. 2 SGG",
+      "fragment": "Das gleiche gilt, wenn über einen Widerspruch nicht entschieden worden ist, mit der Maßgabe, daß als angemessene Frist eine solche von drei Monaten gilt.",
+      "note": "Bleibt ein Widerspruch länger als drei Monate unbeschieden, kann er eine Untätigkeitsklage auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:9c55a47eea98a4e70cec6f885e768f96452694c45146dfe9fea1af1d97bc02f8",
+      "kind": "change",
+      "base": "rel:sha256:9c55a47eea98a4e70cec6f885e768f96452694c45146dfe9fea1af1d97bc02f8",
+      "proposal": {
+        "s": "concept:WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+        "p": "requires",
+        "o": "concept:ELTERNGELD_ANRECHNUNG_SGB_II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 84 Abs. 1 Satz 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "note": "Der Widerspruch gegen die Anrechnung von Elterngeld setzt einen Bescheid mit entsprechender Elterngeldanrechnung voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:6c44320c761b07f300fea756a9cf9e07137d0d3a211a374fbec3802c67200599",
+      "kind": "change",
+      "base": "rel:sha256:6c44320c761b07f300fea756a9cf9e07137d0d3a211a374fbec3802c67200599",
+      "proposal": {
+        "s": "concept:KDU_UEBERPRUEFUNGSANTRAG",
+        "p": "part_of",
+        "o": "concept:APPEAL_REVIEWDOC_SGB2_41A",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 44 Abs. 1 Satz 1 SGB X",
+      "fragment": "ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen",
+      "note": "Der Überprüfungsantrag nach § 44 SGB X ist Bestandteil des kombinierten Rechtsbehelfs- und Überprüfungsbegriffs bei § 41a SGB II.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:57f62f179b365bb14a8433243da39d9f2893ff1dc9cd768b1d47cc3b63f593db",
+      "kind": "change",
+      "base": "rel:sha256:57f62f179b365bb14a8433243da39d9f2893ff1dc9cd768b1d47cc3b63f593db",
+      "proposal": {
+        "s": "concept:MELDEAUFFORDERUNG__ROW_210",
+        "p": "triggers",
+        "o": "concept:CONCEPT_MITWIRKUNGSPFLICHT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 61 SGB I",
+      "fragment": "soll auf Verlangen des zuständigen Leistungsträgers zur mündlichen Erörterung des Antrags oder zur Vornahme anderer für die Entscheidung über die Leistung notwendiger Maßnahmen persönlich erscheinen",
+      "note": "Eine Meldeaufforderung löst die Pflicht zum persönlichen Erscheinen im Rahmen der Mitwirkungspflichten aus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:8b3e01d18961727fb76503bd963f12e8d322543178f66a2fd94466173f28953c",
+      "kind": "change",
+      "base": "rel:sha256:8b3e01d18961727fb76503bd963f12e8d322543178f66a2fd94466173f28953c",
+      "proposal": {
+        "s": "concept:CONCEPT_EINLADUNG_PRASENZ",
+        "p": "triggers",
+        "o": "concept:CONCEPT_POTENZIALANALYSE",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-07-01"
+        }
+      },
+      "citation": "§ 15 Abs. 4 Satz 1 SGB II",
+      "fragment": "Das erste Gespräch zur Erstellung der Potenzialanalyse",
+      "note": "Die Einladung zum Erstgespräch dient der Durchführung und Auslösung der Potenzialanalyse.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:331738c6cf286137a9ec146e32d8f1d2181455985c30946062e7f1c8a192c7e5",
+      "kind": "change",
+      "base": "rel:sha256:331738c6cf286137a9ec146e32d8f1d2181455985c30946062e7f1c8a192c7e5",
+      "proposal": {
+        "s": "concept:CONCEPT_EINLADUNG_PRASENZ",
+        "p": "triggers",
+        "o": "concept:CONCEPT_KOOPERATIONSPLAN",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-07-01"
+        }
+      },
+      "citation": "§ 15 Abs. 4 Satz 1 SGB II",
+      "fragment": "Das erste Gespräch zur Erstellung der Potenzialanalyse",
+      "note": "Das Erst- oder Folgegespräch nach einer Einladung kann die Erstellung oder Fortschreibung eines Kooperationsplans auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:6d8a4eeb7aff0395e572fe14a947d7f80df6511d142709550745cfebdd24bb21",
+      "kind": "change",
+      "base": "rel:sha256:6d8a4eeb7aff0395e572fe14a947d7f80df6511d142709550745cfebdd24bb21",
+      "proposal": {
+        "s": "concept:CONCEPT_EINLADUNG_PRASENZ",
+        "p": "triggers",
+        "o": "concept:CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-07-01"
+        }
+      },
+      "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden",
+      "note": "Das Nichterscheinen auf eine Einladung zum Gespräch kann die Feststellung eines Meldeversäumnisses auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:f297e787668a27f116fa9cde3b14804c654fec1f702c9a5e8dd3dec3472bb463",
+      "kind": "change",
+      "base": "rel:sha256:f297e787668a27f116fa9cde3b14804c654fec1f702c9a5e8dd3dec3472bb463",
+      "proposal": {
+        "s": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+        "p": "triggers",
+        "o": "concept:PFLICHTVERLETZUNG_EIGENBEMUEHUNGEN__ROW_119",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "citation": "§ 15a Abs. 4 Satz 1 SGB II",
+      "fragment": "hat die Agentur für Arbeit zu bestimmen, welche konkreten Eigenbemühungen die erwerbsfähige leistungsberechtigte Person in welcher Häufigkeit zu erbringen hat",
+      "note": "Erst ein Verpflichtungs-Verwaltungsakt nach § 15a SGB II legt konkrete Eigenbemühungen fest, deren Nichtnachweis eine Pflichtverletzung auslösen kann.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:191df54268b28f7b4781ab5cdbf35ba882d1270a91b8a7727de1092dc2d787bb",
+      "kind": "change",
+      "base": "rel:sha256:191df54268b28f7b4781ab5cdbf35ba882d1270a91b8a7727de1092dc2d787bb",
+      "proposal": {
+        "s": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+        "p": "triggers",
+        "o": "concept:ESG_001",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 16b Abs. 1 Satz 1 SGB II",
+      "fragment": "kann erwerbsfähigen Leistungsberechtigten bei Aufnahme einer sozialversicherungspflichtigen oder selbständigen Erwerbstätigkeit ein Einstiegsgeld erbracht werden",
+      "note": "Die Aufnahme einer selbständigen Erwerbstätigkeit kann die Gewährung von Einstiegsgeld auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:ebab7fd50f9616f3a5d0f3f7a37c71ff2e36f79b9f517cdf532e2447939c382f",
+      "kind": "change",
+      "base": "rel:sha256:ebab7fd50f9616f3a5d0f3f7a37c71ff2e36f79b9f517cdf532e2447939c382f",
+      "proposal": {
+        "s": "concept:CONCEPT_EK_NETTO",
+        "p": "requires",
+        "o": "concept:CONCEPT_EK_BRUTTO",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 2 Abs. 1 GrusiGV",
+      "fragment": "Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit (§ 14 des Vierten Buches Sozialgesetzbuch) ist von den Bruttoeinnahmen auszugehen.",
+      "note": "Die Berechnung des Nettoeinkommens geht rechtlich vom Bruttoeinkommen aus und setzt dieses voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:62ffacaf3018f7cb6ac9aee737bae0025b695d5a5ddbd35142ce4aa3b430ad6c",
+      "kind": "change",
+      "base": "rel:sha256:62ffacaf3018f7cb6ac9aee737bae0025b695d5a5ddbd35142ce4aa3b430ad6c",
+      "proposal": {
+        "s": "concept:CONCEPT_FIKTIONSBESCHEINIGUNG_SGB2",
+        "p": "requires",
+        "o": "concept:CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 74 Abs. 1 Satz 1 SGB II",
+      "fragment": "Personen, die gemäß § 49 des Aufenthaltsgesetzes erkennungsdienstlich behandelt worden sind",
+      "note": "Der Leistungsbezug mit Fiktionsbescheinigung nach § 74 SGB II setzt die erkennungsdienstliche Behandlung nach § 49 AufenthG voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:2345fbc4cdaee4cc23d59404f6f3898651cf6c2b45960f641c02e727ceb797fd",
+      "kind": "change",
+      "base": "rel:sha256:2345fbc4cdaee4cc23d59404f6f3898651cf6c2b45960f641c02e727ceb797fd",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VERZICHT_SOZIALLEISTUNGEN",
+        "p": "triggers",
+        "o": "concept:CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 46 Abs. 1 SGB I",
+      "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+      "note": "Ein schriftlicher Verzicht auf Sozialleistungen bewirkt eine wesentliche Änderung der rechtlichen Verhältnisse.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:bca605fa7edf4d68d51c680c94d4705ba865012936972fe4538db04aa3054e0f",
+      "kind": "change",
+      "base": "rel:sha256:bca605fa7edf4d68d51c680c94d4705ba865012936972fe4538db04aa3054e0f",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VERZICHT_SOZIALLEISTUNGEN",
+        "p": "triggers",
+        "o": "concept:CONCEPT_AENDERUNGSBESCHEID",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 48 Abs. 1 Satz 1 SGB X",
+      "fragment": "Soweit in den tatsächlichen oder rechtlichen Verhältnissen, die beim Erlass eines Verwaltungsaktes mit Dauerwirkung vorgelegen haben, eine wesentliche Änderung eintritt, ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben.",
+      "note": "Ein Verzicht auf Sozialleistungen kann einen Änderungs- oder Aufhebungsbescheid für die Zukunft auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:rel:sha256:3545a6fe53fefbb7e6be22eb2a187a67a6867060ae2dab219b89eeda6cc810c0",
+      "kind": "change",
+      "base": "rel:sha256:3545a6fe53fefbb7e6be22eb2a187a67a6867060ae2dab219b89eeda6cc810c0",
+      "proposal": {
+        "s": "concept:ANHOERUNG_PERSOENLICH__ROW_150",
+        "p": "exception_to",
+        "o": "concept:ANHOERUNG_SCHRIFTLICH",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 31a Abs. 2 Satz 2 SGB II",
+      "fragment": "Eine persönliche Anhörung soll erfolgen, wenn der Agentur für Arbeit psychische Erkrankungen von erwerbsfähigen Leistungsberechtigten bekannt sind",
+      "note": "Die persönliche Anhörung tritt in den gesetzlich genannten Fällen (auf Verlangen, bei psychischer Erkrankung oder beim dritten Meldeversäumnis) an die Stelle der regulären schriftlichen Anhörung.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:CONCEPT_ZUWEISUNG_IN_EINE_MASSNAHME|triggers|AGH_001",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_ZUWEISUNG_IN_EINE_MASSNAHME",
+        "p": "triggers",
+        "o": "concept:AGH_001",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 16d Abs. 1 Satz 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte können zur Erhaltung oder Wiedererlangung ihrer Beschäftigungsfähigkeit, die für eine Eingliederung in Arbeit erforderlich ist, in Arbeitsgelegenheiten zugewiesen werden",
+      "note": "Die Zuweisung in eine Maßnahme kann die Teilnahme an einer Arbeitsgelegenheit nach § 16d SGB II begründen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:BUT_001|requires|HILFEBEDUERFTIGKEIT",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:BUT_001",
+        "p": "requires",
+        "o": "concept:HILFEBEDUERFTIGKEIT",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2011-01-01"
+        }
+      },
+      "citation": "§ 19 Abs. 3 Satz 1 SGB II",
+      "fragment": "Die Leistungen zur Sicherung des Lebensunterhalts werden in Höhe der Bedarfe nach den Absätzen 1 und 2 erbracht, soweit diese nicht durch das zu berücksichtigende Einkommen und Vermögen gedeckt sind.",
+      "note": "Leistungen für Bildung und Teilhabe setzen wie andere Bedarfe nach § 19 SGB II Hilfebedürftigkeit voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:CONCEPT_RE_RENTENKLAGE_SOZIALGERICHT|requires|CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_RENTENKLAGE_SOZIALGERICHT",
+        "p": "requires",
+        "o": "concept:CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 78 Abs. 1 Satz 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+      "note": "Eine Anfechtungsklage gegen einen Rentenbescheid vor dem Sozialgericht setzt ein erfolgloses Widerspruchsverfahren voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:CONCEPT_SGB1_VORSCHUSS|triggers|CONCEPT_ERSTATTUNGSPFLICHT",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB1_VORSCHUSS",
+        "p": "triggers",
+        "o": "concept:CONCEPT_ERSTATTUNGSPFLICHT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 42 Abs. 2 Satz 2 SGB I",
+      "fragment": "Soweit sie diese übersteigen, sind sie vom Empfänger zu erstatten.",
+      "note": "Übersteigt der gezahlte Vorschuss nach § 42 SGB I die endgültig zustehende Leistung, entsteht eine Erstattungspflicht.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:CONCEPT_SGB2_IDENTITAETSPRUEFUNG|requires|CONCEPT_SGB2_ANTRAG",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_IDENTITAETSPRUEFUNG",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_ANTRAG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "Wer Sozialleistungen beantragt oder erhält, hat 1. alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Identitätsprüfung bei Erstantragstellung setzt einen Antrag auf Sozialleistungen voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:CONCEPT_SGB2_KDU_KOPFTEILUNG|part_of|KDU_001",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KDU_KOPFTEILUNG",
+        "p": "part_of",
+        "o": "concept:KDU_001",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+      "note": "Das Kopfteilungsprinzip ist Teil der Bedarfsermittlung für die Kosten der Unterkunft und Heizung.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:CONCEPT_WEITERBILDUNGSPRAEMIE|requires|CONCEPT_BILDUNGSGUTSCHEIN_ISSUANCE",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_WEITERBILDUNGSPRAEMIE",
+        "p": "requires",
+        "o": "concept:CONCEPT_BILDUNGSGUTSCHEIN_ISSUANCE",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+      "fragment": "wenn sie an einer nach § 81 geförderten beruflichen Weiterbildung teilnehmen, die zu einem Abschluss in einem Ausbildungsberuf führt",
+      "note": "Die Weiterbildungsprämie setzt die Teilnahme an einer nach § 81 SGB III geförderten Weiterbildung (Bildungsgutschein) voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:EINSTWEILIGER_RECHTSSCHUTZ_SGB2|broader_than|KDU_EILKLAGE",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:EINSTWEILIGER_RECHTSSCHUTZ_SGB2",
+        "p": "broader_than",
+        "o": "concept:KDU_EILKLAGE",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 86b Abs. 2 Satz 2 SGG",
+      "fragment": "Einstweilige Anordnungen sind auch zur Regelung eines vorläufigen Zustands in Bezug auf ein streitiges Rechtsverhältnis zulässig, wenn eine solche Regelung zur Abwendung wesentlicher Nachteile nötig erscheint.",
+      "note": "Die Eilklage bei Unterkunftskosten ist ein Anwendungsfall des einstweiligen Rechtsschutzes nach § 86b Abs. 2 SGG.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:KDU_EINREDE_KOSTENSENKUNG|requires|CONCEPT_KOSTENSENKUNG_AUFFORDERUNG",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:KDU_EINREDE_KOSTENSENKUNG",
+        "p": "requires",
+        "o": "concept:CONCEPT_KOSTENSENKUNG_AUFFORDERUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 22 Abs. 1 Satz 9 SGB II",
+      "fragment": "Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen",
+      "note": "Die Einrede gegen eine Kostensenkungsaufforderung setzt eine vorangegangene Kostensenkungsaufforderung voraus.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:KDU_SCHLUESSSIGES_KONZEPT|evidence_for|CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:KDU_SCHLUESSSIGES_KONZEPT",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+      "note": "Das schlüssige Konzept begründet und belegt die abstrakte Angemessenheitsgrenze der Unterkunftskosten.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:CONCEPT_LEISTUNGEN_ZUR_AKTIVIERUNG_UND_BERUFLICHEN_EINGLIEDERUNG|broader_than|VERMITTLUNGSBUDGET",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_LEISTUNGEN_ZUR_AKTIVIERUNG_UND_BERUFLICHEN_EINGLIEDERUNG",
+        "p": "broader_than",
+        "o": "concept:VERMITTLUNGSBUDGET",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 16 Abs. 1 Satz 2 SGB II",
+      "fragment": "2. Leistungen zur Aktivierung und beruflichen Eingliederung nach dem Zweiten Abschnitt",
+      "note": "Das Vermittlungsbudget (§ 44 SGB III) zählt zu den Eingliederungsleistungen der aktiven Arbeitsförderung nach § 16 Abs. 1 SGB II.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:MELDEAUFFORDERUNG__ROW_210|triggers|AUSSACHLICHES_ATTATT_KOSTEN",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:MELDEAUFFORDERUNG__ROW_210",
+        "p": "triggers",
+        "o": "concept:AUSSACHLICHES_ATTATT_KOSTEN",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 309 Abs. 1 Satz 1 SGB III",
+      "fragment": "bei der Agentur für Arbeit oder einer sonstigen Dienststelle der Bundesagentur persönlich zu melden",
+      "note": "Eine Meldeaufforderung kann im Krankheitsfall das Verlangen nach einem ärztlichen Attest und die Erstattung seiner Kosten auslösen.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:decision.versagung__ROW_270|close_match|CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:decision.versagung__ROW_270",
+        "p": "close_match",
+        "o": "concept:CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 66 Abs. 1 Satz 1 SGB I",
+      "fragment": "kann der Leistungsträger ohne weitere Ermittlungen die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen",
+      "note": "Beide Begriffe beschreiben die Versagung wegen fehlender Mitwirkung nach § 66 SGB I.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:procedure.anhoerung__ROW_262|broader_than|ANHOERUNG_PERSOENLICH__ROW_150",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:procedure.anhoerung__ROW_262",
+        "p": "broader_than",
+        "o": "concept:ANHOERUNG_PERSOENLICH__ROW_150",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 31a Abs. 2 Satz 1 SGB II",
+      "fragment": "Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.",
+      "note": "Die persönliche Anhörung ist wie die schriftliche Anhörung eine Unterform der Anhörung im Verwaltungsverfahren.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    },
+    {
+      "key": "r5:neu:income.selfemployment.eks__ROW_274|evidence_for|CONCEPT_BETRIEBSAUSGABEN_EKS",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:income.selfemployment.eks__ROW_274",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_BETRIEBSAUSGABEN_EKS",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Mit der Anlage EKS werden neben den Betriebseinnahmen auch die Betriebsausgaben erklärt und belegt.",
+      "proposedBy": [
+        "claude-4-carbon"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "key": "r5:rel:sha256:e8f3da347f8f1001712f5d47179d299ed9692fe109ed12e0db1ca868534f0504",
+      "case": "R5_001",
+      "choice": "vorschlag",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Zwischen denselben beiden Begriffen besteht bereits eine Gleichsetzungsbeziehung, sodass eine zusätzliche weitgehende Entsprechung widersprüchlich wäre und gestrichen werden sollte.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:e670f190e5bb0bc79928bd0854a97b527508b3383523c7a973c83986618f8af9",
+      "case": "R5_002",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Die Anlage EKS ist ein amtlicher Vordruck zur Angabe der Betriebseinnahmen, sodass zwischen Formular und Sachverhalt eine Beleg- und Erklärungsbeziehung und kein Teil-Ganzes-Verhältnis besteht.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:c66f41bfa67d1893316d5e271f46fca962a79b1fae4fd746edac7aee16577476",
+      "case": "R5_003",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Anlage EK dient als Formular der Angabe und dem Nachweis des monatlichen Bruttoeinkommens aus Erwerbstätigkeit, während das Einkommen selbst kein Bestandteil des Formulars ist.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:d5bdc718e88ca91d26ca5723d0abf42747ce73767b5ead2cee791effc822cf3e",
+      "case": "R5_004",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Die Anlage EK ist ein vorgesehener Vordruck zur Angabe sonstiger Sozialleistungen und Einnahmen und belegt diese damit, statt dass die Einnahmen ein Teil des Formulars wären.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:df6c8767ec2c806eae54b53c93db79736956048922ac72f19d01c41ed8311f36",
+      "case": "R5_005",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 SGB X",
+      "fragment": "Die Festsetzung soll, sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden.",
+      "note": "Die Festsetzung des Erstattungsanspruchs durch Verwaltungsakt bildet neben der Aufhebung den zweiten Regelungsteil eines Aufhebungs- und Erstattungsbescheides.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:98c41e44c41f871df74f5e152359416d4f79ad0e224cb98e3aabf89d77fa118d",
+      "case": "R5_006",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31a Abs. 4 SGB II",
+      "fragment": "Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.",
+      "note": "Die gesetzliche Obergrenze von 30 Prozent ist ein konkreter Regelungsteil und Prüfaspekt des Rechtsinstituts der Leistungsminderung.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:02d0c8fc2ac5653434d68fb49de391aae4cf1c8e1951b8d7b2ce8d8f06ab3439",
+      "case": "R5_007",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 SGB X",
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Liegt eine Erstattungspflicht für ohne Verwaltungsakt zu Unrecht erbrachte Leistungen vor, löst dies verfahrensrechtlich die Pflicht zur Festsetzung durch schriftlichen Verwaltungsakt aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:f8fefa6816b10eab45792dd757403228fa8f5c12868dcb61ac7efcd759ff4513",
+      "case": "R5_008",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 SGB X",
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Die durch Aufhebung des Bewilligungsbescheids entstandene Erstattungspflicht löst die formelle Festsetzung des Erstattungsanspruchs durch schriftlichen Verwaltungsakt aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:0da9a3c2d342dfaa97b7c97ad4682aa0e5e3760d305cd960f47050331c9cda01",
+      "case": "R5_009",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 SGB X",
+      "fragment": "Die Festsetzung soll, sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden.",
+      "note": "Eine Erstattungspflicht aufgrund eines aufgehobenen Verwaltungsakts löst regelmäßig den Erlass eines verbundenen Aufhebungs- und Erstattungsbescheids aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:8f160cc462ee1a84e988a67498f414a6032bd4e3e729330ce572718c05f83683",
+      "case": "R5_010",
+      "choice": "bisher",
+      "fundstelle": "§ 50 Abs. 4 SGB X",
+      "fragment": "in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist",
+      "note": "Die Verjährung nach § 50 Abs. 4 SGB X setzt allgemein einen Festsetzungsbescheid nach Absatz 3 und nicht zwingend einen Aufhebungs- und Erstattungsbescheid voraus, da auch Erstattungen ohne vorherigen Verwaltungsakt verjähren.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:75a0771e7793abdf327e8d1c3e05e8f5fd49fb58928784889125dccdf2201673",
+      "case": "R5_011",
+      "choice": "vorschlag",
+      "fundstelle": "§ 40 Abs. 1 Satz 3 SGB II",
+      "fragment": "gelten die §§ 45, 47 und 48 des Zehnten Buches mit der Maßgabe",
+      "note": "Die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsakts nach § 45 SGB X ist ein zentraler Teilbereich des Aufhebungs- und Erstattungsverfahrens.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:4bf60a4bca7b87523ddf6edab65b48266c92db7823a2b6e7380bfbd43fa98433",
+      "case": "R5_012",
+      "choice": "vorschlag",
+      "fundstelle": "§ 45 Abs. 4 Satz 2 SGB X",
+      "fragment": "Die Behörde muss dies innerhalb eines Jahres seit Kenntnis der Tatsachen tun, welche die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes für die Vergangenheit rechtfertigen.",
+      "note": "Die einjährige Rücknahmefrist nach § 45 Abs. 4 Satz 2 SGB X setzt rechtlich das Vorliegen eines begünstigenden Verwaltungsakts voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:4c2ce5b3fa242858b0f866a078e13b0caadebc9beb0611774425fe971f87b6a7",
+      "case": "R5_013",
+      "choice": "vorschlag",
+      "fundstelle": "§ 330 Abs. 2 SGB III",
+      "fragment": "Liegen die in § 45 Abs. 2 Satz 3 des Zehnten Buches genannten Voraussetzungen für die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes vor, ist dieser auch mit Wirkung für die Vergangenheit zurückzunehmen.",
+      "note": "Die Vorschrift des § 330 Abs. 2 SGB III weicht als Sonderregelung für die Vergangenheit vom grundsätzlichen Rücknahmeermessen des § 45 SGB X ab und ordnet eine gebundene Entscheidung an.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:40e1efb934aec96a9e54f3287e63bd2e01ecd8eaf02f3e3f5ac4e0e56478426f",
+      "case": "R5_014",
+      "choice": "vorschlag",
+      "fundstelle": "§ 45 Abs. 4 Satz 1 SGB X",
+      "fragment": "Nur in den Fällen von Absatz 2 Satz 3 und Absatz 3 Satz 2 wird der Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen.",
+      "note": "Der Ausschluss des Vertrauensschutzes bei Bösgläubigkeit ermöglicht und löst im Fall eines rechtswidrigen begünstigenden Verwaltungsakts insbesondere dessen rückwirkende Rücknahme aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:3e0b9dc50f015b881b8ef16e0f483bcd4ff0ae6e3e6077e5d51fbfb2c7e9dcd2",
+      "case": "R5_015",
+      "choice": "vorschlag",
+      "fundstelle": "§ 40 Abs. 1 Satz 3 SGB II",
+      "fragment": "gelten die §§ 45, 47 und 48 des Zehnten Buches mit der Maßgabe, dass ein Verwaltungsakt mit Wirkung für die Vergangenheit nicht aufzuheben ist, wenn sich ausschließlich Erstattungsforderungen nach § 50 Absatz 1 des Zehnten Buches",
+      "note": "Eine wesentliche Änderung der Verhältnisse kann eine rückwirkende Aufhebung nach § 48 SGB X und damit eine Erstattung aufgrund aufgehobenen Verwaltungsakts nach § 50 Abs. 1 SGB X auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:071e693cab9a420b62159727752ad93f431cabfe8c955b792133a95e5cd969e1",
+      "case": "R5_016",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 5 SGB II",
+      "fragment": "Ergeht innerhalb eines Jahres nach Ablauf des Bewilligungszeitraums keine abschließende Entscheidung nach Absatz 3, gelten die vorläufig bewilligten Leistungen als abschließend festgesetzt.",
+      "note": "Die Endgültigkeitsfiktion nach Ablauf eines Jahres greift als abweichende gesetzliche Sonderregelung, wenn keine abschließende Entscheidung nach § 41a Abs. 3 SGB II ergangen ist.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:3b81ed7328b280a9da088e80b7c9ccfc39a1dcf9d55d989ac1ed0c8c15d77ec6",
+      "case": "R5_017",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 5 SGB II",
+      "fragment": "Ergeht innerhalb eines Jahres nach Ablauf des Bewilligungszeitraums keine abschließende Entscheidung nach Absatz 3, gelten die vorläufig bewilligten Leistungen als abschließend festgesetzt.",
+      "note": "Die gesetzliche Endgültigkeitsfiktion nach § 41a Abs. 5 SGB II weicht als Ausnahmeregelung vom Erfordernis einer ausdrücklichen abschließenden Festsetzung nach vorläufiger Bewilligung ab.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:a944760e3d4ee8af1cb1fe51f359a591ae7c5f6b1bfaa6d00c5a80906dc6373d",
+      "case": "R5_018",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt.",
+      "note": "Ein Antrag auf abschließende Entscheidung nach § 41a Abs. 3 Satz 1 SGB II setzt verfahrensrechtlich eine vorherige vorläufige Bewilligung von Leistungen voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:e72cc0c015bb446f7478077ca6ed4cc385a5b5d45a8443873ae9b0eca5bcb5d8",
+      "case": "R5_019",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Der allein wiedergegebene § 41a Abs. 3 Satz 3 SGB II regelt die Teil- oder Nullfestsetzung nach Fristsetzung und Rechtsfolgenbelehrung, trägt aber ohne den die Präklusion regelnden Satz 5 keine sichere Entscheidung darüber, ob die Präklusion rechtlich eine Präklusionswarnung voraussetzt.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:2583dbd0567495f3f339844868e6ca48fb106c7ff0442759ad7a165a41d69c12",
+      "case": "R5_020",
+      "choice": "bisher",
+      "fundstelle": "§ 41a Abs. 7 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen kann vorläufig entschieden werden, wenn 1. die Vereinbarkeit einer Vorschrift dieses Buches",
+      "note": "Da die vorläufige Bewilligung laut Begriffsdefinition auf Fälle längerer Feststellungsdauer oder schwankenden Einkommens zugeschnitten ist, stellt eine Vorläufigkeitserklärung oder Zusicherung wegen anhängiger Gerichtsverfahren keinen echten Unterfall davon dar.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:2b8fb366918b3ed54d0bcf5fac1c39461ee1af26587a222fd8438df2152f937d",
+      "case": "R5_021",
+      "choice": "bisher",
+      "fundstelle": "§ 41a Abs. 7 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen kann vorläufig entschieden werden, wenn 1. die Vereinbarkeit einer Vorschrift dieses Buches",
+      "note": "Die auf eine vorläufige Verwaltungsakt-Entscheidung bei unklarer Anspruchslage definierte Entscheidung ist nach den Begriffsbestimmungen kein Oberbegriff zu einer gerichtsvorbehaltlichen Vorläufigkeitserklärung oder Zusicherung.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:4ac14bfb9564f9bc88b5b598f9939a4188f5249988baf0ab105b88e00751bf51",
+      "case": "R5_022",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 6 Satz 3 SGB II",
+      "fragment": "Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten, sofern sie insgesamt mindestens 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft betragen.",
+      "note": "Eine vorläufige Bewilligung von Leistungen kann nach abschließender Feststellung verbleibender Überzahlungen eine Erstattungspflicht auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:359f26375b6b8022e258c5b779cd9a0be974b7ee8e4b6e9da4ee1c74725bbe46",
+      "case": "R5_023",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Der beigefügte Gesetzestext des § 41a Abs. 3 Satz 1 SGB II erwähnt weder die Aufforderung zur Mitwirkung noch deren Auslösung durch einen Antrag, sodass er keine tragfähige Entscheidung zwischen beiden Optionen ermöglicht.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:2e651ef37c1abc8d7aa30d370b676bbd90ac2b6e1a5043caa2a6dea31e551fbc",
+      "case": "R5_024",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Der allein aufgeführte § 41a Abs. 3 Satz 1 SGB II enthält keine Aussage zur Mitwirkungsaufforderung und ihrer auslösenden Funktion für die abschließende Entscheidung, sodass der Gesetzestext keine sichere Wahl trägt.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:bc58ac41d9618ad36e6e32718d513de79ec65a7605fb490827aa9e775f993f0e",
+      "case": "R5_025",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Da der vorgelegte § 41a Abs. 3 Satz 1 SGB II das Mitwirkungsverfahren nicht regelt, lässt sich anhand des gezeigten Gesetzestexts nicht sicher begründen, ob die Aufforderung zur Mitwirkung die abschließende Festsetzung auslöst.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:d176540b888aff21b79e7e9a40e1eea292f20c3d1b32e484ee975f33a484d72b",
+      "case": "R5_026",
+      "choice": "vorschlag",
+      "fundstelle": "§ 44 Abs. 1 SGB X",
+      "fragment": "Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist",
+      "note": "Eine abschließende Entscheidung als Verwaltungsakt kann gegen sie gerichtete Rechtsbehelfe wie den Widerspruch oder einen Überprüfungsantrag nach § 44 SGB X auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:126b0beec9c97ddac76b3bab185c0bf9716a8f54e191bd7d03934d8465a8042d",
+      "case": "R5_027",
+      "choice": "vorschlag",
+      "fundstelle": "§ 44 Abs. 1 SGB X",
+      "fragment": "Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist",
+      "note": "Die abschließende Festsetzung nach vorläufiger Bewilligung bildet als Verwaltungsakt den Anknüpfungspunkt, der einen Widerspruch oder Überprüfungsantrag nach § 44 SGB X auslösen kann.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:6b888b50a4adac05c97d5f4c5e04b08725f31cad3cfbc530dd61064e90715fca",
+      "case": "R5_028",
+      "choice": "vorschlag",
+      "fundstelle": "§ 84 Abs. 1 Satz 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist, schriftlich",
+      "note": "Auch eine vorläufige Bewilligung ist ein Verwaltungsakt, dessen Bekanntgabe die Widerspruchsfrist in Gang setzt und damit Widerspruch oder Überprüfungsantrag auslösen kann.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:d253ad5a32a4f776bff5775568ef751cda04a7a876f8dee6e0196c370c9287bf",
+      "case": "R5_029",
+      "choice": "vorschlag",
+      "fundstelle": "§ 5 Abs. 3 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen",
+      "note": "Die rückwirkende Aufhebung einer Versagung oder Entziehung nach § 5 Abs. 3 Satz 5 SGB II setzt verfahrensrechtlich die vorherige Aufforderung zur Beantragung vorrangiger Leistungen voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:a95b326b987d35e846ad200df3bd4cc5fd9685f4cc9c14dd99a6a602c6936374",
+      "case": "R5_030",
+      "choice": "vorschlag",
+      "fundstelle": "§ 5 Abs. 3 SGB II",
+      "fragment": "Eine Entziehung oder Versagung nach Satz 3 ist nur möglich, wenn die leistungsberechtigte Person vom zuständigen Leistungsträger nach diesem Buch zuvor schriftlich auf diese Folgen hingewiesen wurde.",
+      "note": "Da die rückwirkende Aufhebung an eine Entziehung oder Versagung nach § 5 Abs. 3 Satz 3 SGB II anknüpft, setzt dieses Verfahren den vorherigen schriftlichen Rechtsfolgenhinweis nach Satz 4 voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:11edfec7fd6e4769dbd2e0b4b5c245a86a7865ff03a438936786060eb5406743",
+      "case": "R5_031",
+      "choice": "vorschlag",
+      "fundstelle": "§ 5 Abs. 3 SGB II",
+      "fragment": "Wird die Mitwirkung gegenüber dem anderen Träger nachgeholt, ist die Versagung oder Entziehung rückwirkend aufzuheben.",
+      "note": "Anders als die allgemeine Ermessensregelung des § 67 SGB I schreibt § 5 Abs. 3 Satz 5 SGB II als Sonderregelung zwingend die rückwirkende Aufhebung der Versagung oder Entziehung vor.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:8b2ee72ef37577500f2b64c32bae532709304c51e13dbf38b88e186728110828",
+      "case": "R5_032",
+      "choice": "vorschlag",
+      "fundstelle": "§ 5 Abs. 3 SGB II",
+      "fragment": "können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen.",
+      "note": "Die Einlegung von Rechtsbehelfen und Rechtsmitteln gegen Entscheidungen eines vorrangigen Trägers setzt die besondere verfahrensrechtliche Stellung des Jobcenters als Beteiligter beziehungsweise Prozessstandschafter voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:ec6a32a0f81752e78b6edb3ed784c7c83c5b03cc677787f4b1bb49d60948bdd3",
+      "case": "R5_033",
+      "choice": "vorschlag",
+      "fundstelle": "§ 12 Abs. 1 SGB X",
+      "fragment": "Beteiligte sind 1. Antragsteller und Antragsgegner",
+      "note": "Durch die ersatzweise Antragstellung beim vorrangigen Träger wird das Jobcenter Antragsteller und löst damit seine verfahrensrechtliche Stellung als Beteiligter im Sinne des § 12 Abs. 1 Nr. 1 SGB X aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:eb30d5e3b3931d55d265730707d5957a82bba4a26fec344ea29220f1d34388c0",
+      "case": "R5_034",
+      "choice": "vorschlag",
+      "fundstelle": "§ 12a SGB II",
+      "fragment": "Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Anspruch zu nehmen und die dafür erforderlichen Anträge zu stellen, sofern dies zur Vermeidung, Beseitigung, Verkürzung oder Verminderung der Hilfebedürftigkeit erforderlich ist.",
+      "note": "Kommt eine Rente wegen voller Erwerbsminderung als nicht ausgenommene vorrangige Sozialleistung in Betracht, kann dies eine Aufforderung zur Antragstellung durch das Jobcenter auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:5bb742fcfeb1b556277e7e6b65a478ae4f76bc937382b96839f324bcef5a2c90",
+      "case": "R5_035",
+      "choice": "vorschlag",
+      "fundstelle": "§ 7b Abs. 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Leistungen, wenn sie erreichbar sind.",
+      "note": "Der Antrag auf Zustimmung zur Nichterreichbarkeit setzt rechtlich das Bestehen der Erreichbarkeitspflicht nach § 7b SGB II voraus, von der im Einzelfall abgewichen werden soll.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "r5:rel:sha256:ba5681ba3ab8e9078d4396fdb2f7a0a636e8f4df5b9f6e987e8a6df3c9538166",
+      "case": "R5_036",
+      "choice": "vorschlag",
+      "fundstelle": "§ 7b Abs. 2 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte, die nicht erreichbar sind, erhalten nur dann Leistungen, wenn für den Aufenthalt außerhalb des näheren Bereichs ein wichtiger Grund vorliegt und das Jobcenter dem Aufenthalt außerhalb des näheren Bereichs zugestimmt hat.",
+      "note": "Der Leistungswegfall bei ungenehmigter Abwesenheit setzt rechtlich das Bestehen der Erreichbarkeitspflicht und des Zustimmungserfordernisses nach § 7b SGB II voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:5444353f1baafff312e521f3a0de305a5accbd7fc3bcd41472971d48f13d7316",
+      "case": "R5_037",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 6 SGB II",
+      "fragment": "Wohnungsbeschaffungskosten und Umzugskosten können bei vorheriger Zusicherung durch den bis zum Umzug örtlich zuständigen kommunalen Träger als Bedarf anerkannt werden",
+      "note": "Nach § 22 Abs. 6 SGB II setzt die Anerkennung von Wohnungsbeschaffungs- und Umzugskosten sowie Kautionen und Genossenschaftsanteilen grundsätzlich eine vorherige Zusicherung voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:7ab2ea40501a536e097fb91c462047d722afbd7f2ab627e934c14f97bdfc79cf",
+      "case": "R5_038",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 6 SGB II",
+      "fragment": "Die Zusicherung soll erteilt werden, wenn der Umzug durch den kommunalen Träger veranlasst oder aus anderen Gründen notwendig ist",
+      "note": "Eine Kostensenkungsaufforderung veranlasst den Wohnungswechsel durch den kommunalen Träger und kann damit das Zusicherungsverfahren nach § 22 Abs. 4 und 6 SGB II auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:ac1377838965408486c39a8cb9089cab5c5a80f38e4fa3eb81f7afe32783d5ed",
+      "case": "R5_039",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Die Anlage KDU ist der vorgesehene amtliche Vordruck, mit dem Bedarfe für Unterkunft einschließlich etwaiger Garagen- oder Stellplatzkosten im Sinne von § 60 Abs. 2 SGB I angegeben werden.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:e56fbb3db902c12bdad3122338cd7a7f815779bfca51a57c503100529d2e6654",
+      "case": "R5_040",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Als Vordruck nach § 60 Abs. 2 SGB I dient die Anlage KDU dazu, mietvertraglich geforderte Aufwendungen wie eine Privathaftpflichtversicherung als Unterkunftsbedarf anzugeben.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:fb799f3431c1d86d7106daf733ef514cb8df6cd046916d5ec747a1378ccbba4e",
+      "case": "R5_041",
+      "choice": "vorschlag",
+      "fundstelle": "§ 88 Abs. 2 SGG",
+      "fragment": "Das gleiche gilt, wenn über einen Widerspruch nicht entschieden worden ist, mit der Maßgabe, daß als angemessene Frist eine solche von drei Monaten gilt.",
+      "note": "Ein eingelegter Widerspruch setzt die dreimonatige Bescheidungsfrist in Lauf und kann bei ausbleibender Entscheidung eine Untätigkeitsklage nach § 88 Abs. 2 SGG auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:9c55a47eea98a4e70cec6f885e768f96452694c45146dfe9fea1af1d97bc02f8",
+      "case": "R5_042",
+      "choice": "vorschlag",
+      "fundstelle": "§ 84 Abs. 1 Satz 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "note": "Ein Widerspruch gegen die Anrechnung von Elterngeld setzt verfahrensrechtlich voraus, dass eine solche Anrechnung im angegriffenen Bescheid erfolgt ist und den Betroffenen beschwert.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:6c44320c761b07f300fea756a9cf9e07137d0d3a211a374fbec3802c67200599",
+      "case": "R5_043",
+      "choice": "bisher",
+      "fundstelle": "§ 40 Abs. 1 Satz 2 SGB II",
+      "fragment": "Abweichend von Satz 1 gilt § 44 des Zehnten Buches mit der Maßgabe, dass 1. rechtswidrige nicht begünstigende Verwaltungsakte nach den Absätzen 1 und 2 nicht später als vier Jahre nach Ablauf des Jahres, in dem der Verwaltungsakt bekanntgegeben wurde, zurückzunehmen sind",
+      "note": "Der allgemeine Überprüfungsantrag nach § 44 SGB X ist kein bloßer Bestandteil des auf vorläufige Entscheidungen nach § 41a SGB II bezogenen Themenkomplexes, sondern ein eigenständiges, sachlich damit verknüpftes Rechtsinstrument.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:57f62f179b365bb14a8433243da39d9f2893ff1dc9cd768b1d47cc3b63f593db",
+      "case": "R5_044",
+      "choice": "bisher",
+      "fundstelle": "§ 59 SGB II",
+      "fragment": "Die Vorschriften über die allgemeine Meldepflicht, § 309 des Dritten Buches, und über die Meldepflicht bei Wechsel der Zuständigkeit, § 310 des Dritten Buches, sind entsprechend anzuwenden.",
+      "note": "Eine Meldeaufforderung nach § 59 SGB II betrifft die besondere Meldepflicht und löst nicht erst die bereits kraft Gesetzes bestehenden allgemeinen Mitwirkungspflichten nach §§ 60 ff. SGB I aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:8b3e01d18961727fb76503bd963f12e8d322543178f66a2fd94466173f28953c",
+      "case": "R5_045",
+      "choice": "vorschlag",
+      "fundstelle": "§ 15 Abs. 4 Satz 1 SGB II",
+      "fragment": "Das erste Gespräch zur Erstellung der Potenzialanalyse und des Kooperationsplans findet persönlich im Jobcenter statt.",
+      "note": "Die Einladung zum persönlichen Erst- oder Folgegespräch leitet den Termin ein, in dem die Potenzialanalyse nach § 15 Abs. 1 und 4 SGB II durchgeführt wird.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:331738c6cf286137a9ec146e32d8f1d2181455985c30946062e7f1c8a192c7e5",
+      "case": "R5_046",
+      "choice": "vorschlag",
+      "fundstelle": "§ 15 Abs. 4 Satz 1 SGB II",
+      "fragment": "Das erste Gespräch zur Erstellung der Potenzialanalyse und des Kooperationsplans findet persönlich im Jobcenter statt.",
+      "note": "Die Einladung zum persönlichen Gespräch im Jobcenter kann die Erstellung oder Fortschreibung des Kooperationsplans nach § 15 Abs. 2 bis 4 SGB II auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:6d8a4eeb7aff0395e572fe14a947d7f80df6511d142709550745cfebdd24bb21",
+      "case": "R5_047",
+      "choice": "vorschlag",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden",
+      "note": "Eine mit Rechtsfolgenbelehrung versehene Einladung zum Meldetermin kann bei unentschuldigtem Nichterscheinen einen Feststellungsbescheid über ein Meldeversäumnis auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:f297e787668a27f116fa9cde3b14804c654fec1f702c9a5e8dd3dec3472bb463",
+      "case": "R5_048",
+      "choice": "bisher",
+      "fundstelle": "§ 15a Abs. 4 Satz 1 SGB II",
+      "fragment": "In der Verpflichtung nach Absatz 1 Satz 1 Nummer 1 hat die Agentur für Arbeit zu bestimmen, welche konkreten Eigenbemühungen die erwerbsfähige leistungsberechtigte Person in welcher Häufigkeit zu erbringen hat und in welcher Form und Frist diese nachzuweisen sind.",
+      "note": "Der Verpflichtungsbescheid nach § 15a SGB II begründet die Nachweispflicht als Voraussetzung einer möglichen Pflichtverletzung, löst aber nicht selbst den fehlenden Nachweis aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:191df54268b28f7b4781ab5cdbf35ba882d1270a91b8a7727de1092dc2d787bb",
+      "case": "R5_049",
+      "choice": "vorschlag",
+      "fundstelle": "§ 16b Abs. 1 Satz 1 SGB II",
+      "fragment": "Zur Überwindung von Hilfebedürftigkeit kann erwerbsfähigen Leistungsberechtigten bei Aufnahme einer sozialversicherungspflichtigen oder selbständigen Erwerbstätigkeit ein Einstiegsgeld erbracht werden",
+      "note": "Die Aufnahme einer selbständigen Tätigkeit ist nach § 16b Abs. 1 SGB II der Anknüpfungstatbestand, der die Gewährung von Einstiegsgeld auslösen kann.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:ebab7fd50f9616f3a5d0f3f7a37c71ff2e36f79b9f517cdf532e2447939c382f",
+      "case": "R5_050",
+      "choice": "vorschlag",
+      "fundstelle": "§ 2 Abs. 1 GrusiGV",
+      "fragment": "Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit (§ 14 des Vierten Buches Sozialgesetzbuch) ist von den Bruttoeinnahmen auszugehen.",
+      "note": "Die Ermittlung des monatlichen Nettoeinkommens im SGB II setzt nach § 2 Abs. 1 GrusiGV rechtlich das Bruttoeinkommen als Ausgangsgröße für die Absetzungen nach § 11b SGB II voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:62ffacaf3018f7cb6ac9aee737bae0025b695d5a5ddbd35142ce4aa3b430ad6c",
+      "case": "R5_051",
+      "choice": "bisher",
+      "fundstelle": "§ 74 Abs. 1 Satz 1 SGB II",
+      "fragment": "erhalten Leistungen nach diesem Buch auch Personen, die gemäß § 49 des Aufenthaltsgesetzes erkennungsdienstlich behandelt worden sind, eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung",
+      "note": "Erkennungsdienstliche Behandlung und Fiktionsbescheinigung sind nach § 74 Abs. 1 Satz 1 SGB II parallele Voraussetzungen des Leistungsanspruchs, sodass die Fiktionsbescheinigung selbst nicht die erkennungsdienstliche Behandlung voraussetzt.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:2345fbc4cdaee4cc23d59404f6f3898651cf6c2b45960f641c02e727ceb797fd",
+      "case": "R5_052",
+      "choice": "vorschlag",
+      "fundstelle": "§ 48 Abs. 1 SGB X",
+      "fragment": "Soweit in den tatsächlichen oder rechtlichen Verhältnissen, die beim Erlass eines Verwaltungsaktes mit Dauerwirkung vorgelegen haben, eine wesentliche Änderung eintritt, ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben.",
+      "note": "Ein schriftlicher Verzicht auf Sozialleistungen nach § 46 Abs. 1 SGB I bewirkt eine wesentliche Änderung der rechtlichen Verhältnisse im Sinne des § 48 Abs. 1 SGB X bei laufenden Bewilligungen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:bca605fa7edf4d68d51c680c94d4705ba865012936972fe4538db04aa3054e0f",
+      "case": "R5_053",
+      "choice": "vorschlag",
+      "fundstelle": "§ 48 Abs. 1 Satz 1 SGB X",
+      "fragment": "Soweit in den tatsächlichen oder rechtlichen Verhältnissen, die beim Erlass eines Verwaltungsaktes mit Dauerwirkung vorgelegen haben, eine wesentliche Änderung eintritt, ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben.",
+      "note": "Ein Verzicht auf Sozialleistungsansprüche nach § 46 Abs. 1 SGB I kann bei laufendem Leistungsbezug einen Änderungs- oder Aufhebungsbescheid nach § 48 Abs. 1 Satz 1 SGB X auslösen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:rel:sha256:3545a6fe53fefbb7e6be22eb2a187a67a6867060ae2dab219b89eeda6cc810c0",
+      "case": "R5_054",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31a Abs. 2 SGB II",
+      "fragment": "Eine persönliche Anhörung soll erfolgen, wenn der Agentur für Arbeit psychische Erkrankungen von erwerbsfähigen Leistungsberechtigten bekannt sind oder andere Anhaltspunkte dafür vorliegen, dass die erwerbsfähigen Leistungsberechtigen nicht in der Lage sind, sich zu den für die Entscheidung über die Minderung erheblichen Tatsachen in einer schriftlichen Anhörung zu äußern.",
+      "note": "Die persönliche Anhörung nach § 31a Abs. 2 SGB II bildet eine gesetzliche Sonderregelung gegenüber dem Regelfall der schriftlichen Anhörung.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:CONCEPT_ZUWEISUNG_IN_EINE_MASSNAHME|triggers|AGH_001",
+      "case": "R5_055",
+      "choice": "vorschlag",
+      "fundstelle": "§ 16d Abs. 1 Satz 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte können zur Erhaltung oder Wiedererlangung ihrer Beschäftigungsfähigkeit, die für eine Eingliederung in Arbeit erforderlich ist, in Arbeitsgelegenheiten zugewiesen werden",
+      "note": "Die Zuweisung in eine Maßnahme ist der behördliche Akt, der die Teilnahme an einer Arbeitsgelegenheit nach § 16d SGB II konkret auslöst.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:BUT_001|requires|HILFEBEDUERFTIGKEIT",
+      "case": "R5_056",
+      "choice": "vorschlag",
+      "fundstelle": "§ 19 Abs. 3 Satz 1 SGB II",
+      "fragment": "Die Leistungen zur Sicherung des Lebensunterhalts werden in Höhe der Bedarfe nach den Absätzen 1 und 2 erbracht, soweit diese nicht durch das zu berücksichtigende Einkommen und Vermögen gedeckt sind.",
+      "note": "Leistungen für Bildung und Teilhabe nach § 28 SGB II werden nach § 19 Abs. 3 SGB II nur insoweit erbracht, als Hilfebedürftigkeit mangels eigener Deckung durch Einkommen und Vermögen besteht.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:CONCEPT_RE_RENTENKLAGE_SOZIALGERICHT|requires|CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID",
+      "case": "R5_057",
+      "choice": "vorschlag",
+      "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+      "note": "Eine Klage gegen einen Rentenbescheid vor dem Sozialgericht setzt nach § 78 Abs. 1 Satz 1 SGG grundsätzlich die vorherige Durchführung des Widerspruchsverfahrens voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:CONCEPT_SGB1_VORSCHUSS|triggers|CONCEPT_ERSTATTUNGSPFLICHT",
+      "case": "R5_058",
+      "choice": "vorschlag",
+      "fundstelle": "§ 42 Abs. 2 Satz 2 SGB I",
+      "fragment": "Soweit sie diese übersteigen, sind sie vom Empfänger zu erstatten.",
+      "note": "Übersteigt ein gezahlter Vorschuss den endgültig festgestellten Leistungsanspruch, löst dies nach § 42 Abs. 2 Satz 2 SGB I eine gesetzliche Erstattungspflicht aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:CONCEPT_SGB2_IDENTITAETSPRUEFUNG|requires|CONCEPT_SGB2_ANTRAG",
+      "case": "R5_059",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "Wer Sozialleistungen beantragt oder erhält, hat 1. alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Identitätsprüfung bei Erstantragstellung knüpft an das Antragserfordernis des § 37 SGB II sowie die Mitwirkungspflichten des Antragstellers nach § 60 Abs. 1 SGB I an und setzt daher die Antragstellung voraus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:CONCEPT_SGB2_KDU_KOPFTEILUNG|part_of|KDU_001",
+      "case": "R5_060",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+      "note": "Das Kopfteilungsprinzip ist ein fester Berechnungsgrundsatz innerhalb der Prüfung und Zuordnung der Kosten der Unterkunft und Heizung nach § 22 Abs. 1 SGB II.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:CONCEPT_WEITERBILDUNGSPRAEMIE|requires|CONCEPT_BILDUNGSGUTSCHEIN_ISSUANCE",
+      "case": "R5_061",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Zwischen Weiterbildungsprämie und Bildungsgutschein besteht zwar ein Zusammenhang über § 81 SGB III, jedoch kann bei Beschäftigten nach § 81 Abs. 4 Satz 4 SGB III auf einen Bildungsgutschein verzichtet werden, sodass keine zwingende Voraussetzungsbeziehung vorliegt.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:EINSTWEILIGER_RECHTSSCHUTZ_SGB2|broader_than|KDU_EILKLAGE",
+      "case": "R5_062",
+      "choice": "vorschlag",
+      "fundstelle": "§ 86b Abs. 2 SGG",
+      "fragment": "kann das Gericht der Hauptsache auf Antrag eine einstweilige Anordnung in Bezug auf den Streitgegenstand treffen, wenn die Gefahr besteht, dass durch eine Veränderung des bestehenden Zustands die Verwirklichung eines Rechts des Antragstellers vereitelt oder wesentlich erschwert werden könnte.",
+      "note": "Die auf Unterkunftskosten gerichtete einstweilige Anordnung ist eine spezifische Ausprägung des gerichtlichen Verfahrens des einstweiligen Rechtsschutzes nach § 86b SGG.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:KDU_EINREDE_KOSTENSENKUNG|requires|CONCEPT_KOSTENSENKUNG_AUFFORDERUNG",
+      "case": "R5_063",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "fragment": "sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken",
+      "note": "Eine Entgegnung zur Unmöglichkeit oder Unzumutbarkeit der Kostensenkung setzt voraus, dass eine behördliche Kostensenkungsaufforderung ergangen ist.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:KDU_SCHLUESSSIGES_KONZEPT|evidence_for|CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+      "case": "R5_064",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+      "note": "Das schlüssige Konzept des kommunalen Trägers dient dazu, die örtliche Angemessenheitsgrenze für Unterkunftskosten nach § 22 Abs. 1 SGB II nachvollziehbar zu belegen.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:CONCEPT_LEISTUNGEN_ZUR_AKTIVIERUNG_UND_BERUFLICHEN_EINGLIEDERUNG|broader_than|VERMITTLUNGSBUDGET",
+      "case": "R5_065",
+      "choice": "vorschlag",
+      "fundstelle": "§ 16 Abs. 1 SGB II",
+      "fragment": "Sie kann folgende Leistungen des Dritten Kapitels des Dritten Buches erbringen: 1. die übrigen Leistungen der Beratung und Vermittlung nach dem Ersten Abschnitt mit Ausnahme der Leistung nach § 31a, 2. Leistungen zur Aktivierung und beruflichen Eingliederung nach dem Zweiten Abschnitt",
+      "note": "In § 16 Abs. 1 Satz 2 Nr. 2 SGB II bezeichnet der Begriff der Leistungen zur Aktivierung und beruflichen Eingliederung den gesamten Zweiten Abschnitt des Dritten Kapitels des SGB III, der sowohl das Vermittlungsbudget nach § 44 als auch Maßnahmen nach § 45 SGB III umfasst.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:MELDEAUFFORDERUNG__ROW_210|triggers|AUSSACHLICHES_ATTATT_KOSTEN",
+      "case": "R5_066",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Die vorgelegten Normtexte enthalten keine Regelung zur Kostenübernahme für ärztliche Atteste, und eine Meldeaufforderung allein löst ohne Erkrankung und gesondertes Verlangen noch keine Attestkostenerstattung aus.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:decision.versagung__ROW_270|close_match|CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+      "case": "R5_067",
+      "choice": "vorschlag",
+      "fundstelle": "§ 66 Abs. 1 Satz 1 SGB I",
+      "fragment": "kann der Leistungsträger ohne weitere Ermittlungen die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen, soweit die Voraussetzungen der Leistung nicht nachgewiesen sind.",
+      "note": "Beide Begriffe bezeichnen weitgehend denselben Gegenstand, nämlich die Versagung von Sozialleistungen wegen fehlender Mitwirkung nach § 66 SGB I beziehungsweise den darauf gerichteten Bescheid.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:procedure.anhoerung__ROW_262|broader_than|ANHOERUNG_PERSOENLICH__ROW_150",
+      "case": "R5_068",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31a Abs. 2 SGB II",
+      "fragment": "Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.",
+      "note": "Die persönliche Anhörung nach § 31a Abs. 2 SGB II ist eine besondere Form der allgemeinen Anhörung im Verwaltungsverfahren nach § 24 Abs. 1 SGB X.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "r5:neu:income.selfemployment.eks__ROW_274|evidence_for|CONCEPT_BETRIEBSAUSGABEN_EKS",
+      "case": "R5_069",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Die Anlage EKS ist der nach § 60 Abs. 2 Satz 1 SGB I vorgesehene Vordruck zur Angabe und Darlegung von Betriebseinnahmen und Betriebsausgaben Selbstständiger.",
+      "reviewer": "Gemini 4 Carbon (blinder Subagent, Paket 2)"
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "source": {
+    "repository": "graph-studio (AI Studio, experimentell)",
+    "commit": "b1f360f",
+    "file": "data/proposed-new-relations.0.3.0.json"
+  },
+  "proposals": [
+    {
+      "key": "neu:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102|governed_by|sgb10_107",
+      "s": "concept:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102",
+      "p": "governed_by",
+      "o": "norm:sgb10_107",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 107 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:APPEAL_REVIEWDOC_SGB2_41A|governed_by|sgb10_44",
+      "s": "concept:APPEAL_REVIEWDOC_SGB2_41A",
+      "p": "governed_by",
+      "o": "norm:sgb10_44",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 44 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG|governed_by|sgb2_56",
+      "s": "concept:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG",
+      "p": "governed_by",
+      "o": "norm:sgb2_56",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 56 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS|governed_by|sgb10_39",
+      "s": "concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS",
+      "p": "governed_by",
+      "o": "norm:sgb10_39",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 39 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_BEWILLIGUNGSZEITRAUM|governed_by|sgb2_41",
+      "s": "concept:CONCEPT_BEWILLIGUNGSZEITRAUM",
+      "p": "governed_by",
+      "o": "norm:sgb2_41",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 41 Abs. 3 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_BG_NUMMER|governed_by|sgb2_51a",
+      "s": "concept:CONCEPT_BG_NUMMER",
+      "p": "governed_by",
+      "o": "norm:sgb2_51a",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 51a SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_EINKOMMEN|governed_by|sgb2_11",
+      "s": "concept:CONCEPT_EINKOMMEN",
+      "p": "governed_by",
+      "o": "norm:sgb2_11",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Doppelt zur präzisierten Normzuordnung von Einkommen (§ 11 Abs. 1 Satz 1 SGB II)."
+    },
+    {
+      "key": "neu:CONCEPT_KUNDENNUMMER|governed_by|sgb2_51a",
+      "s": "concept:CONCEPT_KUNDENNUMMER",
+      "p": "governed_by",
+      "o": "norm:sgb2_51a",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 51a SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_KUNDIN_ODER_KUNDE|governed_by|sgb2_51a",
+      "s": "concept:CONCEPT_KUNDIN_ODER_KUNDE",
+      "p": "governed_by",
+      "o": "norm:sgb2_51a",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 51a SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_LOSS_OF_BENEFIT_CLAIM|governed_by|sgb2_7b",
+      "s": "concept:CONCEPT_LOSS_OF_BENEFIT_CLAIM",
+      "p": "governed_by",
+      "o": "norm:sgb2_7b",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 7b Abs. 2 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_ORSTNAHE_BEREICH|governed_by|sgb2_7b_1",
+      "s": "concept:CONCEPT_ORSTNAHE_BEREICH",
+      "p": "governed_by",
+      "o": "norm:sgb2_7b_1",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Gröber als die vorhandene Zuordnung zu § 7b Abs. 1 Satz 3 SGB II."
+    },
+    {
+      "key": "neu:CONCEPT_REGELBEDARF|governed_by|sgb2_20",
+      "s": "concept:CONCEPT_REGELBEDARF",
+      "p": "governed_by",
+      "o": "norm:sgb2_20",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 20 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44|governed_by|sgb10_44",
+      "s": "concept:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "p": "governed_by",
+      "o": "norm:sgb10_44",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 44 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC|governed_by|sgb10_12",
+      "s": "concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+      "p": "governed_by",
+      "o": "norm:sgb10_12",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 12 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC|governed_by|sgg_75",
+      "s": "concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+      "p": "governed_by",
+      "o": "norm:sgg_75",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "§ 75 SGG regelt die Beiladung, nicht die Prozessstandschaft des Jobcenters."
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_WEITERBEWILLIGUNG|governed_by|sgb2_41",
+      "s": "concept:CONCEPT_SGB2_WEITERBEWILLIGUNG",
+      "p": "governed_by",
+      "o": "norm:sgb2_41",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 41 Abs. 3 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|governed_by|sgb10_31",
+      "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+      "p": "governed_by",
+      "o": "norm:sgb10_31",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 31 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE|governed_by|sgb10_48",
+      "s": "concept:CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE",
+      "p": "governed_by",
+      "o": "norm:sgb10_48",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 48 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE|governed_by|sgb10_67a",
+      "s": "concept:CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
+      "p": "governed_by",
+      "o": "norm:sgb10_67a",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "§ 67a SGB X regelt die Datenerhebung, nicht die Mitwirkungsobliegenheit, Auskünften Dritter zuzustimmen."
+    },
+    {
+      "key": "neu:CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE|governed_by|sgb1_65",
+      "s": "concept:CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
+      "p": "governed_by",
+      "o": "norm:sgb1_65",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "§ 65 SGB I begrenzt Mitwirkungspflichten; die Zustimmungspflicht selbst steht in § 60 Abs. 1 Satz 1 Nr. 1 SGB I, die schon zugeordnet ist."
+    },
+    {
+      "key": "neu:DEC_GRANT_FINAL_SGBII_41|governed_by|sgb2_41",
+      "s": "concept:DEC_GRANT_FINAL_SGBII_41",
+      "p": "governed_by",
+      "o": "norm:sgb2_41",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 41 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:DEC_OBJECTION_RES_SGG_85|governed_by|sgg_85",
+      "s": "concept:DEC_OBJECTION_RES_SGG_85",
+      "p": "governed_by",
+      "o": "norm:sgg_85",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 85 Abs. 2 SGG",
+      "note": null
+    },
+    {
+      "key": "neu:HILFEBEDUERFTIGKEIT|governed_by|sgb2_9",
+      "s": "concept:HILFEBEDUERFTIGKEIT",
+      "p": "governed_by",
+      "o": "norm:sgb2_9",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 9 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS|governed_by|sgb10_48",
+      "s": "concept:LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+      "p": "governed_by",
+      "o": "norm:sgb10_48",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 48 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:MELDEVERSAEMNIS|governed_by|sgb2_32_1s1",
+      "s": "concept:MELDEVERSAEMNIS",
+      "p": "governed_by",
+      "o": "norm:sgb2_32_1s1",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:SCHLICHTUNGSVERFAHREN_SGB2|governed_by|sgb2_15a",
+      "s": "concept:SCHLICHTUNGSVERFAHREN_SGB2",
+      "p": "governed_by",
+      "o": "norm:sgb2_15a",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Der gespeicherte Wortlaut von § 15a SGB II ist die Fassung ab 1. Juli 2026 und trägt das bis dahin geltende Schlichtungsverfahren nicht."
+    },
+    {
+      "key": "neu:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA|governed_by|sgb10_50",
+      "s": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+      "p": "governed_by",
+      "o": "norm:sgb10_50",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 50 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA|governed_by|sgb10_50",
+      "s": "concept:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA",
+      "p": "governed_by",
+      "o": "norm:sgb10_50",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 50 Abs. 2 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:SGB10_P50_ABS3_FESTSETZUNG_VA|governed_by|sgb10_50",
+      "s": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+      "p": "governed_by",
+      "o": "norm:sgb10_50",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 50 Abs. 3 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:SGB10_P50_ABS4_VERJAEHRUNG|governed_by|sgb10_50",
+      "s": "concept:SGB10_P50_ABS4_VERJAEHRUNG",
+      "p": "governed_by",
+      "o": "norm:sgb10_50",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 50 Abs. 4 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:SONDERREGELUNG_330_SGB_III|governed_by|sgb3_330",
+      "s": "concept:SONDERREGELUNG_330_SGB_III",
+      "p": "governed_by",
+      "o": "norm:sgb3_330",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 330 Abs. 2 SGB III",
+      "note": null
+    },
+    {
+      "key": "neu:SONDERREGELUNG_330_SGB_III|governed_by|sgb10_45",
+      "s": "concept:SONDERREGELUNG_330_SGB_III",
+      "p": "governed_by",
+      "o": "norm:sgb10_45",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 45 Abs. 2 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:SONDERREGELUNG_330_SGB_III|governed_by|sgb10_48_1s1",
+      "s": "concept:SONDERREGELUNG_330_SGB_III",
+      "p": "governed_by",
+      "o": "norm:sgb10_48_1s1",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "§ 330 Abs. 3 SGB III verweist auf § 48 Abs. 1 Satz 2 SGB X, nicht auf Satz 1."
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KD_MAX_LIMIT|exception_to|CONCEPT_SGB2_KD_GRACE_PERIOD",
+      "s": "concept:CONCEPT_SGB2_KD_MAX_LIMIT",
+      "p": "exception_to",
+      "o": "concept:CONCEPT_SGB2_KD_GRACE_PERIOD",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 22 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KD_HARDSHIP|exception_to|CONCEPT_SGB2_KD_MAX_LIMIT",
+      "s": "concept:CONCEPT_SGB2_KD_HARDSHIP",
+      "p": "exception_to",
+      "o": "concept:CONCEPT_SGB2_KD_MAX_LIMIT",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 22 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:PFLICHTVERLETZUNG_SGB2|triggers|DEC_SANCTION_BREACH_SGBII_31",
+      "s": "concept:PFLICHTVERLETZUNG_SGB2",
+      "p": "triggers",
+      "o": "concept:DEC_SANCTION_BREACH_SGBII_31",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 31a Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:WICHTIGER_GRUND__ROW_128|exception_to|DEC_SANCTION_BREACH_SGBII_31",
+      "s": "concept:WICHTIGER_GRUND__ROW_128",
+      "p": "exception_to",
+      "o": "concept:DEC_SANCTION_BREACH_SGBII_31",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 31 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_AUSKUNFTSVERWEIGERUNG|exception_to|CONCEPT_ANGABE_TATSACHEN",
+      "s": "concept:CONCEPT_AUSKUNFTSVERWEIGERUNG",
+      "p": "exception_to",
+      "o": "concept:CONCEPT_ANGABE_TATSACHEN",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 65 Abs. 3 SGB I",
+      "note": null
+    },
+    {
+      "key": "neu:VERPFLICHTUNG_VERWALTUNGSAKT_15A|supersedes|SCHLICHTUNGSVERFAHREN_SGB2",
+      "s": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+      "p": "supersedes",
+      "o": "concept:SCHLICHTUNGSVERFAHREN_SGB2",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Der gespeicherte Gesetzestext belegt nicht, dass die Verpflichtung per Verwaltungsakt das Schlichtungsverfahren ersetzt hat; dafür fehlt die Änderungsvorschrift."
+    },
+    {
+      "key": "neu:PFLICHTVERLETZUNG_SGB2|broader_than|PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120",
+      "s": "concept:PFLICHTVERLETZUNG_SGB2",
+      "p": "broader_than",
+      "o": "concept:PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 31 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:MELDEVERSAEMNIS|broader_than|MELDEVERSAEMNIS_ERSTES",
+      "s": "concept:MELDEVERSAEMNIS",
+      "p": "broader_than",
+      "o": "concept:MELDEVERSAEMNIS_ERSTES",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 32 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|DEC_SANCTION_BREACH_SGBII_31",
+      "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+      "p": "broader_than",
+      "o": "concept:DEC_SANCTION_BREACH_SGBII_31",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 31 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|KDU_BESCHEID_KUERZUNG",
+      "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+      "p": "broader_than",
+      "o": "concept:KDU_BESCHEID_KUERZUNG",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 31 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+      "p": "broader_than",
+      "o": "concept:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 44 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:KDU_WIDERSPRUCH|requires|KDU_BESCHEID_KUERZUNG",
+      "s": "concept:KDU_WIDERSPRUCH",
+      "p": "requires",
+      "o": "concept:KDU_BESCHEID_KUERZUNG",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 78 Abs. 1 SGG",
+      "note": null
+    },
+    {
+      "key": "neu:KDU_EINREDE_KOSTENSENKUNG|requires|CONCEPT_SGB2_KD_INFO_LETTER",
+      "s": "concept:KDU_EINREDE_KOSTENSENKUNG",
+      "p": "requires",
+      "o": "concept:CONCEPT_SGB2_KD_INFO_LETTER",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Eine Einrede gegen die Kostensenkungsaufforderung setzt die Aufforderung voraus, nicht das Informationsschreiben."
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KDU_ANGEMESSENHEIT|requires|KDU_SCHLUESSSIGES_KONZEPT",
+      "s": "concept:CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+      "p": "requires",
+      "o": "concept:KDU_SCHLUESSSIGES_KONZEPT",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Das schlüssige Konzept stammt aus der Rechtsprechung; der gespeicherte Gesetzestext trägt die Aussage nicht."
+    },
+    {
+      "key": "neu:CONCEPT_BETRIEBSKOSTEN_NACHFORDORDERUNG|part_of|KDU_001",
+      "s": "concept:CONCEPT_BETRIEBSKOSTEN_NACHFORDORDERUNG",
+      "p": "part_of",
+      "o": "concept:KDU_001",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 22 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KDU_KOPFTEILUNG|requires|KDU_001",
+      "s": "concept:CONCEPT_SGB2_KDU_KOPFTEILUNG",
+      "p": "requires",
+      "o": "concept:KDU_001",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Die Kopfteilung ist eine Berechnungsregel innerhalb der Unterkunftskosten; „setzt voraus“ trifft die Beziehung nicht."
+    },
+    {
+      "key": "neu:EIGENTUMSKOSTEN_ANMELDUNG|evidence_for|KDU_001",
+      "s": "concept:EIGENTUMSKOSTEN_ANMELDUNG",
+      "p": "evidence_for",
+      "o": "concept:KDU_001",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 22 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:ENERGIE_WARMWASSER_ANGABEN|evidence_for|KDU_001",
+      "s": "concept:ENERGIE_WARMWASSER_ANGABEN",
+      "p": "evidence_for",
+      "o": "concept:KDU_001",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 22 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:DIREKTUEBERWEISUNG_VERMIETER|requires|KDU_001",
+      "s": "concept:DIREKTUEBERWEISUNG_VERMIETER",
+      "p": "requires",
+      "o": "concept:KDU_001",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 22 Abs. 7 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:KLAGE_ELTERNGELD_ANRECHNUNG|requires|WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+      "s": "concept:KLAGE_ELTERNGELD_ANRECHNUNG",
+      "p": "requires",
+      "o": "concept:WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 78 Abs. 1 SGG",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_RE_RENTENKLAGE_SOZIALGERICHT|broader_than|KLAGE_ELTERNGELD_ANRECHNUNG",
+      "s": "concept:CONCEPT_RE_RENTENKLAGE_SOZIALGERICHT",
+      "p": "broader_than",
+      "o": "concept:KLAGE_ELTERNGELD_ANRECHNUNG",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Der Begriff „Klageverfahren vor dem Sozialgericht“ ist nach seiner Definition auf Rentenbescheide bezogen und daher kein Oberbegriff zur Klage gegen die Anrechnung von Elterngeld."
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_ANTRAG|broader_than|CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+      "s": "concept:CONCEPT_SGB2_ANTRAG",
+      "p": "broader_than",
+      "o": "concept:CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 37 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_IDENTITAETSPRUEFUNG|evidence_for|CONCEPT_SGB2_ANTRAG",
+      "s": "concept:CONCEPT_SGB2_IDENTITAETSPRUEFUNG",
+      "p": "evidence_for",
+      "o": "concept:CONCEPT_SGB2_ANTRAG",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Die Identitätsprüfung ist ein Verfahrensschritt, kein Beleg für den Antrag."
+    },
+    {
+      "key": "neu:CONCEPT_SGB1_VORSCHUSS|requires|CONCEPT_SGB2_ANTRAG",
+      "s": "concept:CONCEPT_SGB1_VORSCHUSS",
+      "p": "requires",
+      "o": "concept:CONCEPT_SGB2_ANTRAG",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 42 Abs. 1 SGB I",
+      "note": null
+    },
+    {
+      "key": "neu:AUSSACHLICHES_ATTATT_KOSTEN|requires|MELDEAUFFORDERUNG__ROW_210",
+      "s": "concept:AUSSACHLICHES_ATTATT_KOSTEN",
+      "p": "requires",
+      "o": "concept:MELDEAUFFORDERUNG__ROW_210",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Die Kostenübernahme für ein Attest setzt keine Meldeaufforderung voraus."
+    },
+    {
+      "key": "neu:KDU_EILKLAGE|requires|KDU_001",
+      "s": "concept:KDU_EILKLAGE",
+      "p": "requires",
+      "o": "concept:KDU_001",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Ein Eilverfahren setzt keine Unterkunftskosten voraus; es kann jeden Leistungsstreit betreffen."
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_WEITERBEWILLIGUNG|requires|CONCEPT_BEWILLIGUNGSZEITRAUM",
+      "s": "concept:CONCEPT_SGB2_WEITERBEWILLIGUNG",
+      "p": "requires",
+      "o": "concept:CONCEPT_BEWILLIGUNGSZEITRAUM",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Der Weiterbewilligungsantrag knüpft an das Ende eines Bewilligungszeitraums an; „setzt voraus“ trägt das nicht."
+    },
+    {
+      "key": "neu:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG|evidence_for|WICHTIGER_GRUND__ROW_217",
+      "s": "concept:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG",
+      "p": "evidence_for",
+      "o": "concept:WICHTIGER_GRUND__ROW_217",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 56 Abs. 1 SGB II",
+      "note": null
+    },
+    {
+      "key": "neu:BUT_001|requires|HILFEBEDUERFTIGKEIT",
+      "s": "concept:BUT_001",
+      "p": "requires",
+      "o": "concept:HILFEBEDUERFTIGKEIT",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Leistungen für Bildung und Teilhabe können nach § 7 Abs. 2 Satz 3 SGB II auch erbracht werden, wenn nur dieser Bedarf ungedeckt ist."
+    },
+    {
+      "key": "neu:CONCEPT_RE_PRUEFAERZTLICHE_STELLUNGNAHME|evidence_for|CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+      "s": "concept:CONCEPT_RE_PRUEFAERZTLICHE_STELLUNGNAHME",
+      "p": "evidence_for",
+      "o": "concept:CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 43 Abs. 2 SGB VI",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN|exception_to|CONCEPT_EINKOMMEN",
+      "s": "concept:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+      "p": "exception_to",
+      "o": "concept:CONCEPT_EINKOMMEN",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Absetzbeträge mindern das Einkommen; sie sind keine Ausnahme vom Einkommensbegriff."
+    },
+    {
+      "key": "neu:CONCEPT_VERSAGUNG_ENTZIEHUNG|requires|CONCEPT_ANGABE_TATSACHEN",
+      "s": "concept:CONCEPT_VERSAGUNG_ENTZIEHUNG",
+      "p": "requires",
+      "o": "concept:CONCEPT_ANGABE_TATSACHEN",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 66 Abs. 1 SGB I",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10|triggers|CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "s": "concept:CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10",
+      "p": "triggers",
+      "o": "concept:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 44 Abs. 1 SGB X",
+      "note": null
+    },
+    {
+      "key": "neu:CONCEPT_VERMOEGEN|exception_to|HILFEBEDUERFTIGKEIT",
+      "s": "concept:CONCEPT_VERMOEGEN",
+      "p": "exception_to",
+      "o": "concept:HILFEBEDUERFTIGKEIT",
+      "studioCitation": null,
+      "decision": "abgelehnt",
+      "note": "Vermögen schließt Hilfebedürftigkeit aus; es ist keine Ausnahme von ihr."
+    },
+    {
+      "key": "neu:KDU_001|requires|HILFEBEDUERFTIGKEIT",
+      "s": "concept:KDU_001",
+      "p": "requires",
+      "o": "concept:HILFEBEDUERFTIGKEIT",
+      "studioCitation": null,
+      "decision": "zur Gegenprobe",
+      "citation": "§ 9 Abs. 1 SGB II",
+      "note": null
+    }
+  ]
+}

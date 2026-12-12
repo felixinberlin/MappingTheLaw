@@ -1,0 +1,4157 @@
+{
+  "round": "pruefrunde-2026-12-12",
+  "date": "2026-12-12",
+  "method": "Vorschläge von Claude Opus 5.5 und dem graph-studio; Gegenprobe durch vier blinde Subagenten mit Fassung A und B in einer Reihenfolge aus dem SHA-256 des Schlüssels. Siehe README.md.",
+  "proposals": [
+    {
+      "key": "rel:sha256:100db43d84ae5cdc50ea5228d69c9ed2a0931e5c5b113ebe77f6f9c8a85cd381",
+      "kind": "change",
+      "base": "rel:sha256:100db43d84ae5cdc50ea5228d69c9ed2a0931e5c5b113ebe77f6f9c8a85cd381",
+      "proposal": {
+        "s": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+        "p": "requires",
+        "o": "concept:CONCEPT_BA_APPROVAL",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "die Ausübung einer Beschäftigung zu erlauben, wenn die Bundesagentur für Arbeit zugestimmt hat",
+      "note": "Die Erlaubnis darf nach § 61 AsylG nur erteilt werden, wenn die Bundesagentur zugestimmt hat.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:f1e99e624a9ad9825f74f1bf5b24a506d82d0e7f80c72bb53f72070f81923d6b",
+      "kind": "change",
+      "base": "rel:sha256:f1e99e624a9ad9825f74f1bf5b24a506d82d0e7f80c72bb53f72070f81923d6b",
+      "proposal": {
+        "s": "concept:CONCEPT_RECHTSKREISWECHSEL",
+        "p": "requires",
+        "o": "concept:CONCEPT_AUFENTHALTSTITEL_24",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben",
+      "note": "Der Wechsel in das SGB II knüpft an die beantragte oder erteilte Aufenthaltserlaubnis nach § 24 AufenthG an.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:07a1a09fcf59f5e97e9167c6c5aa4dbac91553badbdd5b1674051b41cd43f0a7",
+      "kind": "change",
+      "base": "rel:sha256:07a1a09fcf59f5e97e9167c6c5aa4dbac91553badbdd5b1674051b41cd43f0a7",
+      "proposal": {
+        "s": "concept:CONCEPT_BETRIEBSEINNAHMEN_EKS",
+        "p": "requires",
+        "o": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Betriebseinnahmen sind alle aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft erzielten Einnahmen",
+      "note": "Betriebseinnahmen sind nach der Begriffsbestimmung nur Einnahmen aus selbständiger Tätigkeit.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:db9018f502122819d2b2c85d113ad2908382eca2bb18895117785f82978a1229",
+      "kind": "change",
+      "base": "rel:sha256:db9018f502122819d2b2c85d113ad2908382eca2bb18895117785f82978a1229",
+      "proposal": {
+        "s": "concept:CONCEPT_BETRIEBSEINNAHMEN_EKS",
+        "p": "part_of",
+        "o": "concept:CONCEPT_EINKOMMEN",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "fragment": "Bei der Berechnung des Einkommens aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft ist von den Betriebseinnahmen auszugehen.",
+      "note": "Die Betriebseinnahmen sind der Ausgangspunkt für das Einkommen aus selbständiger Tätigkeit.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:af8f49f23778352233d4bc71cfb5b9e2977ad0c1025b945c375e3332c7c83406",
+      "kind": "change",
+      "base": "rel:sha256:af8f49f23778352233d4bc71cfb5b9e2977ad0c1025b945c375e3332c7c83406",
+      "proposal": {
+        "s": "concept:DEC_REFUSAL_SGBI_66",
+        "p": "requires",
+        "o": "concept:CONCEPT_MITWIRKUNGSPFLICHT",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "seinen Mitwirkungspflichten nach § 60 Absatz 1, den §§ 61, 62 und 65 nicht nach",
+      "note": "Versagung oder Entziehung setzt voraus, dass eine Mitwirkungspflicht besteht und nicht erfüllt wird.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:d23b343572c5f1cd61ec4037291212f5686ff667b8173a550b0d7276dbc467b6",
+      "kind": "change",
+      "base": "rel:sha256:d23b343572c5f1cd61ec4037291212f5686ff667b8173a550b0d7276dbc467b6",
+      "proposal": {
+        "s": "concept:ANLAGE_KDU",
+        "p": "evidence_for",
+        "o": "concept:KDU_001",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Anlage KDU dient dazu, die Aufwendungen für Unterkunft und Heizung anzugeben und zu belegen.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:da0659e2d310ee466cc7d459e65ec2c3ae42fbeff03232486647b1b026fd10eb",
+      "kind": "change",
+      "base": "rel:sha256:da0659e2d310ee466cc7d459e65ec2c3ae42fbeff03232486647b1b026fd10eb",
+      "proposal": {
+        "s": "concept:CONCEPT_ANLAGE_VM",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_VERMOEGEN",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen",
+      "note": "In der Anlage VM wird das Vermögen angegeben und belegt.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:eaa597a617d8159bbc1e7d50a1164c31d6076749409f622d0793aa78cc0cf666",
+      "kind": "change",
+      "base": "rel:sha256:eaa597a617d8159bbc1e7d50a1164c31d6076749409f622d0793aa78cc0cf666",
+      "proposal": {
+        "s": "concept:CONCEPT_ANGABE_TATSACHEN",
+        "p": "part_of",
+        "o": "concept:CONCEPT_MITWIRKUNGSPFLICHTEN",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Angabe erheblicher Tatsachen ist eine der Mitwirkungspflichten nach § 60 Abs. 1 SGB I.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:417f24896a3cf8e0de142a4f21b0a9e8ab5ef26e930b254d14f00aacc66f4235",
+      "kind": "change",
+      "base": "rel:sha256:417f24896a3cf8e0de142a4f21b0a9e8ab5ef26e930b254d14f00aacc66f4235",
+      "proposal": {
+        "s": "concept:CONCEPT_GRENZEN_MITWIRKUNG",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit",
+      "note": "Wo § 65 SGB I die Pflicht entfallen lässt, fehlt die Voraussetzung einer Versagung.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:59eaceeb794bb3fde9f0fdb3c8cf9bb28e4b6aa1ff77a6f790c2810bc13a8dc6",
+      "kind": "change",
+      "base": "rel:sha256:59eaceeb794bb3fde9f0fdb3c8cf9bb28e4b6aa1ff77a6f790c2810bc13a8dc6",
+      "proposal": {
+        "s": "concept:CONCEPT_GRENZEN_MITWIRKUNG",
+        "p": "exception_to",
+        "o": "concept:decision.versagung__ROW_270",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit",
+      "note": "Wo § 65 SGB I die Pflicht entfallen lässt, fehlt die Voraussetzung eines Versagungsbescheids.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:67adf535a86ed633c5bbb18827d739f2e41d329c4d04116a888e6a90243c8d9d",
+      "kind": "change",
+      "base": "rel:sha256:67adf535a86ed633c5bbb18827d739f2e41d329c4d04116a888e6a90243c8d9d",
+      "proposal": {
+        "s": "concept:DEC_REFUSAL_SGBI_66",
+        "p": "requires",
+        "o": "concept:CONCEPT_MITWIRKUNGSPFLICHTEN",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "seinen Mitwirkungspflichten nach § 60 Absatz 1, den §§ 61, 62 und 65 nicht nach",
+      "note": "Versagung oder Entziehung setzt eine nicht erfüllte Mitwirkungspflicht voraus.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:a010787e3669b2f4595292dda6465a75dda3362f7decfe859d32aae5a5b53141",
+      "kind": "change",
+      "base": "rel:sha256:a010787e3669b2f4595292dda6465a75dda3362f7decfe859d32aae5a5b53141",
+      "proposal": {
+        "s": "concept:CONCEPT_GRENZEN_MITWIRKUNG",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_VERSAGUNG_ENTZIEHUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit",
+      "note": "Wo § 65 SGB I die Pflicht entfallen lässt, ist eine Versagung oder Entziehung ausgeschlossen.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:3f74c02f83e4a4c714fbf0470ed55b32d3c1a08351d7f4701f1f9188b73a312a",
+      "kind": "change",
+      "base": "rel:sha256:3f74c02f83e4a4c714fbf0470ed55b32d3c1a08351d7f4701f1f9188b73a312a",
+      "proposal": {
+        "s": "concept:CONCEPT_AUFWENDUNGSERSETZUNG",
+        "p": "requires",
+        "o": "concept:CONCEPT_MITWIRKUNGSPFLICHT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt",
+      "note": "Aufwendungsersatz gibt es nur, wenn die Person einem Verlangen nach §§ 61 oder 62 SGB I nachgekommen ist.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:5a9b401725ce1f3b73a96ccfb84ee6b1b66a4aa9488440c1dca7eb5c26806a72",
+      "kind": "change",
+      "base": "rel:sha256:5a9b401725ce1f3b73a96ccfb84ee6b1b66a4aa9488440c1dca7eb5c26806a72",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VERSAGUNG_ENTZIEHUNG_MITWIRKUNG",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht",
+      "note": "Die Versagung nach § 5 Abs. 3 SGB II knüpft an eine vorausgegangene Aufforderung zur Antragstellung an.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:bab9ea9d23347ce5911edcbf6213f2b4f5cd99712d0f6f64871d68bc185f9946",
+      "kind": "change",
+      "base": "rel:sha256:bab9ea9d23347ce5911edcbf6213f2b4f5cd99712d0f6f64871d68bc185f9946",
+      "proposal": {
+        "s": "concept:CONCEPT_VORRANGIGE_LEISTUNGEN",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_HEIZUNG_HAUSHALTS_ODER_PFLEGEHILFE",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "fragment": "Auf Rechtsvorschriften beruhende Leistungen Anderer, insbesondere der Träger anderer Sozialleistungen, werden durch dieses Buch nicht berührt.",
+      "note": "Haushalts- und Pflegehilfe anderer Träger ist ein Beispiel für Leistungen anderer Träger, die dem SGB II vorgehen.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:c4126d0746180b71e6ba3e02179eaff9d95f87d37276cf4a3e9bee189883d356",
+      "kind": "remove",
+      "base": "rel:sha256:c4126d0746180b71e6ba3e02179eaff9d95f87d37276cf4a3e9bee189883d356",
+      "reason": "redundant",
+      "note": "Dasselbe Begriffspaar ist bereits mit „ist Teil von“ verbunden.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:e045d1d17df411780335eee7520c2049f01d924b19c8ed66c3bc0f2950e338ec",
+      "kind": "change",
+      "base": "rel:sha256:e045d1d17df411780335eee7520c2049f01d924b19c8ed66c3bc0f2950e338ec",
+      "proposal": {
+        "s": "concept:CONCEPT_EINKOMMEN",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_SGB2_EINMALEINNAHME_SOFORTBONUS",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Bei der Verteilung einer einmaligen Einnahme nach § 11 Absatz 3",
+      "note": "Eine einmalige Bonuszahlung ist ein Fall des zu berücksichtigenden Einkommens.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:1d51347180f0cfc1aa999e7dae6db518f82490b6cc2094cf83254fe93b7e3cd8",
+      "kind": "change",
+      "base": "rel:sha256:1d51347180f0cfc1aa999e7dae6db518f82490b6cc2094cf83254fe93b7e3cd8",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_COST_REDUCTION",
+        "p": "part_of",
+        "o": "concept:KDU_001",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen",
+      "note": "Das Kostensenkungsverfahren ist Teil der Regelung über die Kosten der Unterkunft und Heizung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:d4f87c4b37507e397b87acca1303840e1699b1dd4f8932bd4c3c0404b0fb004e",
+      "kind": "change",
+      "base": "rel:sha256:d4f87c4b37507e397b87acca1303840e1699b1dd4f8932bd4c3c0404b0fb004e",
+      "proposal": {
+        "s": "concept:KDU_001",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+      "note": "Unterkunftskosten werden nur anerkannt, soweit sie angemessen sind.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:e37a71476f92ecc2e56ddeded7a7e6261b01b6f804b1e0ec6cba164dbacdfc1d",
+      "kind": "change",
+      "base": "rel:sha256:e37a71476f92ecc2e56ddeded7a7e6261b01b6f804b1e0ec6cba164dbacdfc1d",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_GRACE_PERIOD",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_KD_COST_REDUCTION",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen",
+      "note": "Während der Karenzzeit wird die Angemessenheit der Unterkunftskosten nicht geprüft; das Kostensenkungsverfahren setzt erst danach ein.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:efc39dd14f6406357264db7b6e7e96a9295dd1bfffe7bed4303e79c9a2b4e3cf",
+      "kind": "change",
+      "base": "rel:sha256:efc39dd14f6406357264db7b6e7e96a9295dd1bfffe7bed4303e79c9a2b4e3cf",
+      "proposal": {
+        "s": "concept:housing.kdu.mischeigentum_kredit__ROW_275",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_KD_RENT_DEBTS",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Geldleistungen sollen als Darlehen erbracht werden.",
+      "note": "Die Schuldenübernahme nach § 22 Abs. 8 SGB II wird in der Regel als Darlehen erbracht.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:706812a3d5764f87431661d1157a42de0766bf0f7e21850048ee89ffcb59a39b",
+      "kind": "change",
+      "base": "rel:sha256:706812a3d5764f87431661d1157a42de0766bf0f7e21850048ee89ffcb59a39b",
+      "proposal": {
+        "s": "concept:CONCEPT_ERSTAUSSTATTUNG",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_REGELBEDARF",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Nicht vom Regelbedarf nach § 20 umfasst sind Bedarfe für 1. Erstausstattungen für die Wohnung einschließlich Haushaltsgeräten",
+      "note": "Erstausstattungen sind ausdrücklich nicht vom Regelbedarf umfasst und werden gesondert erbracht.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:19a0d0a51f462889adcf44215dd500f796f9d6aa4e2c2d4f14bec9ec5c0ac05c",
+      "kind": "change",
+      "base": "rel:sha256:19a0d0a51f462889adcf44215dd500f796f9d6aa4e2c2d4f14bec9ec5c0ac05c",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+      "note": "Eine Minderung ist ein belastender Verwaltungsakt; vorher ist die betroffene Person anzuhören.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:253edbddc7f069b4c30e530d5ee782dc2dda02546ae9c216d9f4de949254c548",
+      "kind": "change",
+      "base": "rel:sha256:253edbddc7f069b4c30e530d5ee782dc2dda02546ae9c216d9f4de949254c548",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+        "p": "broader_than",
+        "o": "concept:ANHOERUNG_SCHRIFTLICH",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "sich zu den für die Entscheidung über die Minderung erheblichen Tatsachen in einer schriftlichen Anhörung zu äußern",
+      "note": "Die schriftliche Anhörung ist eine Form der Anhörung vor einer Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:34e5665c73fc700e0e66b384ab09a2e926d8d6bb359b0eddc24ab1b078821ff1",
+      "kind": "change",
+      "base": "rel:sha256:34e5665c73fc700e0e66b384ab09a2e926d8d6bb359b0eddc24ab1b078821ff1",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+        "p": "broader_than",
+        "o": "concept:ANHOERUNG_PERSOENLICH__ROW_150",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.",
+      "note": "Die persönliche Anhörung ist eine Form der Anhörung vor einer Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:d3f7a6d39a6fa2db9d014e7fdf99a40c4bb07c43a0f36cce5547ab6df3f8b59e",
+      "kind": "change",
+      "base": "rel:sha256:d3f7a6d39a6fa2db9d014e7fdf99a40c4bb07c43a0f36cce5547ab6df3f8b59e",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+        "p": "broader_than",
+        "o": "concept:ANHOERUNG_MELDEVERSAEUMNIS",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "fragment": "Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird.",
+      "note": "Die Anhörung zum Meldeversäumnis ist ein Fall der Anhörung vor einer Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:453622c1eb7320e3e54056ba731c5fbf3caa1d40a9bdc9cd9961381e0219da87",
+      "kind": "change",
+      "base": "rel:sha256:453622c1eb7320e3e54056ba731c5fbf3caa1d40a9bdc9cd9961381e0219da87",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "p": "broader_than",
+        "o": "concept:MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "fragment": "mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs",
+      "note": "Der Minderungsbescheid wegen wiederholten Meldeversäumnisses setzt eine Leistungsminderung nach § 32 SGB II um.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:7c5f34ee9057b64a104454027f844dce6a4e949840c4f7dcc758046b3b786733",
+      "kind": "change",
+      "base": "rel:sha256:7c5f34ee9057b64a104454027f844dce6a4e949840c4f7dcc758046b3b786733",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "p": "requires",
+        "o": "concept:ANHOERUNG_MELDEVERSAEUMNIS",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.",
+      "note": "Vor der Feststellung einer Minderung ist die Person anzuhören; das gilt nach § 32 Abs. 2 SGB II auch bei Meldeversäumnissen.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:806a0b028603d5c7a114eda836a07454e214f1d32dda6c4b277b612386545c6c",
+      "kind": "change",
+      "base": "rel:sha256:806a0b028603d5c7a114eda836a07454e214f1d32dda6c4b277b612386545c6c",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "p": "broader_than",
+        "o": "concept:MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "fragment": "mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs",
+      "note": "Der Minderungsbescheid wegen wiederholten Meldeversäumnisses ist ein Fall der Feststellung einer Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:bba21ae930e37025cdf7cad0c74833caa744f947f5ecb3549aaf328144408edf",
+      "kind": "change",
+      "base": "rel:sha256:bba21ae930e37025cdf7cad0c74833caa744f947f5ecb3549aaf328144408edf",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "p": "requires",
+        "o": "concept:ANHOERUNG_MELDEVERSAEUMNIS",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen",
+      "note": "Vor der Feststellung einer Minderung wegen eines Meldeversäumnisses ist die Person anzuhören.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:edbf90a616b44fe8093dd2bc30984722233eb2e9fa8cbb96d9f2fe1ea7c659e7",
+      "kind": "change",
+      "base": "rel:sha256:edbf90a616b44fe8093dd2bc30984722233eb2e9fa8cbb96d9f2fe1ea7c659e7",
+      "proposal": {
+        "s": "concept:ANHOERUNG_MINDERUNG",
+        "p": "broader_than",
+        "o": "concept:ANHOERUNG_MELDEVERSAEUMNIS",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend.",
+      "note": "Die Anhörung zum Meldeversäumnis ist ein Fall der Anhörung vor einer Minderung; § 32 Abs. 2 SGB II verweist auf § 31a Abs. 2.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:c3c35d46914d344bbb859425519166690027da1a93c36f8ccefe69d6ef8b74ab",
+      "kind": "change",
+      "base": "rel:sha256:c3c35d46914d344bbb859425519166690027da1a93c36f8ccefe69d6ef8b74ab",
+      "proposal": {
+        "s": "concept:RUECKNAHMEFRIST_EIN_JAHR",
+        "p": "part_of",
+        "o": "concept:RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Die Behörde muss dies innerhalb eines Jahres seit Kenntnis der Tatsachen tun, welche die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes für die Vergangenheit rechtfertigen.",
+      "note": "Die Jahresfrist ist eine Voraussetzung der Rücknahme für die Vergangenheit.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:df6c8767ec2c806eae54b53c93db79736956048922ac72f19d01c41ed8311f36",
+      "kind": "change",
+      "base": "rel:sha256:df6c8767ec2c806eae54b53c93db79736956048922ac72f19d01c41ed8311f36",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Die Festsetzung des Erstattungsbetrags ist Teil des Aufhebungs- und Erstattungsbescheids.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:149c9404ea0d375b6b89fcd39d1c4059dee9daa02649eee1984d3ac63957e557",
+      "kind": "change",
+      "base": "rel:sha256:149c9404ea0d375b6b89fcd39d1c4059dee9daa02649eee1984d3ac63957e557",
+      "proposal": {
+        "s": "concept:BEWG_001",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "über den Leistungsanspruch vorläufig entschieden wird (§ 41a)",
+      "note": "Die vorläufige Bewilligung ist eine Form des Bewilligungsbescheids.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:434f67e8b42b3cf3ad4bf249c0b3c62f447dce85fe7b6027cc55fb229ffdae9e",
+      "kind": "change",
+      "base": "rel:sha256:434f67e8b42b3cf3ad4bf249c0b3c62f447dce85fe7b6027cc55fb229ffdae9e",
+      "proposal": {
+        "s": "concept:CONCEPT_FIKTIONSBESCHEINIGUNG_SGB2",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_AUFENTHALTSTITEL_24",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung",
+      "note": "Die Fiktionsbescheinigung belegt, dass die Aufenthaltserlaubnis nach § 24 AufenthG beantragt ist.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:e218c5bfdc5fbe892161277eed3b1eade2513b4262e644d5764c012aafd7131a",
+      "kind": "change",
+      "base": "rel:sha256:e218c5bfdc5fbe892161277eed3b1eade2513b4262e644d5764c012aafd7131a",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_WOHNGELD_MORATORIUM",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2023-01-01",
+          "until": "2023-06-30"
+        }
+      },
+      "fragment": "Abweichend von § 12a Satz 1 sind Leistungsberechtigte",
+      "note": "Im ersten Halbjahr 2023 bestand keine Pflicht, vorrangig Wohngeld zu beantragen; eine Aufforderung dazu war ausgeschlossen.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:02aa8b7482a4b239d0d8dbf5e59aa48eced9746e0131a1460ea968b566acd7a9",
+      "kind": "change",
+      "base": "rel:sha256:02aa8b7482a4b239d0d8dbf5e59aa48eced9746e0131a1460ea968b566acd7a9",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "p": "broader_than",
+        "o": "concept:LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2024-03-28",
+          "until": "2026-03-27"
+        }
+      },
+      "fragment": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes",
+      "note": "Der Entzug des Regelbedarfs bei Arbeitsverweigerung war eine besondere Form der Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:c82d3b93aac15459d77ad51c50ee0363d37b40d6819138082a8a42a1c10b89bc",
+      "kind": "change",
+      "base": "rel:sha256:c82d3b93aac15459d77ad51c50ee0363d37b40d6819138082a8a42a1c10b89bc",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "p": "broader_than",
+        "o": "concept:LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2024-03-28",
+          "until": "2026-03-27"
+        }
+      },
+      "fragment": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes",
+      "note": "Der Entzug des Regelbedarfs bei Arbeitsverweigerung war eine besondere Form der Leistungsminderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:08b478824fa3545945be91ece3396b257105501d494f1337bbb7e82dbc336e90",
+      "kind": "change",
+      "base": "rel:sha256:08b478824fa3545945be91ece3396b257105501d494f1337bbb7e82dbc336e90",
+      "proposal": {
+        "s": "concept:CONCEPT_FREIBETRAEGE_VOM_ERWERBSEINKOMMEN",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "ist anstelle der Beträge nach Absatz 1 Satz 1 Nummer 3 bis 5 ein Betrag von insgesamt 100 Euro monatlich von dem Einkommen aus Erwerbstätigkeit abzusetzen",
+      "note": "Der Grundfreibetrag tritt an die Stelle der einzeln nachgewiesenen Absetzbeträge nach § 11b Abs. 1 Satz 1 Nr. 3 bis 5 SGB II.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:930df5c2fb2a781bb065b8e10b6e7f328d282d3e28b0a2c9f57badbeebf5a7bb",
+      "kind": "remove",
+      "base": "rel:sha256:930df5c2fb2a781bb065b8e10b6e7f328d282d3e28b0a2c9f57badbeebf5a7bb",
+      "reason": "wrong",
+      "note": "Die vorläufige Bewilligung knüpft daran an, dass die Feststellung des Anspruchs voraussichtlich längere Zeit dauert, nicht an das Bruttoeinkommen als solches.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:2506718051dbc52f3967c9fea733d874e50e4d11c0cfcbb0f862be05c3bef2c9",
+      "kind": "change",
+      "base": "rel:sha256:2506718051dbc52f3967c9fea733d874e50e4d11c0cfcbb0f862be05c3bef2c9",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_WOHNGELD_MORATORIUM",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_VORRANGIGE_LEISTUNGEN",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2023-01-01",
+          "until": "2023-06-30"
+        }
+      },
+      "fragment": "Abweichend von § 12a Satz 1 sind Leistungsberechtigte",
+      "note": "Das Moratorium setzte im ersten Halbjahr 2023 die Pflicht aus, vorrangig Wohngeld in Anspruch zu nehmen.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:62fc07610fc611c40b47b99b1573221d8b39fb9bc97f39e91bff06406594c829",
+      "kind": "change",
+      "base": "rel:sha256:62fc07610fc611c40b47b99b1573221d8b39fb9bc97f39e91bff06406594c829",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_AUSNAHME_VORRANG_ALTERSRENTE_HIST",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_AUFFORDERUNG_ALTERSRENTE",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2023-01-01",
+          "until": "2026-12-31"
+        }
+      },
+      "fragment": "Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen.",
+      "note": "Von 2023 bis 2026 besteht keine Pflicht, eine Altersrente vorzeitig in Anspruch zu nehmen; eine Aufforderung dazu ist in dieser Zeit ausgeschlossen.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:7658dfb7199f9b401da9797e284d9d6af14e2e846c721ec17c4f35ce2e2786a1",
+      "kind": "change",
+      "base": "rel:sha256:7658dfb7199f9b401da9797e284d9d6af14e2e846c721ec17c4f35ce2e2786a1",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_AUSNAHME_VORRANG_ALTERSRENTE_HIST",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2023-01-01",
+          "until": "2026-12-31"
+        }
+      },
+      "fragment": "Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen.",
+      "note": "Von 2023 bis 2026 darf nicht zur vorzeitigen Inanspruchnahme einer Altersrente aufgefordert werden.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:98c41e44c41f871df74f5e152359416d4f79ad0e224cb98e3aabf89d77fa118d",
+      "kind": "change",
+      "base": "rel:sha256:98c41e44c41f871df74f5e152359416d4f79ad0e224cb98e3aabf89d77fa118d",
+      "proposal": {
+        "s": "concept:HOECHSTGRENZE_MINDERUNG__ROW_130",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.",
+      "note": "Die Obergrenze von 30 Prozent ist Teil der Regelung über die Leistungsminderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:0a16d78ba3b0afa70f5dd975451dbf913c2be10f43ee064e1edf4b4cb7dcb27c",
+      "kind": "change",
+      "base": "rel:sha256:0a16d78ba3b0afa70f5dd975451dbf913c2be10f43ee064e1edf4b4cb7dcb27c",
+      "proposal": {
+        "s": "concept:DAUER_ENTZUG_ARBEITSVERWEIGERUNG__ROW_135",
+        "p": "part_of",
+        "o": "concept:LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2024-03-28",
+          "until": "2026-03-27"
+        }
+      },
+      "fragment": "In den Fällen des § 31a Absatz 7 wird die Minderung nach Ablauf eines Minderungszeitraums von einem Monat aufgehoben",
+      "note": "Die Dauer des Entzugs ist Teil der Regelung über den Entzug des Regelbedarfs.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:42a583b11e79c8db6a30c42a7d7b614f56261bf9ef067e208af424dda02c4dd7",
+      "kind": "change",
+      "base": "rel:sha256:42a583b11e79c8db6a30c42a7d7b614f56261bf9ef067e208af424dda02c4dd7",
+      "proposal": {
+        "s": "concept:AUSSCHLUSSFRIST_MINDERUNG__ROW_136",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+      "note": "Die Sechsmonatsfrist ist Teil der Regelung über die Feststellung einer Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:72318ffaf4ae8d2590adbcdc817d04c64035599bdc3844d374b2f76efcacd5eb",
+      "kind": "change",
+      "base": "rel:sha256:72318ffaf4ae8d2590adbcdc817d04c64035599bdc3844d374b2f76efcacd5eb",
+      "proposal": {
+        "s": "concept:AUSSCHLUSSFRIST_MINDERUNG__ROW_136",
+        "p": "part_of",
+        "o": "concept:LEISTUNGSMINDERUNG_30_PROZENT",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "fragment": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+      "note": "Die Sechsmonatsfrist gilt auch für die Minderung um 30 Prozent.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:9698e3e8f2671148628c67d1046c4a0e636d228eceefa2e39a7a574701f39edf",
+      "kind": "change",
+      "base": "rel:sha256:9698e3e8f2671148628c67d1046c4a0e636d228eceefa2e39a7a574701f39edf",
+      "proposal": {
+        "s": "concept:MINDERUNGSZEITRAUM_DAUER",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "Der Minderungszeitraum beträgt drei Monate.",
+      "note": "Der Minderungszeitraum ist Teil der Regelung über die Leistungsminderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:b99c9354276892e01e70adb2dee5103a5574cb354b8205ee77135ba2b9f4b4a7",
+      "kind": "change",
+      "base": "rel:sha256:b99c9354276892e01e70adb2dee5103a5574cb354b8205ee77135ba2b9f4b4a7",
+      "proposal": {
+        "s": "concept:AUSSCHLUSSFRIST_MINDERUNG__ROW_136",
+        "p": "part_of",
+        "o": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "fragment": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+      "note": "Die Sechsmonatsfrist begrenzt die Feststellung einer Pflichtverletzung und Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:c3905853bdb427852cdc8fb51ebd940d36119c6c22a1e60e3561cf33b852fbb3",
+      "kind": "change",
+      "base": "rel:sha256:c3905853bdb427852cdc8fb51ebd940d36119c6c22a1e60e3561cf33b852fbb3",
+      "proposal": {
+        "s": "concept:DAUER_ENTZUG_ARBEITSVERWEIGERUNG__ROW_135",
+        "p": "exception_to",
+        "o": "concept:MINDERUNGSZEITRAUM_DAUER",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2024-03-28",
+          "until": "2026-06-30"
+        }
+      },
+      "fragment": "In den Fällen des § 31a Absatz 7 wird die Minderung nach Ablauf eines Minderungszeitraums von einem Monat aufgehoben",
+      "note": "Beim Entzug wegen Arbeitsverweigerung galt statt des Regelzeitraums von drei Monaten ein Zeitraum von einem bis höchstens zwei Monaten.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:62931ee2cb34adc8b2e4c8d33a974ba6f59e39361df0830bd318f5d50d6a8911",
+      "kind": "change",
+      "base": "rel:sha256:62931ee2cb34adc8b2e4c8d33a974ba6f59e39361df0830bd318f5d50d6a8911",
+      "proposal": {
+        "s": "concept:REQUEST_FINAL_DECISION_SGB2_41A",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "fragment": "eine abschließende Entscheidung beantragt",
+      "note": "Beantragt die leistungsberechtigte Person eine abschließende Entscheidung, muss der Träger abschließend festsetzen.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:6986ce1b71c40db97357df6c997d870fa19a0e4aa8ca8f3ab709579672ac06bb",
+      "kind": "change",
+      "base": "rel:sha256:6986ce1b71c40db97357df6c997d870fa19a0e4aa8ca8f3ab709579672ac06bb",
+      "proposal": {
+        "s": "concept:REQUEST_FINAL_DECISION_SGB2_41A",
+        "p": "triggers",
+        "o": "concept:DECISION_FINAL_SGB2_41A",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "eine abschließende Entscheidung beantragt",
+      "note": "Der Antrag der leistungsberechtigten Person verpflichtet den Träger zur abschließenden Entscheidung.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:b89969a4d69ed024993cde83204591dff2a11001d938951fe14b862b17e5ed4e",
+      "kind": "change",
+      "base": "rel:sha256:b89969a4d69ed024993cde83204591dff2a11001d938951fe14b862b17e5ed4e",
+      "proposal": {
+        "s": "concept:procedure.mitwirkung.request__ROW_263",
+        "p": "broader_than",
+        "o": "concept:REQUEST_INFORMATION_SGB2_41A",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend",
+      "note": "Die Aufforderung nach § 41a Abs. 3 Satz 2 SGB II ist eine besondere Mitwirkungsaufforderung, für die die Regeln des SGB I entsprechend gelten.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:3c233ba1eaac4e16a9505ae78f61133e71235ef70b4a8d63bc0dd3748990067b",
+      "kind": "remove",
+      "base": "rel:sha256:3c233ba1eaac4e16a9505ae78f61133e71235ef70b4a8d63bc0dd3748990067b",
+      "reason": "redundant",
+      "note": "Dasselbe Begriffspaar ist bereits mit „ist Oberbegriff zu“ verbunden.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:7eb90273e166d5e382e0b99260064749cf85eab88e57e70182f146a4c409c673",
+      "kind": "change",
+      "base": "rel:sha256:7eb90273e166d5e382e0b99260064749cf85eab88e57e70182f146a4c409c673",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "p": "broader_than",
+        "o": "concept:LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2023-01-01",
+          "until": "2026-06-30"
+        }
+      },
+      "fragment": "Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt.",
+      "note": "Der Minderungsbescheid wegen eines Meldeversäumnisses ist ein Fall der Feststellung einer Minderung.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:505d7e9e93c733a8c63c1fc6c433a0aa7df88f8936abbcb0f180b6048e2f51f3",
+      "kind": "change",
+      "base": "rel:sha256:505d7e9e93c733a8c63c1fc6c433a0aa7df88f8936abbcb0f180b6048e2f51f3",
+      "proposal": {
+        "s": "concept:ANHOERUNG_PARAGRAPH_24",
+        "p": "broader_than",
+        "o": "concept:SGB10_P24_ANHOERUNG_ERSTATTUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben",
+      "note": "Die Anhörung vor einem Erstattungsbescheid ist ein Anwendungsfall der allgemeinen Anhörung nach § 24 SGB X.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:75a0771e7793abdf327e8d1c3e05e8f5fd49fb58928784889125dccdf2201673",
+      "kind": "change",
+      "base": "rel:sha256:75a0771e7793abdf327e8d1c3e05e8f5fd49fb58928784889125dccdf2201673",
+      "proposal": {
+        "s": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+        "p": "broader_than",
+        "o": "concept:RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "fragment": "nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden",
+      "note": "Das Aufhebungs- und Erstattungsverfahren nach §§ 45 bis 50 SGB X umfasst die Rücknahme rechtswidriger begünstigender Verwaltungsakte.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:02d0c8fc2ac5653434d68fb49de391aae4cf1c8e1951b8d7b2ce8d8f06ab3439",
+      "kind": "change",
+      "base": "rel:sha256:02d0c8fc2ac5653434d68fb49de391aae4cf1c8e1951b8d7b2ce8d8f06ab3439",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA",
+        "p": "requires",
+        "o": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Der Erstattungsanspruch wird durch schriftlichen Verwaltungsakt festgesetzt.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:cb4fd43f3b17edfb88bcb3631f61e47581b6e552e8c9901d3e3fd89092322680",
+      "kind": "change",
+      "base": "rel:sha256:cb4fd43f3b17edfb88bcb3631f61e47581b6e552e8c9901d3e3fd89092322680",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+        "p": "part_of",
+        "o": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Die Festsetzung soll, sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden.",
+      "note": "Der Aufhebungs- und Erstattungsbescheid verbindet Aufhebung und Festsetzung und ist Teil des Aufhebungs- und Erstattungsverfahrens.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:f8fefa6816b10eab45792dd757403228fa8f5c12868dcb61ac7efcd759ff4513",
+      "kind": "change",
+      "base": "rel:sha256:f8fefa6816b10eab45792dd757403228fa8f5c12868dcb61ac7efcd759ff4513",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+        "p": "requires",
+        "o": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Der Erstattungsanspruch nach Aufhebung wird durch schriftlichen Verwaltungsakt festgesetzt.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:8702db13295ac13b48a7703d380622de9bcdb3ce889f6c614e159b18052e4e19",
+      "kind": "change",
+      "base": "rel:sha256:8702db13295ac13b48a7703d380622de9bcdb3ce889f6c614e159b18052e4e19",
+      "proposal": {
+        "s": "concept:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102",
+        "p": "exception_to",
+        "o": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Soweit ein Erstattungsanspruch besteht, gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt.",
+      "note": "Gilt der Anspruch wegen eines Erstattungsanspruchs zwischen Trägern als erfüllt, scheidet eine Aufhebung und Erstattung gegenüber der leistungsberechtigten Person insoweit aus.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:f0060fc06f8505d17f01214da682623413e43326e57cc1dda2d2f6b039670ba1",
+      "kind": "change",
+      "base": "rel:sha256:f0060fc06f8505d17f01214da682623413e43326e57cc1dda2d2f6b039670ba1",
+      "proposal": {
+        "s": "concept:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "Soweit ein Erstattungsanspruch besteht, gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt.",
+      "note": "Gilt der Anspruch wegen eines Erstattungsanspruchs zwischen Trägern als erfüllt, scheidet insoweit ein Aufhebungs- und Erstattungsbescheid gegen die leistungsberechtigte Person aus.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:2b20ef24f38ba171d8c37f9f3a1011571f0f08c441206850fb7d0e59267b93db",
+      "kind": "change",
+      "base": "rel:sha256:2b20ef24f38ba171d8c37f9f3a1011571f0f08c441206850fb7d0e59267b93db",
+      "proposal": {
+        "s": "concept:KLAGE_SGB2",
+        "p": "broader_than",
+        "o": "concept:UNTAETIGKEITSKLAGE",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "fragment": "so ist die Klage nicht vor Ablauf von sechs Monaten seit dem Antrag auf Vornahme des Verwaltungsakts zulässig",
+      "note": "Die Untätigkeitsklage ist eine besondere Klageart vor dem Sozialgericht.",
+      "proposedBy": [
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:92e74ff0955478b33efd87217c3175a63a52b62104df238976fac56dda4591ee",
+      "kind": "applicability",
+      "base": "rel:sha256:92e74ff0955478b33efd87217c3175a63a52b62104df238976fac56dda4591ee",
+      "proposal": {
+        "s": "concept:SOZG_001",
+        "p": "related_to",
+        "o": "concept:ALG2_001",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2005-01-01",
+          "until": "2022-12-31"
+        }
+      },
+      "note": "Arbeitslosengeld II wurde zum 1. Januar 2023 vom Bürgergeld abgelöst; die Verbindung gilt nur bis Ende 2022.",
+      "proposedBy": [
+        "claude-opus-5-5",
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:c5eeb022f14056899f78d0191b61e9f9a91b407e2ce1cf895fe4843e5894081e",
+      "kind": "remove",
+      "base": "rel:sha256:c5eeb022f14056899f78d0191b61e9f9a91b407e2ce1cf895fe4843e5894081e",
+      "reason": "redundant",
+      "note": "Dasselbe Begriffspaar trägt zusätzlich „entspricht weitgehend“; die Definitionen weichen im Geltungsbereich ab, daher ist „entspricht genau“ zu streng.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:7a45a835a8851c2484b996779744f46bdecfe3241d58a9001b27f3b73a585b90",
+      "kind": "change",
+      "base": "rel:sha256:7a45a835a8851c2484b996779744f46bdecfe3241d58a9001b27f3b73a585b90",
+      "proposal": {
+        "s": "concept:procedure.anhoerung__ROW_262",
+        "p": "close_match",
+        "o": "concept:ANHOERUNG_PARAGRAPH_24",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Beide Begriffe beschreiben dieselbe Anhörung nach § 24 SGB X.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:95fa126cdce96b41643df785c6b820bc7e1856c2a7d36470348f24b8b03b3a44",
+      "kind": "change",
+      "base": "rel:sha256:95fa126cdce96b41643df785c6b820bc7e1856c2a7d36470348f24b8b03b3a44",
+      "proposal": {
+        "s": "concept:CONCEPT_EKS_ABSCHLIESSENDE_ANGABEN",
+        "p": "evidence_for",
+        "o": "concept:DECISION_FINAL_SGB2_41A",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die abschließenden Angaben in der Anlage EKS belegen das Einkommen für die abschließende Entscheidung; sie lösen sie nicht aus.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:c66f41bfa67d1893316d5e271f46fca962a79b1fae4fd746edac7aee16577476",
+      "kind": "change",
+      "base": "rel:sha256:c66f41bfa67d1893316d5e271f46fca962a79b1fae4fd746edac7aee16577476",
+      "proposal": {
+        "s": "concept:CONCEPT_ANLAGE_EK",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_EK_BRUTTO",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die Anlage EK ist ein Formular, mit dem das Bruttoeinkommen angegeben und belegt wird.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:d0d7be7c9c9577eb5caa9ebb58e7cf30b6125508c5f829f92e4bd2808837871d",
+      "kind": "change",
+      "base": "rel:sha256:d0d7be7c9c9577eb5caa9ebb58e7cf30b6125508c5f829f92e4bd2808837871d",
+      "proposal": {
+        "s": "concept:CONCEPT_EKS_VORLAEUFIGE_ANGABEN",
+        "p": "evidence_for",
+        "o": "concept:DECISION_TEMPORARY_SGB2_41A",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die vorläufigen Angaben in der Anlage EKS belegen das voraussichtliche Einkommen für die vorläufige Entscheidung.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:d5bdc718e88ca91d26ca5723d0abf42747ce73767b5ead2cee791effc822cf3e",
+      "kind": "change",
+      "base": "rel:sha256:d5bdc718e88ca91d26ca5723d0abf42747ce73767b5ead2cee791effc822cf3e",
+      "proposal": {
+        "s": "concept:CONCEPT_ANLAGE_EK",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_SONSTIGE_EINNAHMEN",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die Anlage EK ist ein Formular, mit dem sonstige Einnahmen angegeben und belegt werden.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:e670f190e5bb0bc79928bd0854a97b527508b3383523c7a973c83986618f8af9",
+      "kind": "change",
+      "base": "rel:sha256:e670f190e5bb0bc79928bd0854a97b527508b3383523c7a973c83986618f8af9",
+      "proposal": {
+        "s": "concept:income.selfemployment.eks__ROW_274",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_BETRIEBSEINNAHMEN_EKS",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die Anlage EKS ist ein Formular, mit dem Betriebseinnahmen angegeben und belegt werden.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:eac3023ccc599ebc4bba6696aaf60913cc1a14d7a22254896c6b0e03324ec8f5",
+      "kind": "change",
+      "base": "rel:sha256:eac3023ccc599ebc4bba6696aaf60913cc1a14d7a22254896c6b0e03324ec8f5",
+      "proposal": {
+        "s": "concept:CONCEPT_ANLAGE_EK",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_EK_NETTO",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die Anlage EK ist ein Formular, mit dem das Nettoeinkommen angegeben und belegt wird.",
+      "proposedBy": [
+        "graph-studio",
+        "claude-opus-5-5"
+      ]
+    },
+    {
+      "key": "rel:sha256:15509ac21bed6648c63a7126f9b761fe6f9b60a31962faaf2fdd4eca0316bf19",
+      "kind": "norm",
+      "base": "rel:sha256:15509ac21bed6648c63a7126f9b761fe6f9b60a31962faaf2fdd4eca0316bf19",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+        "p": "governed_by",
+        "citation": "§ 37 Abs. 2 Satz 2 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:19e25ccbceae86527a911e738a6579965adacd6b4eca8949e31f80c5595ade56",
+      "kind": "norm",
+      "base": "rel:sha256:19e25ccbceae86527a911e738a6579965adacd6b4eca8949e31f80c5595ade56",
+      "proposal": {
+        "s": "concept:CONCEPT_WEITERBILDUNGSPRAEMIE",
+        "p": "governed_by",
+        "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:2ee3d2c5679c60c65874db76307e33c5c08bbe75f6b65d8f3f1eaeac0bf4aedc",
+      "kind": "norm",
+      "base": "rel:sha256:2ee3d2c5679c60c65874db76307e33c5c08bbe75f6b65d8f3f1eaeac0bf4aedc",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+        "p": "governed_by",
+        "citation": "§ 37 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:314562e4d58663bf7c6ecc40128d0e7aec8849ef83ceaaf0f7a0b5d6f8c7e3a5",
+      "kind": "norm",
+      "base": "rel:sha256:314562e4d58663bf7c6ecc40128d0e7aec8849ef83ceaaf0f7a0b5d6f8c7e3a5",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+        "p": "governed_by",
+        "citation": "§ 37 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:317f4e7b624abc11fe9a36d1d5b73316dee454cb4511d7e19049b75441e7d2e6",
+      "kind": "norm",
+      "base": "rel:sha256:317f4e7b624abc11fe9a36d1d5b73316dee454cb4511d7e19049b75441e7d2e6",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_WOHNGELD_MORATORIUM",
+        "p": "governed_by",
+        "citation": "§ 85 Satz 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:3c4722ec3f532576f6d09dfb0f91669cbcc8601980e3d8cf04dccc1e9a9ac8a4",
+      "kind": "norm",
+      "base": "rel:sha256:3c4722ec3f532576f6d09dfb0f91669cbcc8601980e3d8cf04dccc1e9a9ac8a4",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+        "p": "governed_by",
+        "citation": "§ 66 Abs. 1 Satz 1 SGG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:3c9b32ceff67a7a7f0737d072b3fef0868b3e375c7f23cc84c279d7e6a8936ab",
+      "kind": "norm",
+      "base": "rel:sha256:3c9b32ceff67a7a7f0737d072b3fef0868b3e375c7f23cc84c279d7e6a8936ab",
+      "proposal": {
+        "s": "concept:CONCEPT_WEITERBILDUNGSGELD_2023",
+        "p": "governed_by",
+        "citation": "§ 87a Abs. 2 Satz 1 SGB III",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:432d9674b822af1f03ba9ea035cfe6966ebcfab8f6b66cf0907ca7195f8c7ee3",
+      "kind": "norm",
+      "base": "rel:sha256:432d9674b822af1f03ba9ea035cfe6966ebcfab8f6b66cf0907ca7195f8c7ee3",
+      "proposal": {
+        "s": "concept:CONCEPT_BEZEICHNUNG_BEWEISMITTEL",
+        "p": "governed_by",
+        "citation": "§ 60 Abs. 1 Satz 1 Nr. 3 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:43530c159397c1a3e605e8a1e2e53f677a7405ec66afc0c0c5763011239898f8",
+      "kind": "norm",
+      "base": "rel:sha256:43530c159397c1a3e605e8a1e2e53f677a7405ec66afc0c0c5763011239898f8",
+      "proposal": {
+        "s": "concept:CONCEPT_AKTIVIERUNGS_UND_VERMITTLUNGSGUTSCHEIN_AVGS",
+        "p": "governed_by",
+        "citation": "§ 45 Abs. 4 Satz 1 SGB III",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:4559001eaa377e564d39b581436f1b2f2b662059cdfa0eeb771d77e8894968c8",
+      "kind": "norm",
+      "base": "rel:sha256:4559001eaa377e564d39b581436f1b2f2b662059cdfa0eeb771d77e8894968c8",
+      "proposal": {
+        "s": "concept:CONCEPT_AUSKUNFTSVERWEIGERUNG",
+        "p": "governed_by",
+        "citation": "§ 65 Abs. 3 Satz 1 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:64f7898bd8f550ec1369a841cc951650254f3dd871b966b2bcc4294b1f89b3b9",
+      "kind": "norm",
+      "base": "rel:sha256:64f7898bd8f550ec1369a841cc951650254f3dd871b966b2bcc4294b1f89b3b9",
+      "proposal": {
+        "s": "concept:CONCEPT_BETRIEBSEINNAHMEN_EKS",
+        "p": "governed_by",
+        "citation": "§ 3 Abs. 1 Satz 2 GrusiGV",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:680725fbf09f9a102f3592001e8368b5fe0d5e767daf48c23b94c3d836ed51ca",
+      "kind": "norm",
+      "base": "rel:sha256:680725fbf09f9a102f3592001e8368b5fe0d5e767daf48c23b94c3d836ed51ca",
+      "proposal": {
+        "s": "concept:DECISION_FICTION_SGB2_41A",
+        "p": "governed_by",
+        "citation": "§ 41a Abs. 5 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:6de96d9d7e97c4b97ebca31e7306ae7b111c5c04199281b02dc00c2f5775e19e",
+      "kind": "norm",
+      "base": "rel:sha256:6de96d9d7e97c4b97ebca31e7306ae7b111c5c04199281b02dc00c2f5775e19e",
+      "proposal": {
+        "s": "concept:CONCEPT_AKTIVIERUNGS_UND_VERMITTLUNGSGUTSCHEIN_AVGS",
+        "p": "governed_by",
+        "citation": "§ 45 Abs. 4 Satz 1 SGB III",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:7265b52e368406ab5d38e0bd6a245df921b2b5bef2ff784683921cb657357fa1",
+      "kind": "norm",
+      "base": "rel:sha256:7265b52e368406ab5d38e0bd6a245df921b2b5bef2ff784683921cb657357fa1",
+      "proposal": {
+        "s": "concept:CONCEPT_EK_BRUTTO",
+        "p": "governed_by",
+        "citation": "§ 11b Abs. 2 Satz 2 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:728db15cd71921b626b1bb5cdc23ef01e4b095b5d5ac84706b27c426fad9d081",
+      "kind": "norm",
+      "base": "rel:sha256:728db15cd71921b626b1bb5cdc23ef01e4b095b5d5ac84706b27c426fad9d081",
+      "proposal": {
+        "s": "concept:CONCEPT_EKS_ABSCHLIESSENDE_ANGABEN",
+        "p": "governed_by",
+        "citation": "§ 41a Abs. 3 Satz 2 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:72d9e62e6d2c851727055478bbd492661e94a6bbbd30fa0fdde4a860fd0997ae",
+      "kind": "norm",
+      "base": "rel:sha256:72d9e62e6d2c851727055478bbd492661e94a6bbbd30fa0fdde4a860fd0997ae",
+      "proposal": {
+        "s": "concept:CONCEPT_HEIZUNG_HAUSHALTS_ODER_PFLEGEHILFE",
+        "p": "governed_by",
+        "citation": "§ 64b Abs. 1 Satz 1 SGB XII",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:7583d9ed66ed4e6bde59b4d3774db1730e11c764ae7a174e9934a6fc3ecc0474",
+      "kind": "norm",
+      "base": "rel:sha256:7583d9ed66ed4e6bde59b4d3774db1730e11c764ae7a174e9934a6fc3ecc0474",
+      "proposal": {
+        "s": "concept:CONCEPT_BETRIEBSAUSGABEN_EKS",
+        "p": "governed_by",
+        "citation": "§ 3 Abs. 2 Satz 1 GrusiGV",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:84e94c04e8d348352fc5310641c9d1fb8958bad1929e46ac50797158ad00d232",
+      "kind": "norm",
+      "base": "rel:sha256:84e94c04e8d348352fc5310641c9d1fb8958bad1929e46ac50797158ad00d232",
+      "proposal": {
+        "s": "concept:ANLAGE_KDU",
+        "p": "governed_by",
+        "citation": "§ 60 Abs. 2 Satz 1 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:878cbf81d30455507e1124553b1a4644bf2f53b710d7c4e8ebb2bccfb7a34e06",
+      "kind": "norm",
+      "base": "rel:sha256:878cbf81d30455507e1124553b1a4644bf2f53b710d7c4e8ebb2bccfb7a34e06",
+      "proposal": {
+        "s": "concept:CONCEPT_MITWIRKUNGSPFLICHTEN",
+        "p": "governed_by",
+        "citation": "§ 60 Abs. 1 Satz 1 Nr. 2 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:87e65e9a23a73f2a1f88e73007ababc52f680667c8621db58cea8041d90812f2",
+      "kind": "norm",
+      "base": "rel:sha256:87e65e9a23a73f2a1f88e73007ababc52f680667c8621db58cea8041d90812f2",
+      "proposal": {
+        "s": "concept:CONCEPT_BILDUNGSGUTSCHEIN_ISSUANCE",
+        "p": "governed_by",
+        "citation": "§ 81 Abs. 4 Satz 1 SGB III",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:8814b119e14aa2e02f934b9f7e1195fad04f51f3eef20000888a046fd2ca5e4e",
+      "kind": "norm",
+      "base": "rel:sha256:8814b119e14aa2e02f934b9f7e1195fad04f51f3eef20000888a046fd2ca5e4e",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_AUSNAHME_VORRANG_ALTERSRENTE_HIST",
+        "p": "governed_by",
+        "citation": "§ 12a Satz 3 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:9d27285ee298d9e2a1d205667f60c2b2378ee4d28d5af498fa80f80eedc3f51f",
+      "kind": "norm",
+      "base": "rel:sha256:9d27285ee298d9e2a1d205667f60c2b2378ee4d28d5af498fa80f80eedc3f51f",
+      "proposal": {
+        "s": "concept:VERMITTLUNGSBUDGET",
+        "p": "governed_by",
+        "citation": "§ 44 Abs. 1 Satz 1 SGB III",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:9d67928cc70a0fb4fe0c0ec87e791b5544ce58dd0edc1ed1f3081a108c2c3e27",
+      "kind": "norm",
+      "base": "rel:sha256:9d67928cc70a0fb4fe0c0ec87e791b5544ce58dd0edc1ed1f3081a108c2c3e27",
+      "proposal": {
+        "s": "concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS",
+        "p": "governed_by",
+        "citation": "§ 37 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:a35e8dd077fcbfbc4acadecc2f0f7e0b573eb11d07948c59fdae1a97e3fa2958",
+      "kind": "norm",
+      "base": "rel:sha256:a35e8dd077fcbfbc4acadecc2f0f7e0b573eb11d07948c59fdae1a97e3fa2958",
+      "proposal": {
+        "s": "concept:CONCEPT_WEITERBILDUNG_NOTWENDIGKEIT",
+        "p": "governed_by",
+        "citation": "§ 81 Abs. 1 Satz 1 SGB III",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:af9860b48f9492b54b61fe4dfd26a906e4b73e0e4994ee22376eb3e4486e7987",
+      "kind": "norm",
+      "base": "rel:sha256:af9860b48f9492b54b61fe4dfd26a906e4b73e0e4994ee22376eb3e4486e7987",
+      "proposal": {
+        "s": "concept:CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
+        "p": "governed_by",
+        "citation": "§ 60 Abs. 1 Satz 1 Nr. 1 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:b04d7984fed1ccc4c547956b9765e84b2ebbcd2b7579c082d2e2dd2dfd6cf956",
+      "kind": "norm",
+      "base": "rel:sha256:b04d7984fed1ccc4c547956b9765e84b2ebbcd2b7579c082d2e2dd2dfd6cf956",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KONTOAUSZUGSPFLICHT",
+        "p": "governed_by",
+        "citation": "§ 60 Abs. 1 Satz 1 Nr. 3 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:bcba0930b140597da6968ba9e4dc57ba075bb78223cf51788f0ce1fe010957c5",
+      "kind": "norm",
+      "base": "rel:sha256:bcba0930b140597da6968ba9e4dc57ba075bb78223cf51788f0ce1fe010957c5",
+      "proposal": {
+        "s": "concept:CONCEPT_ABLEHNUNGSBESCHEID",
+        "p": "governed_by",
+        "citation": "§ 31 Satz 1 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:c5747f78e52d066b2372553c7083ffeca713579468c35610c308f654f804102b",
+      "kind": "norm",
+      "base": "rel:sha256:c5747f78e52d066b2372553c7083ffeca713579468c35610c308f654f804102b",
+      "proposal": {
+        "s": "concept:CONCEPT_HEIZUNG_HAUSHALTS_ODER_PFLEGEHILFE",
+        "p": "governed_by",
+        "citation": "§ 36 Abs. 1 Satz 1 SGB XI",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:d295c09877f590e2a519b318dc3ce90abba9c9b5c004d6fac2de2bd554ede15d",
+      "kind": "norm",
+      "base": "rel:sha256:d295c09877f590e2a519b318dc3ce90abba9c9b5c004d6fac2de2bd554ede15d",
+      "proposal": {
+        "s": "concept:CONCEPT_EINKOMMEN",
+        "p": "governed_by",
+        "citation": "§ 11 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:d36024acb4906a770fe10653732e5e2af147e98fb6140f0a9f348582bd97b524",
+      "kind": "norm",
+      "base": "rel:sha256:d36024acb4906a770fe10653732e5e2af147e98fb6140f0a9f348582bd97b524",
+      "proposal": {
+        "s": "concept:CONCEPT_HEIZUNG_HAUSHALTS_ODER_PFLEGEHILFE",
+        "p": "governed_by",
+        "citation": "§ 14 Abs. 3 Satz 1 SGB XI",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:d82e4913a8b7578f9fbb307824bc6d7642cc517495a2a06c010d21d458c0b1a9",
+      "kind": "norm",
+      "base": "rel:sha256:d82e4913a8b7578f9fbb307824bc6d7642cc517495a2a06c010d21d458c0b1a9",
+      "proposal": {
+        "s": "concept:CONCEPT_ANLAGE_VM",
+        "p": "governed_by",
+        "citation": "§ 60 Abs. 2 Satz 1 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:dc6f499f7534464faaa8957bec0aad134fa9279b73a12d0d69ac04e15ff925ca",
+      "kind": "norm",
+      "base": "rel:sha256:dc6f499f7534464faaa8957bec0aad134fa9279b73a12d0d69ac04e15ff925ca",
+      "proposal": {
+        "s": "concept:CONCEPT_EKS_VORLAEUFIGE_ANGABEN",
+        "p": "governed_by",
+        "citation": "§ 41a Abs. 2 Satz 3 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:fbb05ea881defde5b9381ba8541e34a5adaf0827604378747bcd01fc8e26d427",
+      "kind": "norm",
+      "base": "rel:sha256:fbb05ea881defde5b9381ba8541e34a5adaf0827604378747bcd01fc8e26d427",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+        "p": "governed_by",
+        "citation": "§ 50 Abs. 3 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102|governed_by|sgb10_107",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102",
+        "p": "governed_by",
+        "citation": "§ 107 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:APPEAL_REVIEWDOC_SGB2_41A|governed_by|sgb10_44",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:APPEAL_REVIEWDOC_SGB2_41A",
+        "p": "governed_by",
+        "citation": "§ 44 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG|governed_by|sgb2_56",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG",
+        "p": "governed_by",
+        "citation": "§ 56 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS|governed_by|sgb10_39",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS",
+        "p": "governed_by",
+        "citation": "§ 39 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_BEWILLIGUNGSZEITRAUM|governed_by|sgb2_41",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_BEWILLIGUNGSZEITRAUM",
+        "p": "governed_by",
+        "citation": "§ 41 Abs. 3 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_BG_NUMMER|governed_by|sgb2_51a",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_BG_NUMMER",
+        "p": "governed_by",
+        "citation": "§ 51a SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_KUNDENNUMMER|governed_by|sgb2_51a",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_KUNDENNUMMER",
+        "p": "governed_by",
+        "citation": "§ 51a SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_KUNDIN_ODER_KUNDE|governed_by|sgb2_51a",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_KUNDIN_ODER_KUNDE",
+        "p": "governed_by",
+        "citation": "§ 51a SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_LOSS_OF_BENEFIT_CLAIM|governed_by|sgb2_7b",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_LOSS_OF_BENEFIT_CLAIM",
+        "p": "governed_by",
+        "citation": "§ 7b Abs. 2 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-08-08"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_REGELBEDARF|governed_by|sgb2_20",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_REGELBEDARF",
+        "p": "governed_by",
+        "citation": "§ 20 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44|governed_by|sgb10_44",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+        "p": "governed_by",
+        "citation": "§ 44 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC|governed_by|sgb10_12",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+        "p": "governed_by",
+        "citation": "§ 12 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_WEITERBEWILLIGUNG|governed_by|sgb2_41",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_WEITERBEWILLIGUNG",
+        "p": "governed_by",
+        "citation": "§ 41 Abs. 3 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|governed_by|sgb10_31",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+        "p": "governed_by",
+        "citation": "§ 31 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE|governed_by|sgb10_48",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE",
+        "p": "governed_by",
+        "citation": "§ 48 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:DEC_GRANT_FINAL_SGBII_41|governed_by|sgb2_41",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:DEC_GRANT_FINAL_SGBII_41",
+        "p": "governed_by",
+        "citation": "§ 41 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:DEC_OBJECTION_RES_SGG_85|governed_by|sgg_85",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:DEC_OBJECTION_RES_SGG_85",
+        "p": "governed_by",
+        "citation": "§ 85 Abs. 2 SGG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:HILFEBEDUERFTIGKEIT|governed_by|sgb2_9",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:HILFEBEDUERFTIGKEIT",
+        "p": "governed_by",
+        "citation": "§ 9 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS|governed_by|sgb10_48",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+        "p": "governed_by",
+        "citation": "§ 48 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2023-01-01",
+          "until": "2026-06-30"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:MELDEVERSAEMNIS|governed_by|sgb2_32_1s1",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:MELDEVERSAEMNIS",
+        "p": "governed_by",
+        "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA|governed_by|sgb10_50",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+        "p": "governed_by",
+        "citation": "§ 50 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA|governed_by|sgb10_50",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA",
+        "p": "governed_by",
+        "citation": "§ 50 Abs. 2 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:SGB10_P50_ABS3_FESTSETZUNG_VA|governed_by|sgb10_50",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+        "p": "governed_by",
+        "citation": "§ 50 Abs. 3 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:SGB10_P50_ABS4_VERJAEHRUNG|governed_by|sgb10_50",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SGB10_P50_ABS4_VERJAEHRUNG",
+        "p": "governed_by",
+        "citation": "§ 50 Abs. 4 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:SONDERREGELUNG_330_SGB_III|governed_by|sgb3_330",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SONDERREGELUNG_330_SGB_III",
+        "p": "governed_by",
+        "citation": "§ 330 Abs. 2 SGB III",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:SONDERREGELUNG_330_SGB_III|governed_by|sgb10_45",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SONDERREGELUNG_330_SGB_III",
+        "p": "governed_by",
+        "citation": "§ 45 Abs. 2 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KD_MAX_LIMIT|exception_to|CONCEPT_SGB2_KD_GRACE_PERIOD",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_MAX_LIMIT",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_KD_GRACE_PERIOD",
+        "citation": "§ 22 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KD_HARDSHIP|exception_to|CONCEPT_SGB2_KD_MAX_LIMIT",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_HARDSHIP",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_SGB2_KD_MAX_LIMIT",
+        "citation": "§ 22 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:PFLICHTVERLETZUNG_SGB2|triggers|DEC_SANCTION_BREACH_SGBII_31",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:PFLICHTVERLETZUNG_SGB2",
+        "p": "triggers",
+        "o": "concept:DEC_SANCTION_BREACH_SGBII_31",
+        "citation": "§ 31a Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:WICHTIGER_GRUND__ROW_128|exception_to|DEC_SANCTION_BREACH_SGBII_31",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:WICHTIGER_GRUND__ROW_128",
+        "p": "exception_to",
+        "o": "concept:DEC_SANCTION_BREACH_SGBII_31",
+        "citation": "§ 31 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_AUSKUNFTSVERWEIGERUNG|exception_to|CONCEPT_ANGABE_TATSACHEN",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_AUSKUNFTSVERWEIGERUNG",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_ANGABE_TATSACHEN",
+        "citation": "§ 65 Abs. 3 SGB I",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:PFLICHTVERLETZUNG_SGB2|broader_than|PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:PFLICHTVERLETZUNG_SGB2",
+        "p": "broader_than",
+        "o": "concept:PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120",
+        "citation": "§ 31 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:MELDEVERSAEMNIS|broader_than|MELDEVERSAEMNIS_ERSTES",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:MELDEVERSAEMNIS",
+        "p": "broader_than",
+        "o": "concept:MELDEVERSAEMNIS_ERSTES",
+        "citation": "§ 32 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|DEC_SANCTION_BREACH_SGBII_31",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+        "p": "broader_than",
+        "o": "concept:DEC_SANCTION_BREACH_SGBII_31",
+        "citation": "§ 31 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|KDU_BESCHEID_KUERZUNG",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+        "p": "broader_than",
+        "o": "concept:KDU_BESCHEID_KUERZUNG",
+        "citation": "§ 31 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+        "citation": "§ 44 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:KDU_WIDERSPRUCH|requires|KDU_BESCHEID_KUERZUNG",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:KDU_WIDERSPRUCH",
+        "p": "requires",
+        "o": "concept:KDU_BESCHEID_KUERZUNG",
+        "citation": "§ 78 Abs. 1 SGG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_BETRIEBSKOSTEN_NACHFORDORDERUNG|part_of|KDU_001",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_BETRIEBSKOSTEN_NACHFORDORDERUNG",
+        "p": "part_of",
+        "o": "concept:KDU_001",
+        "citation": "§ 22 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2021-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:EIGENTUMSKOSTEN_ANMELDUNG|evidence_for|KDU_001",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:EIGENTUMSKOSTEN_ANMELDUNG",
+        "p": "evidence_for",
+        "o": "concept:KDU_001",
+        "citation": "§ 22 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:ENERGIE_WARMWASSER_ANGABEN|evidence_for|KDU_001",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:ENERGIE_WARMWASSER_ANGABEN",
+        "p": "evidence_for",
+        "o": "concept:KDU_001",
+        "citation": "§ 22 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-10-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:DIREKTUEBERWEISUNG_VERMIETER|requires|KDU_001",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:DIREKTUEBERWEISUNG_VERMIETER",
+        "p": "requires",
+        "o": "concept:KDU_001",
+        "citation": "§ 22 Abs. 7 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-10-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:KLAGE_ELTERNGELD_ANRECHNUNG|requires|WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:KLAGE_ELTERNGELD_ANRECHNUNG",
+        "p": "requires",
+        "o": "concept:WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+        "citation": "§ 78 Abs. 1 SGG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_ANTRAG|broader_than|CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_ANTRAG",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+        "citation": "§ 37 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_SGB1_VORSCHUSS|requires|CONCEPT_SGB2_ANTRAG",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB1_VORSCHUSS",
+        "p": "requires",
+        "o": "concept:CONCEPT_SGB2_ANTRAG",
+        "citation": "§ 42 Abs. 1 SGB I",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG|evidence_for|WICHTIGER_GRUND__ROW_217",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG",
+        "p": "evidence_for",
+        "o": "concept:WICHTIGER_GRUND__ROW_217",
+        "citation": "§ 56 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_RE_PRUEFAERZTLICHE_STELLUNGNAHME|evidence_for|CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_PRUEFAERZTLICHE_STELLUNGNAHME",
+        "p": "evidence_for",
+        "o": "concept:CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+        "citation": "§ 43 Abs. 2 SGB VI",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2001-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_VERSAGUNG_ENTZIEHUNG|requires|CONCEPT_ANGABE_TATSACHEN",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_VERSAGUNG_ENTZIEHUNG",
+        "p": "requires",
+        "o": "concept:CONCEPT_ANGABE_TATSACHEN",
+        "citation": "§ 66 Abs. 1 SGB I",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10|triggers|CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10",
+        "p": "triggers",
+        "o": "concept:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+        "citation": "§ 44 Abs. 1 SGB X",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "neu:KDU_001|requires|HILFEBEDUERFTIGKEIT",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:KDU_001",
+        "p": "requires",
+        "o": "concept:HILFEBEDUERFTIGKEIT",
+        "citation": "§ 9 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "note": null,
+      "proposedBy": [
+        "graph-studio"
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "key": "rel:sha256:6889f9dc534d31fd86e46de3aeebcd8184ff698f16ba202157539dfadc5a500d",
+      "kind": "declined",
+      "base": "rel:sha256:6889f9dc534d31fd86e46de3aeebcd8184ff698f16ba202157539dfadc5a500d",
+      "studioAction": "change_norm",
+      "note": "Die Definition nennt den altersabhängigen Freibetrag nach § 12 Abs. 2 SGB II; die bisherige Zuordnung bleibt.",
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:b29f702479b32bfc6ffcc2927c30f030ccf809c72762913a5349c3c37a7676cd",
+      "kind": "declined",
+      "base": "rel:sha256:b29f702479b32bfc6ffcc2927c30f030ccf809c72762913a5349c3c37a7676cd",
+      "studioAction": "change_norm",
+      "note": "§ 35 SGB X verlangt die Begründung einer Ermessensentscheidung, auf die die Definition ausdrücklich eingeht; die Zuordnung zu § 39 SGB I besteht bereits.",
+      "proposedBy": [
+        "graph-studio"
+      ]
+    },
+    {
+      "key": "rel:sha256:64833dfec683bc40b0815102586a1c9ae76237cebf75184a4060e7f41349f2b4",
+      "kind": "declined",
+      "base": "rel:sha256:64833dfec683bc40b0815102586a1c9ae76237cebf75184a4060e7f41349f2b4",
+      "studioAction": "restrict_scope",
+      "note": "Zeitliche Unstimmigkeit nach § 65a SGB II; der vorgeschlagene Zeitraum löst sie nicht. Offen für fachliche Prüfung.",
+      "proposedBy": [
+        "graph-studio"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "key": "neu:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102|governed_by|sgb10_107",
+      "case": "F004",
+      "choice": "vorschlag",
+      "fundstelle": "§ 107 Abs. 1 SGB X",
+      "fragment": "gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt",
+      "note": "Die Erfüllungsfiktion, auf der der Begriff beruht, steht in § 107 Abs. 1 SGB X, und die Datierung passt zur Geltung des Begriffs.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:APPEAL_REVIEWDOC_SGB2_41A|governed_by|sgb10_44",
+      "case": "F086",
+      "choice": "vorschlag",
+      "fundstelle": "§ 44 Abs. 1 SGB X",
+      "fragment": "ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen",
+      "note": "Der Begriff umfasst ausdrücklich den Überprüfungsantrag nach § 44 SGB X gegen bestandskräftige Bescheide, sodass die Norm ihn mitregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG|evidence_for|WICHTIGER_GRUND__ROW_217",
+      "case": "F112",
+      "choice": "vorschlag",
+      "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+      "fragment": "Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.",
+      "note": "Der wichtige Grund ist nachzuweisen, und eine Arbeitsunfähigkeitsbescheinigung ist ein mögliches Beweismittel dafür.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:ARBEITSUNFAEHIGKEITSBESCHEINIGUNG|governed_by|sgb2_56",
+      "case": "F111",
+      "choice": "vorschlag",
+      "fundstelle": "§ 56 Abs. 1 Satz 1 Nr. 2 SGB II",
+      "fragment": "eine ärztliche Bescheinigung über die Arbeitsunfähigkeit und deren voraussichtliche Dauer vorzulegen",
+      "note": "Die Vorlage der ärztlichen Arbeitsunfähigkeitsbescheinigung ist in § 56 Abs. 1 SGB II geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_AUSKUNFTSVERWEIGERUNG|exception_to|CONCEPT_ANGABE_TATSACHEN",
+      "case": "F127",
+      "choice": "vorschlag",
+      "fundstelle": "§ 65 Abs. 3 SGB I",
+      "fragment": "die Gefahr zuziehen würde, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden, können verweigert werden",
+      "note": "Das Verweigerungsrecht begrenzt die Pflicht zur Angabe von Tatsachen und ist damit eine Ausnahme zu ihr.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS|governed_by|sgb10_39",
+      "case": "F072",
+      "choice": "vorschlag",
+      "fundstelle": "§ 39 Abs. 1 SGB X",
+      "fragment": "in dem Zeitpunkt wirksam, in dem er ihm bekannt gegeben wird",
+      "note": "§ 39 Abs. 1 regelt die Wirksamkeit durch Bekanntgabe, die die Definition ausdrücklich nennt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:CONCEPT_BETRIEBSKOSTEN_NACHFORDORDERUNG|part_of|KDU_001",
+      "case": "F022",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt",
+      "note": "Eine Betriebskostennachforderung gehört im Monat ihrer Fälligkeit zu den tatsächlichen Aufwendungen für die Unterkunft und ist damit Teil davon.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:CONCEPT_BEWILLIGUNGSZEITRAUM|governed_by|sgb2_41",
+      "case": "F074",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41 Abs. 3 SGB II",
+      "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden (Bewilligungszeitraum).",
+      "note": "§ 41 Abs. 3 definiert den Bewilligungszeitraum ausdrücklich.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:CONCEPT_BG_NUMMER|governed_by|sgb2_51a",
+      "case": "F108",
+      "choice": "vorschlag",
+      "fundstelle": "§ 51a Satz 6 SGB II",
+      "fragment": "Diese Regelungen gelten entsprechend auch für Bedarfsgemeinschaften.",
+      "note": "Die Nummer der Bedarfsgemeinschaft ist über die entsprechende Anwendung in § 51a SGB II geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_KUNDENNUMMER|governed_by|sgb2_51a",
+      "case": "F109",
+      "choice": "vorschlag",
+      "fundstelle": "§ 51a Satz 1 SGB II",
+      "fragment": "eine eindeutige, von der Bundesagentur oder im Auftrag der Bundesagentur von den zugelassenen kommunalen Trägern vergebene Kundennummer zugeteilt",
+      "note": "Die Kundennummer ist unmittelbar in § 51a SGB II geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_KUNDIN_ODER_KUNDE|governed_by|sgb2_51a",
+      "case": "F110",
+      "choice": "offen",
+      "fundstelle": "§ 51a SGB II",
+      "fragment": "",
+      "note": "§ 51a SGB II regelt nur die Kundennummer, nicht den Begriff der Kundin oder des Kunden selbst; ob die mittelbare Regelung eine Kante trägt, ist zweifelhaft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_LOSS_OF_BENEFIT_CLAIM|governed_by|sgb2_7b",
+      "case": "F142",
+      "choice": "vorschlag",
+      "fundstelle": "§ 7b Abs. 2 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte, die nicht erreichbar sind, erhalten nur dann Leistungen, wenn für den Aufenthalt außerhalb des näheren Bereichs ein wichtiger Grund vorliegt",
+      "note": "§ 7b Abs. 2 SGB II regelt den Leistungsausschluss bei ungenehmigter Abwesenheit, die Verbindung ist daher zutreffend.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:CONCEPT_REGELBEDARF|governed_by|sgb2_20",
+      "case": "F019",
+      "choice": "vorschlag",
+      "fundstelle": "§ 20 Abs. 1 SGB II",
+      "fragment": "Der Regelbedarf zur Sicherung des Lebensunterhalts umfasst insbesondere Ernährung, Kleidung, Körperpflege, Hausrat",
+      "note": "Der Regelbedarf ist in § 20 Abs. 1 SGB II geregelt, sodass die Verbindung nicht entfallen darf.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:CONCEPT_RE_PRUEFAERZTLICHE_STELLUNGNAHME|evidence_for|CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+      "case": "F085",
+      "choice": "vorschlag",
+      "fundstelle": "§ 43 Abs. 2 Satz 2 SGB VI",
+      "fragment": "Voll erwerbsgemindert sind Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit außerstande sind",
+      "note": "Die prüfärztliche Stellungnahme ist ein Beweismittel für die medizinische Voraussetzung der vollen Erwerbsminderung und kann diese daher belegen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44|governed_by|sgb10_44",
+      "case": "F087",
+      "choice": "vorschlag",
+      "fundstelle": "§ 44 Abs. 1 SGB X",
+      "fragment": "ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen",
+      "note": "Der Rücknahme- bzw. Zugunstenbescheid ist unmittelbar in § 44 Abs. 1 SGB X geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_SGB1_VORSCHUSS|requires|CONCEPT_SGB2_ANTRAG",
+      "case": "F084",
+      "choice": "bisher",
+      "fundstelle": "§ 42 Abs. 1 SGB I",
+      "fragment": "Besteht ein Anspruch auf Geldleistungen dem Grunde nach und ist zur Feststellung seiner Höhe voraussichtlich längere Zeit erforderlich",
+      "note": "Der allgemeine Vorschuss nach § 42 SGB I gilt für alle Geldleistungen und setzt einen Anspruch dem Grunde nach voraus, nicht speziell einen SGB-II-Antrag auf Lebensunterhalt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_ANTRAG|broader_than|CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+      "case": "F067",
+      "choice": "vorschlag",
+      "fundstelle": "§ 37 Abs. 1 SGB II",
+      "fragment": "Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.",
+      "note": "Der Antrag auf laufende Leistungen ist eine Unterart des Antrags auf Leistungen zur Sicherung des Lebensunterhalts, der auch gesondert zu beantragende einmalige Leistungen umfasst.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KD_HARDSHIP|exception_to|CONCEPT_SGB2_KD_MAX_LIMIT",
+      "case": "F021",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 Satz 7 SGB II",
+      "fragment": "In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind",
+      "note": "Satz 7 erlaubt im Einzelfall höhere Aufwendungen als die Grenze beim Eineinhalbfachen und ist damit eine Ausnahme zu ihr.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_KD_MAX_LIMIT|exception_to|CONCEPT_SGB2_KD_GRACE_PERIOD",
+      "case": "F020",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 Satz 6 SGB II",
+      "fragment": "Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt",
+      "note": "Die Grenze beim Eineinhalbfachen gilt abweichend von der Anerkennung der tatsächlichen Kosten in der Karenzzeit und ist damit eine Ausnahme zu ihr.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC|governed_by|sgb10_12",
+      "case": "F013",
+      "choice": "vorschlag",
+      "fundstelle": "§ 12 Abs. 1 SGB X",
+      "fragment": "Beteiligte sind 1. Antragsteller und Antragsgegner, 2. diejenigen, an die die Behörde den Verwaltungsakt richten will",
+      "note": "Die Stellung des Jobcenters als Beteiligter im Verwaltungsverfahren, etwa als Antragsteller, bestimmt sich nach § 12 Abs. 1 SGB X, wie es auch die Definition angibt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10|triggers|CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "case": "F089",
+      "choice": "vorschlag",
+      "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen",
+      "note": "Ein Überprüfungsantrag des Jobcenters beim anderen Träger kann dort einen Rücknahmebescheid nach § 44 SGB X auslösen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_SGB2_WEITERBEWILLIGUNG|governed_by|sgb2_41",
+      "case": "F075",
+      "choice": "offen",
+      "fundstelle": "§ 41 Abs. 3 SGB II",
+      "fragment": "",
+      "note": "§ 41 Abs. 3 regelt nur den Bewilligungszeitraum und nicht den Antrag selbst; ob die Kante deshalb falsch oder nur ungenau ist, bleibt zweifelhaft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:CONCEPT_VERSAGUNG_ENTZIEHUNG|requires|CONCEPT_ANGABE_TATSACHEN",
+      "case": "F132",
+      "choice": "bisher",
+      "fundstelle": "§ 66 Abs. 1 SGB I",
+      "fragment": "seinen Mitwirkungspflichten nach § 60 Absatz 1, den §§ 61, 62 und 65 nicht nach",
+      "note": "Eine Versagung kann auch auf §§ 61, 62 SGB I beruhen, sodass sie nicht zwingend die Pflicht zur Angabe von Tatsachen voraussetzt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+      "case": "F088",
+      "choice": "vorschlag",
+      "fundstelle": "§ 44 Abs. 1 SGB X",
+      "fragment": "ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen",
+      "note": "Der Rücknahmebescheid ist selbst ein Verwaltungsakt, also eine Unterart des Verwaltungsakts.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|DEC_SANCTION_BREACH_SGBII_31",
+      "case": "F043",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt",
+      "note": "Die Minderung wird durch einen feststellenden Verwaltungsakt verfügt und ist als belastender Verwaltungsakt definiert, also eine Art Verwaltungsakt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|broader_than|KDU_BESCHEID_KUERZUNG",
+      "case": "F044",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31 SGB X",
+      "fragment": "Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme",
+      "note": "Der Kürzungsbescheid ist nach seiner Definition eine behördliche Entscheidung im Einzelfall und damit ein Verwaltungsakt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:CONCEPT_VERWALTUNGSAKT_BESCHEID|governed_by|sgb10_31",
+      "case": "F042",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31 SGB X",
+      "fragment": "Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalles",
+      "note": "§ 31 SGB X definiert den Verwaltungsakt; die Normverweisung ist richtig.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE|governed_by|sgb10_48",
+      "case": "F096",
+      "choice": "vorschlag",
+      "fundstelle": "§ 48 Abs. 1 SGB X",
+      "fragment": "eine wesentliche Änderung eintritt, ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben",
+      "note": "Die wesentliche Änderung der Verhältnisse ist Tatbestandsmerkmal des § 48 Abs. 1 SGB X.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:DEC_GRANT_FINAL_SGBII_41|governed_by|sgb2_41",
+      "case": "F077",
+      "choice": "offen",
+      "fundstelle": "§ 41 SGB II",
+      "fragment": "",
+      "note": "§ 41 regelt Bewilligungszeitraum und Berechnung, aber nicht die abschließende Bewilligung als solche (§ 41a Abs. 3); die Kante ist weder klar richtig noch klar falsch.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:DEC_OBJECTION_RES_SGG_85|governed_by|sgg_85",
+      "case": "F145",
+      "choice": "vorschlag",
+      "fundstelle": "§ 85 Abs. 2 SGG",
+      "fragment": "Wird dem Widerspruch nicht abgeholfen, so erläßt den Widerspruchsbescheid",
+      "note": "§ 85 Abs. 2 SGG regelt Erlass und Zuständigkeit für den Widerspruchsbescheid, die Verbindung ist daher zutreffend.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:DIREKTUEBERWEISUNG_VERMIETER|requires|KDU_001",
+      "case": "F028",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 7 SGB II",
+      "fragment": "Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter",
+      "note": "Die Direktzahlung auf Antrag setzt voraus, dass Leistungen für Unterkunft und Heizung erbracht werden.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:EIGENTUMSKOSTEN_ANMELDUNG|evidence_for|KDU_001",
+      "case": "F023",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt",
+      "note": "Die Angaben zu den Kosten eines Eigenheims belegen die tatsächlichen Aufwendungen für Unterkunft und Heizung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:ENERGIE_WARMWASSER_ANGABEN|evidence_for|KDU_001",
+      "case": "F024",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt",
+      "note": "Die Angaben zu Heizungsart und Warmwassererzeugung dienen dem Nachweis der Heizkosten und der zentralen Warmwasserkosten, und die Datierung passt zur Geltung des Begriffs.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "neu:HILFEBEDUERFTIGKEIT|governed_by|sgb2_9",
+      "case": "F153",
+      "choice": "vorschlag",
+      "fundstelle": "§ 9 Abs. 1 SGB II",
+      "fragment": "Hilfebedürftig ist, wer seinen Lebensunterhalt nicht oder nicht ausreichend aus dem zu berücksichtigenden Einkommen oder Vermögen sichern kann",
+      "note": "Die Hilfebedürftigkeit ist in § 9 Abs. 1 SGB II definiert, die Verbindung ist daher zutreffend.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:KDU_001|requires|HILFEBEDUERFTIGKEIT",
+      "case": "F154",
+      "choice": "vorschlag",
+      "fundstelle": "§ 9 Abs. 1 SGB II",
+      "fragment": "Hilfebedürftig ist, wer seinen Lebensunterhalt nicht oder nicht ausreichend aus dem zu berücksichtigenden Einkommen oder Vermögen sichern kann",
+      "note": "KdU-Leistungen nach dem SGB II setzen Hilfebedürftigkeit voraus (§ 7 Abs. 1 Satz 1 Nr. 3 SGB II), sodass die Verbindung zutreffend ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:KDU_WIDERSPRUCH|requires|KDU_BESCHEID_KUERZUNG",
+      "case": "F140",
+      "choice": "vorschlag",
+      "fundstelle": "§ 78 Abs. 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+      "note": "Ein Widerspruch gegen eine KdU-Kürzung ist ohne den angefochtenen Kürzungsbescheid nicht denkbar.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:KLAGE_ELTERNGELD_ANRECHNUNG|requires|WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+      "case": "F141",
+      "choice": "vorschlag",
+      "fundstelle": "§ 78 Abs. 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+      "note": "Die Anfechtungsklage setzt das Vorverfahren voraus, und für SGB-II-Bescheide greift keine Ausnahme nach § 78 Abs. 1 Satz 2 SGG.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "neu:LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS|governed_by|sgb10_48",
+      "case": "F097",
+      "choice": "offen",
+      "fundstelle": "§ 32 SGB II a. F.; § 48 Abs. 1 SGB X",
+      "fragment": "",
+      "note": "Der Minderungsbescheid ist primär in § 32 SGB II a. F. geregelt; ob § 48 SGB X als bloßes Aufhebungsvehikel eine Regelungskante trägt, lässt der Text nicht entscheiden.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:MELDEVERSAEMNIS|broader_than|MELDEVERSAEMNIS_ERSTES",
+      "case": "F058",
+      "choice": "vorschlag",
+      "fundstelle": "§ 32 Abs. 1 SGB II",
+      "fragment": "einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach",
+      "note": "Das erste Meldeversäumnis ist ein Fall des Meldeversäumnisses, und erst die Wiederholung führt zur Minderung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:MELDEVERSAEMNIS|governed_by|sgb2_32_1s1",
+      "case": "F059",
+      "choice": "vorschlag",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden",
+      "note": "§ 32 Abs. 1 Satz 1 regelt das Meldeversäumnis unmittelbar.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:PFLICHTVERLETZUNG_SGB2|broader_than|PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120",
+      "case": "F041",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31 Abs. 1 Satz 1 Nr. 2 SGB II",
+      "fragment": "sich weigern, eine zumutbare Arbeit, Ausbildung oder ein nach § 16e gefördertes Arbeitsverhältnis aufzunehmen, fortzuführen",
+      "note": "Die Weigerung ist ein im Katalog des § 31 Abs. 1 genannter Fall der Pflichtverletzung, also deren Unterart.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:PFLICHTVERLETZUNG_SGB2|triggers|DEC_SANCTION_BREACH_SGBII_31",
+      "case": "F046",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+      "note": "Die Pflichtverletzung löst nach § 31a Abs. 1 die Minderung aus.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA|governed_by|sgb10_50",
+      "case": "F100",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.",
+      "note": "Die Erstattung nach Aufhebung ist unmittelbar in § 50 Abs. 1 SGB X geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA|governed_by|sgb10_50",
+      "case": "F102",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 2 SGB X",
+      "fragment": "Soweit Leistungen ohne Verwaltungsakt zu Unrecht erbracht worden sind, sind sie zu erstatten.",
+      "note": "Die Erstattung ohne Verwaltungsakt erbrachter Leistungen ist unmittelbar in § 50 Abs. 2 SGB X geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:SGB10_P50_ABS3_FESTSETZUNG_VA|governed_by|sgb10_50",
+      "case": "F105",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 SGB X",
+      "fragment": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+      "note": "Die Festsetzung durch schriftlichen Verwaltungsakt ist ausdrücklich in § 50 Abs. 3 SGB X geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:SGB10_P50_ABS4_VERJAEHRUNG|governed_by|sgb10_50",
+      "case": "F107",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 4 SGB X",
+      "fragment": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres",
+      "note": "Die Verjährung des Erstattungsanspruchs ist unmittelbar in § 50 Abs. 4 SGB X geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:SONDERREGELUNG_330_SGB_III|governed_by|sgb10_45",
+      "case": "F092",
+      "choice": "bisher",
+      "fundstelle": "§ 45 Abs. 2 SGB X",
+      "fragment": "Ein rechtswidriger begünstigender Verwaltungsakt darf nicht zurückgenommen werden, soweit der Begünstigte auf den Bestand des Verwaltungsaktes vertraut hat",
+      "note": "§ 45 Abs. 2 SGB X regelt den Vertrauensschutz, nicht die Ermessensbindung; die Sonderregelung steht in § 330 SGB III i. V. m. § 40 SGB II.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "neu:SONDERREGELUNG_330_SGB_III|governed_by|sgb3_330",
+      "case": "F065",
+      "choice": "vorschlag",
+      "fundstelle": "§ 330 Abs. 2 SGB III",
+      "fragment": "ist dieser auch mit Wirkung für die Vergangenheit zurückzunehmen",
+      "note": "Die gebundene Rücknahme ist in § 330 Abs. 2 SGB III geregelt; die Kante ist richtig und sollte nicht entfallen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "neu:WICHTIGER_GRUND__ROW_128|exception_to|DEC_SANCTION_BREACH_SGBII_31",
+      "case": "F040",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31 Abs. 1 Satz 2 SGB II",
+      "fragment": "Dies gilt nicht, wenn erwerbsfähige Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.",
+      "note": "Der wichtige Grund schließt die Pflichtverletzung und damit die Minderung aus, die Ausnahme-Kante mit Beginn 2026-07-01 passt zur Geltung beider Begriffe.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:02aa8b7482a4b239d0d8dbf5e59aa48eced9746e0131a1460ea968b566acd7a9",
+      "case": "F148",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+      "fragment": "In den Fällen des § 31a Absatz 7 wird die Minderung nach Ablauf eines Minderungszeitraums von einem Monat aufgehoben",
+      "note": "Das Gesetz behandelt den Entzug nach § 31a Abs. 7 SGB II als Minderung, sodass er eine Unterart der Sanktion nach §§ 31, 31a SGB II ist, und der Zeitraum passt zu § 86 SGB II.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:02d0c8fc2ac5653434d68fb49de391aae4cf1c8e1951b8d7b2ce8d8f06ab3439",
+      "case": "F103",
+      "choice": "bisher",
+      "fundstelle": "§ 50 Abs. 2 Satz 1, Abs. 3 Satz 1 SGB X",
+      "fragment": "Soweit Leistungen ohne Verwaltungsakt zu Unrecht erbracht worden sind, sind sie zu erstatten.",
+      "note": "Die Erstattungspflicht entsteht kraft Gesetzes; die Festsetzung durch Verwaltungsakt folgt ihr nach und ist keine Voraussetzung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:07a1a09fcf59f5e97e9167c6c5aa4dbac91553badbdd5b1674051b41cd43f0a7",
+      "case": "F035",
+      "choice": "vorschlag",
+      "fundstelle": "§ 3 Abs. 1 Satz 2 GrusiGV",
+      "fragment": "Betriebseinnahmen sind alle aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft erzielten Einnahmen",
+      "note": "Betriebseinnahmen gibt es nur aus selbständiger Tätigkeit einschließlich Gewerbe und Land- und Forstwirtschaft, sodass „setzt voraus“ zutrifft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:08b478824fa3545945be91ece3396b257105501d494f1337bbb7e82dbc336e90",
+      "case": "F011",
+      "choice": "bisher",
+      "fundstelle": "§ 11b Abs. 1 Satz 1 SGB II",
+      "fragment": "6. für Erwerbstätige ferner ein Betrag nach Absatz 3",
+      "note": "Nur der Grundfreibetrag tritt an die Stelle der Absetzungen nach Nr. 3 bis 5, der Erwerbstätigenfreibetrag ist selbst eine Absetzung, deshalb geht „ist Ausnahme zu“ für den Gesamtbegriff zu weit.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:0a16d78ba3b0afa70f5dd975451dbf913c2be10f43ee064e1edf4b4cb7dcb27c",
+      "case": "F056",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+      "fragment": "In den Fällen des § 31a Absatz 7 wird die Minderung nach Ablauf eines Minderungszeitraums von einem Monat aufgehoben",
+      "note": "Die Dauerregel des § 31b Abs. 3 ist Bestandteil des Entzugs nach § 31a Abs. 7, und der Zeitraum bis 2026-03-27 entspricht § 86.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:100db43d84ae5cdc50ea5228d69c9ed2a0931e5c5b113ebe77f6f9c8a85cd381",
+      "case": "F125",
+      "choice": "vorschlag",
+      "fundstelle": "§ 61 Abs. 2 Satz 1 AsylG",
+      "fragment": "die Ausübung einer Beschäftigung zu erlauben, wenn die Bundesagentur für Arbeit zugestimmt hat",
+      "note": "Die Erlaubnis ist nach dem Wortlaut an die Zustimmung der Bundesagentur für Arbeit gebunden, was mehr als ein loser Zusammenhang ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:149c9404ea0d375b6b89fcd39d1c4059dee9daa02649eee1984d3ac63957e557",
+      "case": "F076",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 1 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen ist vorläufig zu entscheiden",
+      "note": "Die vorläufige Bewilligung ist eine besondere Art der Leistungsbewilligung durch Verwaltungsakt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:15509ac21bed6648c63a7126f9b761fe6f9b60a31962faaf2fdd4eca0316bf19",
+      "case": "F070",
+      "choice": "vorschlag",
+      "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+      "fragment": "Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück.",
+      "note": "Die Rückwirkung auf den Monatsersten, die die Definition nennt, ist in § 37 Abs. 2 Satz 2 geregelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:19a0d0a51f462889adcf44215dd500f796f9d6aa4e2c2d4f14bec9ec5c0ac05c",
+      "case": "F051",
+      "choice": "vorschlag",
+      "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben",
+      "note": "Die Minderung ist ein eingreifender Verwaltungsakt, vor dem die Anhörung zwingend vorgeschrieben ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:19e25ccbceae86527a911e738a6579965adacd6b4eca8949e31f80c5595ade56",
+      "case": "F150",
+      "choice": "vorschlag",
+      "fundstelle": "§ 87a Abs. 1 Satz 1 SGB III",
+      "fragment": "nach Bestehen einer in den genannten Vorschriften geregelten Abschlussprüfung eine Prämie von 1 500 Euro",
+      "note": "Die Weiterbildungsprämie ist vollständig in § 87a Abs. 1 Satz 1 SGB III geregelt, die genauere Fundstelle ist daher vorzuziehen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:1d51347180f0cfc1aa999e7dae6db518f82490b6cc2094cf83254fe93b7e3cd8",
+      "case": "F027",
+      "choice": "bisher",
+      "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+      "fragment": "Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft",
+      "note": "Das Kostensenkungsverfahren ist ein Verfahren zur Leistung und kein Bestandteil von ihr, deshalb ist der lose Zusammenhang genauer als „ist Teil von“.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:2506718051dbc52f3967c9fea733d874e50e4d11c0cfcbb0f862be05c3bef2c9",
+      "case": "F014",
+      "choice": "vorschlag",
+      "fundstelle": "§ 12a SGB II",
+      "fragment": "Abweichend von Satz 1 sind Leistungsberechtigte nicht verpflichtet",
+      "note": "Das Moratorium befreite für das erste Halbjahr 2023 von der Pflicht, vorrangig Wohngeld in Anspruch zu nehmen, und schränkt damit die Vorrangregel ein.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:253edbddc7f069b4c30e530d5ee782dc2dda02546ae9c216d9f4de949254c548",
+      "case": "F047",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31a Abs. 2 SGB II",
+      "fragment": "sich zu den für die Entscheidung über die Minderung erheblichen Tatsachen in einer schriftlichen Anhörung zu äußern",
+      "note": "Die schriftliche Anhörung ist eine Form der Anhörung vor der Minderung, also ein Unterbegriff des Verfahrensschritts.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:2b20ef24f38ba171d8c37f9f3a1011571f0f08c441206850fb7d0e59267b93db",
+      "case": "F152",
+      "choice": "bisher",
+      "fundstelle": "§ 88 Abs. 1 Satz 1 SGG",
+      "fragment": "so ist die Klage nicht vor Ablauf von sechs Monaten seit dem Antrag auf Vornahme des Verwaltungsakts zulässig",
+      "note": "„Klage (SGB II)“ ist als Klage nach abgeschlossenem Widerspruchsverfahren definiert, die Untätigkeitsklage setzt gerade keinen Widerspruchsbescheid voraus und ist daher keine Unterart.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:2ee3d2c5679c60c65874db76307e33c5c08bbe75f6b65d8f3f1eaeac0bf4aedc",
+      "case": "F068",
+      "choice": "vorschlag",
+      "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+      "fragment": "Leistungen nach diesem Buch werden auf Antrag erbracht.",
+      "note": "Das Antragserfordernis für SGB-II-Leistungen steht in § 37 Abs. 1 Satz 1, während § 16 Abs. 3 SGB I nur die Hinwirkungspflicht der Träger betrifft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:314562e4d58663bf7c6ecc40128d0e7aec8849ef83ceaaf0f7a0b5d6f8c7e3a5",
+      "case": "F069",
+      "choice": "vorschlag",
+      "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+      "fragment": "Leistungen nach diesem Buch werden auf Antrag erbracht.",
+      "note": "§ 37 Abs. 1 Satz 1 regelt den Antrag, während § 16 Abs. 2 SGB I nur die Weiterleitung bei unzuständigen Stellen betrifft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:317f4e7b624abc11fe9a36d1d5b73316dee454cb4511d7e19049b75441e7d2e6",
+      "case": "F147",
+      "choice": "vorschlag",
+      "fundstelle": "§ 85 Satz 1 SGB II",
+      "fragment": "nicht verpflichtet, Wohngeld nach dem Wohngeldgesetz in Anspruch zu nehmen",
+      "note": "Die Übergangsregelung steht in § 85 Satz 1 SGB II, § 12a SGB II enthält nur die Grundregel.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:34e5665c73fc700e0e66b384ab09a2e926d8d6bb359b0eddc24ab1b078821ff1",
+      "case": "F048",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31a Abs. 2 SGB II",
+      "fragment": "Eine persönliche Anhörung soll erfolgen, wenn der Agentur für Arbeit psychische Erkrankungen von erwerbsfähigen Leistungsberechtigten bekannt sind",
+      "note": "Die persönliche Anhörung ist eine besondere Form der Anhörung vor der Minderung und damit Unterbegriff.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:3c233ba1eaac4e16a9505ae78f61133e71235ef70b4a8d63bc0dd3748990067b",
+      "case": "F130",
+      "choice": "bisher",
+      "fundstelle": "§ 65a Abs. 2 Satz 1 SGB II",
+      "fragment": "gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung",
+      "note": "Der Minderungsbescheid wegen Meldeversäumnis ist ein Fall der Leistungsminderung, der lose Zusammenhang ist zutreffend und der Zeitraum passt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:3c4722ec3f532576f6d09dfb0f91669cbcc8601980e3d8cf04dccc1e9a9ac8a4",
+      "case": "F137",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "§ 66 SGG regelt die Rechtsbehelfsbelehrung und nicht den Widerspruch selbst (§§ 83, 84 SGG), daher sind beide Fassungen gleich ungenau.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:3c9b32ceff67a7a7f0737d072b3fef0868b3e375c7f23cc84c279d7e6a8936ab",
+      "case": "F151",
+      "choice": "vorschlag",
+      "fundstelle": "§ 87a Abs. 2 Satz 1 SGB III",
+      "fragment": "zusätzlich einen monatlichen Zuschuss in Höhe von 150 Euro (Weiterbildungsgeld)",
+      "note": "Das Weiterbildungsgeld ist in § 87a Abs. 2 Satz 1 SGB III definiert, die genauere Fundstelle ist daher vorzuziehen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:3f74c02f83e4a4c714fbf0470ed55b32d3c1a08351d7f4701f1f9188b73a312a",
+      "case": "F129",
+      "choice": "vorschlag",
+      "fundstelle": "§ 65a Abs. 1 Satz 1 SGB I",
+      "fragment": "Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt",
+      "note": "Der Aufwendungsersatz setzt die Erfüllung einer Mitwirkungspflicht nach §§ 61, 62 SGB I voraus.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:417f24896a3cf8e0de142a4f21b0a9e8ab5ef26e930b254d14f00aacc66f4235",
+      "case": "F133",
+      "choice": "vorschlag",
+      "fundstelle": "§ 65 Abs. 1 Satz 1 SGB I",
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit",
+      "note": "Wo die Mitwirkungspflicht nach § 65 SGB I entfällt, ist eine Versagung ausgeschlossen, sodass die Grenzen eine Ausnahme zur Versagung bilden.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:42a583b11e79c8db6a30c42a7d7b614f56261bf9ef067e208af424dda02c4dd7",
+      "case": "F052",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 1 Satz 3 SGB II",
+      "fragment": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+      "note": "Die Ausschlussfrist ist ein Bestandteil der Minderungsregelung, auch über § 32 Abs. 2 für Meldeversäumnisse.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:432d9674b822af1f03ba9ea035cfe6966ebcfab8f6b66cf0907ca7195f8c7ee3",
+      "case": "F117",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 Nr. 3 SGB I",
+      "fragment": "Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen oder ihrer Vorlage zuzustimmen",
+      "note": "Die Pflicht steht genau in Satz 1 Nr. 3, sodass die präzisere Fundstelle vorzuziehen ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:434f67e8b42b3cf3ad4bf249c0b3c62f447dce85fe7b6027cc55fb229ffdae9e",
+      "case": "F139",
+      "choice": "bisher",
+      "fundstelle": "§ 74 Abs. 1 Satz 1 SGB II",
+      "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung",
+      "note": "Die Fiktionsbescheinigung belegt nur die Beantragung, nicht die Aufenthaltserlaubnis selbst, sodass nur ein loser Zusammenhang zutrifft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:43530c159397c1a3e605e8a1e2e53f677a7405ec66afc0c0c5763011239898f8",
+      "case": "F093",
+      "choice": "vorschlag",
+      "fundstelle": "§ 45 Abs. 4 Satz 1 SGB III",
+      "fragment": "Maßnahmeziel und -inhalt festlegen (Aktivierungs- und Vermittlungsgutschein)",
+      "note": "Der AVGS ist in § 45 Abs. 4 Satz 1 SGB III legaldefiniert; § 324 SGB III ist nur die allgemeine Antragsregel.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:453622c1eb7320e3e54056ba731c5fbf3caa1d40a9bdc9cd9961381e0219da87",
+      "case": "F060",
+      "choice": "bisher",
+      "fundstelle": "§ 31b Abs. 1 SGB II",
+      "fragment": "auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt",
+      "note": "Der Bescheid ist der Verwaltungsakt, der die Minderung feststellt, aber keine Art der Kürzung selbst; ein Oberbegriff-Verhältnis vermischt die Kategorien.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:4559001eaa377e564d39b581436f1b2f2b662059cdfa0eeb771d77e8894968c8",
+      "case": "F128",
+      "choice": "vorschlag",
+      "fundstelle": "§ 65 Abs. 3 Satz 1 SGB I",
+      "fragment": "wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden, können verweigert werden",
+      "note": "Das Verweigerungsrecht steht vollständig in § 65 Abs. 3 Satz 1 SGB I, die genauere Fundstelle ist daher vorzuziehen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:505d7e9e93c733a8c63c1fc6c433a0aa7df88f8936abbcb0f180b6048e2f51f3",
+      "case": "F030",
+      "choice": "vorschlag",
+      "fundstelle": "§ 24 Abs. 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben",
+      "note": "Ein Erstattungsbescheid greift in Rechte ein, die Anhörung vor seinem Erlass ist also ein Fall der allgemeinen Anhörung nach § 24 SGB X.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:59eaceeb794bb3fde9f0fdb3c8cf9bb28e4b6aa1ff77a6f790c2810bc13a8dc6",
+      "case": "F134",
+      "choice": "vorschlag",
+      "fundstelle": "§ 65 Abs. 1 Satz 1 SGB I",
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit",
+      "note": "Die Grenzen der Mitwirkung schließen einen Versagungsbescheid aus, soweit die Pflicht nicht besteht, und begrenzen damit dessen Regel.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:5a9b401725ce1f3b73a96ccfb84ee6b1b66a4aa9488440c1dca7eb5c26806a72",
+      "case": "F099",
+      "choice": "vorschlag",
+      "fundstelle": "§ 5 Abs. 3 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht",
+      "note": "Die Entziehung oder Versagung nach § 5 Abs. 3 SGB II knüpft an einen nach erfolgloser Aufforderung gestellten Antrag an und setzt diese Aufforderung daher voraus.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:62931ee2cb34adc8b2e4c8d33a974ba6f59e39361df0830bd318f5d50d6a8911",
+      "case": "F079",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt",
+      "note": "Der Antrag ist ein eigenständiger Auslöser der abschließenden Entscheidung, daher ist „kann auslösen“ präziser als ein loser Zusammenhang.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:62fc07610fc611c40b47b99b1573221d8b39fb9bc97f39e91bff06406594c829",
+      "case": "F015",
+      "choice": "vorschlag",
+      "fundstelle": "§ 12a Satz 2 Nr. 1 SGB II",
+      "fragment": "Abweichend von Satz 1 sind Leistungsberechtigte nicht verpflichtet, 1. bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen",
+      "note": "Die befristete Aussetzung schließt in den Jahren 2023 bis 2026 eine Aufforderung zur vorzeitigen Altersrente aus, ist also eine Ausnahme, und die Datierung passt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:64f7898bd8f550ec1369a841cc951650254f3dd871b966b2bcc4294b1f89b3b9",
+      "case": "F034",
+      "choice": "vorschlag",
+      "fundstelle": "§ 3 Abs. 1 Satz 2 GrusiGV",
+      "fragment": "Betriebseinnahmen sind alle aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft erzielten Einnahmen",
+      "note": "Die Betriebseinnahmen werden in § 3 Abs. 1 Satz 2 GrusiGV bestimmt, die Absätze 2 bis 7 regeln vor allem die Ausgaben.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:67adf535a86ed633c5bbb18827d739f2e41d329c4d04116a888e6a90243c8d9d",
+      "case": "F136",
+      "choice": "bisher",
+      "fundstelle": "§ 66 Abs. 1 Satz 1 SGB I",
+      "fragment": "kann der Leistungsträger ohne weitere Ermittlungen die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen",
+      "note": "Der Begriff „Mitwirkungspflichten und Datenschutz“ betrifft nur Änderungsmitteilungen und Datenschutzhinweise, sodass eine Versagung ihn nicht zwingend voraussetzt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:680725fbf09f9a102f3592001e8368b5fe0d5e767daf48c23b94c3d836ed51ca",
+      "case": "F083",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 5 SGB II",
+      "fragment": "gelten die vorläufig bewilligten Leistungen als abschließend festgesetzt",
+      "note": "Die Fiktion ist allein in Abs. 5 geregelt; Abs. 3 wird dort nur in Bezug genommen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:6986ce1b71c40db97357df6c997d870fa19a0e4aa8ca8f3ab709579672ac06bb",
+      "case": "F080",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt",
+      "note": "Der Antrag der leistungsberechtigten Person verpflichtet den Träger zur abschließenden Entscheidung und kann sie daher auslösen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:6de96d9d7e97c4b97ebca31e7306ae7b111c5c04199281b02dc00c2f5775e19e",
+      "case": "F094",
+      "choice": "vorschlag",
+      "fundstelle": "§ 45 Abs. 4 Satz 1 SGB III",
+      "fragment": "Maßnahmeziel und -inhalt festlegen (Aktivierungs- und Vermittlungsgutschein)",
+      "note": "Der AVGS ist in § 45 Abs. 4 Satz 1 SGB III legaldefiniert; § 179 SGB III betrifft die Maßnahmezulassung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:706812a3d5764f87431661d1157a42de0766bf0f7e21850048ee89ffcb59a39b",
+      "case": "F032",
+      "choice": "vorschlag",
+      "fundstelle": "§ 24 Abs. 3 SGB II",
+      "fragment": "Nicht vom Regelbedarf nach § 20 umfasst sind Bedarfe für 1. Erstausstattungen für die Wohnung einschließlich Haushaltsgeräten",
+      "note": "Erstausstattungen sind ausdrücklich vom pauschalen Regelbedarf ausgenommen und werden gesondert erbracht, was eine Ausnahme ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:72318ffaf4ae8d2590adbcdc817d04c64035599bdc3844d374b2f76efcacd5eb",
+      "case": "F053",
+      "choice": "bisher",
+      "fundstelle": "§ 31b Abs. 1 Satz 3 SGB II",
+      "fragment": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+      "note": "Die Frist betrifft das Feststellungsverfahren und ist kein Bestandteil der Rechtsfolge, dass um 30 Prozent gemindert wird.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:7265b52e368406ab5d38e0bd6a245df921b2b5bef2ff784683921cb657357fa1",
+      "case": "F012",
+      "choice": "vorschlag",
+      "fundstelle": "§ 11b Abs. 2 Satz 2 SGB II",
+      "fragment": "Beträgt das monatliche Einkommen aus Erwerbstätigkeit mehr als 400 Euro, gilt Satz 1 nicht",
+      "note": "Die Definition nennt ausdrücklich die 400-Euro-Grenze nach § 11b Abs. 2 Satz 2, die genauere Fundstelle ist also gedeckt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:728db15cd71921b626b1bb5cdc23ef01e4b095b5d5ac84706b27c426fad9d081",
+      "case": "F081",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 3 Satz 2 SGB II",
+      "fragment": "zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen",
+      "note": "Die Pflicht zu abschließenden Angaben und Nachweisen nach Ablauf des Bewilligungszeitraums folgt aus § 41a Abs. 3 Satz 2 SGB II; § 3 GrusiGV regelt nur die Einkommensberechnung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:72d9e62e6d2c851727055478bbd492661e94a6bbbd30fa0fdde4a860fd0997ae",
+      "case": "F126",
+      "choice": "vorschlag",
+      "fundstelle": "§ 64b Abs. 1 Satz 1 SGB XII",
+      "fragment": "sowie auf Hilfen bei der Haushaltsführung als Pflegesachleistung (häusliche Pflegehilfe)",
+      "note": "Die Hilfe bei der Haushaltsführung ist in Abs. 1 Satz 1 genannt, sodass die genauere Fundstelle den Begriff trägt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:7583d9ed66ed4e6bde59b4d3774db1730e11c764ae7a174e9934a6fc3ecc0474",
+      "case": "F037",
+      "choice": "vorschlag",
+      "fundstelle": "§ 3 Abs. 2 Satz 1 GrusiGV",
+      "fragment": "die im Bewilligungszeitraum tatsächlich geleisteten notwendigen Ausgaben mit Ausnahme der nach § 11b des Zweiten Buches Sozialgesetzbuch abzusetzenden Beträge",
+      "note": "Die Definition der Betriebsausgaben, also tatsächlich geleistete und notwendige Ausgaben ohne Rücksicht auf das Steuerrecht, entspricht genau § 3 Abs. 2 Satz 1 GrusiGV.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:75a0771e7793abdf327e8d1c3e05e8f5fd49fb58928784889125dccdf2201673",
+      "case": "F091",
+      "choice": "offen",
+      "fundstelle": "§ 45 Abs. 1 Satz 1 SGB X",
+      "fragment": "",
+      "note": "Die Rücknahme ist eher Bestandteil als Unterart des Verfahrens, sodass „Oberbegriff“ unscharf, „hängt zusammen“ aber zu schwach ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:7658dfb7199f9b401da9797e284d9d6af14e2e846c721ec17c4f35ce2e2786a1",
+      "case": "F016",
+      "choice": "vorschlag",
+      "fundstelle": "§ 12a SGB II",
+      "fragment": "Abweichend von Satz 1 sind Leistungsberechtigte nicht verpflichtet, 1. bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen",
+      "note": "Die Aussetzung schränkt die allgemeine Aufforderung zur Beantragung vorrangiger Leistungen für die Altersrente befristet ein, was eine Ausnahme ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:7a45a835a8851c2484b996779744f46bdecfe3241d58a9001b27f3b73a585b90",
+      "case": "F031",
+      "choice": "offen",
+      "fundstelle": "§ 24 Abs. 1 SGB X",
+      "fragment": "",
+      "note": "Nach der Bezeichnung entsprechen sich beide Begriffe, die Definition des zweiten verengt ihn aber auf Rücknahmeentscheidungen, sodass die Wahl zwischen Gleichsetzung und Oberbegriff nicht eindeutig ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:7c5f34ee9057b64a104454027f844dce6a4e949840c4f7dcc758046b3b786733",
+      "case": "F062",
+      "choice": "bisher",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+      "note": "Eine Minderung wegen Pflichtverletzung setzt keine Anhörung zum Meldeversäumnis voraus, daher ist die Voraussetzungs-Kante zu weit.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:7eb90273e166d5e382e0b99260064749cf85eab88e57e70182f146a4c409c673",
+      "case": "F131",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt",
+      "note": "Der Begriff umfasst ausdrücklich Minderungen wegen Meldeversäumnissen nach § 32 SGB II, der Minderungsbescheid wegen Meldeversäumnis ist daher eine Unterart.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:806a0b028603d5c7a114eda836a07454e214f1d32dda6c4b277b612386545c6c",
+      "case": "F061",
+      "choice": "offen",
+      "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II",
+      "fragment": "",
+      "note": "Ob der Begriff, der als Minderung definiert, aber als Feststellung benannt ist, den Bescheid als Unterart umfasst, lässt sich aus Definition und Text nicht sicher entscheiden.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:84e94c04e8d348352fc5310641c9d1fb8958bad1929e46ac50797158ad00d232",
+      "case": "F123",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "Die Anlage KDU ist ein Vordruck, dessen Verwendung § 60 Abs. 2 Satz 1 SGB I unmittelbar regelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:8702db13295ac13b48a7703d380622de9bcdb3ce889f6c614e159b18052e4e19",
+      "case": "F005",
+      "choice": "vorschlag",
+      "fundstelle": "§ 107 Abs. 1 Satz 1 SGB X",
+      "fragment": "gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt",
+      "note": "Soweit die Erfüllungsfiktion greift, ist eine rückwirkende Aufhebung und Erstattung gegenüber dem Berechtigten ausgeschlossen, was eine Ausnahme zum Aufhebungs- und Erstattungsverfahren ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:878cbf81d30455507e1124553b1a4644bf2f53b710d7c4e8ebb2bccfb7a34e06",
+      "case": "F116",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 Nr. 2 SGB I",
+      "fragment": "Änderungen in den Verhältnissen, die für die Leistung erheblich sind oder über die im Zusammenhang mit der Leistung Erklärungen abgegeben worden sind, unverzüglich mitzuteilen",
+      "note": "Die Pflicht zur unverzüglichen Änderungsmitteilung folgt aus § 60 Abs. 1 Satz 1 Nr. 2 SGB I; § 65 SGB I regelt nur die Grenzen der Mitwirkung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:87e65e9a23a73f2a1f88e73007ababc52f680667c8621db58cea8041d90812f2",
+      "case": "F144",
+      "choice": "vorschlag",
+      "fundstelle": "§ 81 Abs. 4 Satz 1 SGB III",
+      "fragment": "Der Arbeitnehmerin oder dem Arbeitnehmer wird das Vorliegen der Voraussetzungen für eine Förderung bescheinigt (Bildungsgutschein).",
+      "note": "Der Bildungsgutschein ist in § 81 Abs. 4 Satz 1 SGB III definiert, Abs. 2 betrifft den nachträglichen Berufsabschluss.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:8814b119e14aa2e02f934b9f7e1195fad04f51f3eef20000888a046fd2ca5e4e",
+      "case": "F017",
+      "choice": "vorschlag",
+      "fundstelle": "§ 12a Satz 3 SGB II",
+      "fragment": "Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung",
+      "note": "Die befristete Aussetzung steht genau in § 12a Satz 3 SGB II.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:92e74ff0955478b33efd87217c3175a63a52b62104df238976fac56dda4591ee",
+      "case": "F001",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Kein Gesetzestext gezeigt; das Enddatum 2022-12-31 passt zur Umbenennung des Arbeitslosengeldes II, widerspricht aber der offenen Geltung beider Begriffe, sodass keine Fassung klar besser ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:930df5c2fb2a781bb065b8e10b6e7f328d282d3e28b0a2c9f57badbeebf5a7bb",
+      "case": "F010",
+      "choice": "offen",
+      "fundstelle": "§ 41a Abs. 1 Satz 1 SGB II",
+      "fragment": "",
+      "note": "Der Zusammenhang zwischen Bruttoerwerbseinkommen und vorläufiger Bewilligung ist schwach, aber nicht falsch, sodass weder das Streichen noch das Behalten klar besser ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:95fa126cdce96b41643df785c6b820bc7e1856c2a7d36470348f24b8b03b3a44",
+      "case": "F038",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 3 Satz 2 SGB II",
+      "fragment": "zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen",
+      "note": "Die abschließenden Angaben dienen dem Nachweis der leistungserheblichen Tatsachen, ausgelöst wird die Entscheidung durch die Abweichung oder einen Antrag nach Satz 1.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:9698e3e8f2671148628c67d1046c4a0e636d228eceefa2e39a7a574701f39edf",
+      "case": "F055",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 2 Satz 1 SGB II",
+      "fragment": "Der Minderungszeitraum beträgt drei Monate.",
+      "note": "Dauer und Beginn der Minderung sind Bestandteile der Minderungsregelung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:98c41e44c41f871df74f5e152359416d4f79ad0e224cb98e3aabf89d77fa118d",
+      "case": "F050",
+      "choice": "bisher",
+      "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+      "fragment": "Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent",
+      "note": "Die Obergrenze ist ein Bestandteil der Regelung über die Leistungsminderung und mehr als ein bloß loser Zusammenhang.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:9d27285ee298d9e2a1d205667f60c2b2378ee4d28d5af498fa80f80eedc3f51f",
+      "case": "F090",
+      "choice": "vorschlag",
+      "fundstelle": "§ 44 Abs. 1 Satz 1 SGB III",
+      "fragment": "aus dem Vermittlungsbudget der Agentur für Arbeit bei der Anbahnung oder Aufnahme einer versicherungspflichtigen Beschäftigung gefördert werden",
+      "note": "Das Vermittlungsbudget ist in § 44 SGB III geregelt; § 324 SGB III ist nur die allgemeine Antragsregel.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:9d67928cc70a0fb4fe0c0ec87e791b5544ce58dd0edc1ed1f3081a108c2c3e27",
+      "case": "F071",
+      "choice": "vorschlag",
+      "fundstelle": "§ 37 SGB X",
+      "fragment": "Ein Verwaltungsakt ist demjenigen Beteiligten bekannt zu geben, für den er bestimmt ist oder der von ihm betroffen wird.",
+      "note": "Der Begriff umfasst die Bekanntgabe allgemein und nicht nur die Postfiktion des Abs. 2; Abs. 2 allein wäre enger als der Begriff.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:a010787e3669b2f4595292dda6465a75dda3362f7decfe859d32aae5a5b53141",
+      "case": "F135",
+      "choice": "vorschlag",
+      "fundstelle": "§ 65 Abs. 1 Satz 1 SGB I",
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit",
+      "note": "Die Grenzen nach § 65 SGB I verdrängen die Versagung oder Entziehung, soweit keine Mitwirkungspflicht besteht.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:a35e8dd077fcbfbc4acadecc2f0f7e0b573eb11d07948c59fdae1a97e3fa2958",
+      "case": "F143",
+      "choice": "vorschlag",
+      "fundstelle": "§ 81 Abs. 1 Satz 1 SGB III",
+      "fragment": "die Weiterbildung notwendig ist, um sie bei Arbeitslosigkeit beruflich einzugliedern oder eine ihnen drohende Arbeitslosigkeit abzuwenden",
+      "note": "Die Notwendigkeit ist in § 81 Abs. 1 Satz 1 SGB III geregelt, Abs. 4 (Bildungsgutschein) gehört nicht dazu.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:af8f49f23778352233d4bc71cfb5b9e2977ad0c1025b945c375e3332c7c83406",
+      "case": "F138",
+      "choice": "vorschlag",
+      "fundstelle": "§ 66 Abs. 1 SGB I",
+      "fragment": "Kommt derjenige, der eine Sozialleistung beantragt oder erhält, seinen Mitwirkungspflichten nach § 60 Absatz 1, den §§ 61, 62 und 65 nicht nach",
+      "note": "Versagung und Entziehung sind ohne verletzte Mitwirkungspflichten nicht möglich, sodass „setzt voraus“ zutrifft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:af9860b48f9492b54b61fe4dfd26a906e4b73e0e4994ee22376eb3e4486e7987",
+      "case": "F115",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 Nr. 1 SGB I",
+      "fragment": "auf Verlangen des zuständigen Leistungsträgers der Erteilung der erforderlichen Auskünfte durch Dritte zuzustimmen",
+      "note": "Die Zustimmungspflicht steht genau in Satz 1 Nr. 1, sodass die präzisere Fundstelle vorzuziehen ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:b04d7984fed1ccc4c547956b9765e84b2ebbcd2b7579c082d2e2dd2dfd6cf956",
+      "case": "F118",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 Nr. 3 SGB I",
+      "fragment": "Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen",
+      "note": "Die Vorlage von Kontoauszügen ist die Vorlage von Beweisurkunden nach Nr. 3, die genauere Fundstelle ist daher vorzuziehen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:b89969a4d69ed024993cde83204591dff2a11001d938951fe14b862b17e5ed4e",
+      "case": "F082",
+      "choice": "bisher",
+      "fundstelle": "§ 41a Abs. 3 Satz 2 SGB II",
+      "fragment": "die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend",
+      "note": "§ 66 SGB I wird nicht in Bezug genommen; die Aufforderung nach § 41a führt nicht zur Versagung, sondern zur Festsetzung nach Abs. 3 Satz 3, ist also keine Unterart der Aufforderung mit Versagungsandrohung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:b99c9354276892e01e70adb2dee5103a5574cb354b8205ee77135ba2b9f4b4a7",
+      "case": "F054",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 1 Satz 3 SGB II",
+      "fragment": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+      "note": "Die Ausschlussfrist ist unmittelbar Bestandteil der Feststellung der Minderung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:bab9ea9d23347ce5911edcbf6213f2b4f5cd99712d0f6f64871d68bc185f9946",
+      "case": "F098",
+      "choice": "bisher",
+      "fundstelle": "§ 12a Satz 1 SGB II",
+      "fragment": "Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Anspruch zu nehmen",
+      "note": "Der zweite Begriff ist ein bloßer Prüfhinweis auf mögliche Haushalts- oder Pflegehilfen, die nicht notwendig die Hilfebedürftigkeit mindern, daher keine Unterart vorrangiger Leistungen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:bba21ae930e37025cdf7cad0c74833caa744f947f5ecb3549aaf328144408edf",
+      "case": "F063",
+      "choice": "bisher",
+      "fundstelle": "§ 31a Abs. 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+      "note": "Die Feststellung einer Pflichtverletzung setzt keine Anhörung zu einem Meldeversäumnis voraus.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:bcba0930b140597da6968ba9e4dc57ba075bb78223cf51788f0ce1fe010957c5",
+      "case": "F045",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31 Satz 1 SGB X",
+      "fragment": "Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalles",
+      "note": "Der Ablehnungsbescheid ist ein Verwaltungsakt im Sinne von § 31 SGB X, während § 84 SGG nur die Widerspruchsfrist regelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:c3905853bdb427852cdc8fb51ebd940d36119c6c22a1e60e3561cf33b852fbb3",
+      "case": "F057",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+      "fragment": "In den Fällen des § 31a Absatz 7 wird die Minderung nach Ablauf eines Minderungszeitraums von einem Monat aufgehoben",
+      "note": "Die Sonderdauer beim Entzug weicht vom regulären dreimonatigen Minderungszeitraum ab und ist daher eine Ausnahme.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:c3c35d46914d344bbb859425519166690027da1a93c36f8ccefe69d6ef8b74ab",
+      "case": "F095",
+      "choice": "vorschlag",
+      "fundstelle": "§ 45 Abs. 1 Satz 1, Abs. 4 Satz 2 SGB X",
+      "fragment": "nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise",
+      "note": "Die Jahresfrist ist eine der Einschränkungen, unter denen die Rücknahme steht, also Bestandteil dieser Regelung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:c4126d0746180b71e6ba3e02179eaff9d95f87d37276cf4a3e9bee189883d356",
+      "case": "F008",
+      "choice": "bisher",
+      "fundstelle": "§ 11 Abs. 2 Satz 1 SGB II",
+      "fragment": "Einnahmen sind für den Monat zu berücksichtigen, in dem sie zufließen.",
+      "note": "Nur tatsächlich zugeflossene, bereite Mittel werden als Einkommen berücksichtigt, sodass der lose Zusammenhang zutrifft und nicht gestrichen werden sollte.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:c5747f78e52d066b2372553c7083ffeca713579468c35610c308f654f804102b",
+      "case": "F066",
+      "choice": "vorschlag",
+      "fundstelle": "§ 36 Abs. 1 Satz 1 SGB XI",
+      "fragment": "sowie auf Hilfen bei der Haushaltsführung als Sachleistung (häusliche Pflegehilfe)",
+      "note": "Die Hilfe bei der Haushaltsführung steht gerade in Abs. 1 Satz 1, das ist die genauere Fundstelle.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:c5eeb022f14056899f78d0191b61e9f9a91b407e2ce1cf895fe4843e5894081e",
+      "case": "F002",
+      "choice": "bisher",
+      "fundstelle": "§ 39 AufenthG",
+      "fragment": "",
+      "note": "Beide Begriffe bezeichnen dieselbe Zustimmung der Bundesagentur zur Beschäftigung nach § 39 AufenthG, sodass die Gleichsetzung zutrifft und das Streichen falsch wäre.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:c66f41bfa67d1893316d5e271f46fca962a79b1fae4fd746edac7aee16577476",
+      "case": "F114",
+      "choice": "offen",
+      "fundstelle": "§ 60 Abs. 1 SGB I",
+      "fragment": "",
+      "note": "Das Bruttoeinkommen ist sowohl Angabe in der Anlage EK als auch durch sie nachgewiesen; beide Fassungen sind gleich gut vertretbar.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:c82d3b93aac15459d77ad51c50ee0363d37b40d6819138082a8a42a1c10b89bc",
+      "case": "F149",
+      "choice": "vorschlag",
+      "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+      "fragment": "In den Fällen des § 31a Absatz 7 wird die Minderung nach Ablauf eines Minderungszeitraums von einem Monat aufgehoben",
+      "note": "Der Entzug des Regelbedarfs ist eine besondere Form der Leistungsminderung bzw. Sanktion, und der Zeitraum entspricht der Aufhebung durch § 86 SGB II.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:cb4fd43f3b17edfb88bcb3631f61e47581b6e552e8c9901d3e3fd89092322680",
+      "case": "F106",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 Satz 2 SGB X",
+      "fragment": "mit der Aufhebung des Verwaltungsaktes verbunden werden",
+      "note": "Der Bescheid ist der abschließende Bestandteil des Aufhebungs- und Erstattungsverfahrens (vgl. § 8 SGB X), sodass „ist Teil von“ präziser ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:d0d7be7c9c9577eb5caa9ebb58e7cf30b6125508c5f829f92e4bd2808837871d",
+      "case": "F039",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Der gezeigte Text zur GrusiGV sagt nichts zur vorläufigen Entscheidung, und prognostische Angaben können sowohl als Grundlage als auch als Anlass verstanden werden.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:d23b343572c5f1cd61ec4037291212f5686ff667b8173a550b0d7276dbc467b6",
+      "case": "F120",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Anlage KDU erfasst und belegt die Aufwendungen für Unterkunft und Heizung, daher ist „kann belegen“ treffender als ein loser Zusammenhang.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:d295c09877f590e2a519b318dc3ce90abba9c9b5c004d6fac2de2bd554ede15d",
+      "case": "F007",
+      "choice": "vorschlag",
+      "fundstelle": "§ 11 Abs. 1 Satz 1 SGB II",
+      "fragment": "Als Einkommen zu berücksichtigen sind Einnahmen in Geld abzüglich der nach § 11b abzusetzenden Beträge",
+      "note": "Der Einkommensbegriff wird in § 11 Abs. 1 Satz 1 SGB II bestimmt, § 11b Abs. 2 regelt nur den Grundfreibetrag.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:d36024acb4906a770fe10653732e5e2af147e98fb6140f0a9f348582bd97b524",
+      "case": "F018",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "§ 14 SGB XI regelt nur den Begriff der Pflegebedürftigkeit und keine Haushalts- oder Pflegehilfe, deshalb passen beide Fundstellen gleich schlecht.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:d3f7a6d39a6fa2db9d014e7fdf99a40c4bb07c43a0f36cce5547ab6df3f8b59e",
+      "case": "F049",
+      "choice": "vorschlag",
+      "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben",
+      "note": "Die Anhörung zum Meldeversäumnis ist ein Fall der Anhörung vor einer Minderung wegen Meldeversäumnis, die der Oberbegriff ausdrücklich umfasst.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:d4f87c4b37507e397b87acca1303840e1699b1dd4f8932bd4c3c0404b0fb004e",
+      "case": "F025",
+      "choice": "bisher",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "fragment": "Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt.",
+      "note": "In der Karenzzeit und während der Kostensenkungsfrist werden auch unangemessene Kosten anerkannt, deshalb ist „setzt voraus“ zu streng.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:d5bdc718e88ca91d26ca5723d0abf42747ce73767b5ead2cee791effc822cf3e",
+      "case": "F121",
+      "choice": "offen",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Ob „Sonstige Sozialleistungen und Einnahmen“ ein Abschnitt des Formulars oder eine Einkommensart ist, lässt sich aus dem Material nicht sicher entscheiden.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:d82e4913a8b7578f9fbb307824bc6d7642cc517495a2a06c010d21d458c0b1a9",
+      "case": "F124",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "note": "§ 12 Abs. 2 SGB II regelt Freibeträge und nicht das Formular, während § 60 Abs. 2 Satz 1 SGB I die Vordrucke betrifft.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:da0659e2d310ee466cc7d459e65ec2c3ae42fbeff03232486647b1b026fd10eb",
+      "case": "F119",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 1 SGB I",
+      "fragment": "Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen",
+      "note": "Die Anlage VM dient der Angabe und dem Nachweis des Vermögens, sodass „kann belegen“ die Beziehung genauer trifft als ein loser Zusammenhang.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:db9018f502122819d2b2c85d113ad2908382eca2bb18895117785f82978a1229",
+      "case": "F033",
+      "choice": "vorschlag",
+      "fundstelle": "§ 3 Abs. 1 Satz 1 GrusiGV",
+      "fragment": "Bei der Berechnung des Einkommens aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft ist von den Betriebseinnahmen auszugehen.",
+      "note": "Betriebseinnahmen sind der Ausgangsbestandteil bei der Berechnung des Einkommens aus Selbständigkeit und damit Teil des Einkommens.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:dc6f499f7534464faaa8957bec0aad134fa9279b73a12d0d69ac04e15ff925ca",
+      "case": "F078",
+      "choice": "vorschlag",
+      "fundstelle": "§ 41a Abs. 2 Satz 3 SGB II",
+      "fragment": "Hierbei sind die im Zeitpunkt der Entscheidung bekannten und prognostizierten Verhältnisse zugrunde zu legen.",
+      "note": "Vorläufige, prognostische Angaben dienen der vorläufigen Entscheidung auf Grundlage prognostizierter Verhältnisse, während § 3 GrusiGV die Einkommensberechnung allgemein regelt.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:df6c8767ec2c806eae54b53c93db79736956048922ac72f19d01c41ed8311f36",
+      "case": "F073",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 SGB X",
+      "fragment": "",
+      "note": "Nach § 50 Abs. 3 SGB X soll die Erstattungsfestsetzung mit der Aufhebung verbunden werden, sodass sie Bestandteil des kombinierten Aufhebungs- und Erstattungsbescheids ist; der gezeigte Text belegt dies allerdings nicht.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:e045d1d17df411780335eee7520c2049f01d924b19c8ed66c3bc0f2950e338ec",
+      "case": "F009",
+      "choice": "bisher",
+      "fundstelle": "§ 11b Abs. 1 Satz 2 SGB II",
+      "fragment": "Bei der Verteilung einer einmaligen Einnahme nach § 11 Absatz 3",
+      "note": "Die Anrechnung ist ein Vorgang und keine Art von Einkommen, deshalb passt „ist Oberbegriff zu“ nicht und der lose Zusammenhang ist richtig.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:e218c5bfdc5fbe892161277eed3b1eade2513b4262e644d5764c012aafd7131a",
+      "case": "F146",
+      "choice": "vorschlag",
+      "fundstelle": "§ 85 Satz 1 SGB II",
+      "fragment": "Abweichend von § 12a Satz 1 sind Leistungsberechtigte",
+      "note": "Das Moratorium hebt die Pflicht zur Inanspruchnahme von Wohngeld befristet auf und begrenzt damit die Aufforderung zur Beantragung vorrangiger Leistungen.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:e37a71476f92ecc2e56ddeded7a7e6261b01b6f804b1e0ec6cba164dbacdfc1d",
+      "case": "F026",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 1 Satz 9, 10 SGB II",
+      "fragment": "nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen",
+      "note": "Während der Karenzzeit gibt es für die Unterkunft kein Kostensenkungsverfahren, die Karenzzeit schränkt es also als Ausnahme ein.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:e670f190e5bb0bc79928bd0854a97b527508b3383523c7a973c83986618f8af9",
+      "case": "F036",
+      "choice": "vorschlag",
+      "fundstelle": "",
+      "fragment": "",
+      "note": "Die Anlage EKS ist ein Formular, das die Betriebseinnahmen nachweist, die Betriebseinnahmen selbst sind kein Bestandteil des Formulars.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:eaa597a617d8159bbc1e7d50a1164c31d6076749409f622d0793aa78cc0cf666",
+      "case": "F113",
+      "choice": "bisher",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 Nr. 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die gesetzliche Angabepflicht ist kein Bestandteil des enger gefassten Hinweisbegriffs zu Änderungsmitteilungen und Datenschutz, sondern nur thematisch verbunden.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:eac3023ccc599ebc4bba6696aaf60913cc1a14d7a22254896c6b0e03324ec8f5",
+      "case": "F122",
+      "choice": "vorschlag",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind",
+      "note": "Das Nettoeinkommen ist ein nach § 11b SGB II berechneter Rechtsbegriff und kein Bestandteil des Vordrucks, den die Anlage EK nachweist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 4)"
+    },
+    {
+      "key": "rel:sha256:edbf90a616b44fe8093dd2bc30984722233eb2e9fa8cbb96d9f2fe1ea7c659e7",
+      "case": "F064",
+      "choice": "vorschlag",
+      "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II",
+      "fragment": "§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend.",
+      "note": "Über die Verweisung gilt die Anhörung vor der Minderung auch beim Meldeversäumnis, das damit ein Fall der Anhörung zum Eintritt einer Leistungsminderung ist.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 2)"
+    },
+    {
+      "key": "rel:sha256:efc39dd14f6406357264db7b6e7e96a9295dd1bfffe7bed4303e79c9a2b4e3cf",
+      "case": "F029",
+      "choice": "vorschlag",
+      "fundstelle": "§ 22 Abs. 8 Satz 4 SGB II",
+      "fragment": "Geldleistungen sollen als Darlehen erbracht werden.",
+      "note": "Das Darlehen ist die vorgesehene Form der Schuldenübernahme nach § 22 Abs. 8 und damit Bestandteil dieser Regelung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:f0060fc06f8505d17f01214da682623413e43326e57cc1dda2d2f6b039670ba1",
+      "case": "F006",
+      "choice": "vorschlag",
+      "fundstelle": "§ 107 Abs. 1 Satz 1 SGB X",
+      "fragment": "gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt",
+      "note": "Die Erfüllungsfiktion schließt einen Aufhebungs- und Erstattungsbescheid gegenüber dem Berechtigten aus, soweit der Erstattungsanspruch zwischen den Trägern besteht.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:f1e99e624a9ad9825f74f1bf5b24a506d82d0e7f80c72bb53f72070f81923d6b",
+      "case": "F003",
+      "choice": "bisher",
+      "fundstelle": "§ 74 Abs. 1 Satz 1 SGB II",
+      "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben",
+      "note": "Für den Wechsel genügt bereits der Antrag auf die Aufenthaltserlaubnis nach § 24 AufenthG, sodass „setzt voraus“ zu weit geht.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 1)"
+    },
+    {
+      "key": "rel:sha256:f8fefa6816b10eab45792dd757403228fa8f5c12868dcb61ac7efcd759ff4513",
+      "case": "F101",
+      "choice": "bisher",
+      "fundstelle": "§ 50 Abs. 1 Satz 1, Abs. 3 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.",
+      "note": "Die Erstattungspflicht entsteht kraft Gesetzes mit der Aufhebung; die Festsetzung folgt ihr nach und ist keine Voraussetzung.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    },
+    {
+      "key": "rel:sha256:fbb05ea881defde5b9381ba8541e34a5adaf0827604378747bcd01fc8e26d427",
+      "case": "F104",
+      "choice": "vorschlag",
+      "fundstelle": "§ 50 Abs. 3 SGB X",
+      "fragment": "mit der Aufhebung des Verwaltungsaktes verbunden werden",
+      "note": "§ 50 Abs. 3 SGB X regelt die Festsetzung der Erstattung und ihre Verbindung mit der Aufhebung, also den kombinierten Bescheid; § 40 Abs. 1 Satz 3 SGB II enthält nur eine Bagatellgrenze.",
+      "reviewer": "Claude Opus 5.5 (blinder Subagent, Paket 3)"
+    }
+  ]
+}
