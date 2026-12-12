@@ -132,11 +132,12 @@ const LAWS: LawRule[] = [
   { regex: /VwZG/uy, law: () => 'VwZG' },
   { regex: /(?:Alg\s?II-V|ALG\s?II-V)/uy, law: () => 'Alg II-V' },
   { regex: /GrusiGV/uy, law: () => 'GrusiGV' },
+  { regex: /AufenthG/uy, law: () => 'AufenthG' },
   { regex: /AsylbLG/uy, law: () => 'AsylbLG' },
   { regex: /AsylG/uy, law: () => 'AsylG' },
 ];
 
-const LAW_SLUG: Partial<Record<string, string>> = { SGG: 'sgg', BGB: 'bgb', AO: 'ao_1977', EStG: 'estg', UStG: 'ustg_1980', GewO: 'gewo', WoGG: 'wogg', BKGG: 'bkgg_1996', VwZG: 'vwzg_2005', 'Alg II-V': 'algiiv_2008', AsylbLG: 'asylblg', AsylG: 'asylvfg_1992' };
+const LAW_SLUG: Partial<Record<string, string>> = { SGG: 'sgg', BGB: 'bgb', AO: 'ao_1977', EStG: 'estg', UStG: 'ustg_1980', GewO: 'gewo', WoGG: 'wogg', BKGG: 'bkgg_1996', VwZG: 'vwzg_2005', 'Alg II-V': 'algiiv_2008', AufenthG: 'aufenthg_2004', AsylbLG: 'asylblg', AsylG: 'asylvfg_1992' };
 const slugOf = (law: string): string | null => (law.startsWith('SGB ') ? SGB_SLUG[law.slice(4)] : LAW_SLUG[law]) ?? null;
 
 /** The official paragraph on gesetze-im-internet.de, or null for a law it does not publish under a known name. */

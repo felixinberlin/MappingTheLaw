@@ -40,6 +40,14 @@ describe('citation grammar (Handbuch der Rechtsförmlichkeit, Rn. 77–83)', () 
     expect(lawUrl({ law: null, paragraph: '31' })).toBeNull();
   });
 
+  it('resolves residence provisions separately from the same paragraph in SGB II', () => {
+    const [address] = parseNormTitle('§ 12a Abs. 1 Satz 1 AufenthG');
+    expect(formatAddress(address!)).toBe('§ 12a Abs. 1 Satz 1 AufenthG');
+    expect(lawUrl(address!)).toBe('https://www.gesetze-im-internet.de/aufenthg_2004/__12a.html');
+    expect(parseNormTitle('§ 24 AufenthG und § 24 SGB II').map(formatAddress))
+      .toEqual(['§ 24 AufenthG', '§ 24 SGB II']);
+  });
+
   it('preserves chain boundaries after expanding lists and ranges', () => {
     const title = '§§ 60–62 SGB I i. V. m. § 24 SGB X in Verbindung mit § 40 SGB II und § 41a SGB II';
     const result = analyseNormTitle(title);
