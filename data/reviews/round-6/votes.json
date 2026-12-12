@@ -1,0 +1,1500 @@
+{
+  "voter": "GPT-6 (Codex)",
+  "date": "2026-12-12",
+  "release": "0.4.0",
+  "relationsDigest": "sha256:01f7eec956a557ab1198ebe5d41c7ee7a67cdca49f81fea54cf4bafc205b7733",
+  "predicate": "related_to",
+  "blind": false,
+  "quellenstand": "2026-12-02",
+  "votes": [
+    {
+      "relationId": "rel:sha256:0144c08f5c3248ceeb9d55f13a02acd635b09a048407795cfd83ceeab702c255",
+      "action": "approve",
+      "subject": "Widerspruchsausschuss",
+      "object": "Widerspruch gegen einen Verwaltungsakt",
+      "note": "Ausschüsse können im Vorverfahren zuständig sein. Nicht jeder Widerspruch geht an einen Ausschuss.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:027556aa9dcfcd7f38016d4334c781254d2a6bc86eac2bfd9ba5bd26870552a1",
+      "action": "approve",
+      "subject": "Bewilligungszeitraum",
+      "object": "Abschließende Bewilligung",
+      "note": "Der Zeitraum begrenzt die Bewilligung auch bei vorläufiger Entscheidung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:042b1d3930f2750015fc512170b141fdd7357eb1ab99de5d95ae342081806547",
+      "action": "approve",
+      "subject": "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+      "object": "Präklusion von Nachweisen",
+      "note": "Der Widerspruchsbescheid markiert eine zeitliche Grenze. Der kombinierte Begriff umfasst auch die Überprüfung.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:07692db4f5d6730afeb2d9e85424760a62ce98254481949614f53ed2a124172c",
+      "action": "approve",
+      "subject": "Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+      "object": "Erstattung zu Unrecht erbrachter Leistungen ohne Verwaltungsakt",
+      "note": "Zwei Erstattungstatbestände mit und ohne zugrunde liegenden Verwaltungsakt. Beide gehören unter die Erstattungspflicht.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:08b478824fa3545945be91ece3396b257105501d494f1337bbb7e82dbc336e90",
+      "action": "approve",
+      "subject": "Freibeträge vom Erwerbseinkommen",
+      "object": "Werbungskosten und Absetzungen vom Einkommen",
+      "note": "Der Grundfreibetrag ersetzt nur bestimmte Absetzungen. Der weitere Freibetrag kommt hinzu.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:0bee7e544e1eb84400bf51034c6263bf15626657cc9a2618dbd49340a72529ba",
+      "action": "approve",
+      "subject": "Untätigkeitsklage",
+      "object": "Verfahren des einstweiligen Rechtsschutzes",
+      "note": "Untätigkeit und vorläufiger Schutz betreffen unterschiedliche Rechtsschutzziele und Fristen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:0c00a0bf8a8ecdb86e46a549a9aed41e326dc5e7bc088895a9802c2feb16013b",
+      "action": "approve",
+      "subject": "Angebot einer Maßnahme, Arbeit oder Ausbildung",
+      "object": "Zuweisung in eine Maßnahme",
+      "note": "Ein Angebot legt die Teilnahme noch nicht verbindlich fest.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:0c9648f92ea8b5d80cfddf1f12b53b01e2bec0ab01205f9780b49a9f4889f48b",
+      "action": "approve",
+      "subject": "Leistungen zur Eingliederung von Selbständigen",
+      "object": "Einstiegsgeld",
+      "note": "Beide Förderungen kommen bei Selbständigkeit in Betracht und haben eigene Voraussetzungen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:12a6e74e54a486b519328ba66c78f78472e6368f9efb75de2eac503b4df86483",
+      "action": "approve",
+      "subject": "Ein-Jahres-Frist für Rücknahme für die Vergangenheit",
+      "object": "Sonderregelung zur gebundenen Rücknahme (§ 330 Abs. 2 SGB III)",
+      "note": "Die Jahresfrist betrifft die Rücknahme für die Vergangenheit. Die Bindung allein bestimmt keinen Fristbeginn.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:13537b32088af68365aed7cdfcc58802223e8b2fb63049b6e9195ad0adfefcdf",
+      "action": "approve",
+      "subject": "Einkommen (SGB II)",
+      "object": "Vorläufige Bewilligung von Leistungen",
+      "note": "Entscheidend ist die Unsicherheit über Anspruch oder Höhe. Einkommen kann auch feststehen.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:1c5ff1486ea398dc004c93b48fadf4a2f7c47bbfa693867599a5961b23dc59e8",
+      "action": "approve",
+      "subject": "Sonderregelung zur gebundenen Rücknahme (§ 330 Abs. 2 SGB III)",
+      "object": "Vertrauensschutz und Interessenabwägung",
+      "note": "Die Bindung betrifft die Rechtsfolge bei bestimmten Rücknahmegründen. Der Vertrauensschutz ist gesondert zu prüfen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:1cb1892d6f7455d58582892ca89c96dd73caf8c94e1ab16fafbc662a7a29643a",
+      "action": "approve",
+      "subject": "Kenntnis über die Rechtsfolgen",
+      "object": "Meldeversäumnis",
+      "note": "Kenntnis ist eine Alternative zur schriftlichen Belehrung und einzeln keine notwendige Bedingung.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:1d51347180f0cfc1aa999e7dae6db518f82490b6cc2094cf83254fe93b7e3cd8",
+      "action": "approve",
+      "subject": "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "object": "Kosten der Unterkunft und Heizung",
+      "note": "Erst die Überschreitung und die weiteren Umstände machen die Kostensenkung relevant.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:1d741814d3cb8d7e09903bc3fb01d9c67423c88ca06408c03f310dda0e2181b6",
+      "action": "approve",
+      "subject": "Anhörung Beteiligter gemäß § 24 SGB X",
+      "object": "Ein-Jahres-Frist für Rücknahme für die Vergangenheit",
+      "note": "Die Anhörung kann zur Sachaufklärung beitragen. Ihr Datum setzt die Kenntnisfrist nicht pauschal in Gang.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:1f2fd5429ddde8b8ee0263e20f5b2a06a5a8ac66d250d15000653652162de07a",
+      "action": "approve",
+      "subject": "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "object": "Bedarfsgemeinschaft",
+      "note": "Die Prüfung betrifft auch Alleinstehende.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:1f5b33bcfd7d35153a1eb535f7075dfb64723df1672609e70a7c20541c45464b",
+      "action": "abstain",
+      "subject": "Anlage VM – Vermögen der Personen der Bedarfsgemeinschaft",
+      "object": "Anlage EK – Einkommen einer Person der Bedarfsgemeinschaft ab 15 Jahren",
+      "note": "Die allgemeine Vordruckregel benennt weder EK noch VM und belegt keine gemeinsame Einreichung.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2009d16ef14734f410e8d0c2bf66588071e5060112a66a0ea64fc82dc8c52854",
+      "action": "approve",
+      "subject": "Ablehnung wegen nicht nachgewiesener Leistungsvoraussetzungen / Beweislastumkehr",
+      "object": "Hilfebedürftigkeit",
+      "note": "Hilfebedürftigkeit ist Gegenstand der Prüfung. Die Beweislastfolge ergibt sich aus den beiden Normen allein nicht.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:20381e2af3e27b6a5bed3036f53f41acd1d590a67fe63f1a4b43bbb800ec36a2",
+      "action": "approve",
+      "subject": "Einlegung von Rechtsbehelfen und Rechtsmitteln durch das Jobcenter",
+      "object": "Antrag auf Überprüfung nach § 44 SGB X durch das Jobcenter",
+      "note": "Der Antrag auf Überprüfung und die Einlegung eines Rechtsbehelfs sind verschiedene Handlungen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:208e9e36715acc64270ca47d9a7f61282c1b16cb93ba4abf24e324f70238facb",
+      "action": "abstain",
+      "subject": "Arbeitslosengeld (SGB III)",
+      "object": "Arbeitslosengeld II",
+      "note": "Der rentenrechtliche Verweis klärt das historische Verhältnis der beiden Leistungen nicht ausreichend.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2583dbd0567495f3f339844868e6ca48fb106c7ff0442759ad7a165a41d69c12",
+      "action": "approve",
+      "subject": "Vorläufige Bewilligung von Leistungen",
+      "object": "Vorläufigkeitserklärung / Zusicherung",
+      "note": "Die gerichtliche Klärung nach Absatz 7 ist ein anderer Grund als die längere Anspruchsprüfung nach Absatz 1.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:266b9a10db6e9041c9aa327dcc625a779acf25ee9e22c2406216783863ce1fc6",
+      "action": "approve",
+      "subject": "Nummer der Bedarfsgemeinschaft (BG-Nummer)",
+      "object": "Kundin oder Kunde (Agentur für Arbeit / Jobcenter)",
+      "note": "Die BG-Nummer bezeichnet die Gemeinschaft. Eine Person hat eine eigene Kennung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2a7a50c6a1f8c9944605be6efda84299dcd57eb9038c317b0f52efaceb3fcb96",
+      "action": "abstain",
+      "subject": "Formfreier / Elektronischer Widerspruch (Verzicht auf Schriftformerfordernis)",
+      "object": "Widerspruch gegen einen Verwaltungsakt",
+      "note": "Die gesetzliche elektronische Form trägt die im Begriff enthaltene interne Erleichterung für einfache E-Mails nicht.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2b20ef24f38ba171d8c37f9f3a1011571f0f08c441206850fb7d0e59267b93db",
+      "action": "approve",
+      "subject": "Klage (SGB II)",
+      "object": "Untätigkeitsklage",
+      "note": "Der Klagebegriff ist hier auf ein abgeschlossenes Vorverfahren begrenzt. Die Untätigkeitsklage setzt gerade keine Entscheidung voraus.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2b8fb366918b3ed54d0bcf5fac1c39461ee1af26587a222fd8438df2152f937d",
+      "action": "approve",
+      "subject": "Vorläufigkeitserklärung / Zusicherung",
+      "object": "Vorläufige Entscheidung",
+      "note": "Die Zusicherung im ersten Begriff geht über die vorläufige Entscheidung wegen langer Ermittlungen hinaus.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2c3397e94d94b3f01f47bace7ced20a08c3819bcfa9824b84d9085bbc3781f2c",
+      "action": "alternative",
+      "subject": "Aufforderung zur Mitwirkung",
+      "object": "Bezeichnung von Beweismitteln und Vorlage von Beweisurkunden",
+      "note": "Das Verlangen kann die Vorlagepflicht konkret auslösen. Die Bezeichnung von Beweismitteln besteht schon vorher.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2cb368c0acbc375d9cc4b901e97d31418d7114a6737c9a70f3a86b590942072e",
+      "action": "approve",
+      "subject": "Angebot einer Maßnahme, Arbeit oder Ausbildung",
+      "object": "Leistungen zur Aktivierung und beruflichen Eingliederung",
+      "note": "Ein Angebot kann verschiedene Gegenstände haben und ist selbst keine Aktivierungsleistung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2d6da679559243e94266b23796fb7e81a1f7ef71308dd25ae19c1c96967e255d",
+      "action": "approve",
+      "subject": "Wiederkehrende Hilfe beim Holztragen",
+      "object": "Härtefall-Mehrbedarf nach § 21 Abs. 6 SGB II",
+      "note": "Für die wiederkehrende Hilfe sind insbesondere Unabweisbarkeit und anderweitige Deckung im Einzelfall zu prüfen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:2e651ef37c1abc8d7aa30d370b676bbd90ac2b6e1a5043caa2a6dea31e551fbc",
+      "action": "approve",
+      "subject": "Abschließende Entscheidung",
+      "object": "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+      "note": "Die Nachweisanforderung dient der Entscheidung. Deren Anlässe stehen gesondert in Satz 1.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3325e063efffdf1e04dc3bf9311c45a52377e62a93fb1e31328f125f694c8300",
+      "action": "abstain",
+      "subject": "Feststellungsbescheid über Meldeversäumnis",
+      "object": "Minderungsbescheid wegen Meldeversäumnis",
+      "note": "Die Kante beginnt am 01.07.2026, der Zielbegriff endet am 30.06.2026. Die Überleitung knüpft an den Tag des Versäumnisses an.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3586860fb868a707477e7c451efd503e0bde4909220e9dbb7184887ce9dff951",
+      "action": "abstain",
+      "subject": "Einmaliges Einlagern oder Stapeln von Brennholz",
+      "object": "Anlieferung von Brennholz",
+      "note": "Lieferung und Einlagerung können getrennt berechnet werden. Der Beleg zur gemeinsamen Leistung fehlt.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:359f26375b6b8022e258c5b779cd9a0be974b7ee8e4b6e9da4ee1c74725bbe46",
+      "action": "approve",
+      "subject": "Antrag auf abschließende Entscheidung",
+      "object": "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+      "note": "Die Anforderung hängt vom Nachweisbedarf ab und kann auch ohne Antrag erfolgen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:383e6791f416e24362ac86198bc7fc021f16b6583646a4971cde68796cb0465a",
+      "action": "approve",
+      "subject": "Mehrbedarf",
+      "object": "Regelbedarf",
+      "note": "Der Mehrbedarf deckt einen zusätzlichen Bedarf jenseits des Regelbedarfs. § 19 Abs. 1 SGB II führt beide nebeneinander auf.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3a47568e9476c419bd559f8e688d334a23077a61cc86a9e36d3acb1c7624c1be",
+      "action": "abstain",
+      "subject": "Bürgergeldbonus",
+      "object": "Kooperationsplan",
+      "note": "Die Planvorschrift belegt weder den Bonus noch seine zeitliche Geltung.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:3ba115a8af4d27ac1a14d41b5820b0847eac4d498ebf9b0ad7b35b6ee42032f9",
+      "action": "approve",
+      "subject": "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+      "object": "Rechtsfolgenbelehrung und Präklusionswarnung",
+      "note": "Die Warnung betrifft die Nachweisfrist. Ob ein Rechtsbehelf eingelegt wird, ist davon getrennt.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3bcc404dbabcda732e981fb77ce6ddb39f80f80e5d4e6b51fc8113019c164ab0",
+      "action": "approve",
+      "subject": "Übergangsregelung für Meldeversäumnisse",
+      "object": "Leistungsminderung / Sanktion",
+      "note": "Die Übergangsnorm wählt die anwendbare Fassung. Sie schließt Minderungen nicht allgemein aus.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3d703ccd08a80cd27573e3fe28b212ba9fe0967cf2201f56b2452c97fc3604cb",
+      "action": "approve",
+      "subject": "Nummer der Bedarfsgemeinschaft (BG-Nummer)",
+      "object": "Mitglied der Bedarfsgemeinschaft",
+      "note": "Die Zuordnung zur Gemeinschaft unterscheidet sich von der Identifikation eines einzelnen Mitglieds.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3e2bee7f468c49599fea6174ac0b578fb8fcbb0c34f1778941f373881511d78d",
+      "action": "approve",
+      "subject": "Anlieferung von Brennholz",
+      "object": "Brennholz und andere Heizmittel (Bevorratung)",
+      "note": "Die Kostenzuordnung hängt von den konkreten Lieferbedingungen ab.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3eef80db344ef63f6c56dc30336e8cd5ceca9fb687c76e2fa5b678200d655e80",
+      "action": "approve",
+      "subject": "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts",
+      "object": "Bedarfsgemeinschaft",
+      "note": "Die Vertretungsvermutung betrifft Mehrpersonenhaushalte in einer Bedarfsgemeinschaft. Auch Einzelpersonen können beantragen.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:3f77100a8c0be9e18533912438580a294aa57b4f280addde9d6173d0ac8d9692",
+      "action": "abstain",
+      "subject": "Aktenzeichen",
+      "object": "Nummer der Bedarfsgemeinschaft (BG-Nummer)",
+      "note": "Ohne Quelle zur Aktenführung ist die Zuordnung der Kennungen offen.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:407d9e56f9cc028e72ec436d3b6592740ad37d840b00972c9179189394961f39",
+      "action": "approve",
+      "subject": "Einkommen (SGB II)",
+      "object": "Bedarfsgemeinschaft",
+      "note": "Die Berücksichtigung hängt insbesondere von Person und Verwandtschaftsverhältnis ab.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:434f67e8b42b3cf3ad4bf249c0b3c62f447dce85fe7b6027cc55fb229ffdae9e",
+      "action": "approve",
+      "subject": "Aufenthaltserlaubnis nach § 24 AufenthG",
+      "object": "Fiktionsbescheinigung nach § 74 SGB II",
+      "note": "Die Bescheinigung betrifft den Antrag auf den Titel. Die Erteilung ist ein anderer Schritt.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:453622c1eb7320e3e54056ba731c5fbf3caa1d40a9bdc9cd9961381e0219da87",
+      "action": "alternative",
+      "subject": "Leistungsminderung / Sanktion",
+      "object": "Minderungsbescheid wegen wiederholtem Meldeversäumnis",
+      "note": "Maßgeblich ist die Wirkung des Bescheids auf die Auszahlung im Folgemonat.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:45a377f457d8b1df6015081a96738ce0b8ccdc9ababccbc0ef78e52cf9d8eb2a",
+      "action": "approve",
+      "subject": "Regelbedarf",
+      "object": "Hilfebedürftigkeit",
+      "note": "Der Regelbedarf ist nur eine Größe im Vergleich zwischen Bedarf und verfügbaren Mitteln.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:4623ae60a702c398f2610683ffd9feff1dc729541b835e031fe3d092df0f0e4a",
+      "action": "approve",
+      "subject": "Aktivierungs- und Vermittlungsgutschein (AVGS)",
+      "object": "Bildungsgutschein",
+      "note": "Die Gutscheine beziehen sich auf unterschiedliche Förderinstrumente.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:485323f7f66b6376e897c18f1b553f99f12eb8891863442d7933e2655b72f6c1",
+      "action": "approve",
+      "subject": "Leistungen zur Aktivierung und beruflichen Eingliederung",
+      "object": "Ermessen",
+      "note": "Die Ausnahme für den Gutschein in § 3 Abs. 3 SGB III verhindert eine pauschale Ermessensvoraussetzung.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:4ade1272b042167cac050623df8d9a84879a6d9cfc00c47e9ff359ab2e221484",
+      "action": "approve",
+      "subject": "Erklärung zum Einkommen aus selbständiger Tätigkeit (Anlage EKS)",
+      "object": "Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+      "note": "Der Fristablauf knüpft an die ausbleibende Entscheidung an. Eine EKS entscheidet darüber nicht.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:4ce123458a840e05a7cb8310c4dab1c8af3b82ed8785d4a0f54439433d2a682b",
+      "action": "approve",
+      "subject": "Betriebsausgaben",
+      "object": "Betriebseinnahmen (Anlage EKS)",
+      "note": "Ausgaben werden von Einnahmen abgezogen. Das ist weder ein Teilverhältnis noch eine Ausnahme.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:4d8d91843233de67703254497d2b7e7762b0c53d8e8a2e494d81dbcd3d6adbe0",
+      "action": "approve",
+      "subject": "Aufforderung zur Beantragung einer vorzeitigen Altersrente",
+      "object": "Vorrangige Leistungen",
+      "note": "Die mögliche Aufforderung hängt auch von Alter und zeitlicher Aussetzung ab.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:4fb40ca82ec0bb6a2194fc31a1fa54ddaf8eb23a1e9154ac87379c4f780e72bb",
+      "action": "approve",
+      "subject": "Abschließende Bewilligung",
+      "object": "Vertrauensschutz und Interessenabwägung",
+      "note": "Vertrauensschutz wird bei einer späteren Rücknahme relevant und kann ausgeschlossen sein.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:57f62f179b365bb14a8433243da39d9f2893ff1dc9cd768b1d47cc3b63f593db",
+      "action": "approve",
+      "subject": "Meldeaufforderung",
+      "object": "Mitwirkungspflichten",
+      "note": "Die Meldepflicht verweist auf das SGB III. Das persönliche Erscheinen nach SGB I hat einen eigenen Tatbestand.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:5be2a0c0a488a485e93b16566ba43e62083da6bd7e02710fe3cca7cbb102cc4c",
+      "action": "approve",
+      "subject": "Bevollmächtigte Person",
+      "object": "Widerspruch gegen einen Verwaltungsakt",
+      "note": "Vertretung ist möglich. Der Rechtsbehelf kann auch persönlich eingelegt werden.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:62ffacaf3018f7cb6ac9aee737bae0025b695d5a5ddbd35142ce4aa3b430ad6c",
+      "action": "approve",
+      "subject": "Erkennungsdienstliche Behandlung (ED-Behandlung)",
+      "object": "Fiktionsbescheinigung nach § 74 SGB II",
+      "note": "Behandlung und Bescheinigung stehen im Gesetz als getrennte Merkmale nebeneinander.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:6531bacc0f26bc3f061e0bbfe54444a88e7672cae65063588ab9e599334abe87",
+      "action": "abstain",
+      "subject": "Strafbarkeit von Falschangaben zur Beschaffung von Aufenthaltstiteln",
+      "object": "Erklärung zum Beschäftigungsverhältnis",
+      "note": "Ohne konkrete Strafnorm und Bezug zur Erklärung bleibt die Zuordnung offen.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:67adf535a86ed633c5bbb18827d739f2e41d329c4d04116a888e6a90243c8d9d",
+      "action": "approve",
+      "subject": "Mitwirkungspflichten und Datenschutz",
+      "object": "Versagung / Entziehung",
+      "note": "Erst eine erhebliche Verletzung unter weiteren Voraussetzungen kann Folgen haben. Der Begriff umfasst auch Datenschutz.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:6c44320c761b07f300fea756a9cf9e07137d0d3a211a374fbec3802c67200599",
+      "action": "approve",
+      "subject": "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+      "object": "Überprüfungsantrag gem. § 44 SGB X",
+      "note": "Die Überprüfung ist nur einer von zwei im Ausgangsbegriff gebündelten Wegen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:6c5b85d716a9668b0c3c44decc26c037b380d7ba4060e3fc24b9605250e28c3a",
+      "action": "approve",
+      "subject": "Antrag auf abschließende Entscheidung",
+      "object": "Erklärung zum Einkommen aus selbständiger Tätigkeit (Anlage EKS)",
+      "note": "Die EKS kann Nachweise liefern. Eine abschließende Entscheidung kann auch andere Einkünfte betreffen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:6ed7a4359cc242fe30fa722f53f14a482e51bed517abfee2bba2e53d9ebd787c",
+      "action": "approve",
+      "subject": "Anhörung zum Meldeversäumnis",
+      "object": "Persönliche Anhörung",
+      "note": "Die persönliche Form hängt etwa vom Verlangen oder der Prüfung eines dritten aufeinanderfolgenden Versäumnisses ab.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:714a11bf50662174754727e8beb327559006442ac01e69a8c1078d94cbb153ef",
+      "action": "approve",
+      "subject": "Hilfebedürftigkeit",
+      "object": "Einkommen (SGB II)",
+      "note": "Der Bedarf kann auch bei fehlendem Einkommen ungedeckt sein.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:72318ffaf4ae8d2590adbcdc817d04c64035599bdc3844d374b2f76efcacd5eb",
+      "action": "approve",
+      "subject": "Ausschlussfrist für Feststellung der Minderung",
+      "object": "Minderung des Grundsicherungsgeldes um 30 Prozent",
+      "note": "Die Frist begrenzt die Feststellung. Sie ist kein Bestandteil des Prozentsatzes.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:7357ea2446ad8bc73ecb06af874aee53ecae052271a6029f77ffb157d955b845",
+      "action": "approve",
+      "subject": "Wiederkehrende Hilfe beim Holztragen",
+      "object": "Haushalts- oder Pflegehilfe für das Heizen",
+      "note": "Der konkrete Hilfebedarf und die Voraussetzungen des jeweiligen Leistungssystems bleiben entscheidend.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:739d08c74459bb3edbee63be23343739f85e1551ad5153ad4b63cc2deec740d8",
+      "action": "approve",
+      "subject": "Anrechnung, Saldierung und Erstattung",
+      "object": "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+      "note": "Satz 4 erstreckt die Abrechnung auch auf Fälle fehlender Nachweise. Eine Aufforderung genügt dazu nicht.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:76a3686841fbc05a538507ba84eb1432be4af0daf8e34ba85cbc3e464088a9f6",
+      "action": "approve",
+      "subject": "Anhörung zum Meldeversäumnis",
+      "object": "Schriftliche Anhörung",
+      "note": "Der Anlass der Anhörung legt die schriftliche Form nicht fest.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:77060d4164bd100594590a33fb00d97949ca061ec78814c489fa8dc8bb8e29a3",
+      "action": "approve",
+      "subject": "Ersatzweise Antragstellung durch die Grundsicherungsstelle",
+      "object": "Schriftlicher Hinweis auf Rechtsfolgen bei fehlender Mitwirkung",
+      "note": "Der schriftliche Hinweis betrifft die spätere Entziehung oder Versagung und nicht bereits die Antragstellung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:77875b0dd8db08d411a5529a6062d79c9f9e2c647b09ca9351309dd698352920",
+      "action": "approve",
+      "subject": "Rente wegen teilweiser Erwerbsminderung",
+      "object": "Rente wegen voller Erwerbsminderung",
+      "note": "Die Renten unterscheiden sich im Umfang der Erwerbsminderung. Keine Rentenart setzt Bezug der anderen voraus.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:78eff68e0db5b2defeccfbf995742de6207ccc5d44ea2d18b0a6b7c8ac802756",
+      "action": "approve",
+      "subject": "Monatliches Nettoeinkommen aus Erwerbstätigkeit",
+      "object": "Werbungskosten und Absetzungen vom Einkommen",
+      "note": "Das Netto nach Lohnabzügen unterscheidet sich vom sozialrechtlich bereinigten Einkommen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:79d4bdc8a5e2ea67c41475e3fe54d98e9887a9cc599f5d846edd0ed11ec31d64",
+      "action": "approve",
+      "subject": "Vorrangige Leistungen",
+      "object": "Hilfebedürftigkeit",
+      "note": "Die andere Leistung kann Hilfebedürftigkeit vermeiden oder verringern. Das ist keine generelle Ausschlussregel.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:7c5f34ee9057b64a104454027f844dce6a4e949840c4f7dcc758046b3b786733",
+      "action": "approve",
+      "subject": "Anhörung zum Meldeversäumnis",
+      "object": "Leistungsminderung / Sanktion",
+      "note": "Die Anhörung bietet Gelegenheit zur Entlastung. Sie löst keine Minderung aus.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:7ceeedd2800bf77c8e992e27b1fa94e3dcfb0840d85005aaae0a261f5d4ce355",
+      "action": "approve",
+      "subject": "Wesentliche Änderung der Verhältnisse",
+      "object": "Sonderregelung zur gebundenen Rücknahme (§ 330 Abs. 2 SGB III)",
+      "note": "Nur der Aufhebungszweig von § 330 Abs. 3 betrifft Änderungen. Der Begriff umfasst auch die Rücknahme.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:7ee91cdb552703d0f3b54d8e849bd22bf6de480752e8c41e995705624534bc4b",
+      "action": "approve",
+      "subject": "Verkürzter Bewilligungszeitraum",
+      "object": "Weiterbewilligungsantrag",
+      "note": "Ein verkürzter Zeitraum führt nur bei weiterem Bedarf zur Frage der Weiterbewilligung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:7ffc594f201bbb966e51f0dd67cb5562c7d43c9e692226b27d59e7fbacb3feb8",
+      "action": "approve",
+      "subject": "Leistungen zur Aktivierung und beruflichen Eingliederung",
+      "object": "Zuweisung in eine Maßnahme",
+      "note": "Das Zuweisungsschreiben und die angebotene Leistung liegen auf verschiedenen Ebenen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:806a0b028603d5c7a114eda836a07454e214f1d32dda6c4b277b612386545c6c",
+      "action": "alternative",
+      "subject": "Feststellung einer Pflichtverletzung und Minderung (Sanktion)",
+      "object": "Minderungsbescheid wegen wiederholtem Meldeversäumnis",
+      "note": "Der Zielbegriff bezeichnet den Bescheid, der Ausgangsbegriff laut Definition die Minderung. Die Wirkung geht vom Bescheid aus.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:82b5541f14846031c0243eff006457f4314c64a0f687dda49e9c0a3ec3ec69db",
+      "action": "alternative",
+      "subject": "Verfahren des einstweiligen Rechtsschutzes",
+      "object": "Aufschiebende Wirkung",
+      "note": "Das Gericht kann auf Antrag die aufschiebende Wirkung anordnen. Absatz 2 regelt einen anderen Weg.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:83e6b1251364bb65b02f1e85dfe96bccc50064d94ae8795c5ef51f4a00beb89a",
+      "action": "approve",
+      "subject": "Leistungen zur Aktivierung und beruflichen Eingliederung",
+      "object": "Selbständige oder freiberufliche Tätigkeit",
+      "note": "Die Heranführung ist ein mögliches Ziel. Die Aufnahme der Tätigkeit muss noch nicht erfolgt sein.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:87edc4f727e0aa9911d0ec3e7139d2f3e98c6c21de116c648b65980796b1cf15",
+      "action": "approve",
+      "subject": "Meldeversäumnis",
+      "object": "Rechtsfolgenbelehrung bei Meldeversäumnis",
+      "note": "Nachgewiesene Kenntnis kann an die Stelle der Belehrung treten.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:87fe5b60a0d78802cf4980eac7dbf0e2f7d4bf992f2e717696c0f984f6b0b19a",
+      "action": "approve",
+      "subject": "Zustimmung der Bundesagentur für Arbeit",
+      "object": "Mitteilungs- und Auskunftspflicht des Arbeitgebers",
+      "note": "Die Auskunft dient der Zustimmungsprüfung. Der Arbeitgeberbegriff umfasst zusätzlich die Beendigungsmitteilung an eine andere Behörde.",
+      "citation": "§ 39 Abs. 4 Satz 1 AufenthG",
+      "fragment": "Für die Erteilung der Zustimmung oder der Arbeitserlaubnis hat der Arbeitgeber der Bundesagentur für Arbeit Auskünfte in Bezug auf das Beschäftigungsverhältnis"
+    },
+    {
+      "relationId": "rel:sha256:8ea7776f3f7a72cfc22616d74e82b8a29a288779dd2654773bedb3334efe775b",
+      "action": "approve",
+      "subject": "Nachzahlung aus Betriebs- und Heizkostenabrechnungen",
+      "object": "Betriebskostenguthaben / Rückzahlung",
+      "note": "Abrechnungsergebnisse mit unterschiedlicher Richtung. Aus der Rückzahlungsregel folgt keine Nachforderung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:8f160cc462ee1a84e988a67498f414a6032bd4e3e729330ce572718c05f83683",
+      "action": "approve",
+      "subject": "Aufhebungs- und Erstattungsbescheid",
+      "object": "Verjährung des Erstattungsanspruchs",
+      "note": "Die Unanfechtbarkeit der Festsetzung und der Ablauf des Kalenderjahrs sind maßgeblich. Eine kombinierte Aufhebung ist entbehrlich.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:9189d97a88d157d3f7ef4b8391336a53026bce17d8789c2713b59a1629ff4eba",
+      "action": "approve",
+      "subject": "Aufforderung zur Beantragung vorrangiger Leistungen",
+      "object": "Schriftlicher Hinweis auf Rechtsfolgen bei fehlender Mitwirkung",
+      "note": "Die Aufforderung zum Antrag und die Warnung vor den Folgen späterer Mitwirkungsversäumnisse haben verschiedene Zwecke.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:92e74ff0955478b33efd87217c3175a63a52b62104df238976fac56dda4591ee",
+      "action": "abstain",
+      "subject": "Sozialgeld",
+      "object": "Arbeitslosengeld II",
+      "note": "Für die historischen Parallelleistungen fehlen übereinstimmende Fassungs- und Geltungsnachweise.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:930df5c2fb2a781bb065b8e10b6e7f328d282d3e28b0a2c9f57badbeebf5a7bb",
+      "action": "abstain",
+      "subject": "Monatliches Bruttoeinkommen aus Erwerbstätigkeit",
+      "object": "Vorläufige Bewilligung von Leistungen",
+      "note": "Aus dem Bruttobetrag allein folgt keine Unsicherheit über die Leistungshöhe. Ein spezifischer Beleg fehlt.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:937edaccedb08f7bdf8dc0f774ccc6783638566a25087b14cb2d5e9a90d076ec",
+      "action": "approve",
+      "subject": "Fristen bei Verwaltungsakten mit Dauerwirkung (2- und 10-Jahres-Frist)",
+      "object": "Ein-Jahres-Frist für Rücknahme für die Vergangenheit",
+      "note": "Die Fristen knüpfen an Bekanntgabe bzw. Kenntnis an und können nebeneinander relevant werden.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:949fbf963e06e49cc7accd21956ca45d884c2aef62a1aca5bf182eca004540fb",
+      "action": "approve",
+      "subject": "Erwerb des Berufsabschlusses in drei statt zwei Jahren",
+      "object": "Weiterbildungsgeld",
+      "note": "Die Dauer der konkreten Maßnahme ist von der gesetzlichen Ausbildungsdauer des Zielberufs zu unterscheiden.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:95fc9640f0a109c826c0895e5d216bf1e980e776bad038aea6902632de4f56a9",
+      "action": "abstain",
+      "subject": "Zahlungsaufforderung oder Mahnung",
+      "object": "Aufhebungs- und Erstattungsbescheid",
+      "note": "Die Vollstreckungsregel trägt den konkreten Mahnablauf nach dem Bescheid nicht.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:965a64e380cffec61f5e8650f8f8cdcc6f639a2fbca60c5b62449949d8a7ed13",
+      "action": "abstain",
+      "subject": "Ordnungswidrigkeit bei falschen Auskünften",
+      "object": "Erklärung zum Beschäftigungsverhältnis",
+      "note": "Für den Bezug zum Formular fehlen die konkrete Auskunftspflicht und die einschlägige Tatbestandsnummer.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:98911bb5803900642b947c856724e8ce86eacfc8d2e3ab95f6eecfb8cfcb1354",
+      "action": "abstain",
+      "subject": "Vermögensprüfung bei einmonatigem Bürgergeld",
+      "object": "Vermögen",
+      "note": "Für die Sonderprüfung 2023 fehlt der damalige Vermögenswortlaut.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:9a875572f102734a46966f006e1a4f26e3558506e0a6479764398bfc7216da52",
+      "action": "approve",
+      "subject": "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+      "object": "Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+      "note": "Die Ablehnung betrifft nur den Überprüfungszweig und setzt eine gesonderte Entscheidung voraus.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:9a934925b92a62907ee21a5fff6556c050e9e05a9b14b36759456d41638ec3ff",
+      "action": "abstain",
+      "subject": "Confirmatory Bias (Bestätigungsfehler in Gutachten)",
+      "object": "Sozialmedizinisches Gutachten",
+      "note": "Die Ermittlungspflicht belegt keinen bestimmten psychologischen Fehler im Gutachten.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:9af167a913fc663ef0370b70b7df9238b40366dc66bf51e78613714aa0df732e",
+      "action": "approve",
+      "subject": "Widerspruch gegen einen Verwaltungsakt",
+      "object": "Überprüfungsantrag gem. § 44 SGB X",
+      "note": "Die Wege unterscheiden sich in Frist und Bestandskraft und setzen einander nicht voraus.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:9d72be2ae5b08cb27bdae4c3d68fdb6923cbdfd9b48386f337e2169b2d784b14",
+      "action": "abstain",
+      "subject": "Abwicklung von Schlichtungsverfahren",
+      "object": "Kooperationsplan",
+      "note": "Die aktuelle Verpflichtungsnorm belegt die Abwicklung früherer Schlichtungsverfahren nicht.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:a4816f8ca68752a5b740c390f08a541a27aa0328d82de94f71dc2356493fda49",
+      "action": "abstain",
+      "subject": "Verwendung von Vordrucken und Anlage EKS",
+      "object": "Erklärung zum Einkommen aus selbständiger Tätigkeit (Anlage EKS)",
+      "note": "Die Soll-Regel trägt die in der Definition behauptete ausnahmslose EKS-Pflicht nicht.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:a4df5e0ee97d9c7b00f84e24c0fe1b8850a0581c7d5cc122cfefe7dd75abab7f",
+      "action": "approve",
+      "subject": "Vermögen",
+      "object": "Einkommen (SGB II)",
+      "note": "Beide Größen können den Bedarf decken und sind getrennt zu ermitteln.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:a63cd89233bdf9273072d77b9cde24fd5d256277c815e1e6f26500b2ce6b5c72",
+      "action": "abstain",
+      "subject": "Einkommen (SGB II)",
+      "object": "Anrechnung von Elterngeld auf Alg II",
+      "note": "Der allgemeine Einkommensbegriff genügt ohne die besonderen Regeln zum Elterngeld nicht.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:a6c0d9394dd50a4feff9df352b7f915e5d263a3db4ad08a7846afbf39cb773e4",
+      "action": "approve",
+      "subject": "Klage (SGB II)",
+      "object": "Verfahren des einstweiligen Rechtsschutzes",
+      "note": "Eilrechtsschutz kann der Klage vorausgehen und hat ein eigenes Verfahrensziel.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:a86fd61ea75aa858da3bd205acb2c5618ee56ee8af8f3baadbaa199466e327dd",
+      "action": "approve",
+      "subject": "Informationsschreiben bei unangemessenen Unterkunftsaufwendungen",
+      "object": "Kostensenkungsaufforderung",
+      "note": "Die Unterrichtung über Dauer und Voraussetzungen kann Warnfunktion haben. Die Norm setzt die beiden Schreiben nicht gleich.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:a8f34401998dd844330de666209010f76669111e73e66a5503590209deae0523",
+      "action": "approve",
+      "subject": "Übernahme von Miet- und Stromschulden",
+      "object": "Direktzahlung der Miete/Heizkosten an Dritte",
+      "note": "Rückstände können beide Maßnahmen betreffen. Die Schuldenübernahme ist keine Voraussetzung der Direktzahlung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:aa0a7964d8fd51a70c44dc325e5fcace1415d1f00460a02e2e88721ca7ee197d",
+      "action": "approve",
+      "subject": "Präklusion von Nachweisen",
+      "object": "Antrag auf abschließende Entscheidung",
+      "note": "Der Antrag kann zur Entscheidung führen. Der Nachweisausschluss knüpft an den Verfahrensabschluss an.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:aade73c48fe109c9fa06bf785ec7c45a959c5691e18542450875a126a245e975",
+      "action": "abstain",
+      "subject": "Kosten des Wohnungswechsels / Umzugskosten",
+      "object": "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "note": "Die Norm beschreibt Umzugskosten, aber keine Abfrage gerade in Anlage KDU.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:aed32eb21b0d0f9fa3b3f01b7d5ca4e18351ebe7f3de95c322aa139526b36381",
+      "action": "approve",
+      "subject": "Ausschluss des Vertrauensschutzes (Bösgläubigkeit)",
+      "object": "Fristen bei Verwaltungsakten mit Dauerwirkung (2- und 10-Jahres-Frist)",
+      "note": "Die Zehnjahresregel verweist nur auf bestimmte Ausschlussgründe und kennt weitere Fälle.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:b3ac28897ce1ab58923b8333e10b4d59d8348fd116de792ed670b8eaeddea949",
+      "action": "abstain",
+      "subject": "Pflicht zur Vorlage von Kontoauszügen",
+      "object": "Anlage EK – Einkommen einer Person der Bedarfsgemeinschaft ab 15 Jahren",
+      "note": "Die Vorlage von Beweisurkunden belegt keine feste Zuordnung der Kontoauszüge zur Anlage EK.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:b89969a4d69ed024993cde83204591dff2a11001d938951fe14b862b17e5ed4e",
+      "action": "approve",
+      "subject": "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+      "object": "Aufforderung zur Mitwirkung",
+      "note": "§ 41a verweist selektiv auf Mitwirkungsregeln. Die besondere Festsetzung unterscheidet sich von der Versagungsandrohung nach § 66.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:ba90e7ab4c0f3d93e7fb4f1d0f24b1acc426dae7b33b0910274c4520c6369a79",
+      "action": "abstain",
+      "subject": "Einmaliges Einlagern oder Stapeln von Brennholz",
+      "object": "Wiederkehrende Hilfe beim Holztragen",
+      "note": "Einmalige und wiederkehrende Hilfen bleiben getrennt. Für die Einordnung fehlt der Leistungszusammenhang.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:bab9ea9d23347ce5911edcbf6213f2b4f5cd99712d0f6f64871d68bc185f9946",
+      "action": "approve",
+      "subject": "Haushalts- oder Pflegehilfe für das Heizen",
+      "object": "Vorrangige Leistungen",
+      "note": "Ob andere Leistungen vorrangig sind, hängt von der konkreten Hilfe und ihrem Träger ab.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:bba21ae930e37025cdf7cad0c74833caa744f947f5ecb3549aaf328144408edf",
+      "action": "approve",
+      "subject": "Anhörung zum Meldeversäumnis",
+      "object": "Feststellung einer Pflichtverletzung und Minderung (Sanktion)",
+      "note": "Die Anhörung betrifft nur einen möglichen Anlass der Feststellung und kann auch zur Entlastung führen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:bc58ac41d9618ad36e6e32718d513de79ec65a7605fb490827aa9e775f993f0e",
+      "action": "approve",
+      "subject": "Abschließende Festsetzung nach vorläufiger Bewilligung",
+      "object": "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+      "note": "Die Aufforderung bereitet die Festsetzung vor. Sie begründet selbst keinen Entscheidungsanlass nach Satz 1.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:bf106fe5a2c46202e50ed7b2ca68875a790360ecd9b97c413a7320875b1b4098",
+      "action": "approve",
+      "subject": "Zustimmung zur Erteilung von Auskünften durch Dritte",
+      "object": "Ärztliche und psychologische Untersuchungen",
+      "note": "Auskünfte Dritter und eine eigene Untersuchung sind getrennte Formen der Mitwirkung.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:c227ae97d75b71b9356dc1681640446c455fc2863026577dc8cc00a86f272fa6",
+      "action": "abstain",
+      "subject": "Minderungsbescheid wegen Meldeversäumnis",
+      "object": "Übergangsregelung für Meldeversäumnisse",
+      "note": "Zwischen dem Ende des alten Bescheidbegriffs und dem Beginn der Übergangsregel gibt es keine zeitliche Überschneidung.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:c4353cd6e2d861d0b697b68d429c71d03f0fd8657c456deac2d2be02df6fbe2b",
+      "action": "approve",
+      "subject": "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+      "object": "Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+      "note": "Eine Aufforderung ist keine abschließende Entscheidung und für sich kein gesetzlicher Ausschluss der Fiktion.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:c5505c811b66b804c738f0dadabfbb7e28f61409f996c88f662f9a76d4146b03",
+      "action": "approve",
+      "subject": "Wegfall des Leistungsanspruchs bei ungenehmigter Abwesenheit",
+      "object": "Antrag auf Zustimmung zur Nichterreichbarkeit",
+      "note": "Antrag und erteilte Zustimmung sind zu trennen. Aus dem Antrag folgt kein Wegfall.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:c7387b52a4f9199fc7b1cd96679f66f01a8ebef48434da8fa7ec14ba6e24ad60",
+      "action": "alternative",
+      "subject": "Wohnsitzregelung / Wohnsitzauflage",
+      "object": "Aufenthaltserlaubnis nach § 24 AufenthG",
+      "note": "Die erstmalige Titelerteilung kann die Wohnsitzpflicht auslösen. Die bisherigen Hinweise auf § 24 SGB II betreffen andere Leistungen.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:ca3661ba8025116764aaba1f7dddae31a72d95a14086b51ffea941f3aa35a4b8",
+      "action": "approve",
+      "subject": "Fristen bei Verwaltungsakten mit Dauerwirkung (2- und 10-Jahres-Frist)",
+      "object": "Sonderregelung zur gebundenen Rücknahme (§ 330 Abs. 2 SGB III)",
+      "note": "Die Rücknahmebindung beantwortet die Ermessensfrage. Die zeitlichen Grenzen werden eigenständig geprüft.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:cb9ebef9cbef8010da6c13213914d0ccb9d3c7723c683308b46650524d45e97a",
+      "action": "approve",
+      "subject": "Nummer der Bedarfsgemeinschaft (BG-Nummer)",
+      "object": "Kundennummer (Agentur für Arbeit / Jobcenter)",
+      "note": "Getrennte Nummern für Person und Gemeinschaft ohne wechselseitige Identifikation.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:cffadb263013cb794d52a830d142a1ef6aaa597b8b9fea2195ab710704b5d440",
+      "action": "approve",
+      "subject": "Ausschluss des Vertrauensschutzes (Bösgläubigkeit)",
+      "object": "Abschließende Bewilligung",
+      "note": "Ausschlussgründe werden bei einer Rücknahme geprüft und sind keine Merkmale jeder endgültigen Bewilligung.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:d0d837b77373fc3e6dc1f36ac22c208be67a7785537593752771072d5f376cde",
+      "action": "abstain",
+      "subject": "Historischer Antrag auf einmonatiges Bürgergeld wegen Heizkosten (2023)",
+      "object": "Vermögensprüfung bei einmonatigem Bürgergeld",
+      "note": "Der historische Antragszeitraum ist belegt. Für die damalige Vermögensprüfung fehlt der zweite Beleg.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:d4f87c4b37507e397b87acca1303840e1699b1dd4f8932bd4c3c0404b0fb004e",
+      "action": "approve",
+      "subject": "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+      "object": "Kosten der Unterkunft und Heizung",
+      "note": "Karenzzeit und vorübergehende Anerkennung unangemessener Kosten verhindern eine ausnahmslose Voraussetzung.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:d55d4b7c1cea840dcf7352176dfbfb066414e1d5f23ba36a7416137592ba4782",
+      "action": "alternative",
+      "subject": "Leistungen zur Eingliederung von Selbständigen",
+      "object": "Ermessen",
+      "note": "Die Entscheidung über beide Förderformen verlangt eine pflichtgemäße Ermessensausübung.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:d5df5b554421ece95f772818de58667fc4e8bf23b62c418c626e273910b66563",
+      "action": "abstain",
+      "subject": "Pflicht zur Vorlage von Kontoauszügen",
+      "object": "Weiterbewilligungsantrag",
+      "note": "Die allgemeine Nachweispflicht legt keine pauschale Kontoauszugspflicht bei jedem Folgeantrag fest.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:d6c03289adc56ccc29ba1179373c646110a3232d6d98798e07ddd03750130242",
+      "action": "approve",
+      "subject": "Anlage EK – Einkommen einer Person der Bedarfsgemeinschaft ab 15 Jahren",
+      "object": "Mitwirkungspflichten",
+      "note": "Die Anlage dient der Mitwirkung bei Einkommensangaben. Sie belegt weder die Pflicht selbst noch deren vollständige Erfüllung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:d729117d978bc40da89774d9faa9c49cbcd46a6c7d590a871f2f9e088ab8445c",
+      "action": "abstain",
+      "subject": "Aktenzeichen",
+      "object": "Kundennummer (Agentur für Arbeit / Jobcenter)",
+      "note": "Die Kundennummer ist geregelt. Für das Aktenzeichen fehlt der zweite Anker.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:da3cdb44d4dfc6cc5e9b4646fbd125044e869b3cdcadef7c477fb95fd27ce352",
+      "action": "approve",
+      "subject": "Aufenthaltserlaubnis nach § 24 AufenthG",
+      "object": "Erkennungsdienstliche Behandlung (ED-Behandlung)",
+      "note": "§ 74 nennt die Behandlung neben dem Antrag auf einen Titel. Das belegt keine generelle Bedingung der Titelerteilung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:db2ad6c97b04b033456d46c99d0737d66c96ef504c8fdf80968393ef9afa0113",
+      "action": "approve",
+      "subject": "Ersatzweise Antragstellung durch die Grundsicherungsstelle",
+      "object": "Antrag auf Überprüfung nach § 44 SGB X durch das Jobcenter",
+      "note": "Der Antrag auf Überprüfung eines bestandskräftigen Bescheids unterscheidet sich vom erstmaligen Leistungsantrag.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:dde4a5f4ea6cb6b659d703f477a019b8d0e74d2fdcf593fa16e4d22c9fa8b315",
+      "action": "approve",
+      "subject": "Aufhebungs- und Erstattungsbescheid",
+      "object": "Erstattung zu Unrecht erbrachter Leistungen ohne Verwaltungsakt",
+      "note": "Ohne zugrunde liegenden Verwaltungsakt fehlt der Aufhebungsteil. Gemeinsam ist die Erstattungsfestsetzung.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e045d1d17df411780335eee7520c2049f01d924b19c8ed66c3bc0f2950e338ec",
+      "action": "abstain",
+      "subject": "Anrechnung einer Bonuszahlung / Einmaleinnahme als Einkommen",
+      "object": "Einkommen (SGB II)",
+      "note": "Die Zuflussregel klärt den konkreten Bonus und den in der Definition genannten Folgemonat nicht.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e195297485cb769b4000111c593f4bca8081c4eb0e382f4778d78e35a6a7a5f8",
+      "action": "approve",
+      "subject": "Leistungsausschluss wegen Altersrente",
+      "object": "Aufforderung zur Beantragung einer vorzeitigen Altersrente",
+      "note": "Der Rentenbezug und die vorherige Aufforderung zur Beantragung sind verschiedene Ereignisse.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e3d17a37825ab3950d49a856cad4eb9d73ce51dbcda1cd52d9a19c7d133ac59c",
+      "action": "approve",
+      "subject": "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+      "object": "Antrag auf abschließende Entscheidung",
+      "note": "Der Antrag auf abschließende Entscheidung ist ein eigener Weg neben der Anfechtung und Überprüfung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e5a0fade9a54e4fd0b485f090eff1e4031ec9adfe37e8d747c8b63d02c09cf29",
+      "action": "approve",
+      "subject": "Übergangsregelung für Meldeversäumnisse",
+      "object": "Meldeversäumnis",
+      "note": "Die Übergangsregel ordnet die Folgen nach dem Datum zu. Das Ereignis selbst bleibt ein Versäumnis.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e72cc0c015bb446f7478077ca6ed4cc385a5b5d45a8443873ae9b0eca5bcb5d8",
+      "action": "approve",
+      "subject": "Präklusion von Nachweisen",
+      "object": "Rechtsfolgenbelehrung und Präklusionswarnung",
+      "note": "Satz 3 regelt die Belehrung bei Fristsetzung. Satz 5 nennt die besondere Warnung nicht als ausdrückliche Voraussetzung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e78b4d593429eac22dea59fd5fc52481ac9444b9d8e3ba70a7da0186e183b933",
+      "action": "approve",
+      "subject": "Anrechnung, Saldierung und Erstattung",
+      "object": "Antrag auf abschließende Entscheidung",
+      "note": "Der Antrag allein ergibt weder eine Abweichung noch einen verbleibenden Erstattungsbetrag.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e872d7366c70aa663d9ddb80d9a66056d7daad4eaa40b5e747a086603c97fbf0",
+      "action": "approve",
+      "subject": "Bildungsgutschein",
+      "object": "Arbeitslosengeld (SGB III)",
+      "note": "Entscheidend ist die geförderte Teilnahme. Der Gutschein bescheinigt Fördervoraussetzungen und allein keinen Leistungsanspruch.",
+      "evidenceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e959e1650e0a252dfc7f06dfc3d5bd2b60ec01dad02034e7a6c4e59f1cd375c8",
+      "action": "abstain",
+      "subject": "Haftung und Anforderung aus Werkvertrag für Gutachten",
+      "object": "Sozialmedizinisches Gutachten",
+      "note": "Die Amtsermittlung belegt weder Vertragsart noch Haftungsmaßstab.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:eaa597a617d8159bbc1e7d50a1164c31d6076749409f622d0793aa78cc0cf666",
+      "action": "approve",
+      "subject": "Angabe von Tatsachen",
+      "object": "Mitwirkungspflichten und Datenschutz",
+      "note": "Die Mitteilung von Änderungen überschneidet sich mit der Tatsachenangabe. Der zweite Begriff enthält zusätzlich Datenschutz.",
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "Änderungen in den Verhältnissen, die für die Leistung erheblich sind"
+    },
+    {
+      "relationId": "rel:sha256:eaa94fd7e58f6b269f4a20f879e4e229613a18e48dfbc44c9bd563f62d5d4e13",
+      "action": "abstain",
+      "subject": "Zahlungsaufforderung oder Mahnung",
+      "object": "Verjährung des Erstattungsanspruchs",
+      "note": "Der Verweis auf Verjährungsvorschriften belegt keine Hemmung durch eine bloße Mahnung.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:f047bdaf8266b1c3acc9d17ea69499f96f452f27cb460a44ff6926a912a4126e",
+      "action": "approve",
+      "subject": "Leistungen zur Aktivierung und beruflichen Eingliederung",
+      "object": "Kooperationsplan",
+      "note": "Der Plan kann in Betracht kommende Leistungen benennen. Die Leistung ist kein zwingender Bestandteil des Plans.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:f1e99e624a9ad9825f74f1bf5b24a506d82d0e7f80c72bb53f72070f81923d6b",
+      "action": "approve",
+      "subject": "Rechtskreiswechsel AsylbLG zu SGB II",
+      "object": "Aufenthaltserlaubnis nach § 24 AufenthG",
+      "note": "Der Wechsel kann bereits im Stadium der Antragstellung mit Bescheinigung relevant werden.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:f297e787668a27f116fa9cde3b14804c654fec1f702c9a5e8dd3dec3472bb463",
+      "action": "approve",
+      "subject": "Fehlender Nachweis von Eigenbemühungen",
+      "object": "Verpflichtung per Verwaltungsakt (§ 15a SGB II)",
+      "note": "Der Verwaltungsakt kann Nachweise konkretisieren. Die Pflichtverletzung folgt erst aus dem fehlenden Nachweis unter weiteren Bedingungen.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:f49dcf5255a811af5317cb618f423ccf7dad86692b620b6990ca028d226f7ed0",
+      "action": "approve",
+      "subject": "Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+      "object": "Anrechnung, Saldierung und Erstattung",
+      "note": "Die Fiktion ersetzt eine ausdrückliche Entscheidung und belegt keine Überzahlung.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:f6d449cc145be2c70f03154c901bcec18f2407e93f185acf9ed98f0c1bc82d27",
+      "action": "approve",
+      "subject": "Wiederkehrende Hilfe beim Holztragen",
+      "object": "Assistenz zur sozialen Teilhabe im Alltag",
+      "note": "Ob das Tragen als Assistenz in Betracht kommt, hängt vom individuellen Teilhabebedarf ab.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:f8ae12587ab117f8e3eec225266be18f0368fa7ba32ed9af04a14f7e19c28224",
+      "action": "approve",
+      "subject": "Ärztliche Arbeitsunfähigkeitsbescheinigung",
+      "object": "Meldeversäumnis",
+      "note": "Eine Bescheinigung kann der Entschuldigung dienen. Sie beweist weder das Fernbleiben noch zwingend einen wichtigen Grund.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:fbb6dffe1838c2e778026ac908b657e91e443fe8a8f7b2bf4114335829acbe2c",
+      "action": "approve",
+      "subject": "Weiterbewilligungsantrag",
+      "object": "Vorläufige Bewilligung von Leistungen",
+      "note": "Bei der Weiterbewilligung bleibt eine vorläufige Entscheidung möglich. Der Folgeantrag ist dafür kein eigener Grund.",
+      "evidenceIndexes": [
+        0
+      ]
+    },
+    {
+      "relationId": "rel:sha256:fcaafc4dadb94875a158a9014956b1dd068e7b8f770f9490d7d5589c4f8f2f54",
+      "action": "approve",
+      "subject": "Monatliches Nettoeinkommen aus Erwerbstätigkeit",
+      "object": "Freibeträge vom Erwerbseinkommen",
+      "note": "Sozialrechtliche Freibeträge sind vom ausgezahlten Nettolohn zu unterscheiden.",
+      "evidenceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "relationId": "rel:sha256:fcfe2f580f75130c3954a1c58430f840e309f442d7c011255ba96724c15b39e6",
+      "action": "abstain",
+      "subject": "Qualitätssicherung sozialmedizinischer Gutachten",
+      "object": "Sozialmedizinisches Gutachten",
+      "note": "Allgemeine Verfahrensvorschriften belegen kein bestimmtes Verfahren zur Gutachtenqualität.",
+      "evidenceIndexes": []
+    },
+    {
+      "relationId": "rel:sha256:fe589b42200a85e4e841516e924d7ee8f03c52ce99a94f8a582e88641a875aa3",
+      "action": "abstain",
+      "subject": "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "object": "Bedarfsgemeinschaft",
+      "note": "Die Mitgliederzahl kann die Bedarfsprüfung beeinflussen. Die Vorschrift benennt das Formular nicht.",
+      "evidenceIndexes": [
+        0
+      ]
+    }
+  ]
+}

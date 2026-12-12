@@ -1,0 +1,604 @@
+{
+  "round": "pruefrunde-2026-12-12-runde-6",
+  "release": "0.4.0",
+  "date": "2026-12-12",
+  "quellenstand": "2026-12-02",
+  "concepts": [
+    {
+      "id": "CONCEPT_WEITERBILDUNG_87A_ABS1",
+      "label": "Teilnahme an einer Weiterbildung nach § 87a Abs. 1 SGB III",
+      "definition": "Teilnahme an einer nach § 81 SGB III geförderten Weiterbildung mit Abschlussziel in einem Ausbildungsberuf, für den bundes- oder landesrechtlich eine Ausbildungsdauer von mindestens zwei Jahren festgelegt ist.",
+      "validity": null
+    }
+  ],
+  "proposals": [
+    {
+      "key": "r6:urkunden",
+      "kind": "change",
+      "base": "rel:sha256:2c3397e94d94b3f01f47bace7ced20a08c3819bcfa9824b84d9085bbc3781f2c",
+      "proposal": {
+        "s": "concept:procedure.mitwirkung.request__ROW_263",
+        "p": "triggers",
+        "o": "concept:CONCEPT_BEZEICHNUNG_BEWEISMITTEL",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Verlangt der Träger bestimmte Beweisurkunden, kann dies deren Vorlage oder die Zustimmung dazu auslösen. Die Pflicht zur Bezeichnung besteht bereits. § 65 begrenzt die Mitwirkung.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen oder ihrer Vorlage zuzustimmen"
+    },
+    {
+      "key": "r6:minderung",
+      "kind": "change",
+      "base": "rel:sha256:453622c1eb7320e3e54056ba731c5fbf3caa1d40a9bdc9cd9961381e0219da87",
+      "proposal": {
+        "s": "concept:MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Der wirksame Bescheid kann ab dem folgenden Kalendermonat die Auszahlung mindern. Nur wiederholte Versäumnisse nach neuem Recht. Wichtiger Grund, Härtefall und § 32 Abs. 3 bleiben zu prüfen.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt",
+      "supporting": [
+        {
+          "citation": "§ 32 Abs. 2 Satz 1 SGB II",
+          "fragment": "§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend."
+        },
+        {
+          "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+          "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld"
+        },
+        {
+          "citation": "§ 65a Abs. 2 Satz 1 SGB II",
+          "fragment": "die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung."
+        },
+        {
+          "citation": "§ 32 Abs. 1 Satz 2 SGB II",
+          "fragment": "Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen."
+        }
+      ]
+    },
+    {
+      "key": "r6:sanktion",
+      "kind": "change",
+      "base": "rel:sha256:806a0b028603d5c7a114eda836a07454e214f1d32dda6c4b277b612386545c6c",
+      "proposal": {
+        "s": "concept:MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Der wirksame Bescheid kann ab dem folgenden Kalendermonat die Auszahlung mindern. Nur wiederholte Versäumnisse nach neuem Recht. Wichtiger Grund, Härtefall und § 32 Abs. 3 bleiben zu prüfen. Der Zielbegriff meint laut Definition die Rechtsfolge. Falls er stattdessen den Feststellungsakt meint, offen lassen.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt",
+      "supporting": [
+        {
+          "citation": "§ 32 Abs. 2 Satz 1 SGB II",
+          "fragment": "§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend."
+        },
+        {
+          "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+          "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld"
+        },
+        {
+          "citation": "§ 65a Abs. 2 Satz 1 SGB II",
+          "fragment": "die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung."
+        },
+        {
+          "citation": "§ 32 Abs. 1 Satz 2 SGB II",
+          "fragment": "Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen."
+        }
+      ]
+    },
+    {
+      "key": "r6:eilantrag",
+      "kind": "change",
+      "base": "rel:sha256:82b5541f14846031c0243eff006457f4314c64a0f687dda49e9c0a3ec3ec69db",
+      "proposal": {
+        "s": "concept:EINSTWEILIGER_RECHTSSCHUTZ_SGB2",
+        "p": "triggers",
+        "o": "concept:CONCEPT_AUFSCHIEBENDE_WIRKUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Nur die Anordnung nach Absatz 1 Satz 1 Nr. 2 kommt hier in Betracht. Erforderlich sind Antrag und gerichtliche Entscheidung. Die Antragstellung allein hemmt den Vollzug nicht.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 86b Abs. 1 Satz 1 SGG",
+      "fragment": "in den Fällen, in denen Widerspruch oder Anfechtungsklage keine aufschiebende Wirkung haben, die aufschiebende Wirkung ganz oder teilweise anordnen"
+    },
+    {
+      "key": "r6:wohnsitz",
+      "kind": "change",
+      "base": "rel:sha256:c7387b52a4f9199fc7b1cd96679f66f01a8ebef48434da8fa7ec14ba6e24ad60",
+      "proposal": {
+        "s": "concept:CONCEPT_AUFENTHALTSTITEL_24",
+        "p": "triggers",
+        "o": "concept:CONCEPT_WOHNSITZREGELUNG",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Nur die erstmalige Erteilung nach § 24 Abs. 1 kann hier die dreijährige Bindung an das Land auslösen. Ausnahmen in Satz 2 und Aufhebung nach Absatz 5 prüfen. Die beiden alten SGB-II-Belege entfallen.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 12a Abs. 1 Satz 1 AufenthG",
+      "fragment": "dem nach §§ 22, 23, 24 Absatz 1 oder 25 Absatz 3 erstmalig eine Aufenthaltserlaubnis erteilt worden ist, verpflichtet, für den Zeitraum von drei Jahren",
+      "supporting": [
+        {
+          "citation": "§ 12a Abs. 1 Satz 2 AufenthG",
+          "fragment": "Satz 1 findet keine Anwendung, wenn der Ausländer"
+        },
+        {
+          "citation": "§ 24 Abs. 1 Satz 1 AufenthG",
+          "fragment": "für die nach den Artikeln 4 und 6 der Richtlinie bemessene Dauer des vorübergehenden Schutzes eine Aufenthaltserlaubnis erteilt."
+        }
+      ]
+    },
+    {
+      "key": "r6:ermessen",
+      "kind": "change",
+      "base": "rel:sha256:d55d4b7c1cea840dcf7352176dfbfb066414e1d5f23ba36a7416137592ba4782",
+      "proposal": {
+        "s": "concept:CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN",
+        "p": "requires",
+        "o": "concept:CONCEPT_ERMESSEN",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die Entscheidung über die Förderung nach § 16c verlangt pflichtgemäßes Ermessen, auch bei tragfähiger Tätigkeit. Kein Anspruch auf eine bestimmte Förderung.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 16c Abs. 1 Satz 1 SGB II",
+      "fragment": "können Darlehen und Zuschüsse für die Beschaffung von Sachgütern erhalten",
+      "supporting": [
+        {
+          "citation": "§ 16c Abs. 2 Satz 1 SGB II",
+          "fragment": "können durch geeignete Dritte durch Beratung oder Vermittlung von Kenntnissen und Fertigkeiten gefördert werden"
+        },
+        {
+          "citation": "§ 39 Abs. 1 Satz 2 SGB I",
+          "fragment": "Auf pflichtgemäße Ausübung des Ermessens besteht ein Anspruch."
+        }
+      ]
+    },
+    {
+      "key": "r6:grenzen",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_GRENZEN_MITWIRKUNG",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_MITWIRKUNGSPFLICHT",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Nur soweit die Mitwirkung unverhältnismäßig oder unzumutbar ist oder der Träger sich die Kenntnis leichter selbst beschaffen kann.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 65 Abs. 1 Satz 1 SGB I",
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit"
+    },
+    {
+      "key": "r6:untersuchung",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_MITWIRKUNGSPFLICHT",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_UNTERSUCHUNGEN",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Untersuchungen sind eine Form der Mitwirkung, auf Verlangen und nur soweit für die Leistungsentscheidung erforderlich.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 62 Satz 1 SGB I",
+      "fragment": "soll sich auf Verlangen des zuständigen Leistungsträgers ärztlichen und psychologischen Untersuchungsmaßnahmen unterziehen",
+      "supporting": [
+        {
+          "citation": "§ 65 Abs. 1 Satz 1 SGB I",
+          "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit"
+        }
+      ]
+    },
+    {
+      "key": "r6:ablehnung",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_GRENZEN_MITWIRKUNG",
+        "p": "exception_to",
+        "o": "concept:CONCEPT_UNTERSUCHUNGEN",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Die Untersuchung darf in den drei gesetzlich genannten Fällen abgelehnt werden, etwa bei erheblichen Schmerzen.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 65 Abs. 2 Satz 1 SGB I",
+      "fragment": "Behandlungen und Untersuchungen, 1. bei denen im Einzelfall ein Schaden für Leben oder Gesundheit nicht mit hoher Wahrscheinlichkeit ausgeschlossen werden kann, 2. die mit erheblichen Schmerzen verbunden sind oder 3. die einen erheblichen Eingriff in die körperliche Unversehrtheit bedeuten, können abgelehnt werden."
+    },
+    {
+      "key": "r6:drittauskunft",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_MITWIRKUNGSPFLICHT",
+        "p": "broader_than",
+        "o": "concept:CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Zustimmung zur erforderlichen Auskunft auf Verlangen ist eine eigene Mitwirkungshandlung. Keine pauschale Freigabe.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "auf Verlangen des zuständigen Leistungsträgers der Erteilung der erforderlichen Auskünfte durch Dritte zuzustimmen"
+    },
+    {
+      "key": "r6:ersatz-erscheinen",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_PERSOENLICHES_ERSCHEINEN",
+        "p": "triggers",
+        "o": "concept:CONCEPT_AUFWENDUNGSERSETZUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Nach tatsächlicher Mitwirkung ist auf Antrag Ersatz notwendiger Auslagen und von Verdienstausfall möglich, auch bei nachträglicher Anerkennung nach Absatz 2. Beim Erscheinen soll Ersatz auf Härtefälle begrenzt bleiben.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 65a Abs. 1 Satz 1 SGB I",
+      "fragment": "Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten.",
+      "supporting": [
+        {
+          "citation": "§ 61 Satz 1 SGB I",
+          "fragment": "für die Entscheidung über die Leistung notwendiger Maßnahmen persönlich erscheinen"
+        },
+        {
+          "citation": "§ 65a Abs. 1 Satz 2 SGB I",
+          "fragment": "Bei einem Verlangen des zuständigen Leistungsträgers nach § 61 sollen Aufwendungen nur in Härtefällen ersetzt werden."
+        },
+        {
+          "citation": "§ 65a Abs. 2 Satz 1 SGB I",
+          "fragment": "wenn der zuständige Leistungsträger ein persönliches Erscheinen oder eine Untersuchung nachträglich als notwendig anerkennt."
+        }
+      ]
+    },
+    {
+      "key": "r6:ersatz-untersuchung",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_UNTERSUCHUNGEN",
+        "p": "triggers",
+        "o": "concept:CONCEPT_AUFWENDUNGSERSETZUNG",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Nach tatsächlicher Mitwirkung ist auf Antrag Ersatz notwendiger Auslagen und von Verdienstausfall möglich, auch bei nachträglicher Anerkennung nach Absatz 2. Die Härtefallregel des Satzes 2 betrifft § 61.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 65a Abs. 1 Satz 1 SGB I",
+      "fragment": "Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten.",
+      "supporting": [
+        {
+          "citation": "§ 62 Satz 1 SGB I",
+          "fragment": "ärztlichen und psychologischen Untersuchungsmaßnahmen unterziehen"
+        },
+        {
+          "citation": "§ 65a Abs. 1 Satz 2 SGB I",
+          "fragment": "Bei einem Verlangen des zuständigen Leistungsträgers nach § 61 sollen Aufwendungen nur in Härtefällen ersetzt werden."
+        },
+        {
+          "citation": "§ 65a Abs. 2 Satz 1 SGB I",
+          "fragment": "wenn der zuständige Leistungsträger ein persönliches Erscheinen oder eine Untersuchung nachträglich als notwendig anerkennt."
+        }
+      ]
+    },
+    {
+      "key": "r6:direktzahlung",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:DIREKTUEBERWEISUNG_VERMIETER",
+        "p": "triggers",
+        "o": "concept:CONCEPT_SGB2_KD_DIRECT_PAYMENT",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "note": "Bei laufender Leistung für Unterkunft und Heizung ist auf Antrag direkt zu zahlen. Daneben regelt Absatz 7 Satz 2 die Zahlung von Amts wegen.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 22 Abs. 7 Satz 1 SGB II",
+      "fragment": "ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen."
+    },
+    {
+      "key": "r6:kdu-schulden",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_RENT_DEBTS",
+        "p": "requires",
+        "o": "concept:KDU_001",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Nur für die im Begriff gemeinte Leistung im SGB II. Voraussetzung ist die Leistung für Unterkunft und Heizung. Zusätzlich müssen die Sicherung der Unterkunft oder eine vergleichbare Notlage die Übernahme rechtfertigen.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 22 Abs. 8 Satz 1 SGB II",
+      "fragment": "Sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird, können auch Schulden übernommen werden"
+    },
+    {
+      "key": "r6:kdu-zahlung",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_DIRECT_PAYMENT",
+        "p": "requires",
+        "o": "concept:KDU_001",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Nur für die im Begriff gemeinte Leistung im SGB II. Voraussetzung ist die Leistung für Unterkunft und Heizung. Der Zahlungsweg ändert den Bedarf nicht.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 22 Abs. 7 Satz 1 SGB II",
+      "fragment": "Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag"
+    },
+    {
+      "key": "r6:eigenbemuehungen",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:PFLICHTVERLETZUNG_SGB2",
+        "p": "broader_than",
+        "o": "concept:PFLICHTVERLETZUNG_EIGENBEMUEHUNGEN__ROW_119",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Tatbestand nach Absatz 1 bei schriftlicher Belehrung oder Kenntnis. Ein dargelegter und nachgewiesener wichtiger Grund schließt ihn aus. Für ältere Belehrungen § 65a Abs. 3 beachten.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 31 Abs. 1 Satz 1 SGB II",
+      "fragment": "die von der Agentur für Arbeit geforderten Eigenbemühungen nicht nachweisen",
+      "supporting": [
+        {
+          "citation": "§ 31 Abs. 1 Satz 2 SGB II",
+          "fragment": "Dies gilt nicht, wenn erwerbsfähige Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen."
+        },
+        {
+          "citation": "§ 65a Abs. 3 Satz 1 SGB II",
+          "fragment": "soweit die erwerbsfähigen Leistungsberechtigen zu den bis zum 30. Juni 2026 geltenden Rechtsfolgen belehrt wurden."
+        }
+      ]
+    },
+    {
+      "key": "r6:abbruch",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:PFLICHTVERLETZUNG_SGB2",
+        "p": "broader_than",
+        "o": "concept:PFLICHTVERLETZUNG_MAASSNAHME",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Tatbestand nach Absatz 1 bei schriftlicher Belehrung oder Kenntnis. Ein dargelegter und nachgewiesener wichtiger Grund schließt ihn aus. Nur die genannten zumutbaren Maßnahmen und Kurse.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 31 Abs. 1 Satz 1 SGB II",
+      "fragment": "eine zumutbare Maßnahme zur Eingliederung in Arbeit, einen Integrationskurs nach § 43 des Aufenthaltsgesetzes oder eine Maßnahme der berufsbezogenen Deutschsprachförderung nach § 45a des Aufenthaltsgesetzes nicht antreten, abbrechen oder Anlass für den Abbruch gegeben haben",
+      "supporting": [
+        {
+          "citation": "§ 31 Abs. 1 Satz 2 SGB II",
+          "fragment": "Dies gilt nicht, wenn erwerbsfähige Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen."
+        }
+      ]
+    },
+    {
+      "key": "r6:sperrzeit",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:PFLICHTVERLETZUNG_SGB2",
+        "p": "broader_than",
+        "o": "concept:SPERRZEIT_SGB3_FESTGESTELLT",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Erfasst ist Nr. 3 mit Feststellung durch die Agentur und Ruhen oder Erlöschen des Anspruchs. Nr. 4 hat einen eigenen Tatbestand.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 31 Abs. 2 Satz 1 SGB II",
+      "fragment": "ihr Anspruch auf Arbeitslosengeld ruht oder erloschen ist, weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs"
+    },
+    {
+      "key": "r6:untersuchungstermin",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:MELDEVERSAEMNIS_ERSTES",
+        "p": "triggers",
+        "o": "concept:MELDEAUFFORDERUNG__ROW_210",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "note": "Ein erster versäumter Termin kann eine neue Aufforderung zur Untersuchung auslösen. Schon beim ersten Versäumnis müssen Anhaltspunkte für eine psychische Erkrankung bestehen, die der Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 32 Abs. 4 Satz 1 SGB II",
+      "fragment": "Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten."
+    },
+    {
+      "key": "r6:erstattung-1",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_ERSTATTUNGSPFLICHT",
+        "p": "broader_than",
+        "o": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": "Eigenständiger Erstattungsfall nach Aufhebung des zugrunde liegenden Verwaltungsakts. Die Festsetzung des Betrags steht gesondert in Absatz 3.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 50 Abs. 1 Satz 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten."
+    },
+    {
+      "key": "r6:erstattung-2",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_ERSTATTUNGSPFLICHT",
+        "p": "broader_than",
+        "o": "concept:SGB10_P50_ABS2_ERSTATTUNG_OHNE_VA",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "note": "Eigenständiger Erstattungsfall bei rechtsgrundloser Leistung ohne Verwaltungsakt. §§ 45 und 48 gelten entsprechend. Die Festsetzung des Betrags steht gesondert in Absatz 3.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 50 Abs. 2 Satz 1 SGB X",
+      "fragment": "Soweit Leistungen ohne Verwaltungsakt zu Unrecht erbracht worden sind, sind sie zu erstatten."
+    },
+    {
+      "key": "r6:weiterbildung",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_WEITERBILDUNG_87A_ABS1",
+        "p": "governed_by",
+        "o": "norm:sgb3_87a_1s1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Die Mindestdauer bezieht sich auf den Ausbildungsberuf. Die Norm ist im Basisrelease vorhanden.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+      "fragment": "wenn sie an einer nach § 81 geförderten beruflichen Weiterbildung teilnehmen, die zu einem Abschluss in einem Ausbildungsberuf führt",
+      "supporting": [
+        {
+          "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+          "fragment": "für den nach bundes- oder landesrechtlichen Vorschriften eine Ausbildungsdauer von mindestens zwei Jahren festgelegt ist"
+        }
+      ]
+    },
+    {
+      "key": "r6:praemie",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_WEITERBILDUNGSPRAEMIE",
+        "p": "requires",
+        "o": "concept:CONCEPT_WEITERBILDUNG_87A_ABS1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "note": "Zusätzlich ist eine der genannten Prüfungen zu bestehen. Die Teilnahme allein reicht nicht. Ein Gutschein ist kein eigener Tatbestand der Prämie.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+      "fragment": "wenn sie an einer nach § 81 geförderten beruflichen Weiterbildung teilnehmen, die zu einem Abschluss in einem Ausbildungsberuf führt",
+      "supporting": [
+        {
+          "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+          "fragment": "nach Bestehen einer in den genannten Vorschriften geregelten Abschlussprüfung"
+        },
+        {
+          "citation": "§ 81 Abs. 4 Satz 4 SGB III",
+          "fragment": "Die Agentur für Arbeit kann auf die Ausstellung eines Bildungsgutscheins bei beschäftigten Arbeitnehmerinnen und Arbeitnehmern verzichten"
+        }
+      ]
+    },
+    {
+      "key": "r6:weiterbildungsgeld",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_WEITERBILDUNG_87A_ABS1",
+        "p": "triggers",
+        "o": "concept:CONCEPT_WEITERBILDUNGSGELD_2023",
+        "applicability": {
+          "mode": "unspecified"
+        }
+      },
+      "note": "Absatz 2 betrifft Arbeitslose. Absatz 3 erfasst auch bestimmte Beschäftigte und lässt zusätzlich Förderung nach § 82 zu. Keine Prämie und kein Prüfungserfolg nötig.",
+      "proposedBy": [
+        "GPT-6 (Codex)"
+      ],
+      "citation": "§ 87a Abs. 2 Satz 1 SGB III",
+      "fragment": "Arbeitslose Arbeitnehmerinnen und Arbeitnehmer erhalten bei Teilnahme an einer Weiterbildung nach Absatz 1 zusätzlich einen monatlichen Zuschuss",
+      "supporting": [
+        {
+          "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+          "fragment": "wenn sie an einer nach § 81 geförderten beruflichen Weiterbildung teilnehmen, die zu einem Abschluss in einem Ausbildungsberuf führt"
+        },
+        {
+          "citation": "§ 87a Abs. 3 Satz 1 SGB III",
+          "fragment": "wenn sie an einer nach § 81 oder § 82 geförderten Weiterbildung teilnehmen"
+        }
+      ]
+    }
+  ]
+}

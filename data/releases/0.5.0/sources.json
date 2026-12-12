@@ -1,0 +1,260 @@
+{
+  "retrieved": "2026-12-02",
+  "site": "https://www.gesetze-im-internet.de/",
+  "robots": "robots.txt am 2. Dezember 2026 geprüft: alle Programme zugelassen.",
+  "rights": "Gesetze sind amtliche Werke ohne Urheberrechtsschutz (§ 5 Abs. 1 UrhG).",
+  "laws": [
+    {
+      "slug": "algiiv_2008",
+      "url": "https://www.gesetze-im-internet.de/algiiv_2008/",
+      "archive": "https://www.gesetze-im-internet.de/algiiv_2008/xml.zip",
+      "sha256": "707a0acaef3e0d709c7402fdcd46ca9e3e3726ec764275e9e3ed57e3af3b95bb",
+      "abbreviation": "AlgIIV 2008",
+      "officialAbbreviation": "GrusiGV",
+      "title": "Verordnung zur Berechnung von Einkommen sowie zur Nichtberücksichtigung von Einkommen und Vermögen beim Grundsicherungsgeld",
+      "buildDate": "2026-06-30",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 11 Abs. 14 G v. 16.4.2026 I Nr. 107"
+      ]
+    },
+    {
+      "slug": "asylblg",
+      "url": "https://www.gesetze-im-internet.de/asylblg/",
+      "archive": "https://www.gesetze-im-internet.de/asylblg/xml.zip",
+      "sha256": "3c16594adb1c47bb69411f2aa1ef80e4c9a39308352b91ec8fa939d9ee75f427",
+      "abbreviation": "AsylbLG",
+      "officialAbbreviation": "AsylbLG",
+      "title": "Asylbewerberleistungsgesetz",
+      "buildDate": "2026-11-16",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 5.8.1997 I 2022;",
+        "Stand: zuletzt geändert durch Art. 9 G v. 22.7.2026 I Nr. 222"
+      ]
+    },
+    {
+      "slug": "asylvfg_1992",
+      "url": "https://www.gesetze-im-internet.de/asylvfg_1992/",
+      "archive": "https://www.gesetze-im-internet.de/asylvfg_1992/xml.zip",
+      "sha256": "7af81267afed51d7395b65034883da30e581a697c0a3dfa6c2d50aa29191297e",
+      "abbreviation": "AsylVfG 1992",
+      "officialAbbreviation": "AsylG",
+      "title": "Asylgesetz",
+      "buildDate": "2026-10-08",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 2.9.2008 I 1798;",
+        "Stand: zuletzt geändert durch Art. 10 G v. 21.7.2026 I Nr. 221",
+        "Sonst: Dieses G ersetzt das G 26-5 v. 16.7.1982 I 946 (AsylVfG)"
+      ]
+    },
+    {
+      "slug": "aufenthg_2004",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/",
+      "archive": "https://www.gesetze-im-internet.de/aufenthg_2004/xml.zip",
+      "sha256": "b35c0a5c7cca92a57c745e103fdacb226c9506ef4850e9cabc017f60a6cff83e",
+      "abbreviation": "AufenthG 2004",
+      "officialAbbreviation": "AufenthG",
+      "title": "Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet",
+      "buildDate": "2026-10-27",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 25.2.2008 I 162;",
+        "Stand: zuletzt geändert durch Art. 5 G v. 22.10.2026 I Nr. 318",
+        "Sonst: Mittelbare Änderung durch Art. 4 G v. 20.12.2023 I Nr. 390 betreffend § 104 Abs. 17 ist nicht mehr ausführbar"
+      ]
+    },
+    {
+      "slug": "bgb",
+      "url": "https://www.gesetze-im-internet.de/bgb/",
+      "archive": "https://www.gesetze-im-internet.de/bgb/xml.zip",
+      "sha256": "8d7bf2577c58cd0e4fd6a574c7f99c789e440e5c0740ff430f8f55f4d0c2acb3",
+      "abbreviation": "BGB",
+      "officialAbbreviation": "BGB",
+      "title": "Bürgerliches Gesetzbuch",
+      "buildDate": "2026-11-20",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 2.1.2002 I 42, 2909; 2003, 738;",
+        "Stand: zuletzt geändert durch Art. 6 G v. 23.7.2026 I Nr. 226"
+      ]
+    },
+    {
+      "slug": "estg",
+      "url": "https://www.gesetze-im-internet.de/estg/",
+      "archive": "https://www.gesetze-im-internet.de/estg/xml.zip",
+      "sha256": "ca6fbaca4565168f0549cd82f4751750be890c58a0bc2a8c90acda66e25e6e6e",
+      "abbreviation": "EStG",
+      "officialAbbreviation": "EStG",
+      "title": "Einkommensteuergesetz",
+      "buildDate": "2026-11-23",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 8.10.2009 I 3366, 3862;",
+        "Stand: zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307"
+      ]
+    },
+    {
+      "slug": "sgb_1",
+      "url": "https://www.gesetze-im-internet.de/sgb_1/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_1/xml.zip",
+      "sha256": "4cc0fd9277d169acc4e0f847ca693429c57c0d21b8e6e90aa3fb88664f4cbeb2",
+      "abbreviation": "SGB 1",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) Erstes Buch (I) - Allgemeiner Teil - (Artikel I des Gesetzes vom 11. Dezember 1975, BGBl. I S. 3015)",
+      "buildDate": "2026-07-28",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 3 G v. 22.7.2026 I Nr. 223",
+        "Sonst: Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war"
+      ]
+    },
+    {
+      "slug": "sgb_10",
+      "url": "https://www.gesetze-im-internet.de/sgb_10/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_10/xml.zip",
+      "sha256": "292ef507a408a47db579e29d1970fa40b9d71fcc221f6957d57400f3e077b934",
+      "abbreviation": "SGB 10",
+      "officialAbbreviation": "SGB X",
+      "title": "Zehntes Buch Sozialgesetzbuch - Sozialverwaltungsverfahren und Sozialdatenschutz -",
+      "buildDate": "2026-10-20",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 18.1.2001 I 130;",
+        "Stand: zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307"
+      ]
+    },
+    {
+      "slug": "sgb_11",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_11/xml.zip",
+      "sha256": "6845aec3a1fe8ff6ee7c73754883d17a17fc89c60caba5634c0783ac81fa929d",
+      "abbreviation": "SGB 11",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014)",
+      "buildDate": "2026-10-01",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 2c G v. 24.7.2026 I Nr. 228",
+        "Sonst: Bek. v. 16.9.2026 I Nr. 282 ist berücksichtigt"
+      ]
+    },
+    {
+      "slug": "sgb_12",
+      "url": "https://www.gesetze-im-internet.de/sgb_12/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_12/xml.zip",
+      "sha256": "2af1dd7703c7566537d4de0f6c3e5b55e8cadf0de8ecd40fb833afb1e56d893b",
+      "abbreviation": "SGB 12",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe - (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022)",
+      "buildDate": "2026-07-31",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 2d G v. 24.7.2026 I Nr. 228"
+      ]
+    },
+    {
+      "slug": "sgb_2",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_2/xml.zip",
+      "sha256": "5b4508356a3b015af95a9648c732ed50ecda55da95c513607c5f130d33923c78",
+      "abbreviation": "SGB 2",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende",
+      "buildDate": "2026-10-28",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 13.5.2011 I 850, 2094;",
+        "Stand: zuletzt geändert durch Art. 1a G v. 16.4.2026 I Nr. 107",
+        "Hinweis: Mittelbare Änderung durch Art. 1b G v. 16.4.2026 I Nr. 107 ist berücksichtigt"
+      ]
+    },
+    {
+      "slug": "sgb_3",
+      "url": "https://www.gesetze-im-internet.de/sgb_3/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_3/xml.zip",
+      "sha256": "1d9f9e33dc71b2b053273efe762eabdadcdcfa6c1ae6f1aa253fee38ecbb423b",
+      "abbreviation": "SGB 3",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594)",
+      "buildDate": "2026-10-01",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 1a G v. 24.7.2026 I Nr. 228"
+      ]
+    },
+    {
+      "slug": "sgb_4",
+      "url": "https://www.gesetze-im-internet.de/sgb_4/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_4/xml.zip",
+      "sha256": "c0dbda08d0c7f045077cc3c66b39003c850db217731b3b7120f7d0ec3f960d33",
+      "abbreviation": "SGB 4",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845)",
+      "buildDate": "2026-08-13",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 12.11.2009 I 3710, 3973; 2011 I 363;",
+        "Stand: zuletzt geändert durch Art. 2 G v. 24.7.2026 I Nr. 228"
+      ]
+    },
+    {
+      "slug": "sgb_5",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_5/xml.zip",
+      "sha256": "0cb8ffc61a4e97fdf2b342a4c3af43b968585f884cf95bf92d6861e109c99f34",
+      "abbreviation": "SGB 5",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477)",
+      "buildDate": "2026-11-12",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 2 G v. 6.10.2026 I Nr. 289"
+      ]
+    },
+    {
+      "slug": "sgb_6",
+      "url": "https://www.gesetze-im-internet.de/sgb_6/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_6/xml.zip",
+      "sha256": "ed5a38c23dd86b590fb112c3ddb5a0d7d30a588336352779e9ffaee8b75de7e0",
+      "abbreviation": "SGB 6",
+      "officialAbbreviation": null,
+      "title": "Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337)",
+      "buildDate": "2026-10-20",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 19.2.2002 I 754, 1404, 3384;",
+        "Stand: zuletzt geändert durch Art. 3 G v. 15.10.2026 I Nr. 307",
+        "Sonst: Ergänzung aufgrund der Sozialversicherungsrechengrößen-Verordnung 2026 v. 24.11.2025 I Nr. 278 ist berücksichtigt"
+      ]
+    },
+    {
+      "slug": "sgb_9_2018",
+      "url": "https://www.gesetze-im-internet.de/sgb_9_2018/",
+      "archive": "https://www.gesetze-im-internet.de/sgb_9_2018/xml.zip",
+      "sha256": "1c76a914306814cd26abf1943476b804d767eaa3d2f23b81e8e67dc105b98ff9",
+      "abbreviation": "SGB 9 2018",
+      "officialAbbreviation": "SGB IX",
+      "title": "Sozialgesetzbuch Neuntes Buch – Rehabilitation und Teilhabe von Menschen mit Behinderungen – (Artikel 1 des Gesetzes v. 23. Dezember 2016, BGBl. I S. 3234)",
+      "buildDate": "2026-08-13",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 2b G v. 24.7.2026 I Nr. 228"
+      ]
+    },
+    {
+      "slug": "sgg",
+      "url": "https://www.gesetze-im-internet.de/sgg/",
+      "archive": "https://www.gesetze-im-internet.de/sgg/xml.zip",
+      "sha256": "ebed0d28c7dfe9ae26e8d139249d5faac021a74953f4ec203a0c0209761695d1",
+      "abbreviation": "SGG",
+      "officialAbbreviation": "SGG",
+      "title": "Sozialgerichtsgesetz",
+      "buildDate": "2026-11-09",
+      "status": [
+        "Neuf: Neugefasst durch Bek. v. 23.9.1975 I 2535;",
+        "Stand: zuletzt geändert durch Art. 12 G v. 22.10.2026 I Nr. 321",
+        "Sonst: Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war"
+      ]
+    },
+    {
+      "slug": "vwzg_2005",
+      "url": "https://www.gesetze-im-internet.de/vwzg_2005/",
+      "archive": "https://www.gesetze-im-internet.de/vwzg_2005/xml.zip",
+      "sha256": "58e6d6b8dd844bfe3426f2c9822d98a8aa259d4dc75da70e1f8958c12bb8f2aa",
+      "abbreviation": "VwZG 2005",
+      "officialAbbreviation": "VwZG",
+      "title": "Verwaltungszustellungsgesetz",
+      "buildDate": "2026-07-13",
+      "status": [
+        "Stand: Zuletzt geändert durch Art. 3 G v. 15.7.2024 I Nr. 236",
+        "Hinweis: Änderung durch Art. 15 Abs. 3 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
+      ]
+    }
+  ]
+}

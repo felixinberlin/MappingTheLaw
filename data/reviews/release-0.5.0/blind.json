@@ -1,0 +1,176 @@
+{
+  "reviewer": "GPT-6.3 Astra",
+  "reasoning": "xhigh",
+  "date": "2026-12-12",
+  "packetSha256": "04b210aeb536536aaf4a0cd3f7dc885e6426f1bc941b809a7f342d7655cfdbb7",
+  "answers": [
+    {
+      "case": "R6-01",
+      "pick": "A",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen oder ihrer Vorlage zuzustimmen",
+      "note": "Die Bezeichnung ist schon gesetzlich geschuldet, nur die Vorlage oder Zustimmung setzt ein entsprechendes Verlangen voraus."
+    },
+    {
+      "case": "R6-02",
+      "pick": "B",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "der auf das Wirksamwerden des Verwaltungsaktes folgt",
+      "note": "Über § 32 Abs. 2 kann der wirksame Minderungsbescheid die Kürzung ab dem Folgemonat auslösen."
+    },
+    {
+      "case": "R6-03",
+      "pick": "B",
+      "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II",
+      "fragment": "§ 31b Absatz 1 und 4 gelten entsprechend",
+      "note": "Die definierte Sanktion umfasst auch die durch einen wirksamen Bescheid ausgelöste Minderung wegen wiederholten Meldeversäumnisses."
+    },
+    {
+      "case": "R6-04",
+      "pick": "A",
+      "fundstelle": "§ 86b Abs. 1 Satz 1 SGG",
+      "fragment": "die aufschiebende Wirkung ganz oder teilweise anordnen",
+      "note": "Im Eilverfahren kann das Gericht auf Antrag die sonst fehlende aufschiebende Wirkung anordnen."
+    },
+    {
+      "case": "R6-05",
+      "pick": "A",
+      "fundstelle": "§ 12a Abs. 1 Satz 1 AufenthG",
+      "fragment": "24 Absatz 1 oder 25 Absatz 3 erstmalig eine Aufenthaltserlaubnis erteilt worden ist",
+      "note": "Die erstmalige Erteilung nach § 24 Abs. 1 kann vorbehaltlich der Ausnahmen eine dreijährige Wohnsitzbindung auslösen."
+    },
+    {
+      "case": "R6-06",
+      "pick": "A",
+      "fundstelle": "§ 39 Abs. 1 Satz 1 SGB I",
+      "fragment": "haben sie ihr Ermessen entsprechend dem Zweck der Ermächtigung auszuüben",
+      "note": "Die Entscheidung über beide Förderarten nach § 16c erfordert pflichtgemäße Ermessensausübung."
+    },
+    {
+      "case": "R6-07",
+      "pick": "B",
+      "fundstelle": "§ 65 Abs. 1 Satz 1 SGB I",
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64 bestehen nicht, soweit",
+      "note": "Die gesetzlichen Grenzen schließen die Mitwirkungspflichten im jeweiligen Umfang aus."
+    },
+    {
+      "case": "R6-08",
+      "pick": "A",
+      "fundstelle": "§ 65 Abs. 1 Satz 1 SGB I",
+      "fragment": "Die Mitwirkungspflichten nach den §§ 60 bis 64",
+      "note": "Zu den Mitwirkungspflichten zählt auch die Untersuchung nach § 62 auf Verlangen des Trägers."
+    },
+    {
+      "case": "R6-09",
+      "pick": "B",
+      "fundstelle": "§ 65 Abs. 2 Satz 1 SGB I",
+      "fragment": "die einen erheblichen Eingriff in die körperliche Unversehrtheit bedeuten, können abgelehnt werden",
+      "note": "Bei den genannten Risiken oder erheblichen Schmerzen dürfen Betroffene eine Untersuchung ablehnen."
+    },
+    {
+      "case": "R6-10",
+      "pick": "B",
+      "fundstelle": "§ 60 Abs. 1 Satz 1 SGB I",
+      "fragment": "auf Verlangen des zuständigen Leistungsträgers der Erteilung der erforderlichen Auskünfte durch Dritte zuzustimmen",
+      "note": "Die Zustimmung zu erforderlichen Drittauskünften auf Verlangen ist eine besondere Mitwirkungspflicht."
+    },
+    {
+      "case": "R6-11",
+      "pick": "B",
+      "fundstelle": "§ 65a Abs. 1 Satz 2 SGB I",
+      "fragment": "Bei einem Verlangen des zuständigen Leistungsträgers nach § 61 sollen Aufwendungen nur in Härtefällen ersetzt werden",
+      "note": "Wer der Aufforderung nachkommt, kann auf Antrag grundsätzlich nur in Härtefällen Ersatz erhalten."
+    },
+    {
+      "case": "R6-12",
+      "pick": "A",
+      "fundstelle": "§ 65a Abs. 1 Satz 1 SGB I",
+      "fragment": "nach den §§ 61 oder 62 nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls",
+      "note": "Die Teilnahme an einer verlangten Untersuchung kann auf Antrag zum Ersatz notwendiger Aufwendungen führen."
+    },
+    {
+      "case": "R6-13",
+      "pick": "A",
+      "fundstelle": "§ 22 Abs. 7 Satz 1 SGB II",
+      "fragment": "auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen",
+      "note": "Die Antragstellung bewirkt zwar die Direktzahlung, der konkrete Antragsbegriff gilt aber erst ab Oktober 2026 statt ab Januar 2023."
+    },
+    {
+      "case": "R6-14",
+      "pick": "A",
+      "fundstelle": "§ 22 Abs. 8 Satz 1 SGB II",
+      "fragment": "Sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird",
+      "note": "Die Schuldenübernahme setzt voraus, dass Leistungen für Unterkunft und Heizung erbracht werden."
+    },
+    {
+      "case": "R6-15",
+      "pick": "A",
+      "fundstelle": "§ 22 Abs. 7 Satz 1 SGB II",
+      "fragment": "Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird",
+      "note": "Die Direktzahlung setzt die Leistung für Unterkunft und Heizung voraus."
+    },
+    {
+      "case": "R6-16",
+      "pick": "B",
+      "fundstelle": "§ 31 Abs. 1 Satz 1 SGB II",
+      "fragment": "die von der Agentur für Arbeit geforderten Eigenbemühungen nicht nachweisen",
+      "note": "Der fehlende Nachweis ist vorbehaltlich eines wichtigen Grundes und der Übergangsregel für frühere Belehrungen ein Fall der Pflichtverletzung."
+    },
+    {
+      "case": "R6-17",
+      "pick": "B",
+      "fundstelle": "§ 31 Abs. 1 Satz 1 SGB II",
+      "fragment": "nicht antreten, abbrechen oder Anlass für den Abbruch gegeben haben",
+      "note": "Bei Belehrung oder Kenntnis und ohne wichtigen Grund zählt der Nichtantritt oder Abbruch einer zumutbaren Maßnahme zu den Pflichtverletzungen."
+    },
+    {
+      "case": "R6-18",
+      "pick": "A",
+      "fundstelle": "§ 31 Abs. 2 Satz 1 SGB II",
+      "fragment": "ihr Anspruch auf Arbeitslosengeld ruht oder erloschen ist, weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs",
+      "note": "Das durch die Feststellung bedingte Ruhen oder Erlöschen des Arbeitslosengeldanspruchs gilt ausdrücklich als Pflichtverletzung im SGB II."
+    },
+    {
+      "case": "R6-19",
+      "pick": "B",
+      "fundstelle": "§ 32 Abs. 4 Satz 1 SGB II",
+      "fragment": "kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten",
+      "note": "Bei Anhaltspunkten für eine die Eingliederung beeinträchtigende psychische Erkrankung kann das erste Versäumnis zu einer Untersuchungsaufforderung führen."
+    },
+    {
+      "case": "R6-20",
+      "pick": "B",
+      "fundstelle": "§ 50 Abs. 1 Satz 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten",
+      "note": "Die Erstattung bereits erbrachter Leistungen nach Aufhebung ist ein besonderer Fall der Erstattungspflicht."
+    },
+    {
+      "case": "R6-21",
+      "pick": "B",
+      "fundstelle": "§ 50 Abs. 2 Satz 1 SGB X",
+      "fragment": "Soweit Leistungen ohne Verwaltungsakt zu Unrecht erbracht worden sind, sind sie zu erstatten",
+      "note": "Die Erstattung zu Unrecht ohne Verwaltungsakt erbrachter Leistungen ist ein Fall der allgemeinen Erstattungspflicht."
+    },
+    {
+      "case": "R6-22",
+      "pick": "A",
+      "fundstelle": "§ 87a Abs. 1 Satz 1 SGB III",
+      "fragment": "an einer nach § 81 geförderten beruflichen Weiterbildung teilnehmen, die zu einem Abschluss in einem Ausbildungsberuf führt",
+      "note": "Die Vorschrift bestimmt, welche Weiterbildung nach Fördergrundlage, Abschlussziel und gesetzlicher Ausbildungsdauer für die Prämien zählt."
+    },
+    {
+      "case": "R6-23",
+      "pick": "B",
+      "fundstelle": "§ 87a Abs. 1 Satz 1 SGB III",
+      "fragment": "erhalten folgende Prämien, wenn sie an einer nach § 81 geförderten beruflichen Weiterbildung teilnehmen",
+      "note": "Neben der bestandenen Prüfung erfordert die Prämie die Teilnahme an der gesetzlich bestimmten Weiterbildung."
+    },
+    {
+      "case": "R6-24",
+      "pick": "A",
+      "fundstelle": "§ 87a Abs. 2 Satz 1 SGB III",
+      "fragment": "Arbeitslose Arbeitnehmerinnen und Arbeitnehmer erhalten bei Teilnahme an einer Weiterbildung nach Absatz 1 zusätzlich einen monatlichen Zuschuss",
+      "note": "Für arbeitslose Arbeitnehmer kann die Teilnahme das monatliche Weiterbildungsgeld von 150 Euro auslösen."
+    }
+  ]
+}
