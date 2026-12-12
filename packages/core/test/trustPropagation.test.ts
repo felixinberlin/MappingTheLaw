@@ -222,3 +222,18 @@ describe('explaining the list', () => {
     expect(backward).toEqual(forward);
   });
 });
+
+// Same predicate, norm and relation period. A transition may refer to a concept from the preceding period.
+// "complete" describes the single-date traversal only. See docs/notes/review-transfer.md.
+it('counts a simultaneous trace as complete even when a transition needs an earlier event date', () => {
+  const edges = ['OLD', 'A'].map(id => edge(id, 'governed_by', 'norm_x', { applicability: FROM_JULY }));
+  const concepts = IDS.map(id => concept(id, {
+    temporalValidity: id === 'OLD'
+      ? { effectiveFrom: '2023-01-01', effectiveUntil: '2026-06-30' }
+      : { effectiveFrom: '2026-07-01', effectiveUntil: null },
+  }));
+  const report = trace(edges, { concepts });
+  expect(selected(report)).toEqual(['norm:norm_x@0', 'concept:A@1']);
+  expect(report.notFollowed).toMatchObject([{ to: 'concept:OLD', reason: 'TARGET_NOT_IN_FORCE' }]);
+  expect(report.complete).toBe(true);
+});
