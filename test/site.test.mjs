@@ -69,7 +69,7 @@ describe("built site", () => {
     expect(reference).toContain("Antwort bleibt offen");
     expect(reference).not.toMatch(/<(script|link|iframe)\b/i);
   });
-  it.each([["0.1.0", 668], ["0.2.0", 666], ["0.3.0", 666]])("serves OpenAPI downloads for %s under a site subpath", async (version, count) => {
+  it.each([["0.1.0", 668], ["0.2.0", 666], ["0.3.0", 666], ["0.4.0", 713], ["0.5.0", 730]])("serves OpenAPI downloads for %s under a site subpath", async (version, count) => {
     const subpath = "/MappingTheLaw/";
     const release = `data/releases/${version}/`;
     const files = new Map(["openapi.json", release + "graph.json", release + "dataset.json", release + "index.html"]
@@ -85,8 +85,10 @@ describe("built site", () => {
       const contractUrl = new URL(subpath + "openapi.json", origin);
       const contract = await (await fetch(contractUrl)).json();
       const base = new URL(contract.servers[0].url, contractUrl);
-      expect(Object.keys(contract.paths)).toEqual(["0.1.0", "0.2.0", "0.3.0"].flatMap((releaseVersion) =>
+      expect(Object.keys(contract.paths)).toEqual(["0.1.0", "0.2.0", "0.3.0", "0.4.0", "0.5.0"].flatMap((releaseVersion) =>
         ["graph.json", "dataset.json"].map(file => `/data/releases/${releaseVersion}/${file}`)));
+      const ids = Object.values(contract.paths).map(path => path.get.operationId);
+      expect(new Set(ids).size).toBe(ids.length);
       const documents = new Map();
       const ajv = new Ajv2020();
       for (const [path, operation] of Object.entries(contract.paths).filter(([path]) => path.startsWith("/" + release))) {
@@ -119,17 +121,19 @@ describe("built site", () => {
       await new Promise((resolve, reject) => server.close(error => error ? reject(error) : resolve()));
     }
   });
-  it("provides an offline viewer package with statute wording and open expert status", () => {
-    const path = "data/releases/0.3.0";
+  it.each([["0.3.0", 666, 244], ["0.4.0", 713, 279], ["0.5.0", 730, 279]])("keeps the offline viewer package for %s", (version, count, norms) => {
+    const path = `data/releases/${version}`;
     expect(page(path + "/index.html")).toContain('href="./graph-package.json"');
     const graph = readGraphPackage(JSON.parse(page(path + "/graph-package.json")));
-    expect(graph.relations.length + graph.normLinks.length).toBe(666);
-    expect(graph.norms.filter(norm => norm.quote)).toHaveLength(244);
+    expect(graph.relations.length + graph.normLinks.length).toBe(count);
+    expect(graph.norms.filter(norm => norm.quote)).toHaveLength(norms);
     expect(graph.normLinks.some(link => link.evidence?.some(citation => citation.note))).toBe(true);
     expect([...graph.relations, ...graph.normLinks].every(relation => relation.expertStatus === "offen")).toBe(true);
   });
   // One command per test: several in one test can exceed its time limit on a busy computer.
   it.each([
+    ["data/releases/0.5.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.5.0"]],
+    ["data/releases/0.4.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.4.0"]],
     ["data/releases/0.3.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.3.0"]],
     ["data/releases/0.2.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.2.0"]],
     ["data/releases/0.1.0/graph.ttl", ["scripts/export-rdf.mjs", "data/releases/0.1.0"]],
@@ -141,9 +145,12 @@ describe("built site", () => {
       cwd: new URL("..", import.meta.url), encoding: "utf8", maxBuffer: 8 * 1024 * 1024, stdio: ["ignore", "pipe", "pipe"],
     }));
   });
-  it("ships the ELI markers of 0.3.0 byte for byte and links them only there", () => {
-    expect(page("data/releases/0.3.0/eli-markers.json")).toBe(readFileSync(new URL("../data/releases/0.3.0/eli-markers.json", import.meta.url), "utf8"));
-    expect(page("data/releases/0.3.0/index.html")).toContain('href="./eli-markers.json"');
+  it("ships the ELI markers from 0.3.0 onward byte for byte and links them only there", () => {
+    for (const version of ["0.3.0", "0.4.0", "0.5.0"]) {
+      expect(page(`data/releases/${version}/eli-markers.json`)).toBe(readFileSync(new URL(`../data/releases/${version}/eli-markers.json`, import.meta.url), "utf8"));
+      expect(page(`data/releases/${version}/index.html`)).toContain('href="./eli-markers.json"');
+    }
+    expect(page("data/releases/0.3.0/index.html")).not.toContain("Im Explorer öffnen");
     expect(page("data/releases/0.2.0/index.html")).not.toContain("eli-markers");
     expect(page("data/releases/0.2.0/index.html")).not.toContain("Im Explorer öffnen");
     expect(page("data/releases/0.1.0/index.html")).toContain('href="../../../explorer/?release=0.1.0"');

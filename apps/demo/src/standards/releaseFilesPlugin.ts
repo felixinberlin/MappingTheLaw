@@ -21,6 +21,9 @@ const contentTypes: Record<string, string> = {
 const shapes = (name: string) => readFileSync(new URL(`../../../../schemas/shacl/${name}.shapes.ttl`, import.meta.url), "utf8");
 const json = (value: object) => JSON.stringify(value, null, 2) + "\n";
 
+// Keep versioned package URLs available from their introduction in 0.3.0.
+const hasViewerPackage = (version: string) => !["0.1.0", "0.2.0"].includes(version);
+
 function landingPage(version: string, metadata: string, eliMarkers: boolean): string {
   const path = releasePathFor(version);
   const current = version === releaseVersion;
@@ -64,7 +67,7 @@ function landingPage(version: string, metadata: string, eliMarkers: boolean): st
     `}    <a href="https://github.com/felixinberlin/MappingTheLaw/tree/main/${path}">Quelldateien und Änderungsprotokoll</a></p>
     <h2>Downloads</h2>
     <ul>
-      ${current ? `<li><a href="./graph-package.json" download>Graphpaket für den Explorer</a> mit Gesetzeswortlaut</li>` : ""}
+      ${hasViewerPackage(version) ? `<li><a href="./graph-package.json" download>Graphpaket für den Explorer</a> mit Gesetzeswortlaut</li>` : ""}
       <li><a href="./graph.json" download>Graph als JSON-LD</a> mit Begriffen, Normen und Verbindungen</li>
       ${eliMarkers ? `<li><a href="./eli-markers.json" download>ELI-Marker</a>: je Norm Fassung und Element in der amtlichen RIS-Datei mit Zitatprüfung</li>` : ""}
       <li><a href="./dataset.json" download>Datensatzbeschreibung mit schema.org</a> im JSON-LD-Format</li>
@@ -102,7 +105,7 @@ export function releaseFilesPlugin(): Plugin {
       [files.dataset]: dataset,
       [files.turtle]: toTurtle(rdf),
       [files.ntriples]: toNTriples(rdf),
-      ...(version === releaseVersion ? { [files.viewer]: json(releaseToPackage(release)) } : {}),
+      ...(hasViewerPackage(version) ? { [files.viewer]: json(releaseToPackage(release)) } : {}),
     };
   }
 
