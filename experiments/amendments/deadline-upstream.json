@@ -1,0 +1,17 @@
+[
+  {
+    "repo": "quietuseful/fristenrechner",
+    "revision": "dbb11d3833a0279f3f35fcf9e79447b550285b58",
+    "blobs": { "frist.js": "8810bfc07b22c76d1e7a107710dc6db2db93b21e" }
+  },
+  {
+    "repo": "its-philipp/deutschland-bescheid",
+    "revision": "d1bc9c4e9ea91fd1bea2a650b1e44f01dfd517bf",
+    "blobs": { "src/lib/frist.ts": "f6fa96097ae25559d135f0707891974e1017aa7d" }
+  },
+  {
+    "repo": "moersberger-cmd/fristen-rechner-de",
+    "revision": "0f945c657eaeee6302ebb58a1b769a8ed2ea79c6",
+    "blobs": { "fristen-de.mjs": "49278bf8107489d907d3c27120cad8a7d8328ecb" }
+  }
+]

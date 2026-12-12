@@ -1,0 +1,569 @@
+{
+  "revisions": [
+    "fab1e607bf06e4eb237bdd07f64d355072670409",
+    "11e5e527bb542308dbe95a1aaf1a2226a9443a10",
+    "38653bb1c2d8f2f74b696cb5e0e679fedf695da4"
+  ],
+  "earnings": [
+    {
+      "gross": 0,
+      "child": false,
+      "net": 0,
+      "leipzig": 0,
+      "cli26": 0,
+      "web25": 0,
+      "web26": 0
+    },
+    {
+      "gross": 100,
+      "child": false,
+      "net": 100,
+      "leipzig": 100,
+      "cli26": 100,
+      "web25": 100,
+      "web26": 100
+    },
+    {
+      "gross": 400,
+      "child": false,
+      "net": 400,
+      "leipzig": 160,
+      "cli26": 160,
+      "web25": 160,
+      "web26": 160
+    },
+    {
+      "gross": 519,
+      "child": false,
+      "net": 519,
+      "leipzig": 183.8,
+      "cli26": 183.8,
+      "web25": 183.8,
+      "web26": 183.8
+    },
+    {
+      "gross": 520,
+      "child": false,
+      "net": 520,
+      "leipzig": 184,
+      "cli26": 184,
+      "web25": 184,
+      "web26": 184
+    },
+    {
+      "gross": 521,
+      "child": false,
+      "net": 391,
+      "leipzig": 184.3,
+      "cli26": 184.3,
+      "web25": 184.3,
+      "web26": 184.3
+    },
+    {
+      "gross": 556,
+      "child": false,
+      "net": 417,
+      "leipzig": 194.8,
+      "cli26": 194.8,
+      "web25": 194.8,
+      "web26": 194.8
+    },
+    {
+      "gross": 603,
+      "child": false,
+      "net": 452,
+      "leipzig": 208.9,
+      "cli26": 208.9,
+      "web25": 208.9,
+      "web26": 208.9
+    },
+    {
+      "gross": 600,
+      "child": false,
+      "net": 450,
+      "leipzig": 208,
+      "cli26": 208,
+      "web25": 208,
+      "web26": 208
+    },
+    {
+      "gross": 900,
+      "child": false,
+      "net": 675,
+      "leipzig": 298,
+      "cli26": 298,
+      "web25": 298,
+      "web26": 298
+    },
+    {
+      "gross": 999,
+      "child": false,
+      "net": 749,
+      "leipzig": 327.7,
+      "cli26": 327.7,
+      "web25": 327.7,
+      "web26": 327.7
+    },
+    {
+      "gross": 1000,
+      "child": false,
+      "net": 750,
+      "leipzig": 328,
+      "cli26": 328,
+      "web25": 328,
+      "web26": 328
+    },
+    {
+      "gross": 1001,
+      "child": false,
+      "net": 751,
+      "leipzig": 328.1,
+      "cli26": 328.1,
+      "web25": 328.1,
+      "web26": 328.1
+    },
+    {
+      "gross": 1200,
+      "child": false,
+      "net": 900,
+      "leipzig": 348,
+      "cli26": 348,
+      "web25": 348,
+      "web26": 348
+    },
+    {
+      "gross": 1300,
+      "child": false,
+      "net": 975,
+      "leipzig": 348,
+      "cli26": 348,
+      "web25": 348,
+      "web26": 348
+    },
+    {
+      "gross": 1500,
+      "child": false,
+      "net": 1125,
+      "leipzig": 348,
+      "cli26": 348,
+      "web25": 348,
+      "web26": 348
+    },
+    {
+      "gross": 1800,
+      "child": false,
+      "net": 1350,
+      "leipzig": 348,
+      "cli26": 348,
+      "web25": 348,
+      "web26": 348
+    },
+    {
+      "gross": 0,
+      "child": true,
+      "net": 0,
+      "leipzig": 0,
+      "cli26": 0,
+      "web25": 0,
+      "web26": 0
+    },
+    {
+      "gross": 100,
+      "child": true,
+      "net": 100,
+      "leipzig": 100,
+      "cli26": 100,
+      "web25": 100,
+      "web26": 100
+    },
+    {
+      "gross": 400,
+      "child": true,
+      "net": 400,
+      "leipzig": 160,
+      "cli26": 160,
+      "web25": 160,
+      "web26": 160
+    },
+    {
+      "gross": 519,
+      "child": true,
+      "net": 519,
+      "leipzig": 183.8,
+      "cli26": 183.8,
+      "web25": 183.8,
+      "web26": 183.8
+    },
+    {
+      "gross": 520,
+      "child": true,
+      "net": 520,
+      "leipzig": 184,
+      "cli26": 184,
+      "web25": 184,
+      "web26": 184
+    },
+    {
+      "gross": 521,
+      "child": true,
+      "net": 391,
+      "leipzig": 184.3,
+      "cli26": 184.3,
+      "web25": 184.3,
+      "web26": 184.3
+    },
+    {
+      "gross": 556,
+      "child": true,
+      "net": 417,
+      "leipzig": 194.8,
+      "cli26": 194.8,
+      "web25": 194.8,
+      "web26": 194.8
+    },
+    {
+      "gross": 603,
+      "child": true,
+      "net": 452,
+      "leipzig": 208.9,
+      "cli26": 208.9,
+      "web25": 208.9,
+      "web26": 208.9
+    },
+    {
+      "gross": 600,
+      "child": true,
+      "net": 450,
+      "leipzig": 208,
+      "cli26": 208,
+      "web25": 208,
+      "web26": 208
+    },
+    {
+      "gross": 900,
+      "child": true,
+      "net": 675,
+      "leipzig": 298,
+      "cli26": 298,
+      "web25": 298,
+      "web26": 298
+    },
+    {
+      "gross": 999,
+      "child": true,
+      "net": 749,
+      "leipzig": 327.7,
+      "cli26": 327.7,
+      "web25": 327.7,
+      "web26": 327.7
+    },
+    {
+      "gross": 1000,
+      "child": true,
+      "net": 750,
+      "leipzig": 328,
+      "cli26": 328,
+      "web25": 328,
+      "web26": 328
+    },
+    {
+      "gross": 1001,
+      "child": true,
+      "net": 751,
+      "leipzig": 328.1,
+      "cli26": 328.1,
+      "web25": 328.1,
+      "web26": 328.1
+    },
+    {
+      "gross": 1200,
+      "child": true,
+      "net": 900,
+      "leipzig": 348,
+      "cli26": 348,
+      "web25": 348,
+      "web26": 348
+    },
+    {
+      "gross": 1300,
+      "child": true,
+      "net": 975,
+      "leipzig": 358,
+      "cli26": 358,
+      "web25": 358,
+      "web26": 358
+    },
+    {
+      "gross": 1500,
+      "child": true,
+      "net": 1125,
+      "leipzig": 378,
+      "cli26": 378,
+      "web25": 378,
+      "web26": 378
+    },
+    {
+      "gross": 1800,
+      "child": true,
+      "net": 1350,
+      "leipzig": 378,
+      "cli26": 378,
+      "web25": 378,
+      "web26": 378
+    }
+  ],
+  "families": [
+    {
+      "year": 2025,
+      "age": null,
+      "web": {
+        "path": "grundsicherung",
+        "amount": 1163,
+        "supplement": 0,
+        "childBenefit": 0,
+        "needsIncludingSupplement": 1163,
+        "extra": 0
+      },
+      "cli": null
+    },
+    {
+      "year": 2025,
+      "age": 4,
+      "web": {
+        "path": "grundsicherung",
+        "amount": 1492.68,
+        "supplement": 25,
+        "childBenefit": 255,
+        "needsIncludingSupplement": 1747.68,
+        "extra": 202.68
+      },
+      "cli": null
+    },
+    {
+      "year": 2025,
+      "age": 8,
+      "web": {
+        "path": "grundsicherung",
+        "amount": 1390.56,
+        "supplement": 25,
+        "childBenefit": 255,
+        "needsIncludingSupplement": 1645.56,
+        "extra": 67.56
+      },
+      "cli": null
+    },
+    {
+      "year": 2026,
+      "age": null,
+      "web": {
+        "path": "grundsicherung",
+        "amount": 1163,
+        "supplement": 0,
+        "childBenefit": 0,
+        "needsIncludingSupplement": 1163,
+        "extra": 0
+      },
+      "cli": {
+        "amount": 1163,
+        "needs": 1163,
+        "income": 0,
+        "extra": 0,
+        "warnings": 0
+      }
+    },
+    {
+      "year": 2026,
+      "age": 4,
+      "web": {
+        "path": "grundsicherung",
+        "amount": 1488.68,
+        "supplement": 25,
+        "childBenefit": 259,
+        "needsIncludingSupplement": 1747.68,
+        "extra": 202.68
+      },
+      "cli": {
+        "amount": 1463.68,
+        "needs": 1722.68,
+        "income": 259,
+        "extra": 202.68,
+        "warnings": 0
+      }
+    },
+    {
+      "year": 2026,
+      "age": 8,
+      "web": {
+        "path": "grundsicherung",
+        "amount": 1386.56,
+        "supplement": 25,
+        "childBenefit": 259,
+        "needsIncludingSupplement": 1645.56,
+        "extra": 67.56
+      },
+      "cli": {
+        "amount": 1361.56,
+        "needs": 1620.56,
+        "income": 259,
+        "extra": 67.56,
+        "warnings": 0
+      }
+    }
+  ],
+  "housing": [
+    {
+      "year": 2025,
+      "cold": 550,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 650,
+      "benefit": 1213,
+      "residual": 563,
+      "noLimitBenefit": 1213
+    },
+    {
+      "year": 2025,
+      "cold": 600,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 700,
+      "benefit": 1263,
+      "residual": 563,
+      "noLimitBenefit": 1263
+    },
+    {
+      "year": 2025,
+      "cold": 899,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 999,
+      "benefit": 1562,
+      "residual": 563,
+      "noLimitBenefit": 1562
+    },
+    {
+      "year": 2025,
+      "cold": 900,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 1000,
+      "benefit": 1563,
+      "residual": 563,
+      "noLimitBenefit": 1563
+    },
+    {
+      "year": 2025,
+      "cold": 901,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 1000,
+      "benefit": 1563,
+      "residual": 562,
+      "noLimitBenefit": 1564
+    },
+    {
+      "year": 2025,
+      "cold": 1100,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 1000,
+      "benefit": 1563,
+      "residual": 363,
+      "noLimitBenefit": 1763
+    },
+    {
+      "year": 2025,
+      "cold": 1100,
+      "heat": 80,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 980,
+      "benefit": 1543,
+      "residual": 363,
+      "noLimitBenefit": 1743
+    },
+    {
+      "year": 2026,
+      "cold": 550,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 650,
+      "benefit": 1213,
+      "residual": 563,
+      "noLimitBenefit": 1213
+    },
+    {
+      "year": 2026,
+      "cold": 600,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 700,
+      "benefit": 1263,
+      "residual": 563,
+      "noLimitBenefit": 1263
+    },
+    {
+      "year": 2026,
+      "cold": 899,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 999,
+      "benefit": 1562,
+      "residual": 563,
+      "noLimitBenefit": 1562
+    },
+    {
+      "year": 2026,
+      "cold": 900,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 1000,
+      "benefit": 1563,
+      "residual": 563,
+      "noLimitBenefit": 1563
+    },
+    {
+      "year": 2026,
+      "cold": 901,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 1000,
+      "benefit": 1563,
+      "residual": 562,
+      "noLimitBenefit": 1564
+    },
+    {
+      "year": 2026,
+      "cold": 1100,
+      "heat": 100,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 1000,
+      "benefit": 1563,
+      "residual": 363,
+      "noLimitBenefit": 1763
+    },
+    {
+      "year": 2026,
+      "cold": 1100,
+      "heat": 80,
+      "limit": 600,
+      "path": "grundsicherung",
+      "recognized": 980,
+      "benefit": 1543,
+      "residual": 363,
+      "noLimitBenefit": 1743
+    }
+  ]
+}

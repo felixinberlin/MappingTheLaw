@@ -1,0 +1,41 @@
+[
+  {
+    "repo": "zeekrey/buergergeldrechner-leipzig",
+    "revision": "fab1e607bf06e4eb237bdd07f64d355072670409",
+    "blobs": {
+      "packages/calculation/src/calculation.ts": "66d0eaa3c71e751cb788d978cd71e838549eb9ed"
+    }
+  },
+  {
+    "repo": "smlfg/buergergeld-cli",
+    "revision": "11e5e527bb542308dbe95a1aaf1a2226a9443a10",
+    "blobs": {
+      "src/buergergeld/rechnen.py": "723ef57c12d55c34f36130d7661430ca47c8f033",
+      "src/buergergeld/werte.py": "30680e3933b2df273d249931f9eb4060b9b3d749",
+      "src/buergergeld/fehler.py": "c989a25600058ab92d89df6bf5bd5e54d2fe23a2",
+      "src/buergergeld/format.py": "af75f68989871b183eb0bb7188b31509eacd224d",
+      "src/buergergeld/kommandos.py": "7ae28f42412af523f512cccf8b94fe7d9115a9ee",
+      "src/buergergeld/ausgabe.py": "7c5d8ccfff4533ee2ae5e48d5927b6470f2e2034",
+      "src/buergergeld/cli.py": "6af299fced3bc8ff6c3959ad129b96cb2583a50d",
+      "src/buergergeld/__init__.py": "7884fcc318ca100b0955e0af02ed06e9c04c633c",
+      "src/buergergeld/__main__.py": "49330bb5ca83fb305b43736379fd9b62807d08e0",
+      "src/buergergeld/quellen.py": "098b82d898fe72cbb31fabc3632786e881a367f0"
+    }
+  },
+  {
+    "repo": "daneb255/Haushaltskassenrechner",
+    "revision": "38653bb1c2d8f2f74b696cb5e0e679fedf695da4",
+    "blobs": {
+      "src/calc/grundsicherung.ts": "f00558333aae130a9c1977e1da599b6b5af910e0",
+      "src/params/rechtsstand.ts": "e24a4572c81eb27dd08640ac4944feea19b4d6fc",
+      "src/calc/haushalt.ts": "ed63686021c223fbd4bca375b52d78cb8addd0bc",
+      "src/calc/types.ts": "3bde9e8ccc6e6b1be165bba57748b83595900179",
+      "src/calc/kinderzuschlag.ts": "224490a9b7ae009ca47688aaf40d607cd7c48b84",
+      "src/calc/lohnsteuer.ts": "a57e9f9913929f1bd73da7435bef70639e710d18",
+      "src/calc/sozialabgaben.ts": "3b00168a9db3fe0a40ccd08e44797355a692cbf3",
+      "src/calc/wohngeld.ts": "0b4a23809ecd08204fe0cd6823351409afc0c6d3",
+      "src/components/Inputs.tsx": "f822bd6c6ff00d329473fa9b8f14d1b243fc7a0c",
+      "src/App.tsx": "939c7f97d8b0d0c0fa6657607e26bd9917ffdc0c"
+    }
+  }
+]

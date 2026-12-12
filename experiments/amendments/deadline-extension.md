@@ -1,0 +1,3 @@
+# C2 · Month-length interaction
+
+12 December 2026. Exploratory, written after source inspection and before any C execution. Keep C unchanged. Repeat the weekday panel on September 1–21 of 2025 and 2026. No Berlin holiday intervenes at the relevant end dates (October 5–25, including weekend shifts). Score separately. Test the prediction that moving presumed service off weekends before adding one month can hide in a 28-day February and surface as a late date in a 30-day September. Compare four days to a synthetic three-day counterfactual for the same posting. This tests effect modification, not a claim about a historical commit. Run in UTC and compare to Europe/Berlin. No additional sample selection by output.
