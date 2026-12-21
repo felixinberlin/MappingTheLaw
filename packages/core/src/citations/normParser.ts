@@ -387,8 +387,11 @@ function parse(tokens: readonly Token[]) {
       afterSep = true;
       continue;
     }
-    for (const r of refs) if (!r.law) r.law = t.law;
-    groupStart = refs.length; afterSep = false; used = i + 1;
+    if (groupStart < refs.length) {
+      for (const r of refs) if (!r.law) r.law = t.law;
+      groupStart = refs.length;
+    }
+    afterSep = false; used = i + 1;
   }
   return { ...expandAddresses(refs, chainBoundaries), following, used };
 }

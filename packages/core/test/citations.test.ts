@@ -107,6 +107,11 @@ describe('citation grammar (Handbuch der Rechtsförmlichkeit, Rn. 77–83)', () 
     const distinct = analyseNormTitle('§ 59 SGB II i. V. m. § 309 Abs. 2 SGB III');
     expect(distinct.addresses.map(formatAddress)).toEqual(['§ 59 SGB II', '§ 309 Abs. 2 SGB III']);
     expect(distinct.chainStarts).toEqual([1]);
+
+    // A prefix law appearing right after i. V. m. before the next § must not jump backwards.
+    const prefixLaw = analyseNormTitle('SGB III § 88 ff. i.V.m. SGB II § 16');
+    expect(prefixLaw.addresses.map(formatAddress)).not.toContain('§ 88 SGB II');
+    expect(prefixLaw.addresses[0]).toEqual({ law: null, paragraph: '88' });
   });
 
   it('recognizes singular f. without swallowing f as a paragraph suffix while preserving § 16f', () => {
