@@ -85,4 +85,84 @@ describe('citation grammar (Handbuch der Rechtsförmlichkeit, Rn. 77–83)', () 
     expect(analyseNormTitle('§ 99 UnbekG').diagnostics[0]?.quote).toBe('UnbekG');
     expect(analyseNormTitle('  ').diagnostics).toEqual([]);
   });
+
+  it('handles i. V. m. chains without swallowing i as a paragraph suffix and shares trailing law', () => {
+    expect(read('§ 59 i. V. m. § 309 SGB III')).toEqual([['§ 59 SGB III', '§ 309 SGB III']]);
+    expect(read('§ 59 i.V.m. § 309 SGB III')).toEqual([['§ 59 SGB III', '§ 309 SGB III']]);
+    const chain = analyseNormTitle('§ 32 i.V.m. § 31b SGB II');
+    expect(chain.addresses.map(formatAddress)).toEqual(['§ 32 SGB II', '§ 31b SGB II']);
+    expect(chain.chainStarts).toEqual([1]);
+
+    const mixed = analyseNormTitle('§§ 45, 47, 48 Abs. 1 S. 2 Nr. 2 i.V.m. § 50 SGB X');
+    expect(mixed.addresses.map(formatAddress)).toEqual([
+      '§ 45 SGB X', '§ 47 SGB X', '§ 48 Abs. 1 Satz 2 Nr. 2 SGB X', '§ 50 SGB X',
+    ]);
+    expect(mixed.chainStarts).toEqual([3]);
+
+    const bareChain = analyseNormTitle('§ 76 in Verbindung mit 69 SGB X');
+    expect(bareChain.addresses.map(formatAddress)).toEqual(['§ 76 SGB X', '§ 69 SGB X']);
+    expect(bareChain.chainStarts).toEqual([1]);
+
+    // Distinct explicit laws on each side of a chain stay distinct.
+    const distinct = analyseNormTitle('§ 59 SGB II i. V. m. § 309 Abs. 2 SGB III');
+    expect(distinct.addresses.map(formatAddress)).toEqual(['§ 59 SGB II', '§ 309 Abs. 2 SGB III']);
+    expect(distinct.chainStarts).toEqual([1]);
+  });
+
+  it('recognizes singular f. without swallowing f as a paragraph suffix while preserving § 16f', () => {
+    const [single] = findNormCitations([{ page: 1, text: '§ 60 f. SGB I' }]);
+    expect(single.following).toBe(true);
+    expect(single.addresses.map(formatAddress)).toEqual(['§ 60 SGB I']);
+
+    const [attached] = findNormCitations([{ page: 1, text: '§ 179f. SGB III' }]);
+    expect(attached.following).toBe(true);
+    expect(attached.addresses.map(formatAddress)).toEqual(['§ 179 SGB III']);
+
+    const [lettered] = findNormCitations([{ page: 1, text: '§ 16f SGB II' }]);
+    expect(lettered.following).toBe(false);
+    expect(lettered.addresses.map(formatAddress)).toEqual(['§ 16f SGB II']);
+  });
+
+  it('reads compact slash-separated paragraph lists without absorbing spaced dates', () => {
+    expect(read('§ 45/48 SGB X')).toEqual([['§ 45 SGB X', '§ 48 SGB X']]);
+    expect(read('§ 159/161 SGB III')).toEqual([['§ 159 SGB III', '§ 161 SGB III']]);
+    expect(read('§ 136 SGB III / 01.01.2025')).toEqual([['§ 136 SGB III']]);
+    expect(read('§ 45 / 48 SGB X')).toEqual([['§ 45']]);
+  });
+
+  it('normalizes NFD umlauts, ligatures and narrow no-break spaces while keeping exact UTF-16 spans', () => {
+    const nfd = 'siehe § 7 des Fu\u0308nften Buches.';
+    const [c1] = findNormCitations([{ page: 1, text: nfd }]);
+    expect(c1.addresses.map(formatAddress)).toEqual(['§ 7 SGB V']);
+    expect(c1.quote).toBe(nfd.slice(c1.start, c1.end));
+
+    const nfdEnd = 'gem. § 3 Bu\u0308rgergeld-V';
+    const [c2] = findNormCitations([{ page: 1, text: nfdEnd }]);
+    expect(c2.addresses.map(formatAddress)).toEqual(['§ 3 GrusiGV']);
+    expect(c2.quote).toBe(nfdEnd.slice(c2.start, c2.end));
+
+    const lig = 'nach §\u202F24\u202Fdes Fu\u0308n\uFB00ten?';
+    expect(joinHyphenation('ﬁndet ﬂach').text).toBe('findet flach');
+    expect(joinHyphenation(lig).text).toBe('nach § 24 des Fünfften?');
+    const narrow = 'gem. §\u202F31a\u202FAbs.\u202F1\u202FSGB\u202FII';
+    const [c3] = findNormCitations([{ page: 1, text: narrow }]);
+    expect(c3.addresses.map(formatAddress)).toEqual(['§ 31a Abs. 1 SGB II']);
+    expect(c3.quote).toBe(narrow.slice(c3.start, c3.end));
+  });
+
+  it('recognizes parenthetical SGB titles, renamed GrusiGV forms and additional federal statutes', () => {
+    expect(read('§ 60 Sozialgesetzbuch – Allgemeiner Teil – (SGB I)')).toEqual([['§ 60 SGB I']]);
+    expect(read('§ 3 Grundsicherungsgeld-Verordnung')).toEqual([['§ 3 GrusiGV']]);
+    expect(read('§ 3 Bürgergeld-V')).toEqual([['§ 3 GrusiGV']]);
+    expect(lawUrl({ law: 'GrusiGV', paragraph: '3' })).toBeNull();
+
+    expect(read('§ 263 des Strafgesetzbuches')).toEqual([['§ 263 StGB']]);
+    expect(lawUrl({ law: 'StGB', paragraph: '263' })).toBe('https://www.gesetze-im-internet.de/stgb/__263.html');
+    expect(read('§ 4 KSchG, § 10 GwG, § 2 PflegeZG, § 1 EheG')).toEqual([[
+      '§ 4 KSchG', '§ 10 GwG', '§ 2 PflegeZG', '§ 1 EheG',
+    ]]);
+    expect(lawUrl({ law: 'KSchG', paragraph: '4' })).toBe('https://www.gesetze-im-internet.de/kschg/__4.html');
+    expect(lawUrl({ law: 'GwG', paragraph: '10' })).toBe('https://www.gesetze-im-internet.de/gwg_2017/__10.html');
+    expect(lawUrl({ law: 'PflegeZG', paragraph: '2' })).toBe('https://www.gesetze-im-internet.de/pflegezg/__2.html');
+  });
 });

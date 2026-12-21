@@ -6,49 +6,104 @@
 
 /** Words that follow a hyphen at a line end without being its second half: "Widerspruchs- oder Klageverfahren". */
 const CONJUNCTIONS = new Set(['und', 'oder', 'bzw', 'sowie', 'als', 'bis']);
-const INVISIBLE = /[\u00AD\u200B-\u200D\u2060\uFEFF]/gu;
+const INVISIBLE_CHAR = /[\u00AD\u200B-\u200D\u2060\uFEFF]/u;
+const NEEDS_CHAR_NORMALIZATION = /[\u00AD\u200B-\u200D\u2060\uFEFF\uFB00-\uFB06\u00A0\u202F]|\u0308/u;
 const LINE_HYPHEN = /(?<=\p{L})-[ \t\u00A0]*(?:\r\n|\r|\n)[ \t\u00A0]*(?=(\p{Ll}+))/gu;
+
+const LIGATURES: Readonly<Record<string, string>> = {
+  '\uFB00': 'ff',
+  '\uFB01': 'fi',
+  '\uFB02': 'fl',
+  '\uFB03': 'ffi',
+  '\uFB04': 'ffl',
+  '\uFB05': 'ft',
+  '\uFB06': 'st',
+};
+
+const NFD_UMLAUTS: Readonly<Record<string, string>> = {
+  a: 'ä',
+  o: 'ö',
+  u: 'ü',
+  A: 'Ä',
+  O: 'Ö',
+  U: 'Ü',
+};
 
 export interface NormalizedText {
   text: string;
   at: number[];
+  endAt: number[];
 }
 
-function stripInvisible(text: string): NormalizedText | null {
-  INVISIBLE.lastIndex = 0;
-  if (!INVISIBLE.test(text)) return null;
-  INVISIBLE.lastIndex = 0;
+function normalizeChars(text: string): NormalizedText | null {
+  if (!NEEDS_CHAR_NORMALIZATION.test(text)) return null;
   const out: string[] = [];
   const at: number[] = [];
-  let from = 0;
-  for (let m = INVISIBLE.exec(text); m; m = INVISIBLE.exec(text)) {
-    for (let i = from; i < m.index; i++) { out.push(text[i]); at.push(i); }
-    from = m.index + m[0].length;
+  const endAt: number[] = [];
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (INVISIBLE_CHAR.test(ch)) continue;
+    if (ch === '\u00A0' || ch === '\u202F') {
+      out.push(' ');
+      at.push(i);
+      endAt.push(i + 1);
+      continue;
+    }
+    const lig = LIGATURES[ch];
+    if (lig) {
+      for (const c of lig) {
+        out.push(c);
+        at.push(i);
+        endAt.push(i + 1);
+      }
+      continue;
+    }
+    if (text[i + 1] === '\u0308' && Object.prototype.hasOwnProperty.call(NFD_UMLAUTS, ch)) {
+      out.push(NFD_UMLAUTS[ch]);
+      at.push(i);
+      endAt.push(i + 2);
+      i++;
+      continue;
+    }
+    out.push(ch);
+    at.push(i);
+    endAt.push(i + 1);
   }
-  for (let i = from; i < text.length; i++) { out.push(text[i]); at.push(i); }
   at.push(text.length);
-  return { text: out.join(''), at };
+  endAt.push(text.length);
+  return { text: out.join(''), at, endAt };
 }
 
 /**
- * Text with invisible characters removed and line-end hyphenation joined, plus `at[i]` mapping each output
- * character back to its UTF-16 offset in the original text (`at[text.length]` is the original length).
+ * Text with invisible characters removed, ligatures expanded, NFD German umlauts composed,
+ * narrow/no-break spaces normalized, and line-end hyphenation joined, plus `at[i]` / `endAt[i]`
+ * mapping each output character back to its UTF-16 span in the original text.
  */
 export function joinHyphenation(text: string): NormalizedText {
-  const clean = stripInvisible(text);
+  const clean = normalizeChars(text);
   const src = clean ? clean.text : text;
   const out: string[] = [];
   const at: number[] = [];
+  const endAt: number[] = [];
   let from = 0;
   LINE_HYPHEN.lastIndex = 0;
   for (let m = LINE_HYPHEN.exec(src); m; m = LINE_HYPHEN.exec(src)) {
     if (CONJUNCTIONS.has(m[1])) continue;
-    for (let i = from; i < m.index; i++) { out.push(src[i]); at.push(clean ? clean.at[i] : i); }
+    for (let i = from; i < m.index; i++) {
+      out.push(src[i]);
+      at.push(clean ? clean.at[i] : i);
+      endAt.push(clean ? clean.endAt[i] : i + 1);
+    }
     from = m.index + m[0].length;
   }
-  for (let i = from; i < src.length; i++) { out.push(src[i]); at.push(clean ? clean.at[i] : i); }
+  for (let i = from; i < src.length; i++) {
+    out.push(src[i]);
+    at.push(clean ? clean.at[i] : i);
+    endAt.push(clean ? clean.endAt[i] : i + 1);
+  }
   at.push(text.length);
-  return { text: out.join(''), at };
+  endAt.push(text.length);
+  return { text: out.join(''), at, endAt };
 }
 
 export const UNIT_LEVELS = ['absatz', 'satz', 'nummer', 'buchstabe'] as const;
@@ -119,6 +174,8 @@ const sgbFromOrdinal = (word: string) => ROMAN[ORDINALS.findIndex(o => word.star
 const LAWS: LawRule[] = [
   { regex: new RegExp(`(?:SGB|Sozialgesetzbuch)\\s*(?:-\\s*)?(XIV|XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I|1[0-4]|[1-9])(?![\\p{L}\\p{N}])${ECHO}`, 'uy'),
     law: m => `SGB ${/^\d/.test(m[1]) ? ROMAN[Number(m[1]) - 1] : m[1]}` },
+  { regex: new RegExp(`${SGBW}\\s*(?:[–-]\\s*[^()\\n]{1,60}?\\s*[–-]\\s*)?\\(\\s*SGB\\s+(XIV|XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I|1[0-4]|[1-9])\\s*\\)`, 'uy'),
+    law: m => `SGB ${/^\d/.test(m[1]) ? ROMAN[Number(m[1]) - 1] : m[1]}` },
   { regex: new RegExp(`(${ORD})\\s+${BUCH}(?:\\s+(?:des\\s+)?${SGBW})?${ECHO}`, 'uy'), law: m => `SGB ${sgbFromOrdinal(m[1])}` },
   { regex: new RegExp(`${SGBW}\\s*[-–]?\\s*(${ORD})\\s+${BUCH}${ECHO}`, 'uy'), law: m => `SGB ${sgbFromOrdinal(m[1])}` },
   { regex: /(?:SGG|Sozialgerichtsgesetz(?:e?s)?)(?:\s*\(SGG\))?/uy, law: () => 'SGG' },
@@ -131,13 +188,18 @@ const LAWS: LawRule[] = [
   { regex: /(?:BKGG|Bundeskindergeldgesetz(?:e?s)?)/uy, law: () => 'BKGG' },
   { regex: /VwZG/uy, law: () => 'VwZG' },
   { regex: /(?:Alg\s?II-V|ALG\s?II-V)/uy, law: () => 'Alg II-V' },
-  { regex: /GrusiGV/uy, law: () => 'GrusiGV' },
+  { regex: /(?:GrusiGV|Grundsicherungsgeld-?[Vv]erordnung|Bürgergeld-?[Vv]erordnung|Bürgergeld-V)(?![\p{L}\p{N}])/uy, law: () => 'GrusiGV' },
+  { regex: /(?:StGB|Strafgesetzbuch(?:e?s)?)(?:\s*\(StGB\))?(?![\p{L}\p{N}])/uy, law: () => 'StGB' },
+  { regex: /(?:KSchG|Kündigungsschutzgesetz(?:e?s)?)(?:\s*\(KSchG\))?(?![\p{L}\p{N}])/uy, law: () => 'KSchG' },
+  { regex: /(?:GwG|Geldwäschegesetz(?:e?s)?)(?:\s*\(GwG\))?(?![\p{L}\p{N}])/uy, law: () => 'GwG' },
+  { regex: /(?:PflegeZG|Pflegezeitgesetz(?:e?s)?)(?:\s*\(PflegeZG\))?(?![\p{L}\p{N}])/uy, law: () => 'PflegeZG' },
+  { regex: /EheG(?![\p{L}\p{N}])/uy, law: () => 'EheG' },
   { regex: /AufenthG/uy, law: () => 'AufenthG' },
   { regex: /AsylbLG/uy, law: () => 'AsylbLG' },
   { regex: /AsylG/uy, law: () => 'AsylG' },
 ];
 
-const LAW_SLUG: Partial<Record<string, string>> = { SGG: 'sgg', BGB: 'bgb', AO: 'ao_1977', EStG: 'estg', UStG: 'ustg_1980', GewO: 'gewo', WoGG: 'wogg', BKGG: 'bkgg_1996', VwZG: 'vwzg_2005', 'Alg II-V': 'algiiv_2008', AufenthG: 'aufenthg_2004', AsylbLG: 'asylblg', AsylG: 'asylvfg_1992' };
+const LAW_SLUG: Partial<Record<string, string>> = { SGG: 'sgg', BGB: 'bgb', AO: 'ao_1977', EStG: 'estg', UStG: 'ustg_1980', GewO: 'gewo', WoGG: 'wogg', BKGG: 'bkgg_1996', VwZG: 'vwzg_2005', 'Alg II-V': 'algiiv_2008', StGB: 'stgb', KSchG: 'kschg', GwG: 'gwg_2017', PflegeZG: 'pflegezg', AufenthG: 'aufenthg_2004', AsylbLG: 'asylblg', AsylG: 'asylvfg_1992' };
 const slugOf = (law: string): string | null => (law.startsWith('SGB ') ? SGB_SLUG[law.slice(4)] : LAW_SLUG[law]) ?? null;
 
 /** The official paragraph on gesetze-im-internet.de, or null for a law it does not publish under a known name. */
@@ -155,7 +217,8 @@ type Token =
   | { kind: 'law'; law: string };
 
 const SEC = /§§?/y;
-const NUM = /(\d{1,4})(?:\s?([a-z])(?![\p{L}\p{N}]))?/uy;
+const NUM = /(\d{1,4})(?:\s?(?!(?:i\.\s?V\.\s?m|f\.))([a-z])(?![\p{L}\p{N}]))?/uy;
+const SLASH_LIST = /\/(?=\d)/uy;
 const LETTER = /([a-z])(?![\p{L}\p{N}.])/uy;
 const UNITS: { regex: RegExp; level: UnitLevel }[] = [
   { regex: /(?:Absatz|Absätze|Abs\.?)(?![\p{L}])/uy, level: 'absatz' },
@@ -193,9 +256,10 @@ function tokenize(text: string, start: number): { tokens: Token[]; ends: number[
     if (unit) { push({ kind: 'unit', level: unit.rule.level }, p + unit.m[0].length); continue; }
     const law = firstAt(LAWS, text, p);
     if (law) { push({ kind: 'law', law: law.rule.law(law.m) }, p + law.m[0].length); continue; }
+    const prev = tokens.at(-1);
+    if (p === pos && prev?.kind === 'num' && (m = at(SLASH_LIST, text, p))) { push({ kind: 'sep', value: 'list' }, p + m[0].length); continue; }
     const sep = firstAt(SEPS, text, p);
     if (sep) { push({ kind: 'sep', value: sep.rule.value }, p + sep.m[0].length); continue; }
-    const prev = tokens.at(-1);
     if ((m = at(LETTER, text, p)) && (prev?.kind === 'sep' || (prev?.kind === 'unit' && prev.level === 'buchstabe'))) { push({ kind: 'letter', value: m[1] }, p + m[0].length); continue; }
     if ((m = at(FILLER, text, p)) && tokens.length) {
       const after = p + m[0].length + (at(SPACE, text, p + m[0].length)?.[0].length ?? 0);
@@ -323,7 +387,7 @@ function parse(tokens: readonly Token[]) {
       afterSep = true;
       continue;
     }
-    for (const r of refs.slice(groupStart)) if (!r.law) r.law = t.law;
+    for (const r of refs) if (!r.law) r.law = t.law;
     groupStart = refs.length; afterSep = false; used = i + 1;
   }
   return { ...expandAddresses(refs, chainBoundaries), following, used };
@@ -343,7 +407,7 @@ export function findNormCitations(pages: readonly ReadingPageInput[], options: F
       const endJoined = used ? ends[used - 1] : from + 1;
       if (addresses.length) {
         const start = joined.at[from];
-        const end = joined.at[endJoined - 1] + 1;
+        const end = joined.endAt[endJoined - 1];
         if (end - start <= maxQuoteChars) {
           out.push({ kind: 'span', page: page.page, start, end, quote: page.text.slice(start, end), addresses, following });
         }
