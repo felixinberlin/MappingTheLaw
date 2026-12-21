@@ -170,4 +170,65 @@ describe('citation grammar (Handbuch der Rechtsförmlichkeit, Rn. 77–83)', () 
     expect(lawUrl({ law: 'GwG', paragraph: '10' })).toBe('https://www.gesetze-im-internet.de/gwg_2017/__10.html');
     expect(lawUrl({ law: 'PflegeZG', paragraph: '2' })).toBe('https://www.gesetze-im-internet.de/pflegezg/__2.html');
   });
+
+  it('starts a new paragraph in plural §§ lists before same-or-higher units while preserving sub-unit lists', () => {
+    const multi = analyseNormTitle('§§ 22 Abs. 1 Satz 9, 40 Abs. 1 Satz 2 Nr. 2 SGB II');
+    expect(multi.addresses.map(formatAddress)).toEqual([
+      '§ 22 Abs. 1 Satz 9 SGB II',
+      '§ 40 Abs. 1 Satz 2 Nr. 2 SGB II',
+    ]);
+    expect(multi.addresses).toEqual(parseNormTitle('§§ 22 Abs. 1 Satz 9, 40 Abs. 1 Satz 2 Nr. 2 SGB II'));
+    expect(multi.chainStarts).toEqual([]);
+    expect(multi.diagnostics).toEqual([]);
+
+    expect(read('§§ 45 Abs. 1, 48 Abs. 1 SGB X')).toEqual([['§ 45 Abs. 1 SGB X', '§ 48 Abs. 1 SGB X']]);
+    expect(read('§§ 22 Abs. 1 Satz 9 und 40 Abs. 1 Satz 2 Nr. 2 SGB II')).toEqual([[
+      '§ 22 Abs. 1 Satz 9 SGB II', '§ 40 Abs. 1 Satz 2 Nr. 2 SGB II',
+    ]]);
+    expect(read('§§ 31 Abs. 1, 31a Abs. 1 Satz 1, 31b Abs. 1 SGB II')).toEqual([[
+      '§ 31 Abs. 1 SGB II', '§ 31a Abs. 1 Satz 1 SGB II', '§ 31b Abs. 1 SGB II',
+    ]]);
+    expect(read('§§ 40 Satz 1, 41 Satz 2 SGB II')).toEqual([['§ 40 Satz 1 SGB II', '§ 41 Satz 2 SGB II']]);
+    expect(read('§§ 22 Abs. 1 Nr. 2, 37 Satz 1 SGB II')).toEqual([['§ 22 Abs. 1 Nr. 2 SGB II', '§ 37 Satz 1 SGB II']]);
+    expect(read('§§ 11b Nr. 1, 12 Nr. 2 SGB II')).toEqual([['§ 11b Nr. 1 SGB II', '§ 12 Nr. 2 SGB II']]);
+    expect(read('§§ 7 Buchst. a, 8 Buchst. b SGB II')).toEqual([['§ 7 Buchst. a SGB II', '§ 8 Buchst. b SGB II']]);
+    expect(read('§§ 22 Abs. 1, 2, 40 Abs. 1 SGB II')).toEqual([[
+      '§ 22 Abs. 1 SGB II', '§ 22 Abs. 2 SGB II', '§ 40 Abs. 1 SGB II',
+    ]]);
+    expect(read('§§ 22 Abs. 1/2, 40 Abs. 1 SGB II')).toEqual([[
+      '§ 22 Abs. 1 SGB II', '§ 22 Abs. 2 SGB II', '§ 40 Abs. 1 SGB II',
+    ]]);
+    expect(read('§§ 22 Abs. 1–2, 40 Abs. 1 SGB II')).toEqual([[
+      '§ 22 Abs. 1 SGB II', '§ 22 Abs. 2 SGB II', '§ 40 Abs. 1 SGB II',
+    ]]);
+
+    // A following single § resets plural multi-paragraph mode.
+    const chained = analyseNormTitle('§§ 22 Abs. 1 Satz 9, 40 Abs. 1 SGB II i. V. m. § 45 Abs. 1, 2 SGB X');
+    expect(chained.addresses.map(formatAddress)).toEqual([
+      '§ 22 Abs. 1 Satz 9 SGB II',
+      '§ 40 Abs. 1 SGB II',
+      '§ 45 Abs. 1 SGB X',
+      '§ 45 Abs. 2 SGB X',
+    ]);
+    expect(chained.chainStarts).toEqual([2]);
+
+    // Exact UTF-16 span stays intact.
+    const sentence = 'Gemäß §§ 22 Abs. 1 Satz 9, 40 Abs. 1 Satz 2 Nr. 2 SGB II gilt die Regel.';
+    const [found] = findNormCitations([{ page: 1, text: sentence }]);
+    expect(found.quote).toBe(sentence.slice(found.start, found.end));
+    expect(found.addresses.map(formatAddress)).toEqual([
+      '§ 22 Abs. 1 Satz 9 SGB II',
+      '§ 40 Abs. 1 Satz 2 Nr. 2 SGB II',
+    ]);
+
+    // Negative / control cases: single §, plain §§ lists, lower-level refinements, and dangling unit.
+    expect(read('§ 22 Abs. 1 Satz 1, 9 SGB II')).toEqual([['§ 22 Abs. 1 Satz 1 SGB II', '§ 22 Abs. 1 Satz 9 SGB II']]);
+    expect(read('§ 3 Abs. 2, 3, 4, 7 GrusiGV')).toEqual([[
+      '§ 3 Abs. 2 GrusiGV', '§ 3 Abs. 3 GrusiGV', '§ 3 Abs. 4 GrusiGV', '§ 3 Abs. 7 GrusiGV',
+    ]]);
+    expect(read('§§ 31, 31a, 32 SGB II')).toEqual([['§ 31 SGB II', '§ 31a SGB II', '§ 32 SGB II']]);
+    const lowerLevel = parseNormTitle('§§ 22 Abs. 1, 2 Satz 1, 40 Abs. 1 SGB II');
+    expect(lowerLevel.map(a => a.paragraph)).toEqual(['22', '22', '40']);
+    expect(read('§§ 22 Abs. 1, 40 Abs.')).toEqual([['§ 22 Abs. 1', '§ 22 Abs. 40']]);
+  });
 });

@@ -323,6 +323,7 @@ function parse(tokens: readonly Token[]) {
   const refs: Ref[] = [];
   const chainBoundaries = new Set<number>();
   let groupStart = 0;
+  let inDoubleSec = false;
   let pendingRange = false;
   let afterSep = false;
   let following = false;
@@ -334,6 +335,7 @@ function parse(tokens: readonly Token[]) {
     if (t.kind === 'sec') {
       const next = tokens.at(i + 1);
       if (next?.kind !== 'num') break;
+      inDoubleSec = t.double;
       refs.push({ paragraph: next.value, paths: [{ values: {}, level: null }], law: null });
       i++; used = i + 1; afterSep = false; pendingRange = false;
       continue;
@@ -346,10 +348,20 @@ function parse(tokens: readonly Token[]) {
         if (pendingRange) for (const n of expandRange(ref.paragraph, t.value).slice(1)) refs.push({ paragraph: n, paths: [{ values: {}, level: null }], law: null });
         else refs.push({ paragraph: t.value, paths: [{ values: {}, level: null }], law: null });
       } else {
-        const list = p.values[p.level]!;
-        if (pendingRange) list.push(...expandRange(list.at(-1)!, t.value).slice(1));
-        else if (afterSep) list.push(t.value);
-        else break;
+        const next = tokens.at(i + 1);
+        const afterNext = tokens.at(i + 2);
+        const startsNewParagraph = inDoubleSec && afterSep && !pendingRange
+          && next?.kind === 'unit'
+          && UNIT_LEVELS.indexOf(next.level) <= UNIT_LEVELS.indexOf(p.level)
+          && afterNext?.kind === (next.level === 'buchstabe' ? 'letter' : 'num');
+        if (startsNewParagraph) {
+          refs.push({ paragraph: t.value, paths: [{ values: {}, level: null }], law: null });
+        } else {
+          const list = p.values[p.level]!;
+          if (pendingRange) list.push(...expandRange(list.at(-1)!, t.value).slice(1));
+          else if (afterSep) list.push(t.value);
+          else break;
+        }
       }
       afterSep = false; pendingRange = false; used = i + 1;
       continue;

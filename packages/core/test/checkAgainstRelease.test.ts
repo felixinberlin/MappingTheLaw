@@ -198,4 +198,26 @@ describe('checkCitationsAgainstRelease', () => {
     const report = checkCitationsAgainstRelease('§ 12 SGB II', baseRelease);
     expect(() => assertKeinVersprechen(report.noticeDe)).not.toThrow();
   });
+
+  it('grounds plural §§ multi-paragraph citations without phantom Satz numbers', () => {
+    const report = checkCitationsAgainstRelease(
+      'Gemäß §§ 22 Abs. 1 Satz 9, 40 Abs. 1 Satz 2 Nr. 2 SGB II.',
+      baseRelease,
+    );
+    expect(report.citationCount).toBe(1);
+    expect(report.addresses).toHaveLength(2);
+    expect(report.counts.in_release).toBe(2);
+    expect(report.addresses[0]).toMatchObject({
+      formatted: '§ 22 Abs. 1 Satz 9 SGB II',
+      status: 'in_release',
+      matchGranularity: 'absatz',
+      matchedNormKeys: ['sgb2_22_1'],
+    });
+    expect(report.addresses[1]).toMatchObject({
+      formatted: '§ 40 Abs. 1 Satz 2 Nr. 2 SGB II',
+      status: 'in_release',
+      matchGranularity: 'satz',
+      matchedNormKeys: ['sgb2_40'],
+    });
+  });
 });
