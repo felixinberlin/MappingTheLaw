@@ -24,5 +24,6 @@
 | [integrations/prov-o.md](integrations/prov-o.md), [dcat-ap-de.md](integrations/dcat-ap-de.md) | Herkunft als PROV-O (`@mappingthelaw/prov`) und Katalog-Metadaten als DCAT-AP.de 3.0 |
 | [integrations/cpsv-cccev.md](integrations/cpsv-cccev.md), [legalruleml.md](integrations/legalruleml.md) | CPSV-AP 3.1.0, CCCEV 2.1.0 und [LegalRuleML-Regelkriterien](notes/s14-legalruleml-rules.md) |
 | [interface.md](interface.md) | Oberfläche: Grundsätze und zwei Bildschirme als Skizze |
+| [decisions/open-texture-boundary.md](decisions/open-texture-boundary.md) | Architekturentscheidung: Vier-Zustände-Grenze, offene Wertungsgrenze und vorrangige Verfahrensnormen |
 
 Regeln für Beiträge: [CONTRIBUTING.md](../CONTRIBUTING.md). Regeln für Coding-Agenten: [AGENTS.md](../AGENTS.md).
