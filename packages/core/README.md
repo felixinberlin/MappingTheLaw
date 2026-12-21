@@ -14,3 +14,5 @@ console.log(analyseNormTitle(title).chainStarts); // [1]
 ```
 
 `relationsAt(release, date)` returns each relation in input order with a status of `applies`, `does_not_apply`, or `unknown`. Pass a calendar date as `YYYY-MM-DD`. The first and last days of a bounded interval both count. Missing or invalid applicability data yields `unknown`.
+
+`checkCitationsAgainstRelease(text, release, options?)` reuses `findNormCitations`, `parseNormTitle`, and `relationsAt` to classify cited German provisions as `in_release`, `superseded_at_date`, `out_of_statutory_bounds`, or `external_unindexed`, without implying legal review. Narrower provisions (such as a `Satz` norm) never match a broader `Absatz` citation.
