@@ -34,6 +34,12 @@ mtl:asked
   rdfs:comment "Anzahl der gefragten Modelle."@de ;
   rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
 
+mtl:asks_for
+  a owl:ObjectProperty ;
+  rdfs:label "fragt nach"@de ;
+  rdfs:comment "Ein Vordruck verlangt an der genannten Stelle diesen Nachweis. Ob er rechtlich nötig ist oder im Einzelfall verlangt werden darf, sagt die Verbindung nicht. Aus dieser Beziehungsart wird nichts abgeleitet."@de ;
+  rdfs:isDefinedBy <https://mappingthelaw.org/ns> .
+
 mtl:broader_than
   a owl:ObjectProperty ;
   rdfs:label "ist Oberbegriff zu"@de ;

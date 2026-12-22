@@ -153,7 +153,7 @@ rule:relation-type a sh:PropertyShape ;
   sh:path rdf:predicate ;
   sh:minCount 1 ;
   sh:maxCount 1 ;
-  sh:in ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:governed_by mtl:related_to mtl:close_match mtl:exact_match ) ;
+  sh:in ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:asks_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:governed_by mtl:related_to mtl:close_match mtl:exact_match ) ;
   sh:message "Jede Verbindung hat genau eine bekannte Beziehungsart."@de .
 
 rule:relation-one-object a sh:PropertyShape ;
@@ -207,7 +207,7 @@ rule:relation-direction a sh:NodeShape ;
     [ sh:property [ sh:path rdf:object ; sh:class mtl:Norm ] ]
   ) ;
   sh:or (
-    [ sh:not [ sh:property [ sh:path rdf:predicate ; sh:in ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:related_to mtl:close_match mtl:exact_match ) ; sh:minCount 1 ] ] ]
+    [ sh:not [ sh:property [ sh:path rdf:predicate ; sh:in ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:asks_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:related_to mtl:close_match mtl:exact_match ) ; sh:minCount 1 ] ] ]
     [ sh:property [ sh:path rdf:object ; sh:class skos:Concept ] ]
   ) ;
   sh:message "„ist geregelt in“ führt zu einer Norm aus dieser Datei. Alle anderen Beziehungsarten führen zu einem Begriff."@de .
@@ -272,10 +272,10 @@ rule:ModelResult a sh:NodeShape ;
 
 # No relation is also stated as a plain fact, because it would lose its status.
 rule:no-plain-facts-target a sh:NodeShape ;
-  sh:targetSubjectsOf mtl:requires, mtl:triggers, mtl:exception_to, mtl:evidence_for, mtl:identifies, mtl:part_of, mtl:broader_than, mtl:supersedes, mtl:governed_by, mtl:related_to, mtl:close_match, mtl:exact_match, skos:broader, skos:narrower, skos:related, skos:broaderTransitive, skos:narrowerTransitive, skos:semanticRelation, skos:mappingRelation, skos:exactMatch, skos:closeMatch, skos:broadMatch, skos:narrowMatch, skos:relatedMatch ;
+  sh:targetSubjectsOf mtl:requires, mtl:triggers, mtl:exception_to, mtl:evidence_for, mtl:asks_for, mtl:identifies, mtl:part_of, mtl:broader_than, mtl:supersedes, mtl:governed_by, mtl:related_to, mtl:close_match, mtl:exact_match, skos:broader, skos:narrower, skos:related, skos:broaderTransitive, skos:narrowerTransitive, skos:semanticRelation, skos:mappingRelation, skos:exactMatch, skos:closeMatch, skos:broadMatch, skos:narrowMatch, skos:relatedMatch ;
   sh:property rule:no-plain-facts .
 
 rule:no-plain-facts a sh:PropertyShape ;
-  sh:path [ sh:alternativePath ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:governed_by mtl:related_to mtl:close_match mtl:exact_match skos:broader skos:narrower skos:related skos:broaderTransitive skos:narrowerTransitive skos:semanticRelation skos:mappingRelation skos:exactMatch skos:closeMatch skos:broadMatch skos:narrowMatch skos:relatedMatch ) ] ;
+  sh:path [ sh:alternativePath ( mtl:requires mtl:triggers mtl:exception_to mtl:evidence_for mtl:asks_for mtl:identifies mtl:part_of mtl:broader_than mtl:supersedes mtl:governed_by mtl:related_to mtl:close_match mtl:exact_match skos:broader skos:narrower skos:related skos:broaderTransitive skos:narrowerTransitive skos:semanticRelation skos:mappingRelation skos:exactMatch skos:closeMatch skos:broadMatch skos:narrowMatch skos:relatedMatch ) ] ;
   sh:maxCount 0 ;
   sh:message "Eine Verbindung steht als einfache Tatsache in der Datei. Dann fehlt ihr Fachstatus."@de .
