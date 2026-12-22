@@ -1,0 +1,245 @@
+{
+  "reviewer": "GPT-6.2 Sol (High)",
+  "provider": "openai",
+  "date": "2026-12-22",
+  "casesSha256": "20f693229b402ab919803e12c1eace3adb8684f9b8953cd7ececd51c91ebb316",
+  "answers": [
+    {
+      "case": "R9-01",
+      "decision": "remove_broad",
+      "remove": [
+        "rel:sha256:510153e82017c93dbc47442947755516b8861da41eafa5a14db0c3d2b6118a4b"
+      ],
+      "distinct": "Absatz 1 besteht aus einem Satz. Beide Verbindungen führen zur selben Gelegenheit, vor einem belastenden Verwaltungsakt zu den entscheidungserheblichen Tatsachen Stellung zu nehmen.",
+      "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "sich zu den für die Entscheidung erheblichen Tatsachen zu äußern",
+      "confidence": "high",
+      "betterIdea": "Die besondere Form der Anhörung lässt sich über § 32 Abs. 2 Satz 1 in Verbindung mit § 31a Abs. 2 Satz 2 und 3 SGB II darstellen. Geltung des archivierten Wortlauts am Übergang nach § 65a Abs. 2 Satz 1 SGB II prüfen."
+    },
+    {
+      "case": "R9-02",
+      "decision": "remove_broad",
+      "remove": [
+        "rel:sha256:5050218cfa28766910c0b332abc503efef818ef1f5d8a0bf2fea367b00123da8"
+      ],
+      "distinct": "Satz 1 ist die Anspruchsgrundlage für eine als Unterkunftsaufwand anzuerkennende Nachforderung. Die folgenden Sätze enthalten allgemeine Regeln zu Unterkunftskosten, bestimmen aber keinen Fälligkeitsmonat für eine Betriebskostennachforderung.",
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "in Höhe der tatsächlichen Aufwendungen anerkannt",
+      "confidence": "high",
+      "betterIdea": "§ 22 Abs. 1 Satz 1 SGB II als Grundlage der Anerkennung belassen und die in der Definition genannte Zuordnung zum Fälligkeitsmonat mit einem eigenen Rechtsprechungsbeleg absichern."
+    },
+    {
+      "case": "R9-03",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Satz 1 regelt Inhalt und Durchführung der Potenzialanalyse. Der Absatz regelt zusätzlich, wann bereits übermittelte Tatsachen übernommen werden dürfen und wann geänderte Umstände eine erneute Feststellung erfordern.",
+      "fundstelle": "§ 15 Abs. 1 Satz 2 SGB II",
+      "fragment": "müssen nicht erneut festgestellt werden",
+      "confidence": "high",
+      "betterIdea": "In der Definition die ausdrücklich genannten Feststellungen aus § 15 Abs. 1 Satz 1 SGB II verwenden. Rehabilitationsbedarfe nur mit eigener Rechtsgrundlage aufnehmen und die Geltungsangaben der beiden Kanten mit der belegten Fassung abgleichen."
+    },
+    {
+      "case": "R9-04",
+      "decision": "remove_broad",
+      "remove": [
+        "rel:sha256:e65220ae6b003ddd5703206cf8826fe5142cb89c0805f13022019f88d41f9c2d"
+      ],
+      "distinct": "Der einzige Satz des Absatzes regelt bereits die Anhörung vor einem belastenden Verwaltungsakt. Die besonderen Regeln zur persönlichen Anhörung stehen im verknüpften § 31a Abs. 2 SGB II.",
+      "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "ist diesem Gelegenheit zu geben",
+      "confidence": "high",
+      "betterIdea": "Die Anhörung nach § 24 Abs. 1 Satz 1 SGB X und die Mitwirkungsaufforderung mit schriftlichem Hinweis und Frist vor Versagung oder Entziehung nach § 66 Abs. 3 SGB I als eigene Begriffe prüfen."
+    },
+    {
+      "case": "R9-05",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Absatz 1 regelt das Antragserfordernis. Die Verknüpfung zum gesamten Paragrafen macht zusätzlich die in der Definition genannte Rückwirkung auf den Monatsersten zugänglich.",
+      "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+      "fragment": "wirkt auf den Ersten des Monats zurück",
+      "confidence": "high",
+      "betterIdea": "§ 37 Abs. 1 und § 37 Abs. 2 Satz 2 SGB II als zwei präzise Fundstellen verwenden. Die Heizkosten-Sonderregel nach Absatz 2 Satz 3 und 4 ist für bis zum 31.12.2023 gestellte Anträge gesondert abzubilden."
+    },
+    {
+      "case": "R9-06",
+      "decision": "remove_specific",
+      "remove": [
+        "rel:sha256:399a23853cb6b537db3d339d51394a6b88d7ca2c636619d9dbe1f85f22dd3240"
+      ],
+      "distinct": "Das Zusammenspiel der drei Sätze entscheidet, ob ein vorzeitiger Rentenantrag verlangt werden kann. Die Altersgrenze aus Satz 2 Nummer 1 bildet die vom 01.01.2023 bis 31.12.2026 geltende Aussetzung der Pflicht allein nicht ab.",
+      "fundstelle": "§ 12a Satz 3 SGB II",
+      "fragment": "nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen",
+      "confidence": "high",
+      "betterIdea": "§ 5 Abs. 3 Satz 1 SGB II für die Aufforderung und ihre Folge einer ersatzweisen Antragstellung ergänzen. § 65 Abs. 1 Satz 1 SGB II regelt die Folge für vor 2023 ergangene Aufforderungen."
+    },
+    {
+      "case": "R9-07",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Satz 1 regelt die Anerkennung angemessener Kosten. Satz 8 bestimmt besondere Fälle der Unangemessenheit und Satz 9 regelt, wie sich das Überschreiten des angemessenen Umfangs auf die weitere Anerkennung der Aufwendungen auswirkt.",
+      "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+      "fragment": "den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen",
+      "confidence": "high",
+      "betterIdea": "§ 22 Abs. 1a Satz 1 und 2 SGB II als eigene Zuordnung prüfen. Dort stehen der Prüfzeitraum und die Informationspflicht bei Überschreiten des abstrakt angemessenen Umfangs."
+    },
+    {
+      "case": "R9-08",
+      "decision": "remove_broad",
+      "remove": [
+        "rel:sha256:ce3bfddb42d72e5454fc65a4799c12514e8cc0ed1660fd14c1222fa923821717"
+      ],
+      "distinct": "Satz 1 enthält die gesetzliche Grundlage für die Anerkennung von Unterkunftskosten. Die weiteren Sätze regeln keine besondere Zuordnung von Stellplatzkosten zu den Unterkunftsaufwendungen.",
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "in Höhe der tatsächlichen Aufwendungen anerkannt",
+      "confidence": "high",
+      "betterIdea": "Die mietvertragliche Untrennbarkeit und die Angemessenheit der Gesamtkosten als Auslegung von § 22 Abs. 1 Satz 1 SGB II mit einem eigenen Rechtsprechungsbeleg absichern."
+    },
+    {
+      "case": "R9-09",
+      "decision": "remove_broad",
+      "remove": [
+        "rel:sha256:75f36697d43453f03905ca02fefb236ddb72e5697f2a61db3b4a6daa69a54bd0"
+      ],
+      "distinct": "Satz 1 liefert den Maßstab für die Anerkennung tatsächlicher Unterkunftsaufwendungen. Die übrigen Sätze enthalten keine zusätzliche Regel dazu, unter welchen mietvertraglichen Voraussetzungen die Versicherungsprämie zu diesen Aufwendungen gehört.",
+      "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+      "fragment": "in Höhe der tatsächlichen Aufwendungen anerkannt",
+      "confidence": "high",
+      "betterIdea": "Das Merkmal des mietvertraglich verlangten Nachweises als Auslegung von § 22 Abs. 1 Satz 1 SGB II mit einem eigenen Rechtsprechungsbeleg absichern."
+    },
+    {
+      "case": "R9-10",
+      "decision": "remove_specific",
+      "remove": [
+        "rel:sha256:3aef2acd4f1ba83ee278e379f094410a676b11c740b1b7db0fa9177afe0752f5"
+      ],
+      "distinct": "Satz 1 und die gesonderten Antragstatbestände in Satz 2 tragen zusammen die Aussage, dass Unterkunft und Heizung vom Grundantrag umfasst sind. Der isolierte Satz 1 wiederholt einen Teil dieser Regel.",
+      "fundstelle": "§ 37 Abs. 1 Satz 2 SGB II",
+      "fragment": "sind gesondert zu beantragen",
+      "confidence": "high",
+      "betterIdea": "§ 19 Abs. 1 Satz 3 SGB II als ergänzende Fundstelle für den Leistungsumfang prüfen. Den 01.01.2023 als Grenze der modellierten Begriffsperiode behandeln, solange er nicht als Beginn des Antragserfordernisses belegt ist."
+    },
+    {
+      "case": "R9-11",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Absatz 1 regelt Antragserfordernis und Grundantrag. Absatz 2 regelt zusätzlich, ab wann dieser Antrag auch für Unterkunft und Heizung wirkt, und enthält für bestimmte Heizkosten eine bis Ende 2023 befristete Sonderregel.",
+      "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+      "fragment": "wirkt auf den Ersten des Monats zurück",
+      "confidence": "high",
+      "betterIdea": "Absatz 1 und § 37 Abs. 2 Satz 1 und 2 SGB II getrennt verknüpfen. Eine Heizkosten-Sonderkante zu Satz 3 und 4 nur mit der dort bestimmten Befristung modellieren. Die eigenständige Kante zu Absatz 1 Satz 1 entfällt nach R9-10."
+    },
+    {
+      "case": "R9-12",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Der Absatz ergänzt die Soll-Einholung nach Satz 1 und die schriftliche Vorabzusage für Mehrkosten nach Satz 3 um die Pflicht zur Zusicherung bei einem Gebietswechsel mit angemessenen Kosten.",
+      "fundstelle": "§ 22 Abs. 4 Satz 2 SGB II",
+      "fragment": "sichert der für die neue Unterkunft örtlich zuständige kommunale Träger die Berücksichtigung der Aufwendungen",
+      "confidence": "high",
+      "betterIdea": "§ 22 Abs. 4 Satz 2 SGB II als präzisere zusätzliche Fundstelle prüfen und die räumlich differenzierende Fassung zeitlich abgrenzen. Die Zusicherung betrifft die Berücksichtigung der Aufwendungen nach Maßgabe der gesetzlichen Voraussetzungen."
+    },
+    {
+      "case": "R9-13",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Der Absatz enthält zusätzlich die Unzumutbarkeitsregel nach dem Tod eines Mitglieds der Bedarfs- oder Haushaltsgemeinschaft bei zuvor angemessenen Aufwendungen. Sie konkretisiert, wie lange eine Kostensenkung im definierten Verfahren unterbleibt.",
+      "fundstelle": "§ 22 Abs. 1 Satz 11 SGB II",
+      "fragment": "für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar",
+      "confidence": "high",
+      "betterIdea": "Satz 11 kann als präziserer Link die Absatzkante ersetzen, soweit Satz 9, 10 und 12 sowie § 22 Abs. 1a Satz 2 SGB II verknüpft bleiben. Den Wortlautbeleg für die Absatzkante auf Satz 11 ergänzen, falls sie bleibt."
+    },
+    {
+      "case": "R9-14",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Der Absatz konkretisiert in Satz 3 die Fälle der gefährdeten zweckentsprechenden Verwendung und verpflichtet in Satz 5 zur schriftlichen Unterrichtung über die Direktzahlung. Satz 1 und Satz 2 regeln den Antrag und den allgemeinen Maßstab für die Zahlung von Amts wegen.",
+      "fundstelle": "§ 22 Abs. 7 Satz 5 SGB II",
+      "fragment": "andere Empfangsberechtigte schriftlich zu unterrichten",
+      "confidence": "high",
+      "betterIdea": "Die Definition an § 22 Abs. 7 Satz 2 SGB II angleichen. Maßgeblich ist, ob die zweckentsprechende Verwendung sichergestellt ist."
+    },
+    {
+      "case": "R9-15",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Über Dauer, Beginn und Obergrenze hinaus regelt der Absatz die Anerkennung der tatsächlichen Unterkunftsaufwendungen in der Karenzzeit sowie deren Verlängerung, Neubeginn und Ausnahmen von der Obergrenze.",
+      "fundstelle": "§ 22 Abs. 1 Satz 4 SGB II",
+      "fragment": "verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug",
+      "confidence": "high",
+      "betterIdea": "§ 65 Abs. 2 Satz 1 SGB II als weiteren Übergangsbezug prüfen. Die Karenzzeit besteht seit 2023. Den Beginn der Eineinhalbfachgrenze aus § 22 Abs. 1 Satz 6 gesondert belegen und die jüngere Begriffsvariante zeitlich abgrenzen."
+    },
+    {
+      "case": "R9-16",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Absatz 3 bestimmt, wann die Minderung wegen außergewöhnlicher Härte ganz entfällt. Absatz 5 erweitert zudem den Personenkreis für bestimmte Pflichtverletzungen.",
+      "fundstelle": "§ 31a Abs. 3 Satz 1 SGB II",
+      "fragment": "eine außergewöhnliche Härte bedeuten würde",
+      "confidence": "high",
+      "betterIdea": "Die Kanten zur archivierten Sanktionsfassung auf Ereignisse ab 01.07.2026 beziehen und frühere Fassungen nach § 65a Abs. 2 Satz 1 SGB II gesondert verknüpfen. In der Definition Grundsicherungsgeld als geminderte Leistung und Regelbedarf als Bemessungsgröße unterscheiden."
+    },
+    {
+      "case": "R9-17",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "§ 31a Abs. 2 regelt die persönliche Anhörung vor der Feststellung, und Absatz 3 schließt eine Minderung bei außergewöhnlicher Härte aus. Diese Regeln zur Feststellung und Zulässigkeit der Rechtsfolge fehlen in den Absätzen 1 und 4.",
+      "fundstelle": "§ 31a Abs. 2 Satz 1 SGB II",
+      "fragment": "Vor der Feststellung der Minderung nach Absatz 1",
+      "confidence": "high",
+      "betterIdea": "§ 31 Abs. 1 und 2 SGB II für den Tatbestand der Pflichtverletzung als eigene Kante prüfen. Für die archivierten Rechtsfolgen nach §§ 31a, 31b und 32 den Stichtag nach § 65a Abs. 2 Satz 1 SGB II abbilden."
+    },
+    {
+      "case": "R9-18",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "§ 37 Abs. 1 regelt das Antragserfordernis. Die Rückwirkung nach Absatz 2 bestimmt zusätzlich, ab wann ein Antrag für den Folgezeitraum wirkt, etwa wenn er erst im Lauf des ersten Monats nach Auslaufen der Bewilligung gestellt wird.",
+      "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+      "fragment": "wirkt auf den Ersten des Monats zurück",
+      "confidence": "medium",
+      "betterIdea": "§ 37 Abs. 2 Satz 1 und 2 SGB II als präzisere Fundstelle für die zeitliche Wirkung und § 41 Abs. 3 Satz 1 und 2 SGB II für die in der Definition genannten Bewilligungszeiträume prüfen."
+    },
+    {
+      "case": "R9-19",
+      "decision": "remove_broad",
+      "remove": [
+        "rel:sha256:2f25a45d05522c56bd1d7439446b402cf3a4d40c561ac195ed489746c463a79e"
+      ],
+      "distinct": "Die definierte Gesamtobergrenze steht vollständig in Satz 1. Der Schutz der Unterkunfts- und Heizkosten sowie die Ein-Euro-Regel in Satz 2 und 3 regeln andere Rechtsfolgen.",
+      "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+      "fragment": "sind auf insgesamt 30 Prozent",
+      "confidence": "high",
+      "betterIdea": "Die Begriffsdefinition um den Vorbehalt der Sonderregel bei Arbeitsverweigerung nach § 31a Abs. 7 Satz 1 SGB II ergänzen und gegebenenfalls eine eigene, zeitlich passende Ausnahmekante setzen."
+    },
+    {
+      "case": "R9-20",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "§ 44 Abs. 1 regelt die Voraussetzungen für die beantragte Rücknahme eines bestandskräftigen Bescheids mit Wirkung für die Vergangenheit. Absatz 4 regelt die Nachzahlungswirkung und § 40 SGB II die für das SGB II abweichenden Grenzen.",
+      "fundstelle": "§ 44 Abs. 1 Satz 1 SGB X",
+      "fragment": "auch nachdem er unanfechtbar geworden ist",
+      "confidence": "high",
+      "betterIdea": "Bei einer Aufteilung § 44 Abs. 1 SGB X für die Rücknahme und § 44 Abs. 3 SGB X für die zuständige Behörde prüfen. In der Definition von nachträglicher Leistungserbringung sprechen und die Vierjahresgrenze für den Antrag von der einjährigen Nachzahlungsgrenze nach § 40 Abs. 1 Satz 2 Nr. 1 und 2 SGB II unterscheiden."
+    },
+    {
+      "case": "R9-21",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Der Paragraf enthält über den Grundtatbestand hinaus die in der Definition genannte Ausnahme bei wichtigem Grund. Absatz 4 enthält eine Regel für das erste Meldeversäumnis, und Absatz 2 und 3 bestimmen Dauer und weitere Voraussetzungen der Minderung.",
+      "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+      "fragment": "einen wichtigen Grund für ihr Verhalten darlegen und nachweisen",
+      "confidence": "high",
+      "betterIdea": "Die Rechtsfolgen der archivierten Fassung auf Ereignisse ab 01.07.2026 beziehen und die frühere Fassung nach § 65a Abs. 2 Satz 1 SGB II getrennt abbilden. Für den Kern der Begriffsdefinition ist § 32 Abs. 1 SGB II eine präzise Fundstelle."
+    },
+    {
+      "case": "R9-22",
+      "decision": "keep_both",
+      "remove": [],
+      "distinct": "Satz 1 bestimmt den Zugang zur Förderung und den Förderzweck. Der ganze Paragraf regelt zusätzlich die erstattungsfähigen Kosten, Leistungen des Arbeitgebers und die Entscheidung über Umfang und Pauschalen.",
+      "fundstelle": "§ 44 Abs. 1 Satz 3 SGB III",
+      "fragment": "Die Förderung umfasst die Übernahme der angemessenen Kosten",
+      "confidence": "high",
+      "betterIdea": "Die Definition nach § 44 Abs. 1 Satz 1 und 3 sowie Abs. 3 Satz 1 SGB III auf die mögliche Förderung angemessener Kosten bei der Anbahnung oder Aufnahme versicherungspflichtiger Beschäftigung zuschneiden. Die Einbeziehung im SGB II steht in § 16 Abs. 1 Satz 2 Nr. 2 als Verweis auf den einschlägigen Abschnitt des SGB III."
+    }
+  ],
+  "general": "Breite Links mit eigenständigen Regeln zur zeitlichen Wirkung eines Antrags, zu Härtefällen oder Verfahrenspflichten lassen sich oft durch eine eigene Normkante zur genauen Stelle präzisieren. Bei § 22 und bei den Rechtsfolgen nach §§ 31a bis 32 SGB II sollten die Zeiträume der Begriffe und der jeweils belegten Normfassungen aufeinander abgestimmt werden."
+}

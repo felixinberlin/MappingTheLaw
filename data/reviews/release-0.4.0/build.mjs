@@ -72,7 +72,7 @@ const studio = read(join(here, "studio-vote.json"));
 const round = read(join(here, "round-4.json"));
 const round5 = read(join(here, "round-5.json"));
 const newRelations = read(join(here, "new-relations.json"));
-const laws = loadLaws(resolve(values.gii));
+const laws = loadLaws(resolve(values.gii), { provisionStarts: false });
 
 // ---------------------------------------------------------------- norms
 const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"];

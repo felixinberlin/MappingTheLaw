@@ -40,7 +40,7 @@ const json = (value) => `${JSON.stringify(value, null, 2)}\n`;
 const sha256 = (text) => createHash("sha256").update(text).digest("hex");
 const byKey = (key) => (a, b) => (key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : 0);
 
-const laws = loadLaws(resolve(values.gii));
+const laws = loadLaws(resolve(values.gii), { provisionStarts: false });
 const base = reviewGraph();
 const previous = (name) => read(join(root, "data/releases/0.1.0", name));
 const validity = read(join(here, "concept-validity.json")).validity;

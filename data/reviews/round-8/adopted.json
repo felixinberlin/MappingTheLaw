@@ -1,0 +1,1817 @@
+{
+  "round": "pruefrunde-8-2026-12-22",
+  "expectedCounts": {
+    "concepts": 269,
+    "norms": 300,
+    "relations": 791,
+    "governed_by": 336,
+    "linkedNorms": 203,
+    "conceptsWithNorm": 247
+  },
+  "norms": [
+    {
+      "key": "sgb2_7_4",
+      "fundstelle": "§ 7 Abs. 4 SGB II",
+      "title": "Leistungsberechtigte",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__7.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4) Leistungen nach diesem Buch erhält nicht, wer in einer stationären Einrichtung untergebracht ist, Rente wegen Alters oder Knappschaftsausgleichsleistung oder ähnliche Leistungen öffentlich-rechtlicher Art bezieht. Dem Aufenthalt in einer stationären Einrichtung ist der Aufenthalt in einer Einrichtung zum Vollzug richterlich angeordneter Freiheitsentziehung gleichgestellt. Abweichend von Satz 1 erhält Leistungen nach diesem Buch, 1. wer voraussichtlich für weniger als sechs Monate in einem Krankenhaus (§ 107 des Fünften Buches) untergebracht ist oder 2. wer in einer stationären Einrichtung nach Satz 1 untergebracht und unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens 15 Stunden wöchentlich erwerbstätig ist. Die Sätze 1 und 3 Nummer 2 gelten für Bewohner von Räumlichkeiten im Sinne des § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3 des Zwölften Buches entsprechend.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_11b_1",
+      "fundstelle": "§ 11b Abs. 1 SGB II",
+      "title": "Absetzbeträge",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Vom Einkommen abzusetzen sind 1. auf das Einkommen entrichtete Steuern, 2. Pflichtbeiträge zur Sozialversicherung einschließlich der Beiträge zur Arbeitsförderung, 3. Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen, soweit diese Beiträge gesetzlich vorgeschrieben oder nach Grund und Höhe angemessen sind; hierzu gehören Beiträge a) zur Vorsorge für den Fall der Krankheit und der Pflegebedürftigkeit für Personen, die in der gesetzlichen Krankenversicherung nicht versicherungspflichtig sind, b) zur Altersvorsorge von Personen, die von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit sind, soweit die Beiträge nicht nach § 26 bezuschusst werden, 4. geförderte Altersvorsorgebeiträge nach § 82 des Einkommensteuergesetzes, soweit sie den Mindesteigenbeitrag nach § 86 des Einkommensteuergesetzes nicht überschreiten, 5. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben, 6. für Erwerbstätige ferner ein Betrag nach Absatz 3, 7. Aufwendungen zur Erfüllung gesetzlicher Unterhaltsverpflichtungen bis zu dem in einem Unterhaltstitel oder in einer notariell beurkundeten Unterhaltsvereinbarung festgelegten Betrag, 8. bei erwerbsfähigen Leistungsberechtigten, deren Einkommen nach dem Vierten Abschnitt des Bundesausbildungsförderungsgesetzes oder nach § 67 oder § 126 des Dritten Buches bei der Berechnung der Leistungen der Ausbildungsförderung für mindestens ein Kind berücksichtigt wird, der nach den Vorschriften der Ausbildungsförderung berücksichtigte Betrag. Bei der Verteilung einer einmaligen Einnahme nach § 11 Absatz 3 sind die auf die einmalige Einnahme im Zuflussmonat entfallenden Beträge nach den Nummern 1, 2, 5 und 6 vorweg abzusetzen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_22_5",
+      "fundstelle": "§ 22 Abs. 5 SGB II",
+      "title": "Bedarfe für Unterkunft und Heizung",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5) Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat. Der kommunale Träger ist zur Zusicherung verpflichtet, wenn 1. die oder der Betroffene aus schwerwiegenden sozialen Gründen nicht auf die Wohnung der Eltern oder eines Elternteils verwiesen werden kann, 2. der Bezug der Unterkunft zur Eingliederung in den Arbeitsmarkt erforderlich ist oder 3. ein sonstiger, ähnlich schwerwiegender Grund vorliegt. Unter den Voraussetzungen des Satzes 2 kann vom Erfordernis der Zusicherung abgesehen werden, wenn es der oder dem Betroffenen aus wichtigem Grund nicht zumutbar war, die Zusicherung einzuholen. Bedarfe für Unterkunft und Heizung werden bei Personen, die das 25. Lebensjahr noch nicht vollendet haben, nicht anerkannt, wenn diese vor der Beantragung von Leistungen in eine Unterkunft in der Absicht umziehen, die Voraussetzungen für die Gewährung der Leistungen herbeizuführen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_41a_6",
+      "fundstelle": "§ 41a Abs. 6 SGB II",
+      "title": "Vorläufige Entscheidung",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__41a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(6) Die aufgrund der vorläufigen Entscheidung erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen. Soweit im Bewilligungszeitraum in einzelnen Kalendermonaten vorläufig zu hohe Leistungen erbracht wurden, sind die sich daraus ergebenden Überzahlungen auf die abschließend bewilligten Leistungen anzurechnen, die für andere Kalendermonate dieses Bewilligungszeitraums nachzuzahlen wären. Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten, sofern sie insgesamt mindestens 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft betragen. Das gilt auch im Fall des Absatzes 3 Satz 3 und 4.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_74_5",
+      "fundstelle": "§ 74 Abs. 5 SGB II",
+      "title": "Ansprüche von Ausländerinnen und Ausländern mit einer Fiktionsbescheinigung",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__74.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5) In der Zeit vom 1. Juni 2022 bis einschließlich 31. August 2022 gilt der Antrag auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch für Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes als gestellt. Die Leistungen nach diesem Buch sind gegenüber den Leistungen nach § 18 des Asylbewerberleistungsgesetzes vorrangig. Wenn die Träger der Grundsicherung für Arbeitsuchende Leistungsberechtigten nach § 18 des Asylbewerberleistungsgesetzes laufende Leistungen zur Sicherung des Lebensunterhalts bewilligt haben, haben sie den Zeitpunkt der Aufnahme der laufenden Leistungsgewährung den für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörden unverzüglich anzuzeigen. Der für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörde stehen Erstattungsansprüche nach Maßgabe des § 104 des Zehnten Buches zu.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb3_180_4",
+      "fundstelle": "§ 180 Abs. 4 SGB III",
+      "title": "Ergänzende Anforderungen an Maßnahmen der beruflichen Weiterbildung",
+      "url": "https://www.gesetze-im-internet.de/sgb_3/__180.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4) Die Dauer einer Vollzeitmaßnahme, die zu einem Abschluss in einem allgemein anerkannten Ausbildungsberuf führt, ist angemessen im Sinne des § 179 Absatz 1 Nummer 3, wenn sie gegenüber einer entsprechenden Berufsausbildung um mindestens ein Drittel der Ausbildungszeit verkürzt ist, es sei denn, die Maßnahme ist auf Arbeitnehmerinnen und Arbeitnehmer ausgerichtet, bei denen aufgrund ihrer Eignung oder ihrer persönlichen Verhältnisse eine erfolgreiche Teilnahme nur bei einer nicht verkürzten Dauer erwartet werden kann. Abweichend von Satz 1 ist die Dauer einer Vollzeitmaßnahme der beruflichen Weiterbildung auch dann angemessen, wenn sie auf Grund bundes- oder landesrechtlichen Regelungen nicht um mindestens ein Drittel verkürzt werden kann.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb10_13_1",
+      "fundstelle": "§ 13 Abs. 1 SGB X",
+      "title": "Bevollmächtigte und Beistände",
+      "url": "https://www.gesetze-im-internet.de/sgb_10/__13.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Ein Beteiligter kann sich durch einen Bevollmächtigten vertreten lassen. Die Vollmacht ermächtigt zu allen das Verwaltungsverfahren betreffenden Verfahrenshandlungen, sofern sich aus ihrem Inhalt nicht etwas anderes ergibt. Der Bevollmächtigte hat auf Verlangen seine Vollmacht schriftlich nachzuweisen. Ein Widerruf der Vollmacht wird der Behörde gegenüber erst wirksam, wenn er ihr zugeht.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "vwzg_2_1",
+      "fundstelle": "§ 2 Abs. 1 VwZG",
+      "title": "Allgemeines",
+      "url": "https://www.gesetze-im-internet.de/vwzg_2005/__2.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments in der in diesem Gesetz bestimmten Form.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "grusigv_2_1",
+      "fundstelle": "§ 2 Abs. 1 GrusiGV",
+      "title": "Berechnung des Einkommens aus nichtselbständiger Arbeit",
+      "url": null,
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit (§ 14 des Vierten Buches Sozialgesetzbuch) ist von den Bruttoeinnahmen auszugehen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "bgb_633_1",
+      "fundstelle": "§ 633 Abs. 1 BGB",
+      "title": "Sach- und Rechtsmangel",
+      "url": "https://www.gesetze-im-internet.de/bgb/__633.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Der Unternehmer hat dem Besteller das Werk frei von Sach- und Rechtsmängeln zu verschaffen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "asylg_61_1",
+      "fundstelle": "§ 61 Abs. 1 AsylG",
+      "title": "Erwerbstätigkeit",
+      "url": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Für die Dauer der Pflicht, in einer Aufnahmeeinrichtung zu wohnen, darf der Ausländer keine Erwerbstätigkeit ausüben. Abweichend von Satz 1 ist dem Ausländer drei Monate nach der Registrierung seines Asylantrags die Ausübung einer Beschäftigung zu erlauben, sofern 1. das Asylverfahren noch nicht unanfechtbar abgeschlossen ist und 2. die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist. Die Frist nach Satz 2 beträgt sechs Monate, wenn 1. ein Aufnahmegesuch gemäß Artikel 39 der Verordnung (EU) 2024/1351 gestellt wurde oder eine Wiederaufnahmemitteilung gemäß Artikel 41 der Verordnung (EU) 2024/1351 übermittelt wurde oder 2. dem Ausländer bereits in einem anderen Mitgliedstaat der Europäischen Union internationaler Schutz im Sinne des § 1 Absatz 1 Nummer 2 gewährt wurde, es sei denn die Bundesrepublik Deutschland ist verpflichtet, ein erneutes Asylverfahren durchzuführen. Die Erlaubnis soll nicht erteilt werden, wenn der Ausländer wiederholt oder in erheblicher Weise seinen Mitwirkungspflichten nach § 15 Absatz 2 sowie nach Artikel 9 Absatz 2 der Verordnung (EU) 2024/1348 und nach Artikel 17 Absatz 3 der Verordnung (EU) 2024/1351 unentschuldigt nicht nachgekommen ist. Sofern das beschleunigte Verfahren nach Artikel 42 Absatz 1 Unterabsatz 1 Buchstaben a bis f der Verordnung (EU) 2024/1348 zur Anwendung gelangt, wird die Erlaubnis zur Beschäftigung nicht erteilt oder eine bereits erteilte Erlaubnis widerrufen oder zurückgenommen. Ausländern, die seit mindestens sechs Monaten eine Duldung nach § 60a des Aufenthaltsgesetzes besitzen, soll die Ausübung einer Beschäftigung erlaubt werden, es sei denn, zum Zeitpunkt der Beantragung der Erlaubnis zur Ausübung einer Beschäftigung stehen konkrete Maßnahmen zur Aufenthaltsbeendigung, die in einem hinreichenden sachlichen und zeitlichen Zusammenhang zur Aufenthaltsbeendigung stehen, bevor; diese konkreten Maßnahmen zur Aufenthaltsbeendigung stehen bevor, wenn 1. eine ärztliche Untersuchung zur Feststellung der Reisefähigkeit veranlasst wurde, 2. der Ausländer einen Antrag zur Förderung einer freiwilligen Ausreise mit staatlichen Mitteln gestellt hat, 3. die Buchung von Transportmitteln für die Abschiebung eingeleitet wurde, 4. vergleichbar konkrete Vorbereitungsmaßnahmen zur Abschiebung des Ausländers eingeleitet wurden, es sei denn, es ist von vornherein absehbar, dass diese nicht zum Erfolg führen, oder 5. ein Verfahren zur Bestimmung des zuständigen Mitgliedstaates gemäß Artikel 38 Absatz 1 der Verordnung (EU) 2024/1351 eingeleitet wurde. Die Frist nach Satz 6 beträgt drei Monate, wenn die Voraussetzungen von § 60c Absatz 1 Satz 1 Nummer 2 des Aufenthaltsgesetzes vorliegen oder wenn die Identität des Ausländers durch Vorlage eines anerkannten und gültigen Passes oder Passersatzes geklärt ist. Die §§ 39, 40 Absatz 1 Nummer 1 und Absatz 2 und die §§ 41 und 42 des Aufenthaltsgesetzes gelten entsprechend für Ausländer nach den Sätzen 2 und 6. Abweichend von Satz 6 ist dem Ausländer die Ausübung einer Beschäftigung zu erlauben, sofern ihm vor der Duldung nach § 60a des Aufenthaltsgesetzes bereits während des Asylverfahrens die Ausübung einer Beschäftigung erlaubt wurde.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_4a_5",
+      "fundstelle": "§ 4a Abs. 5 AufenthG",
+      "title": "Zugang zur Erwerbstätigkeit",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5) Ein Ausländer darf nur beschäftigt oder mit anderen entgeltlichen Dienst- oder Werkleistungen beauftragt werden, wenn er einen Aufenthaltstitel besitzt und kein diesbezügliches Verbot oder keine diesbezügliche Beschränkung besteht. Ein Ausländer, der keinen Aufenthaltstitel besitzt, darf nur unter den Voraussetzungen des Absatzes 4 beschäftigt werden. Wer im Bundesgebiet einen Ausländer beschäftigt, muss 1. prüfen, ob die Voraussetzungen nach Satz 1 oder Satz 2 vorliegen, 2. für die Dauer der Beschäftigung eine Kopie des Aufenthaltstitels, der Arbeitserlaubnis der Bundesagentur für Arbeit oder der Bescheinigung über die Aufenthaltsgestattung oder über die Aussetzung der Abschiebung des Ausländers in elektronischer Form oder in Papierform aufbewahren und 3. der zuständigen Ausländerbehörde innerhalb von vier Wochen ab Kenntnis mitteilen, dass die Beschäftigung, für die ein Aufenthaltstitel nach Kapitel 2 Abschnitt 4 erteilt wurde, vorzeitig beendet wurde. Satz 3 Nummer 1 gilt auch für denjenigen, der einen Ausländer mit nachhaltigen entgeltlichen Dienst- oder Werkleistungen beauftragt, die der Ausländer auf Gewinnerzielung gerichtet ausübt.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_12a_1",
+      "fundstelle": "§ 12a Abs. 1 AufenthG",
+      "title": "Wohnsitzregelung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__12a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Zur Förderung seiner nachhaltigen Integration in die Lebensverhältnisse der Bundesrepublik Deutschland ist ein Ausländer, dem internationaler Schutz nach der Verordnung (EU) 2024/1347 zuerkannt worden ist oder dem nach §§ 22, 23, 24 Absatz 1 oder 25 Absatz 3 erstmalig eine Aufenthaltserlaubnis erteilt worden ist, verpflichtet, für den Zeitraum von drei Jahren ab Anerkennung oder Erteilung der Aufenthaltserlaubnis in dem Land seinen gewöhnlichen Aufenthalt (Wohnsitz) zu nehmen, in das er zur Durchführung seines Asylverfahrens oder im Rahmen seines Aufnahmeverfahrens zugewiesen oder gemäß § 24 Absatz 3 verteilt worden ist. Satz 1 findet keine Anwendung, wenn der Ausländer, sein Ehegatte, eingetragener Lebenspartner oder ein minderjähriges lediges Kind, mit dem er verwandt ist und in familiärer Lebensgemeinschaft lebt, eine sozialversicherungspflichtige Beschäftigung mit einem Umfang von mindestens 15 Stunden wöchentlich aufnimmt oder aufgenommen hat, durch die diese Person mindestens über ein Einkommen in Höhe des monatlichen durchschnittlichen Bedarfs nach den §§ 20 und 22 des Zweiten Buches Sozialgesetzbuch für eine Einzelperson verfügt, oder eine Berufsausbildung aufnimmt oder aufgenommen hat oder in einem Studien- oder Ausbildungsverhältnis steht oder einen Integrationskurs nach § 43, einen Berufssprachkurs nach § 45a, eine Qualifizierungsmaßnahme von einer Dauer von mindestens drei Monaten, die zu einer Berufsanerkennung führt, oder eine Weiterbildungsmaßnahme nach den §§ 81 und 82 des Dritten Buches Sozialgesetzbuch aufnimmt, aufgenommen oder abgeschlossen hat, sofern der Kurs oder die Maßnahme nicht an dem nach Satz 1 verpflichtenden Wohnsitz ohne Verzögerung durchgeführt oder fortgesetzt werden kann. Die Frist nach Satz 1 kann um den Zeitraum verlängert werden, für den der Ausländer seiner nach Satz 1 bestehenden Verpflichtung nicht nachkommt. Fallen die Gründe nach Satz 2 innerhalb von drei Monaten weg, wirkt die Verpflichtung zur Wohnsitznahme nach Satz 1 in dem Land fort, in das der Ausländer seinen Wohnsitz verlegt hat.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_18_2",
+      "fundstelle": "§ 18 Abs. 2 AufenthG",
+      "title": "Grundsatz der Fachkräfteeinwanderung; allgemeine Bestimmungen",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(2) Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung nach diesem Abschnitt setzt voraus, dass 1. ein konkretes Arbeitsplatzangebot vorliegt, 2. die Bundesagentur für Arbeit nach § 39 zugestimmt hat; dies gilt nicht, wenn durch Gesetz, zwischenstaatliche Vereinbarung oder durch die Beschäftigungsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist; in diesem Fall kann die Erteilung des Aufenthaltstitels auch versagt werden, wenn einer der Tatbestände des § 40 Absatz 2 oder 3 vorliegt, 3. eine Berufsausübungserlaubnis erteilt wurde oder zugesagt ist, soweit diese erforderlich ist, 4. die Gleichwertigkeit der Qualifikation festgestellt wurde oder ein anerkannter ausländischer oder ein einem deutschen Hochschulabschluss vergleichbarer ausländischer Hochschulabschluss vorliegt, soweit dies eine Voraussetzung für die Erteilung des Aufenthaltstitels ist, 4a. der Ausländer und der Arbeitgeber versichern, dass die Beschäftigung tatsächlich ausgeübt werden soll, und 5. in den Fällen der erstmaligen Erteilung eines Aufenthaltstitels nach § 18a oder § 18b nach Vollendung des 45. Lebensjahres des Ausländers die Höhe des Gehalts mindestens 55 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung entspricht, es sei denn, der Ausländer kann den Nachweis über eine angemessene Altersversorgung erbringen. Von den Voraussetzungen nach Satz 1 kann abgesehen werden, wenn ein öffentliches, insbesondere ein regionales, wirtschaftliches oder arbeitsmarktpolitisches Interesse an der Beschäftigung des Ausländers besteht, insbesondere, wenn die Gehaltsschwelle nur geringfügig unterschritten oder die Altersgrenze nur geringfügig überschritten wird. Das Bundesministerium des Innern, für Bau und Heimat gibt das Mindestgehalt für jedes Kalenderjahr jeweils bis zum 31. Dezember des Vorjahres im Bundesanzeiger bekannt.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_24_1",
+      "fundstelle": "§ 24 Abs. 1 AufenthG",
+      "title": "Aufenthaltsgewährung zum vorübergehenden Schutz",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__24.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Einem Ausländer, dem auf Grund eines Beschlusses des Rates der Europäischen Union gemäß der Richtlinie 2001/55/EG vorübergehender Schutz gewährt wird und der seine Bereitschaft erklärt hat, im Bundesgebiet aufgenommen zu werden, wird für die nach den Artikeln 4 und 6 der Richtlinie bemessene Dauer des vorübergehenden Schutzes eine Aufenthaltserlaubnis erteilt.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_39_1",
+      "fundstelle": "§ 39 Abs. 1 AufenthG",
+      "title": "Zustimmung zur Beschäftigung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung setzt die Zustimmung der Bundesagentur für Arbeit voraus, es sei denn, die Zustimmung ist kraft Gesetzes, auf Grund der Beschäftigungsverordnung oder Bestimmung in einer zwischenstaatlichen Vereinbarung nicht erforderlich. Die Zustimmung kann erteilt werden, wenn dies durch ein Gesetz, die Beschäftigungsverordnung oder zwischenstaatliche Vereinbarung bestimmt ist.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_39_3",
+      "fundstelle": "§ 39 Abs. 3 AufenthG",
+      "title": "Zustimmung zur Beschäftigung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(3) Die Bundesagentur für Arbeit kann der Ausübung einer Beschäftigung durch einen Ausländer unabhängig von einer Qualifikation als Fachkraft zustimmen, wenn 1. der Ausländer nicht zu ungünstigeren Arbeitsbedingungen als vergleichbare inländische Arbeitnehmer beschäftigt wird, 2. die in § 16d Absatz 3, den §§ 19, 19b, 19c Absatz 3 oder § 19d Absatz 1 Nummer 1 oder durch die Beschäftigungsverordnung geregelten Voraussetzungen für die Zustimmung in Bezug auf die Ausübung der Beschäftigung vorliegen und 3. für die Beschäftigung deutsche Arbeitnehmer sowie Ausländer, die diesen hinsichtlich der Arbeitsaufnahme rechtlich gleichgestellt sind, oder andere Ausländer, die nach dem Recht der Europäischen Union einen Anspruch auf vorrangigen Zugang zum Arbeitsmarkt haben, nicht zur Verfügung stehen (Vorrangprüfung), soweit diese Prüfung durch die Beschäftigungsverordnung oder Gesetz vorgesehen ist.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_39_4",
+      "fundstelle": "§ 39 Abs. 4 AufenthG",
+      "title": "Zustimmung zur Beschäftigung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4) Für die Erteilung der Zustimmung oder der Arbeitserlaubnis hat der Arbeitgeber der Bundesagentur für Arbeit Auskünfte in Bezug auf das Beschäftigungsverhältnis, insbesondere zum Arbeitsentgelt, zu den Arbeitszeiten und zu sonstigen Arbeitsbedingungen, zu der Sozialversicherungspflicht und zum Erfordernis einer Berufsausübungserlaubnis sowie im Fall der Saisonbeschäftigung zu Unterkunft, Mietbedingungen und Miethöhe, zu erteilen. Auf Aufforderung durch die Bundesagentur für Arbeit hat ein Arbeitgeber, der einen Ausländer beschäftigt oder beschäftigt hat, eine Auskunft nach Satz 1 innerhalb eines Monats zu erteilen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_49_4a",
+      "fundstelle": "§ 49 Abs. 4a AufenthG",
+      "title": "Überprüfung, Feststellung und Sicherung der Identität",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__49.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4a) Die Identität eines Ausländers, der eine Aufenthaltserlaubnis nach § 24 beantragt und der das vierzehnte Lebensjahr vollendet hat, ist vor Erteilung der Aufenthaltserlaubnis durch erkennungsdienstliche Maßnahmen zu sichern. Bei Ausländern nach Satz 1, die das sechste, aber noch nicht das vierzehnte Lebensjahr vollendet haben, soll die Identität durch erkennungsdienstliche Maßnahmen gesichert werden.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_60a_5b",
+      "fundstelle": "§ 60a Abs. 5b AufenthG",
+      "title": "Vorübergehende Aussetzung der Abschiebung (Duldung)",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5b) Einem Ausländer, der eine Duldung besitzt, soll die Ausübung einer Erwerbstätigkeit erlaubt werden, wenn die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist. Satz 1 gilt nicht, wenn zum Zeitpunkt der Beantragung der Erlaubnis zur Ausübung einer Erwerbstätigkeit konkrete Maßnahmen zur Aufenthaltsbeendigung bevorstehen, die in einem hinreichenden sachlichen und zeitlichen Zusammenhang zur Aufenthaltsbeendigung stehen; diese konkreten Maßnahmen zur Aufenthaltsbeendigung stehen bevor, wenn 1. eine ärztliche Untersuchung zur Feststellung der Reisefähigkeit veranlasst wurde, 2. der Ausländer einen Antrag zur Förderung mit staatlichen Mitteln einer freiwilligen Ausreise gestellt hat, 3. die Buchung von Transportmitteln für die Abschiebung eingeleitet wurde, 4. vergleichbar konkrete Vorbereitungsmaßnahmen zur Abschiebung des Ausländers eingeleitet wurden, es sei denn, es ist von vornherein absehbar, dass diese nicht zum Erfolg führen, oder 5. ein Verfahren zur Bestimmung des zuständigen Mitgliedstaates gemäß Artikel 38 Absatz 1 der Verordnung (EU) 2024/1351 eingeleitet wurde.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_95_2",
+      "fundstelle": "§ 95 Abs. 2 AufenthG",
+      "title": "Strafvorschriften",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__95.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer 1. entgegen § 11 Absatz 1 oder in Zuwiderhandlung einer vollziehbaren Anordnung nach § 11 Absatz 6 Satz 1 oder Absatz 7 Satz 1 a) in das Bundesgebiet einreist oder b) sich darin aufhält, 1a. einer vollstreckbaren gerichtlichen Anordnung nach § 56a Absatz 1 zuwiderhandelt und dadurch die kontinuierliche Feststellung seines Aufenthaltsortes durch eine in § 56a Absatz 3 genannte zuständige Stelle verhindert, 1b. entgegen § 85c Absatz 5 Satz 1 erster Halbsatz eine Mitteilung nicht richtig oder nicht vollständig macht, um eine Zustimmung zur Anerkennung einer Vaterschaft nach § 85c Absatz 1 zu erwirken oder eine so erlangte Zustimmung wissentlich zur Täuschung im Rechtsverkehr gebraucht oder 2. unrichtige oder unvollständige Angaben macht oder benutzt, um für sich oder einen anderen einen Aufenthaltstitel oder eine Duldung zu beschaffen oder das Erlöschen oder die nachträgliche Beschränkung des Aufenthaltstitels oder der Duldung abzuwenden oder eine so beschaffte Urkunde wissentlich zur Täuschung im Rechtsverkehr gebraucht.",
+      "eli": "unresolved"
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel:sha256:c3cd1665deac95959f3fbd8dd93daef821fd6a159007bec0134adb2e1c1b45e1",
+      "s": "concept:SPERRZEIT_SGB3_FESTGESTELLT",
+      "p": "governed_by",
+      "o": "norm:sgb2_31_2n3",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2017-01-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 31 Abs. 2 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31.html",
+          "note": "„weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat“ — § 31 Abs. 2 Nr. 3 SGB II nimmt bei festgestellter Sperrzeit eine Pflichtverletzung an."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:cc44ccccae689f9876b175913c56fb9c11a77b3a01fa80f3bdaf824c46753851",
+      "s": "concept:KDU_WIDERSPRUCH",
+      "p": "governed_by",
+      "o": "norm:sgg_84",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 84 Abs. 1 SGG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgg/__84.html",
+          "note": "„Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist“ — § 84 Abs. 1 SGG regelt Form und Monatsfrist des Widerspruchs."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:594a3a48067c134abc06fa5336d87bf106e74aa9e67d6000e78d675f5d51cebe",
+      "s": "concept:CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID",
+      "p": "governed_by",
+      "o": "norm:sgg_84",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 84 Abs. 1 SGG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgg/__84.html",
+          "note": "„Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist“ — § 84 Abs. 1 SGG regelt Form und Frist des Widerspruchs."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:9c87e3040299b5ffef56fdf461209fb6113b3a0a3e8b2ea9f85fd2ba7c5683f5",
+      "s": "concept:WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+      "p": "governed_by",
+      "o": "norm:sgg_84",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 84 Abs. 1 SGG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgg/__84.html",
+          "note": "„Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist“ — § 84 Abs. 1 SGG regelt den fristgebundenen Widerspruch."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:b23b81d21c6f4e4301ccb2a2650c4b671355c25ff51c74df3de100490d6590ad",
+      "s": "concept:CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT",
+      "p": "governed_by",
+      "o": "norm:sgb2_74",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2022-06-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__74.html",
+          "note": "„Der Bewilligungszeitraum ist abweichend von § 41 Absatz 3 Satz 1 auf längstens sechs Monate zu verkürzen“ — § 74 Abs. 1 Satz 3 SGB II verkürzt den Bewilligungszeitraum."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:157ff9234d4c98ba52152077dff47dcec5b12570a3bb1e84689584fd3a39ebb3",
+      "s": "concept:DECISION_TEMPORARY_SGB2_41A",
+      "p": "governed_by",
+      "o": "norm:sgb2_41a_1s1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 41a Abs. 1 Satz 1 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__41a.html",
+          "note": "„Über die Erbringung von Geld- und Sachleistungen ist vorläufig zu entscheiden“ — § 41a Abs. 1 Satz 1 SGB II regelt die vorläufige Entscheidung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:7d55c028d0920aadf2ef050dc10cff6b3188f09a293f619417b0c41b9a7b3335",
+      "s": "concept:REQUEST_FINAL_DECISION_SGB2_41A",
+      "p": "governed_by",
+      "o": "norm:sgb2_41a_3s1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__41a.html",
+          "note": "„oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt“ — § 41a Abs. 3 Satz 1 SGB II nennt den Antrag auf abschließende Entscheidung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:fcdb70a59c97829b4ffb6bb72d0a0aa978fe1c6d506f91a8e59e5df62ea1c584",
+      "s": "concept:SGB10_P24_ANHOERUNG_ERSTATTUNG",
+      "p": "governed_by",
+      "o": "norm:sgb10_24_1s1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__24.html",
+          "note": "„Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift“ — § 24 Abs. 1 SGB X regelt die Anhörung vor belastenden Verwaltungsakten."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:78fdf7dc357592c143da9b9ef3b69423cc44d1120086d799a30432c9d19cec21",
+      "s": "concept:BOESGLAEUBIGKEIT_AUSSCSHLUSS_VERTRAUENSSCHUTZ",
+      "p": "governed_by",
+      "o": "norm:sgb10_45",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 45 Abs. 2 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__45.html",
+          "note": "„Auf Vertrauen kann sich der Begünstigte nicht berufen“ — § 45 Abs. 2 Satz 3 SGB X nennt die Ausschlussgründe."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:02c173c6430f946962a6f746966e01e9ece458e4f20f11477032137a527a30fc",
+      "s": "concept:VERTRAUENSSCHUTZ_ABWAEGUNG",
+      "p": "governed_by",
+      "o": "norm:sgb10_45",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 45 Abs. 2 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__45.html",
+          "note": "„sein Vertrauen unter Abwägung mit dem öffentlichen Interesse an einer Rücknahme schutzwürdig ist“ — § 45 Abs. 2 SGB X regelt Vertrauensschutz und Abwägung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:246138f2b8ffe5bc920248e1483b26e0be6a58f6a7f3e26297ed7bddd2c72f12",
+      "s": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+      "p": "governed_by",
+      "o": "norm:sgb10_45_1s1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 45 Abs. 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__45.html",
+          "note": "„der ein Recht oder einen rechtlich erheblichen Vorteil begründet oder bestätigt hat (begünstigender Verwaltungsakt)“ — § 45 Abs. 1 SGB X bestimmt den Begriff in der Klammer."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:2b875052d027b94e73c4df94185b6187ac69a1dcb0aefed888dca6161bf4cf1b",
+      "s": "concept:ERMESSENSENTSCHEIDUNG_RUECKNAHME",
+      "p": "governed_by",
+      "o": "norm:sgb10_45",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 45 Abs. 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__45.html",
+          "note": "„ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden“ — § 45 Abs. 1 SGB X lässt die Rücknahme ganz oder teilweise zu."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:aa189264edc9f638fefcc3e7508c855d2b31ff47f292c414cb2a6f79bf6d8197",
+      "s": "concept:CONCEPT_ERSTATTUNGSPFLICHT",
+      "p": "governed_by",
+      "o": "norm:sgb10_50",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 50 Abs. 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__50.html",
+          "note": "„Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten“ — § 50 SGB X begründet die Erstattung nach Aufhebung und bei Leistungen ohne Verwaltungsakt."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:ca32e0937891584651a3447f44b17f2c14e9991da212c8f5a2bf7f3b1dee59fa",
+      "s": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+      "p": "governed_by",
+      "o": "norm:sgb10_45",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 45 Abs. 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__45.html",
+          "note": "„nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise“ — § 45 SGB X regelt die Rücknahme als Teil des Verfahrens."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:386a773b3d23e023600fb7334bd7b0308e3a70a9ba3283bf1b1e4bd4051267b4",
+      "s": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+      "p": "governed_by",
+      "o": "norm:sgb10_48",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 48 Abs. 1 Satz 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__48.html",
+          "note": "„ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben“ — § 48 SGB X regelt die Aufhebung bei geänderten Verhältnissen."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:c08df10ad5ecf9b6ab6599252ea1912910aa42f95c18a897d67edaf16b0af030",
+      "s": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+      "p": "governed_by",
+      "o": "norm:sgb10_50",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 50 Abs. 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__50.html",
+          "note": "„Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten“ — § 50 SGB X regelt die Erstattung nach der Aufhebung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:c9b8b2763fd787343062b02cd3037102320c45fff01065c3aad9c413772694a3",
+      "s": "concept:CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+      "p": "governed_by",
+      "o": "norm:sgb1_66",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 66 Abs. 1 SGB I",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__66.html",
+          "note": "„die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen“ — § 66 Abs. 1 und 3 SGB I regelt Versagung, Hinweis und Frist."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:59ed8de502b7f719d9e74b28c5345795f54149ea3041f2636ec5942d598411ac",
+      "s": "concept:decision.sanktion.pflichtverletzung__ROW_269",
+      "p": "governed_by",
+      "o": "norm:sgb2_31a_1s1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+          "note": "„mindert sich das Grundsicherungsgeld um 30 Prozent“ — § 31a Abs. 1 Satz 1 SGB II bestimmt die Minderung; der geltende Wortlaut gilt ab 01.07.2026 (§ 65a Abs. 2 SGB II)."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:1b4040d7faa646791296177c29c60a4de6b42f4fdc4d96bb3960360e729ddde6",
+      "s": "concept:BEWG_001",
+      "p": "governed_by",
+      "o": "norm:sgb2_41_3",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 41 Abs. 3 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__41.html",
+          "note": "„Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden“ — § 41 Abs. 3 SGB II regelt die Entscheidung und den Bescheid über diese Leistungen."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:ae99547db94683587506ee70b873576110f186dce4398eda761a140248c6fe57",
+      "s": "concept:CONCEPT_SGB2_KD_INFO_LETTER",
+      "p": "governed_by",
+      "o": "norm:sgb2_22_1as2",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "note": "„teilt der kommunale Träger dies den Leistungsberechtigten mit“ — § 22 Abs. 1a Satz 2 SGB II verlangt diese Mitteilung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:7669329731c7c29373a7b055ea8aaf1d4f330801cbf091ca0470d64cbf921568",
+      "s": "concept:CONCEPT_KUNDIN_ODER_KUNDE",
+      "p": "governed_by",
+      "o": "norm:sgb2_51a",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 51a SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__51a.html",
+          "note": "„Die Kundennummer bleibt der jeweiligen Person auch zugeordnet, wenn sie den Träger wechselt“ — § 51a SGB II ordnet die Kundennummer der Person zu."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:5dd397f83802c498fc4b89a11262a2fd6133e41041d03f83e7f7ace2468b7ce7",
+      "s": "concept:CONCEPT_SONSTIGE_EINNAHMEN",
+      "p": "governed_by",
+      "o": "norm:sgb2_11",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 11 Abs. 1 Satz 1 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__11.html",
+          "note": "„Als Einkommen zu berücksichtigen sind Einnahmen in Geld“ — § 11 Abs. 1 SGB II erfasst Einnahmen in Geld unabhängig von ihrer Art."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:2ae7ec89e314b0604ae4e13d77d1901ad403a52fce245523d669ec871f6a5b60",
+      "s": "concept:CONCEPT_VORLAEUFIGKEITSENTSCHEIDUNG",
+      "p": "governed_by",
+      "o": "norm:sgb3_328",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 328 Abs. 1 SGB III",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__328.html",
+          "note": "„mit höherrangigem Recht Gegenstand eines Verfahrens bei dem Bundesverfassungsgericht“ — § 328 Abs. 1 Satz 1 Nr. 1 SGB III regelt die vorläufige Entscheidung bei anhängigen Verfahren."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:9e12fb8bfd1bfe7a8bf3c1d91d88c74554412f1e225946283f4424b9be4b27ad",
+      "s": "concept:MIETEKKOSTEN_ANTRAAG",
+      "p": "governed_by",
+      "o": "norm:sgb1_60_1s1n1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-10-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 60 Abs. 1 SGB I",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_1/__60.html",
+          "note": "„alle Tatsachen anzugeben, die für die Leistung erheblich sind“ — § 60 Abs. 1 Satz 1 Nr. 1 SGB I verlangt die Angabe leistungserheblicher Tatsachen."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:518ef4ebb0c2df94e14e69c4c193ab496cf21fd72a749b313aaad135ed8228d5",
+      "s": "concept:CONCEPT_AUSSCHLUSS_ALTERSRENTE",
+      "p": "governed_by",
+      "o": "norm:sgb2_7_4",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 7 Abs. 4 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__7.html",
+          "note": "„Rente wegen Alters oder Knappschaftsausgleichsleistung oder ähnliche Leistungen öffentlich-rechtlicher Art bezieht“ — § 7 Abs. 4 Satz 1 SGB II schließt Bezieher einer Altersrente aus."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:e88df13f29b3c9e299e9bab8b26c9dad7710db7cb00be6cb4dee459a9fde74f6",
+      "s": "concept:CONCEPT_EK_NETTO",
+      "p": "governed_by",
+      "o": "norm:sgb2_11b_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 11b Abs. 1 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html",
+          "note": "„auf das Einkommen entrichtete Steuern, 2. Pflichtbeiträge zur Sozialversicherung“ — § 11b Abs. 1 Satz 1 Nr. 1 und 2 SGB II nennt die abgezogenen Beträge."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:966de3e5f4ac3e050e4629ba7581da69f1645d1e6dc058dda312e79b7df2a0f7",
+      "s": "concept:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+      "p": "governed_by",
+      "o": "norm:sgb2_11b_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 11b Abs. 1 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html",
+          "note": "„die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben“ — § 11b Abs. 1 SGB II nennt Ausgaben, Versicherungen und Unterhalt als Absetzbeträge."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:ebf83907caf9c98980396cf2d9c60d2c5b035de6b49aec989c04aee4f67da443",
+      "s": "concept:CONCEPT_SGB2_KD_MOVE_U25",
+      "p": "governed_by",
+      "o": "norm:sgb2_22_5",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 5 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "note": "„wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat“ — § 22 Abs. 5 SGB II regelt Umzüge vor dem 25. Geburtstag."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:7ef6594ec56ebb2266c4174781a9ce7906a691cbca64431e86e7d2a4458c51a2",
+      "s": "concept:CONCEPT_U25_SONDERREGELUNG",
+      "p": "governed_by",
+      "o": "norm:sgb2_22_5",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2021-01-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 5 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "note": "„Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen“ — § 22 Abs. 5 SGB II verlangt die vorherige Zusicherung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:b54712ae5eb0cfc9985e835268344abd110d923acb42d4ca6999405f611e5a98",
+      "s": "concept:RECOVERY_SETTLEMENT_SGB2_41A",
+      "p": "governed_by",
+      "o": "norm:sgb2_41a_6",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 41a Abs. 6 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__41a.html",
+          "note": "„erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen“ — § 41a Abs. 6 SGB II regelt Anrechnung, Saldierung und Erstattung ab 50 Euro."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:727b01f4a409ebbd6f40fa0d637ed559f8a07b6004f67c409a68e428c714b60c",
+      "s": "concept:CONCEPT_RECHTSKREISWECHSEL",
+      "p": "governed_by",
+      "o": "norm:sgb2_74_5",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2022-06-01",
+        "until": "2022-08-31"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 74 Abs. 5 SGB II",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__74.html",
+          "note": "„gilt der Antrag auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch für Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes als gestellt“ — § 74 Abs. 5 SGB II regelt den Übergang in der Zeit vom 01.06. bis 31.08.2022."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:5c3742f6328c118db321cab16d0a55b5b7adc248c793d4b9ccb3525be06ba59d",
+      "s": "concept:CONCEPT_WB_DAUER_BERUFSABSCHLUSS_2023",
+      "p": "governed_by",
+      "o": "norm:sgb3_180_4",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 180 Abs. 4 SGB III",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__180.html",
+          "note": "„eine erfolgreiche Teilnahme nur bei einer nicht verkürzten Dauer erwartet werden kann“ — § 180 Abs. 4 SGB III lässt die nicht verkürzte Dauer zu."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:9410cb45b5f511ecb3a2ff206365cee5ba7bfe9ca755a31af636bd30e9663f31",
+      "s": "concept:CONCEPT_BEVOLLMAECHTIGTE_PERSON",
+      "p": "governed_by",
+      "o": "norm:sgb10_13_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 13 Abs. 1 SGB X",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__13.html",
+          "note": "„Ein Beteiligter kann sich durch einen Bevollmächtigten vertreten lassen“ — § 13 Abs. 1 SGB X regelt Vertretung und Nachweis der Vollmacht."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:3f2f5e4bfbf877b5ade7457556af818d089a453bc60e65475e2750d758ec8d5d",
+      "s": "concept:CONCEPT_ZUSTELLUNG",
+      "p": "governed_by",
+      "o": "norm:vwzg_2_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 2 Abs. 1 VwZG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/vwzg_2005/__2.html",
+          "note": "„Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments“ — § 2 Abs. 1 VwZG bestimmt den Begriff."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:f3f8f647f8abff0a2301714d1c41147a2d51adfe647768e0992c169a49c929a5",
+      "s": "concept:CONCEPT_ERWERBSEINKOMMEN",
+      "p": "governed_by",
+      "o": "norm:grusigv_2_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 2 Abs. 1 GrusiGV",
+          "quellenstand": "2026-12-02",
+          "url": null,
+          "note": "„Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit“ — § 2 Abs. 1 GrusiGV regelt das Einkommen aus nichtselbständiger Arbeit."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:98dc97b743042735d1498fb901808a4e8a87b4a9b9263f0a714dfdbb23676dbc",
+      "s": "concept:CONCEPT_RE_WERKSVERTRAG_GUTACHTEN",
+      "p": "governed_by",
+      "o": "norm:bgb_633_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 633 Abs. 1 BGB",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/bgb/__633.html",
+          "note": "„das Werk frei von Sach- und Rechtsmängeln zu verschaffen“ — § 633 Abs. 1 BGB verlangt ein mangelfreies Werk."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:49d6f5947b5662163e99f860d06b2394909301c7422a606111156846ea7897bf",
+      "s": "concept:CONCEPT_AUFENTHALTSTITEL_24",
+      "p": "governed_by",
+      "o": "norm:aufenthg_24_1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2022-06-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 24 Abs. 1 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__24.html",
+          "note": "„Dauer des vorübergehenden Schutzes eine Aufenthaltserlaubnis erteilt“ — § 24 Abs. 1 AufenthG regelt die Erteilung dieser Aufenthaltserlaubnis."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:efd761dfd3e142f7da11f4a62c9cd12c978202c65eae56faa8027717f6801657",
+      "s": "concept:CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG",
+      "p": "governed_by",
+      "o": "norm:aufenthg_49_4a",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2022-06-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 49 Abs. 4a AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__49.html",
+          "note": "„vor Erteilung der Aufenthaltserlaubnis durch erkennungsdienstliche Maßnahmen zu sichern“ — § 49 Abs. 4a AufenthG regelt die Maßnahme bei Anträgen nach § 24 AufenthG."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:5cf2496fa4575a1319d39856070ee65a9185e16e4b6df6903bea78b1a9d6b474",
+      "s": "concept:CONCEPT_WOHNSITZREGELUNG",
+      "p": "governed_by",
+      "o": "norm:aufenthg_12a_1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2022-06-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 12a Abs. 1 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__12a.html",
+          "note": "„in dem Land seinen gewöhnlichen Aufenthalt (Wohnsitz) zu nehmen“ — § 12a Abs. 1 AufenthG verpflichtet auch Inhaber eines Titels nach § 24 Abs. 1."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:5981fcf5d8f0d2686a89487698996f922a74d0f7cbc7ba385f6d180306bf7548",
+      "s": "concept:CONCEPT_BA_APPROVAL",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 39 Abs. 1 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+          "note": "„setzt die Zustimmung der Bundesagentur für Arbeit voraus“ — § 39 Abs. 1 AufenthG verlangt die Zustimmung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:62e428b03df94156c14eb2f7a130144b0ee225e622bca712e8e54d8ef928df2c",
+      "s": "concept:ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 39 Abs. 1 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+          "note": "„setzt die Zustimmung der Bundesagentur für Arbeit voraus“ — § 39 Abs. 1 AufenthG verlangt die Zustimmung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:546e232ef0a9187b0766eee9e6362d12751c6efd2ba3f4c2adaa8880e463fcac",
+      "s": "concept:CONCEPT_PRIORITY_CHECK",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_3",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 39 Abs. 3 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+          "note": "„nicht zur Verfügung stehen (Vorrangprüfung)“ — § 39 Abs. 3 Nr. 3 AufenthG bestimmt den Begriff in der Klammer."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:20a9d8e917c38dcb4502f77b03b4ade646ee2b52764af7a811b636ecdfbed593",
+      "s": "concept:CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+      "p": "governed_by",
+      "o": "norm:aufenthg_4a_5",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 4a Abs. 5 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html",
+          "note": "„der zuständigen Ausländerbehörde innerhalb von vier Wochen ab Kenntnis mitteilen“ — § 4a Abs. 5 Satz 3 Nr. 3 AufenthG regelt die Mitteilung an die Ausländerbehörde."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:fe637e2950f49e63182fb9c0a357a6ea0aba30b501a7e748ebd539e06d7220ea",
+      "s": "concept:CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_4",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 39 Abs. 4 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+          "note": "„hat der Arbeitgeber der Bundesagentur für Arbeit Auskünfte in Bezug auf das Beschäftigungsverhältnis“ — § 39 Abs. 4 AufenthG regelt die Auskunft an die Bundesagentur."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:2aa6f6416b7e3c3e5811094a1ef4ade42bf470c48efa3fb33ffa1da027eac58a",
+      "s": "concept:CONCEPT_EZB_DECLARATION",
+      "p": "governed_by",
+      "o": "norm:aufenthg_18_2",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 18 Abs. 2 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18.html",
+          "note": "„der Ausländer und der Arbeitgeber versichern, dass die Beschäftigung tatsächlich ausgeübt werden soll“ — § 18 Abs. 2 Nr. 1 und 4a AufenthG verlangt Arbeitsplatzangebot und Versicherung."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:adce2ff5af699585d201e875be990bf34cef3e22087ad60b7214a4016f9c1733",
+      "s": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+      "p": "governed_by",
+      "o": "norm:asylg_61_1",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 61 Abs. 1 AsylG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html",
+          "note": "„drei Monate nach der Registrierung seines Asylantrags die Ausübung einer Beschäftigung zu erlauben“ — § 61 Abs. 1 AsylG regelt die Erlaubnis für Asylsuchende nach der Wartezeit."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:a46e214897b0a945d1d3b5f9f69bc1979b7bed3c4fccbfc5aefeae094525bf0d",
+      "s": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+      "p": "governed_by",
+      "o": "norm:aufenthg_60a_5b",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 60a Abs. 5b AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html",
+          "note": "„Einem Ausländer, der eine Duldung besitzt, soll die Ausübung einer Erwerbstätigkeit erlaubt werden“ — § 60a Abs. 5b AufenthG regelt die Erlaubnis für Geduldete."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    },
+    {
+      "id": "rel:sha256:9f6da564cfa71a031b8fcf0b64c1a94317a974f5fedf689dcb7bdf24b16f6201",
+      "s": "concept:CONCEPT_CRIMINAL_LIABILITY_FRAUDULENT_PERMIT",
+      "p": "governed_by",
+      "o": "norm:aufenthg_95_2",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      },
+      "origin": "authored",
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 95 Abs. 2 AufenthG",
+          "quellenstand": "2026-12-02",
+          "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__95.html",
+          "note": "„um für sich oder einen anderen einen Aufenthaltstitel oder eine Duldung zu beschaffen“ — § 95 Abs. 2 Nr. 2 AufenthG stellt falsche Angaben unter Strafe."
+        }
+      ],
+      "evidenceStatus": "ausstehend"
+    }
+  ],
+  "modelAssessments": [
+    {
+      "relationId": "rel:sha256:c3cd1665deac95959f3fbd8dd93daef821fd6a159007bec0134adb2e1c1b45e1",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:cc44ccccae689f9876b175913c56fb9c11a77b3a01fa80f3bdaf824c46753851",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:594a3a48067c134abc06fa5336d87bf106e74aa9e67d6000e78d675f5d51cebe",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:9c87e3040299b5ffef56fdf461209fb6113b3a0a3e8b2ea9f85fd2ba7c5683f5",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:b23b81d21c6f4e4301ccb2a2650c4b671355c25ff51c74df3de100490d6590ad",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:157ff9234d4c98ba52152077dff47dcec5b12570a3bb1e84689584fd3a39ebb3",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:7d55c028d0920aadf2ef050dc10cff6b3188f09a293f619417b0c41b9a7b3335",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:fcdb70a59c97829b4ffb6bb72d0a0aa978fe1c6d506f91a8e59e5df62ea1c584",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:78fdf7dc357592c143da9b9ef3b69423cc44d1120086d799a30432c9d19cec21",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:02c173c6430f946962a6f746966e01e9ece458e4f20f11477032137a527a30fc",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:246138f2b8ffe5bc920248e1483b26e0be6a58f6a7f3e26297ed7bddd2c72f12",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:2b875052d027b94e73c4df94185b6187ac69a1dcb0aefed888dca6161bf4cf1b",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:aa189264edc9f638fefcc3e7508c855d2b31ff47f292c414cb2a6f79bf6d8197",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:ca32e0937891584651a3447f44b17f2c14e9991da212c8f5a2bf7f3b1dee59fa",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:386a773b3d23e023600fb7334bd7b0308e3a70a9ba3283bf1b1e4bd4051267b4",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:c08df10ad5ecf9b6ab6599252ea1912910aa42f95c18a897d67edaf16b0af030",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:c9b8b2763fd787343062b02cd3037102320c45fff01065c3aad9c413772694a3",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:59ed8de502b7f719d9e74b28c5345795f54149ea3041f2636ec5942d598411ac",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 2,
+      "carried": 0,
+      "reject": 1,
+      "counterProposal": 0,
+      "agreement": "disputed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:1b4040d7faa646791296177c29c60a4de6b42f4fdc4d96bb3960360e729ddde6",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:ae99547db94683587506ee70b873576110f186dce4398eda761a140248c6fe57",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:7669329731c7c29373a7b055ea8aaf1d4f330801cbf091ca0470d64cbf921568",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:5dd397f83802c498fc4b89a11262a2fd6133e41041d03f83e7f7ace2468b7ce7",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:2ae7ec89e314b0604ae4e13d77d1901ad403a52fce245523d669ec871f6a5b60",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:9e12fb8bfd1bfe7a8bf3c1d91d88c74554412f1e225946283f4424b9be4b27ad",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:518ef4ebb0c2df94e14e69c4c193ab496cf21fd72a749b313aaad135ed8228d5",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:e88df13f29b3c9e299e9bab8b26c9dad7710db7cb00be6cb4dee459a9fde74f6",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:966de3e5f4ac3e050e4629ba7581da69f1645d1e6dc058dda312e79b7df2a0f7",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:ebf83907caf9c98980396cf2d9c60d2c5b035de6b49aec989c04aee4f67da443",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:7ef6594ec56ebb2266c4174781a9ce7906a691cbca64431e86e7d2a4458c51a2",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:b54712ae5eb0cfc9985e835268344abd110d923acb42d4ca6999405f611e5a98",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:727b01f4a409ebbd6f40fa0d637ed559f8a07b6004f67c409a68e428c714b60c",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:5c3742f6328c118db321cab16d0a55b5b7adc248c793d4b9ccb3525be06ba59d",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:9410cb45b5f511ecb3a2ff206365cee5ba7bfe9ca755a31af636bd30e9663f31",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:3f2f5e4bfbf877b5ade7457556af818d089a453bc60e65475e2750d758ec8d5d",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:f3f8f647f8abff0a2301714d1c41147a2d51adfe647768e0992c169a49c929a5",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 2,
+      "carried": 0,
+      "reject": 1,
+      "counterProposal": 0,
+      "agreement": "disputed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:98dc97b743042735d1498fb901808a4e8a87b4a9b9263f0a714dfdbb23676dbc",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:49d6f5947b5662163e99f860d06b2394909301c7422a606111156846ea7897bf",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:efd761dfd3e142f7da11f4a62c9cd12c978202c65eae56faa8027717f6801657",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:5cf2496fa4575a1319d39856070ee65a9185e16e4b6df6903bea78b1a9d6b474",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:5981fcf5d8f0d2686a89487698996f922a74d0f7cbc7ba385f6d180306bf7548",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:62e428b03df94156c14eb2f7a130144b0ee225e622bca712e8e54d8ef928df2c",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 2,
+      "carried": 0,
+      "reject": 1,
+      "counterProposal": 0,
+      "agreement": "disputed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:546e232ef0a9187b0766eee9e6362d12751c6efd2ba3f4c2adaa8880e463fcac",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:20a9d8e917c38dcb4502f77b03b4ade646ee2b52764af7a811b636ecdfbed593",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:fe637e2950f49e63182fb9c0a357a6ea0aba30b501a7e748ebd539e06d7220ea",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:2aa6f6416b7e3c3e5811094a1ef4ade42bf470c48efa3fb33ffa1da027eac58a",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:adce2ff5af699585d201e875be990bf34cef3e22087ad60b7214a4016f9c1733",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:a46e214897b0a945d1d3b5f9f69bc1979b7bed3c4fccbfc5aefeae094525bf0d",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 2,
+      "carried": 0,
+      "reject": 1,
+      "counterProposal": 0,
+      "agreement": "disputed",
+      "proposedBy": "claude-opus-5-6"
+    },
+    {
+      "relationId": "rel:sha256:9f6da564cfa71a031b8fcf0b64c1a94317a974f5fedf689dcb7bdf24b16f6201",
+      "profile": "Blinde Gegenprobe Runde 8 (3 Modelle, 2 Anbieter)",
+      "round": "pruefrunde-8-2026-12-22",
+      "asked": 3,
+      "answered": 3,
+      "agree": 3,
+      "carried": 0,
+      "reject": 0,
+      "counterProposal": 0,
+      "agreement": "agreed",
+      "proposedBy": "claude-opus-5-6"
+    }
+  ]
+}

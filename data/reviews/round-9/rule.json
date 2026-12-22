@@ -1,0 +1,15 @@
+{
+  "round": "pruefrunde-9",
+  "fixedAt": "2026-12-22",
+  "fixedBefore": "erste Stimme der Runde 9",
+  "type": "informed review (not blind)",
+  "base": "0.6.0 (unpublished)",
+  "casesSha256": "20f693229b402ab919803e12c1eace3adb8684f9b8953cd7ececd51c91ebb316",
+  "countedProviders": [
+    "google",
+    "openai"
+  ],
+  "rule": "A link is removed only if at least one Google and one OpenAI reviewer pick the same removal (remove_broad or remove_specific with the same relationIds) and at most one counted reviewer picks anything else. Otherwise both links stay.",
+  "proposals": "New or replacement norms are collected for a later round. They are never adopted directly from this one.",
+  "anthropic": "Votes from Claude models are listed, not counted: Claude built the case file."
+}

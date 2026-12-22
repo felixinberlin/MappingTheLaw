@@ -1,0 +1,575 @@
+{
+  "round": "pruefrunde-7-2026-12-22",
+  "release": "0.5.0",
+  "date": "2026-12-22",
+  "quellenstand": "2026-12-02",
+  "proposer": "gemini-neon",
+  "scope": "Fehlende governed_by-Verknüpfungen zwischen vorhandenen Begriffen und bisher unverbundenen Normknoten aus Release 0.5.0.",
+  "proposals": [
+    {
+      "key": "r7:aufwendungsersatz-65a",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_AUFWENDUNGSERSETZUNG",
+        "p": "governed_by",
+        "o": "norm:sgb1_65a",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 65a Abs. 1 Satz 1 SGB I",
+      "fragment": "kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten",
+      "contextCitations": [
+        "§ 65a Abs. 1 SGB I"
+      ],
+      "note": "§ 65a Abs. 1 Satz 1 und 2 SGB I regeln den Aufwendungsersatz bei Mitwirkung nach §§ 61, 62 SGB I einschließlich der Härtefallklausel."
+    },
+    {
+      "key": "r7:verzicht-46",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VERZICHT_SOZIALLEISTUNGEN",
+        "p": "governed_by",
+        "o": "norm:sgb1_46",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 46 Abs. 1 SGB I",
+      "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+      "contextCitations": [
+        "§ 46 Abs. 1 SGB I",
+        "§ 46 Abs. 2 SGB I"
+      ],
+      "note": "§ 46 Abs. 1 SGB I regelt den schriftlichen Verzicht auf Sozialleistungsansprüche und dessen Widerruf für die Zukunft."
+    },
+    {
+      "key": "r7:verzicht-unwirksam-46",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_VERZICHT_UNWIRKSAMKEIT",
+        "p": "governed_by",
+        "o": "norm:sgb1_46",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 46 Abs. 2 SGB I",
+      "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet oder Rechtsvorschriften umgangen werden",
+      "contextCitations": [
+        "§ 46 Abs. 1 SGB I",
+        "§ 46 Abs. 2 SGB I"
+      ],
+      "note": "§ 46 Abs. 2 SGB I ordnet die Unwirksamkeit eines belastenden oder gesetzesumgehenden Verzichts unmittelbar an."
+    },
+    {
+      "key": "r7:bedarfsgemeinschaft-7",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_BEDARFSGEMEINSCHAFT",
+        "p": "governed_by",
+        "o": "norm:sgb2_7",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 7 Abs. 3 SGB II",
+      "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+      "contextCitations": [
+        "§ 7 Abs. 2 SGB II",
+        "§ 7 Abs. 3 SGB II"
+      ],
+      "note": "§ 7 Abs. 3 SGB II definiert abschließend die Zusammensetzung der Bedarfsgemeinschaft; Abs. 2 regelt ihre Leistungsberechtigung."
+    },
+    {
+      "key": "r7:mitglied-bg-7",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_MITGLIED_DER_BEDARFSGEMEINSCHAFT",
+        "p": "governed_by",
+        "o": "norm:sgb2_7",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 7 Abs. 3 SGB II",
+      "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+      "contextCitations": [
+        "§ 7 Abs. 2 SGB II",
+        "§ 7 Abs. 3 SGB II"
+      ],
+      "note": "§ 7 Abs. 3 SGB II legt fest, welche Personen Mitglieder der Bedarfsgemeinschaft sind."
+    },
+    {
+      "key": "r7:fiktionsbescheinigung-74",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_FIKTIONSBESCHEINIGUNG_SGB2",
+        "p": "governed_by",
+        "o": "norm:sgb2_74",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2022-06-01"
+        }
+      },
+      "citation": "§ 74 Abs. 1 Satz 1 SGB II",
+      "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung",
+      "contextCitations": [
+        "§ 74 Abs. 1 SGB II",
+        "§ 74 Abs. 2 SGB II",
+        "§ 74 Abs. 3 SGB II"
+      ],
+      "note": "§ 74 Abs. 1 bis 3 SGB II regeln den SGB-II-Leistungsanspruch mit Fiktionsbescheinigung nach Antrag auf § 24 Abs. 1 AufenthG."
+    },
+    {
+      "key": "r7:rechtskreiswechsel-74",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RECHTSKREISWECHSEL",
+        "p": "governed_by",
+        "o": "norm:sgb2_74",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2022-06-01"
+        }
+      },
+      "citation": "§ 74 Abs. 1 Satz 1 SGB II",
+      "fragment": "Abweichend von § 7 Absatz 1 Satz 2 Nummer 1 und 2 erhalten Leistungen nach diesem Buch auch Personen",
+      "contextCitations": [
+        "§ 74 Abs. 1 SGB II",
+        "§ 74 Abs. 2 SGB II",
+        "§ 74 Abs. 3 SGB II",
+        "§ 18 Abs. 1 AsylbLG"
+      ],
+      "note": "§ 74 SGB II eröffnet den Zugang zum SGB II abweichend von § 7 Abs. 1 Satz 2 SGB II für Schutzsuchende nach § 24 AufenthG (Rechtskreiswechsel)."
+    },
+    {
+      "key": "r7:alg2-19",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:ALG2_001",
+        "p": "governed_by",
+        "o": "norm:sgb2_19",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "citation": "§ 19 Abs. 1 Satz 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld",
+      "contextCitations": [
+        "§ 19 Abs. 1 SGB II"
+      ],
+      "note": "§ 19 Abs. 1 Satz 1 SGB II ist die zentrale Anspruchsnorm für die laufende Lebensunterhaltsleistung erwerbsfähiger Leistungsberechtigter (früher Alg II, heute Grundsicherungsgeld)."
+    },
+    {
+      "key": "r7:sozialgeld-19",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SOZG_001",
+        "p": "governed_by",
+        "o": "norm:sgb2_19",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2005-01-01"
+        }
+      },
+      "citation": "§ 19 Abs. 1 Satz 2 SGB II",
+      "fragment": "Nichterwerbsfähige Leistungsberechtigte, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld",
+      "contextCitations": [
+        "§ 19 Abs. 1 SGB II"
+      ],
+      "note": "§ 19 Abs. 1 Satz 2 SGB II regelt die Leistung für nichterwerbsfähige Mitglieder der Bedarfsgemeinschaft (historisch Sozialgeld)."
+    },
+    {
+      "key": "r7:bewilligung-41",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:DEC_GRANT_FINAL_SGBII_41",
+        "p": "governed_by",
+        "o": "norm:sgb2_41",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 41 Abs. 3 Satz 1 SGB II",
+      "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden",
+      "contextCitations": [
+        "§ 41 Abs. 1 SGB II",
+        "§ 41 Abs. 3 SGB II"
+      ],
+      "note": "§ 41 Abs. 3 Satz 1 SGB II regelt die reguläre Bewilligungsentscheidung; Abgrenzung zu § 41a SGB II (abschließende Entscheidung nach vorläufiger Bewilligung) durch Gegenprobe prüfen."
+    },
+    {
+      "key": "r7:alg-sgb3-136",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_ARBEITSLOSENGELD_SGB_III",
+        "p": "governed_by",
+        "o": "norm:sgb3_136",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 136 Abs. 1 SGB III",
+      "fragment": "Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Arbeitslosengeld",
+      "contextCitations": [
+        "§ 136 Abs. 1 SGB III",
+        "§ 136 Abs. 2 SGB III"
+      ],
+      "note": "§ 136 Abs. 1 SGB III begründet den Anspruch auf Arbeitslosengeld nach dem SGB III."
+    },
+    {
+      "key": "r7:sperrzeit-159",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:SPERRZEIT_SGB3_FESTGESTELLT",
+        "p": "governed_by",
+        "o": "norm:sgb3_159",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2017-01-01"
+        }
+      },
+      "citation": "§ 159 Abs. 1 Satz 1 SGB III",
+      "fragment": "ruht der Anspruch für die Dauer einer Sperrzeit",
+      "contextCitations": [
+        "§ 159 Abs. 1 SGB III",
+        "§ 31 Abs. 2 SGB II"
+      ],
+      "note": "§ 159 Abs. 1 SGB III regelt die Sperrzeit im SGB III; Gegenprobe prüft, ob der SGB-II-Pflichtverletzungsbegriff primär § 31 Abs. 2 SGB II oder auch § 159 SGB III als governed_by trägt."
+    },
+    {
+      "key": "r7:meldeaufforderung-309",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:MELDEAUFFORDERUNG__ROW_210",
+        "p": "governed_by",
+        "o": "norm:sgb3_309",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 309 Abs. 1 Satz 1 SGB III",
+      "fragment": "persönlich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen",
+      "contextCitations": [
+        "§ 309 Abs. 1 SGB III",
+        "§ 309 Abs. 2 SGB III",
+        "§ 59 SGB II"
+      ],
+      "note": "Über die Verweisung in § 59 Satz 1 SGB II ist § 309 Abs. 1 und 2 SGB III die materielle Rechtsgrundlage der Meldeaufforderung."
+    },
+    {
+      "key": "r7:owi-404",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_ADMINISTRATIVE_OFFENSE",
+        "p": "governed_by",
+        "o": "norm:sgb3_404",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2024-02-01"
+        }
+      },
+      "citation": "§ 404 Abs. 2 SGB III",
+      "fragment": "Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig",
+      "contextCitations": [
+        "§ 404 Abs. 2 SGB III"
+      ],
+      "note": "§ 404 Abs. 2 SGB III normiert Bußgeldtatbestände bei falschen oder unterlassenen Angaben im Ausländerbeschäftigungs- und Zustimmungsverfahren."
+    },
+    {
+      "key": "r7:widerspruchsausschuss-36a",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_WIDERSPRUCHSAUSSCHUSS",
+        "p": "governed_by",
+        "o": "norm:sgb4_36a",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 36a Abs. 1 Satz 1 SGB IV",
+      "fragment": "der Erlass von Widerspruchsbescheiden",
+      "contextCitations": [
+        "§ 36a Abs. 1 SGB IV",
+        "§ 36a Abs. 2 SGB IV"
+      ],
+      "note": "§ 36a Abs. 1 Nr. 1 SGB IV erlaubt die Übertragung des Erlasses von Widerspruchsbescheiden auf besondere Ausschüsse (Widerspruchsausschüsse)."
+    },
+    {
+      "key": "r7:em-voll-43",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+        "p": "governed_by",
+        "o": "norm:sgb6_43",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2001-01-01"
+        }
+      },
+      "citation": "§ 43 Abs. 2 Satz 1 SGB VI",
+      "fragment": "Versicherte haben bis zum Erreichen der Regelaltersgrenze Anspruch auf Rente wegen voller Erwerbsminderung",
+      "contextCitations": [
+        "§ 43 Abs. 2 SGB VI"
+      ],
+      "note": "§ 43 Abs. 2 SGB VI regelt Anspruch und Definition der Rente wegen voller Erwerbsminderung."
+    },
+    {
+      "key": "r7:em-teil-43",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_ERWERBSMINDERUNGSRENTE_TEIL",
+        "p": "governed_by",
+        "o": "norm:sgb6_43",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2001-01-01"
+        }
+      },
+      "citation": "§ 43 Abs. 1 Satz 1 SGB VI",
+      "fragment": "Versicherte haben bis zum Erreichen der Regelaltersgrenze Anspruch auf Rente wegen teilweiser Erwerbsminderung",
+      "contextCitations": [
+        "§ 43 Abs. 1 SGB VI"
+      ],
+      "note": "§ 43 Abs. 1 SGB VI regelt Anspruch und Definition der Rente wegen teilweiser Erwerbsminderung."
+    },
+    {
+      "key": "r7:em-versicherungsrechtlich-43",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_VERSICHERUNGSRECHTLICHE_VORAUSSETZUNGEN",
+        "p": "governed_by",
+        "o": "norm:sgb6_43",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 43 Abs. 1 Satz 1 SGB VI",
+      "fragment": "in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben und 3. vor Eintritt der Erwerbsminderung die allgemeine Wartezeit erfüllt haben",
+      "contextCitations": [
+        "§ 43 Abs. 1 SGB VI",
+        "§ 43 Abs. 2 SGB VI"
+      ],
+      "note": "§ 43 Abs. 1 Satz 1 Nr. 2 und 3 (sowie Abs. 2 Satz 1 Nr. 2 und 3) SGB VI normieren die versicherungsrechtlichen Voraussetzungen der Erwerbsminderungsrente."
+    },
+    {
+      "key": "r7:berufsunfaehigkeit-240",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_BERUFSUNFAEHIGKEIT_SGB6",
+        "p": "governed_by",
+        "o": "norm:sgb6_240",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2001-01-01"
+        }
+      },
+      "citation": "§ 240 Abs. 1 SGB VI",
+      "fragment": "Anspruch auf Rente wegen teilweiser Erwerbsminderung haben bei Erfüllung der sonstigen Voraussetzungen bis zum Erreichen der Regelaltersgrenze auch Versicherte, die 1. vor dem 2. Januar 1961 geboren und 2. berufsunfähig sind",
+      "contextCitations": [
+        "§ 240 Abs. 1 SGB VI",
+        "§ 240 Abs. 2 SGB VI"
+      ],
+      "note": "§ 240 Abs. 1 und 2 SGB VI regeln die Rente wegen teilweiser Erwerbsminderung bei Berufsunfähigkeit für vor dem 02.01.1961 Geborene."
+    },
+    {
+      "key": "r7:widerspruch-78",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+        "p": "governed_by",
+        "o": "norm:sgg_78",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 78 Abs. 1 Satz 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+      "contextCitations": [
+        "§ 78 Abs. 1 SGG"
+      ],
+      "note": "§ 78 Abs. 1 Satz 1 SGG ordnet das Widerspruchs-Vorverfahren vor der Anfechtungsklage an."
+    },
+    {
+      "key": "r7:widerspruch-rente-78",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID",
+        "p": "governed_by",
+        "o": "norm:sgg_78",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 78 Abs. 1 Satz 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+      "contextCitations": [
+        "§ 78 Abs. 1 SGG"
+      ],
+      "note": "§ 78 Abs. 1 Satz 1 SGG regelt das Vorverfahren (Widerspruch) auch gegen Rentenbescheide."
+    },
+    {
+      "key": "r7:widerspruch-kdu-78",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:KDU_WIDERSPRUCH",
+        "p": "governed_by",
+        "o": "norm:sgg_78",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 78 Abs. 1 Satz 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+      "contextCitations": [
+        "§ 78 Abs. 1 SGG"
+      ],
+      "note": "§ 78 Abs. 1 Satz 1 SGG regelt das Vorverfahren gegen belastende Verwaltungsakte wie einen KdU-Kürzungsbescheid."
+    },
+    {
+      "key": "r7:zusicherung-34",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+        "p": "governed_by",
+        "o": "norm:sgb10_34",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 34 Abs. 1 Satz 1 SGB X",
+      "fragment": "Eine von der zuständigen Behörde erteilte Zusage, einen bestimmten Verwaltungsakt später zu erlassen oder zu unterlassen (Zusicherung), bedarf zu ihrer Wirksamkeit der schriftlichen Form",
+      "contextCitations": [
+        "§ 34 Abs. 1 SGB X",
+        "§ 22 Abs. 4 SGB II"
+      ],
+      "note": "§ 34 SGB X regelt Begriff, Schriftform und Bindungswirkung der verwaltungsrechtlichen Zusicherung ergänzend zu § 22 Abs. 4 SGB II."
+    },
+    {
+      "key": "r7:drittauskunft-67a",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_ZUSTIMMUNG_AUSKUNFT_DRITTE",
+        "p": "governed_by",
+        "o": "norm:sgb10_67a",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 67a Abs. 1 Satz 1 SGB X",
+      "fragment": "Die Erhebung von Sozialdaten durch die in § 35 des Ersten Buches genannten Stellen ist zulässig, wenn ihre Kenntnis zur Erfüllung einer Aufgabe der erhebenden Stelle nach diesem Gesetzbuch erforderlich ist",
+      "contextCitations": [
+        "§ 67a Abs. 1 SGB X",
+        "§ 67a Abs. 2 SGB X"
+      ],
+      "note": "§ 67a SGB X normiert Erforderlichkeit und Dritterhebungsgrenzen für Sozialdaten, auf die die Begriffsdefinition ausdrücklich verweist."
+    },
+    {
+      "key": "r7:klage-kostenfrei-183",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_RENTENKLAGE_SOZIALGERICHT",
+        "p": "governed_by",
+        "o": "norm:sgg_183",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "1953-09-03"
+        }
+      },
+      "citation": "§ 183 Satz 1 SGG",
+      "fragment": "Das Verfahren vor den Gerichten der Sozialgerichtsbarkeit ist für Versicherte, Leistungsempfänger einschließlich Hinterbliebenenleistungsempfänger, Menschen mit Behinderungen oder deren Sonderrechtsnachfolger nach § 56 des Ersten Buches Sozialgesetzbuch kostenfrei",
+      "contextCitations": [
+        "§ 183 SGG"
+      ],
+      "note": "§ 183 SGG regelt die Gerichtskostenfreiheit des sozialgerichtlichen Klageverfahrens für Versicherte und Leistungsempfänger."
+    },
+    {
+      "key": "r7:werkvertrag-631",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_WERKSVERTRAG_GUTACHTEN",
+        "p": "governed_by",
+        "o": "norm:bgb_631",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 631 Abs. 1 BGB",
+      "fragment": "Durch den Werkvertrag wird der Unternehmer zur Herstellung des versprochenen Werkes, der Besteller zur Entrichtung der vereinbarten Vergütung verpflichtet",
+      "contextCitations": [
+        "§ 631 Abs. 1 BGB",
+        "§ 631 Abs. 2 BGB"
+      ],
+      "note": "§ 631 BGB definiert den Werkvertrag; Gegenprobe prüft, ob die zivilrechtliche Einordnung eines Gutachtenauftrags ohne Rechtsprechung aus dem Normtext allein als governed_by trägt."
+    },
+    {
+      "key": "r7:erstattung-102",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102",
+        "p": "governed_by",
+        "o": "norm:sgb10_102",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 102 Abs. 1 SGB X",
+      "fragment": "Hat ein Leistungsträger auf Grund gesetzlicher Vorschriften vorläufig Sozialleistungen erbracht, ist der zur Leistung verpflichtete Leistungsträger erstattungspflichtig",
+      "contextCitations": [
+        "§ 102 Abs. 1 SGB X",
+        "§ 107 Abs. 1 SGB X"
+      ],
+      "note": "§ 102 SGB X regelt den Erstattungsanspruch des vorläufig leistenden Leistungsträgers, auf den sich der Begriff (§§ 102 ff.) stützt."
+    },
+    {
+      "key": "r7:erstattung-104",
+      "kind": "add",
+      "proposal": {
+        "s": "concept:ABGRENZUNG_ERSTATTUNGSANSPRUECHE_102",
+        "p": "governed_by",
+        "o": "norm:sgb10_104",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 104 Abs. 1 Satz 1 SGB X",
+      "fragment": "Hat ein nachrangig verpflichteter Leistungsträger Sozialleistungen erbracht",
+      "contextCitations": [
+        "§ 104 Abs. 1 SGB X",
+        "§ 107 Abs. 1 SGB X"
+      ],
+      "note": "§ 104 SGB X regelt den Erstattungsanspruch des nachrangig verpflichteten Leistungsträgers gegen den vorrangigen Träger."
+    }
+  ],
+  "declinedBeforeBlindCheck": [
+    {
+      "s": "concept:CONCEPT_BEVOLLMAECHTIGTE_PERSON",
+      "o": "norm:sgb10_13",
+      "reason": "sgb10_13 in 0.5.0 is § 13 Abs. 4 SGB X (Beistand), not § 13 Abs. 1 SGB X (Bevollmächtigte). Needs a new norm node sgb10_13_1 or sgb10_13_ges."
+    },
+    {
+      "s": "concept:CONCEPT_AUSSCHLUSS_ALTERSRENTE",
+      "o": "norm:sgb2_7a",
+      "reason": "§ 7a SGB II defines the Altersgrenze table; the pension exclusion itself is in § 7 Abs. 4 SGB II (not yet a norm node)."
+    },
+    {
+      "s": "concept:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+      "o": "norm:estg_9",
+      "reason": "Concept describes SGB II income deductions (including insurance/maintenance under § 11b Abs. 1 SGB II), not § 9 EStG alone."
+    },
+    {
+      "s": "concept:ELTERNGELD_ANRECHNUNG_SGB_II",
+      "o": "norm:sgb2_11a",
+      "reason": "§ 11a SGB II does not govern Elterngeld reckoning (BEEG § 10 / § 11 SGB II)."
+    }
+  ]
+}

@@ -1,0 +1,966 @@
+[
+  {
+    "case": "R8-33",
+    "optionA": {
+      "s": "concept:CONCEPT_AUSSCHLUSS_ALTERSRENTE",
+      "p": "governed_by",
+      "o": "norm:sgb2_7_4",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_AUSSCHLUSS_ALTERSRENTE",
+        "label": "Leistungsausschluss wegen Altersrente",
+        "definition": "Ausschluss vom SGB II-Leistungsbezug bei tatsächlichem Bezug einer Altersrente (auch aus dem Ausland/der Ukraine), die in Funktion und Struktur einer deutschen Altersrente entspricht.",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_7_4",
+        "fundstelle": "§ 7 Abs. 4 SGB II",
+        "title": "Leistungsberechtigte",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 7 Abs. 4 SGB II",
+        "text": "(4) Leistungen nach diesem Buch erhält nicht, wer in einer stationären Einrichtung untergebracht ist, Rente wegen Alters oder Knappschaftsausgleichsleistung oder ähnliche Leistungen öffentlich-rechtlicher Art bezieht. Dem Aufenthalt in einer stationären Einrichtung ist der Aufenthalt in einer Einrichtung zum Vollzug richterlich angeordneter Freiheitsentziehung gleichgestellt. Abweichend von Satz 1 erhält Leistungen nach diesem Buch, 1. wer voraussichtlich für weniger als sechs Monate in einem Krankenhaus (§ 107 des Fünften Buches) untergebracht ist oder 2. wer in einer stationären Einrichtung nach Satz 1 untergebracht und unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens 15 Stunden wöchentlich erwerbstätig ist. Die Sätze 1 und 3 Nummer 2 gelten für Bewohner von Räumlichkeiten im Sinne des § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3 des Zwölften Buches entsprechend."
+      }
+    ]
+  },
+  {
+    "case": "R8-34",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_EK_NETTO",
+      "p": "governed_by",
+      "o": "norm:sgb2_11b_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_EK_NETTO",
+        "label": "Monatliches Nettoeinkommen aus Erwerbstätigkeit",
+        "definition": "Erwerbseinkommen nach Abzug der Steuern und Pflichtbeiträge zur Sozialversicherung (§ 11b Abs. 1 Satz 1 Nr. 1 und 2 SGB II); Ausgangsbetrag, von dem die weiteren Absetzbeträge abgezogen werden. Nicht identisch mit dem Auszahlungsbetrag.",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_11b_1",
+        "fundstelle": "§ 11b Abs. 1 SGB II",
+        "title": "Absetzbeträge",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 11b Abs. 1 SGB II",
+        "text": "(1) Vom Einkommen abzusetzen sind 1. auf das Einkommen entrichtete Steuern, 2. Pflichtbeiträge zur Sozialversicherung einschließlich der Beiträge zur Arbeitsförderung, 3. Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen, soweit diese Beiträge gesetzlich vorgeschrieben oder nach Grund und Höhe angemessen sind; hierzu gehören Beiträge a) zur Vorsorge für den Fall der Krankheit und der Pflegebedürftigkeit für Personen, die in der gesetzlichen Krankenversicherung nicht versicherungspflichtig sind, b) zur Altersvorsorge von Personen, die von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit sind, soweit die Beiträge nicht nach § 26 bezuschusst werden, 4. geförderte Altersvorsorgebeiträge nach § 82 des Einkommensteuergesetzes, soweit sie den Mindesteigenbeitrag nach § 86 des Einkommensteuergesetzes nicht überschreiten, 5. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben, 6. für Erwerbstätige ferner ein Betrag nach Absatz 3, 7. Aufwendungen zur Erfüllung gesetzlicher Unterhaltsverpflichtungen bis zu dem in einem Unterhaltstitel oder in einer notariell beurkundeten Unterhaltsvereinbarung festgelegten Betrag, 8. bei erwerbsfähigen Leistungsberechtigten, deren Einkommen nach dem Vierten Abschnitt des Bundesausbildungsförderungsgesetzes oder nach § 67 oder § 126 des Dritten Buches bei der Berechnung der Leistungen der Ausbildungsförderung für mindestens ein Kind berücksichtigt wird, der nach den Vorschriften der Ausbildungsförderung berücksichtigte Betrag. Bei der Verteilung einer einmaligen Einnahme nach § 11 Absatz 3 sind die auf die einmalige Einnahme im Zuflussmonat entfallenden Beträge nach den Nummern 1, 2, 5 und 6 vorweg abzusetzen."
+      }
+    ]
+  },
+  {
+    "case": "R8-35",
+    "optionA": {
+      "s": "concept:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+      "p": "governed_by",
+      "o": "norm:sgb2_11b_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+        "label": "Werbungskosten und Absetzungen vom Einkommen",
+        "definition": "Aufwendungen, die im Zusammenhang mit der Erwerbstätigkeit entstehen und vom Einkommen abgesetzt werden können (z. B. Fahrtkosten, Arbeitsmittel, Versicherungsbeiträge, Unterhalt).",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_11b_1",
+        "fundstelle": "§ 11b Abs. 1 SGB II",
+        "title": "Absetzbeträge",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 11b Abs. 1 SGB II",
+        "text": "(1) Vom Einkommen abzusetzen sind 1. auf das Einkommen entrichtete Steuern, 2. Pflichtbeiträge zur Sozialversicherung einschließlich der Beiträge zur Arbeitsförderung, 3. Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen, soweit diese Beiträge gesetzlich vorgeschrieben oder nach Grund und Höhe angemessen sind; hierzu gehören Beiträge a) zur Vorsorge für den Fall der Krankheit und der Pflegebedürftigkeit für Personen, die in der gesetzlichen Krankenversicherung nicht versicherungspflichtig sind, b) zur Altersvorsorge von Personen, die von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit sind, soweit die Beiträge nicht nach § 26 bezuschusst werden, 4. geförderte Altersvorsorgebeiträge nach § 82 des Einkommensteuergesetzes, soweit sie den Mindesteigenbeitrag nach § 86 des Einkommensteuergesetzes nicht überschreiten, 5. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben, 6. für Erwerbstätige ferner ein Betrag nach Absatz 3, 7. Aufwendungen zur Erfüllung gesetzlicher Unterhaltsverpflichtungen bis zu dem in einem Unterhaltstitel oder in einer notariell beurkundeten Unterhaltsvereinbarung festgelegten Betrag, 8. bei erwerbsfähigen Leistungsberechtigten, deren Einkommen nach dem Vierten Abschnitt des Bundesausbildungsförderungsgesetzes oder nach § 67 oder § 126 des Dritten Buches bei der Berechnung der Leistungen der Ausbildungsförderung für mindestens ein Kind berücksichtigt wird, der nach den Vorschriften der Ausbildungsförderung berücksichtigte Betrag. Bei der Verteilung einer einmaligen Einnahme nach § 11 Absatz 3 sind die auf die einmalige Einnahme im Zuflussmonat entfallenden Beträge nach den Nummern 1, 2, 5 und 6 vorweg abzusetzen."
+      }
+    ]
+  },
+  {
+    "case": "R8-36",
+    "optionA": {
+      "s": "concept:CONCEPT_SGB2_KD_MOVE_U25",
+      "p": "governed_by",
+      "o": "norm:sgb2_22_5",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_SGB2_KD_MOVE_U25",
+        "label": "Umzug von Personen unter 25 Jahren",
+        "definition": "Sondervorschrift für den Erstauszug von Personen unter 25 Jahren aus dem Elternhaus, welcher eine vorherige Zusicherung bei Vorliegen schwerwiegender Gründe voraussetzt.",
+        "validity": {
+          "from": "2023-01-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_22_5",
+        "fundstelle": "§ 22 Abs. 5 SGB II",
+        "title": "Bedarfe für Unterkunft und Heizung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 22 Abs. 5 SGB II",
+        "text": "(5) Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat. Der kommunale Träger ist zur Zusicherung verpflichtet, wenn 1. die oder der Betroffene aus schwerwiegenden sozialen Gründen nicht auf die Wohnung der Eltern oder eines Elternteils verwiesen werden kann, 2. der Bezug der Unterkunft zur Eingliederung in den Arbeitsmarkt erforderlich ist oder 3. ein sonstiger, ähnlich schwerwiegender Grund vorliegt. Unter den Voraussetzungen des Satzes 2 kann vom Erfordernis der Zusicherung abgesehen werden, wenn es der oder dem Betroffenen aus wichtigem Grund nicht zumutbar war, die Zusicherung einzuholen. Bedarfe für Unterkunft und Heizung werden bei Personen, die das 25. Lebensjahr noch nicht vollendet haben, nicht anerkannt, wenn diese vor der Beantragung von Leistungen in eine Unterkunft in der Absicht umziehen, die Voraussetzungen für die Gewährung der Leistungen herbeizuführen."
+      }
+    ]
+  },
+  {
+    "case": "R8-37",
+    "optionA": {
+      "s": "concept:CONCEPT_U25_SONDERREGELUNG",
+      "p": "governed_by",
+      "o": "norm:sgb2_22_5",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2021-01-01"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_U25_SONDERREGELUNG",
+        "label": "Sonderregelung für Personen unter 25 Jahren",
+        "definition": "Besondere gesetzliche Regelung, wonach Personen unter 25 Jahren vor Erstbezug einer eigenen Unterkunft eine dem Grunde nach erteilte Zusicherung des Leistungsträgers benötigen.",
+        "validity": {
+          "from": "2021-01-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_22_5",
+        "fundstelle": "§ 22 Abs. 5 SGB II",
+        "title": "Bedarfe für Unterkunft und Heizung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 22 Abs. 5 SGB II",
+        "text": "(5) Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat. Der kommunale Träger ist zur Zusicherung verpflichtet, wenn 1. die oder der Betroffene aus schwerwiegenden sozialen Gründen nicht auf die Wohnung der Eltern oder eines Elternteils verwiesen werden kann, 2. der Bezug der Unterkunft zur Eingliederung in den Arbeitsmarkt erforderlich ist oder 3. ein sonstiger, ähnlich schwerwiegender Grund vorliegt. Unter den Voraussetzungen des Satzes 2 kann vom Erfordernis der Zusicherung abgesehen werden, wenn es der oder dem Betroffenen aus wichtigem Grund nicht zumutbar war, die Zusicherung einzuholen. Bedarfe für Unterkunft und Heizung werden bei Personen, die das 25. Lebensjahr noch nicht vollendet haben, nicht anerkannt, wenn diese vor der Beantragung von Leistungen in eine Unterkunft in der Absicht umziehen, die Voraussetzungen für die Gewährung der Leistungen herbeizuführen."
+      }
+    ]
+  },
+  {
+    "case": "R8-38",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:RECOVERY_SETTLEMENT_SGB2_41A",
+      "p": "governed_by",
+      "o": "norm:sgb2_41a3",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "RECOVERY_SETTLEMENT_SGB2_41A",
+        "label": "Anrechnung, Saldierung und Erstattung",
+        "definition": "Anrechnung vorläufig erbrachter Leistungen auf die abschließend festgestellten Leistungen, einschließlich monatsübergreifender Saldierung von Über- und Nachzahlungen innerhalb des Bewilligungszeitraums sowie Erstattung verbleibender Überzahlungen ab der Bagatellgrenze von 50 Euro.",
+        "validity": {
+          "from": "2026-07-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_41a3",
+        "fundstelle": "§ 41a Abs. 3 Satz 3–5 SGB II",
+        "title": "Vorläufige Entscheidung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 41a Abs. 3 SGB II",
+        "text": "(3) Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt. Die leistungsberechtigte Person und die mit ihr in Bedarfsgemeinschaft lebenden Personen sind nach Ablauf des Bewilligungszeitraums verpflichtet, die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen; die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend. Kommen die leistungsberechtigte Person oder die mit ihr in Bedarfsgemeinschaft lebenden Personen ihrer Nachweis- oder Auskunftspflicht bis zur abschließenden Entscheidung nicht, nicht vollständig oder trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach, setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest, in welcher seine Voraussetzungen ganz oder teilweise nachgewiesen wurden. Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand. Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen."
+      },
+      {
+        "fundstelle": "§ 41a Abs. 3 Satz 4 SGB II",
+        "text": "Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand."
+      }
+    ]
+  },
+  {
+    "case": "R8-39",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:RECOVERY_SETTLEMENT_SGB2_41A",
+      "p": "governed_by",
+      "o": "norm:sgb2_41a_6",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "RECOVERY_SETTLEMENT_SGB2_41A",
+        "label": "Anrechnung, Saldierung und Erstattung",
+        "definition": "Anrechnung vorläufig erbrachter Leistungen auf die abschließend festgestellten Leistungen, einschließlich monatsübergreifender Saldierung von Über- und Nachzahlungen innerhalb des Bewilligungszeitraums sowie Erstattung verbleibender Überzahlungen ab der Bagatellgrenze von 50 Euro.",
+        "validity": {
+          "from": "2026-07-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_41a_6",
+        "fundstelle": "§ 41a Abs. 6 SGB II",
+        "title": "Vorläufige Entscheidung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 41a Abs. 6 SGB II",
+        "text": "(6) Die aufgrund der vorläufigen Entscheidung erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen. Soweit im Bewilligungszeitraum in einzelnen Kalendermonaten vorläufig zu hohe Leistungen erbracht wurden, sind die sich daraus ergebenden Überzahlungen auf die abschließend bewilligten Leistungen anzurechnen, die für andere Kalendermonate dieses Bewilligungszeitraums nachzuzahlen wären. Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten, sofern sie insgesamt mindestens 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft betragen. Das gilt auch im Fall des Absatzes 3 Satz 3 und 4."
+      }
+    ]
+  },
+  {
+    "case": "R8-40",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_RECHTSKREISWECHSEL",
+      "p": "governed_by",
+      "o": "norm:sgb2_74_5",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2022-06-01",
+        "until": "2022-08-31"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_RECHTSKREISWECHSEL",
+        "label": "Rechtskreiswechsel AsylbLG zu SGB II",
+        "definition": "Übergang des Leistungsanspruchs von Asylbewerberleistungen zu Grundsicherung für Arbeitsuchende (SGB II) bei Erfüllung der aufenthaltsrechtlichen Voraussetzungen.",
+        "validity": {
+          "from": "2022-06-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb2_74_5",
+        "fundstelle": "§ 74 Abs. 5 SGB II",
+        "title": "Ansprüche von Ausländerinnen und Ausländern mit einer Fiktionsbescheinigung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 18 Abs. 1 AsylbLG",
+        "text": "(1) Für die Zeit vom 1. Juni 2022 bis einschließlich 31. August 2022 erhalten Personen abweichend von § 1 Absatz 1 Leistungen nach diesem Gesetz, wenn sie folgende Bedingungen erfüllen: 1. sie haben im Monat Mai 2022 Leistungen nach diesem Gesetz bezogen, 2. ihnen wurde nach dem 24. Februar 2022 und vor dem 1. Juni 2022 eine Aufenthaltserlaubnis nach § 24 des Aufenthaltsgesetzes erteilt oder eine Fiktionsbescheinigung gemäß § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes ausgestellt und 3. bei ihnen wurde entweder eine erkennungsdienstliche Behandlung nach § 49 des Aufenthaltsgesetzes oder nach § 16 des Asylgesetzes durchgeführt oder ihre Daten wurden nach § 3 des AZR-Gesetzes gespeichert. Der Leistungsanspruch endet mit Ablauf des Monats, der dem Monat vorausgeht, für den der zuständige Träger der Grundsicherung für Arbeitsuchende nach § 74 Absatz 5 Satz 3 des Zweiten Buches Sozialgesetzbuch oder der zuständige Träger der Leistungen nach dem Dritten oder Vierten Kapitel des Zwölften Buches Sozialgesetzbuch nach § 146 Absatz 5 Satz 3 des Zwölften Buches Sozialgesetzbuch die Aufnahme der laufenden Leistungsgewährung gegenüber der für die Durchführung dieses Gesetzes zuständigen Behörde anzeigt."
+      },
+      {
+        "fundstelle": "§ 74 Abs. 5 SGB II",
+        "text": "(5) In der Zeit vom 1. Juni 2022 bis einschließlich 31. August 2022 gilt der Antrag auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch für Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes als gestellt. Die Leistungen nach diesem Buch sind gegenüber den Leistungen nach § 18 des Asylbewerberleistungsgesetzes vorrangig. Wenn die Träger der Grundsicherung für Arbeitsuchende Leistungsberechtigten nach § 18 des Asylbewerberleistungsgesetzes laufende Leistungen zur Sicherung des Lebensunterhalts bewilligt haben, haben sie den Zeitpunkt der Aufnahme der laufenden Leistungsgewährung den für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörden unverzüglich anzuzeigen. Der für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörde stehen Erstattungsansprüche nach Maßgabe des § 104 des Zehnten Buches zu."
+      }
+    ]
+  },
+  {
+    "case": "R8-41",
+    "optionA": {
+      "s": "concept:CONCEPT_WB_DAUER_BERUFSABSCHLUSS_2023",
+      "p": "governed_by",
+      "o": "norm:sgb3_180_4",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_WB_DAUER_BERUFSABSCHLUSS_2023",
+        "label": "Erwerb des Berufsabschlusses in drei statt zwei Jahren",
+        "definition": "Ermöglicht den Erwerb eines Berufsabschlusses bei Bedarf in einem verlängerten Zeitraum von bis zu drei statt zwei Jahren.",
+        "validity": {
+          "from": "2023-01-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb3_180_4",
+        "fundstelle": "§ 180 Abs. 4 SGB III",
+        "title": "Ergänzende Anforderungen an Maßnahmen der beruflichen Weiterbildung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 180 Abs. 4 SGB III",
+        "text": "(4) Die Dauer einer Vollzeitmaßnahme, die zu einem Abschluss in einem allgemein anerkannten Ausbildungsberuf führt, ist angemessen im Sinne des § 179 Absatz 1 Nummer 3, wenn sie gegenüber einer entsprechenden Berufsausbildung um mindestens ein Drittel der Ausbildungszeit verkürzt ist, es sei denn, die Maßnahme ist auf Arbeitnehmerinnen und Arbeitnehmer ausgerichtet, bei denen aufgrund ihrer Eignung oder ihrer persönlichen Verhältnisse eine erfolgreiche Teilnahme nur bei einer nicht verkürzten Dauer erwartet werden kann. Abweichend von Satz 1 ist die Dauer einer Vollzeitmaßnahme der beruflichen Weiterbildung auch dann angemessen, wenn sie auf Grund bundes- oder landesrechtlichen Regelungen nicht um mindestens ein Drittel verkürzt werden kann."
+      }
+    ]
+  },
+  {
+    "case": "R8-42",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_BEVOLLMAECHTIGTE_PERSON",
+      "p": "governed_by",
+      "o": "norm:sgb10_13_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_BEVOLLMAECHTIGTE_PERSON",
+        "label": "Bevollmächtigte Person",
+        "definition": "Person, die jemanden im Verwaltungsverfahren vertritt und für ihn Verfahrenshandlungen vornehmen kann, etwa Widerspruch einlegen; auf Verlangen ist die Vollmacht schriftlich nachzuweisen (§ 13 SGB X).",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "sgb10_13_1",
+        "fundstelle": "§ 13 Abs. 1 SGB X",
+        "title": "Bevollmächtigte und Beistände",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 13 Abs. 1 SGB X",
+        "text": "(1) Ein Beteiligter kann sich durch einen Bevollmächtigten vertreten lassen. Die Vollmacht ermächtigt zu allen das Verwaltungsverfahren betreffenden Verfahrenshandlungen, sofern sich aus ihrem Inhalt nicht etwas anderes ergibt. Der Bevollmächtigte hat auf Verlangen seine Vollmacht schriftlich nachzuweisen. Ein Widerruf der Vollmacht wird der Behörde gegenüber erst wirksam, wenn er ihr zugeht."
+      }
+    ]
+  },
+  {
+    "case": "R8-43",
+    "optionA": {
+      "s": "concept:CONCEPT_ZUSTELLUNG",
+      "p": "governed_by",
+      "o": "norm:vwzg_2_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_ZUSTELLUNG",
+        "label": "Zustellung",
+        "definition": "Förmliche Form der Bekanntgabe eines Schriftstücks nach dem Verwaltungszustellungsgesetz, zum Beispiel mit Postzustellungsurkunde; das Zustelldatum ist belegt (§ 37 Abs. 5 SGB X).",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "vwzg_2_1",
+        "fundstelle": "§ 2 Abs. 1 VwZG",
+        "title": "Allgemeines",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 2 Abs. 1 VwZG",
+        "text": "(1) Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments in der in diesem Gesetz bestimmten Form."
+      },
+      {
+        "fundstelle": "§ 37 Abs. 5 SGB X",
+        "text": "(5) Vorschriften über die Bekanntgabe eines Verwaltungsaktes mittels Zustellung bleiben unberührt."
+      }
+    ]
+  },
+  {
+    "case": "R8-44",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_ERWERBSEINKOMMEN",
+      "p": "governed_by",
+      "o": "norm:grusigv_2_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_ERWERBSEINKOMMEN",
+        "label": "Einkommen aus Erwerbstätigkeit",
+        "definition": "Einnahmen aus haupt- und nebenberuflichen Tätigkeiten, Ausbildungsverhältnissen, Minijobs und Ferienjobs sowie Angaben zum Arbeitgeber und Zahlungszeitpunkt.",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "grusigv_2_1",
+        "fundstelle": "§ 2 Abs. 1 GrusiGV",
+        "title": "Berechnung des Einkommens aus nichtselbständiger Arbeit",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 11 Abs. 1 SGB II",
+        "text": "(1) Als Einkommen zu berücksichtigen sind Einnahmen in Geld abzüglich der nach § 11b abzusetzenden Beträge mit Ausnahme der in § 11a genannten Einnahmen sowie Einnahmen, die nach anderen Vorschriften des Bundesrechts nicht als Einkommen im Sinne dieses Buches zu berücksichtigen sind. Dies gilt auch für Einnahmen in Geldeswert, die im Rahmen einer Erwerbstätigkeit, des Bundesfreiwilligendienstes oder eines Jugendfreiwilligendienstes zufließen. Als Einkommen zu berücksichtigen sind auch Zuflüsse aus darlehensweise gewährten Sozialleistungen, soweit sie dem Lebensunterhalt dienen. Der Kinderzuschlag nach § 6a des Bundeskindergeldgesetzes ist als Einkommen dem jeweiligen Kind zuzurechnen. Dies gilt auch für das Kindergeld für zur Bedarfsgemeinschaft gehörende Kinder, soweit es bei dem jeweiligen Kind zur Sicherung des Lebensunterhalts, mit Ausnahme der Bedarfe nach § 28, benötigt wird."
+      },
+      {
+        "fundstelle": "§ 2 Abs. 1 GrusiGV",
+        "text": "(1) Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit (§ 14 des Vierten Buches Sozialgesetzbuch) ist von den Bruttoeinnahmen auszugehen."
+      }
+    ]
+  },
+  {
+    "case": "R8-45",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_RE_WERKSVERTRAG_GUTACHTEN",
+      "p": "governed_by",
+      "o": "norm:bgb_633_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_RE_WERKSVERTRAG_GUTACHTEN",
+        "label": "Haftung und Anforderung aus Werkvertrag für Gutachten",
+        "definition": "Rechtliche Einordnung des Gutachtenauftrags als Werkvertrag, nach dem der Gutachter ein mangelfreies und den fachlichen Standards entsprechendes Gutachten schuldet.",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "bgb_633_1",
+        "fundstelle": "§ 633 Abs. 1 BGB",
+        "title": "Sach- und Rechtsmangel",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 631 Abs. 1 BGB",
+        "text": "(1) Durch den Werkvertrag wird der Unternehmer zur Herstellung des versprochenen Werkes, der Besteller zur Entrichtung der vereinbarten Vergütung verpflichtet."
+      },
+      {
+        "fundstelle": "§ 633 Abs. 1 BGB",
+        "text": "(1) Der Unternehmer hat dem Besteller das Werk frei von Sach- und Rechtsmängeln zu verschaffen."
+      }
+    ]
+  },
+  {
+    "case": "R8-46",
+    "optionA": {
+      "s": "concept:CONCEPT_AUFENTHALTSTITEL_24",
+      "p": "governed_by",
+      "o": "norm:aufenthg_24_1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2022-06-01"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_AUFENTHALTSTITEL_24",
+        "label": "Aufenthaltserlaubnis nach § 24 AufenthG",
+        "definition": "Aufenthaltstitel zur Gewährung vorübergehenden Schutzes für Geflüchtete aus der Ukraine, der kraft Gesetzes zur Erwerbstätigkeit berechtigt und den Zugang zu SGB II-Leistungen ermöglicht.",
+        "validity": {
+          "from": "2022-06-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_24_1",
+        "fundstelle": "§ 24 Abs. 1 AufenthG",
+        "title": "Aufenthaltsgewährung zum vorübergehenden Schutz",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 24 Abs. 1 AufenthG",
+        "text": "(1) Einem Ausländer, dem auf Grund eines Beschlusses des Rates der Europäischen Union gemäß der Richtlinie 2001/55/EG vorübergehender Schutz gewährt wird und der seine Bereitschaft erklärt hat, im Bundesgebiet aufgenommen zu werden, wird für die nach den Artikeln 4 und 6 der Richtlinie bemessene Dauer des vorübergehenden Schutzes eine Aufenthaltserlaubnis erteilt."
+      }
+    ]
+  },
+  {
+    "case": "R8-47",
+    "optionA": {
+      "s": "concept:CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG",
+      "p": "governed_by",
+      "o": "norm:aufenthg_49_4a",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2022-06-01"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG",
+        "label": "Erkennungsdienstliche Behandlung (ED-Behandlung)",
+        "definition": "Verfahren zur Feststellung und Überprüfung der Identität (§ 49 AufenthG), das als Anspruchsvoraussetzung für SGB II-Leistungen bei Fiktionsbescheinigungen oder Aufenthaltstiteln dient.",
+        "validity": {
+          "from": "2022-06-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_49_4a",
+        "fundstelle": "§ 49 Abs. 4a AufenthG",
+        "title": "Überprüfung, Feststellung und Sicherung der Identität",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 49 Abs. 4a AufenthG",
+        "text": "(4a) Die Identität eines Ausländers, der eine Aufenthaltserlaubnis nach § 24 beantragt und der das vierzehnte Lebensjahr vollendet hat, ist vor Erteilung der Aufenthaltserlaubnis durch erkennungsdienstliche Maßnahmen zu sichern. Bei Ausländern nach Satz 1, die das sechste, aber noch nicht das vierzehnte Lebensjahr vollendet haben, soll die Identität durch erkennungsdienstliche Maßnahmen gesichert werden."
+      },
+      {
+        "fundstelle": "§ 74 Abs. 1 SGB II",
+        "text": "(1) Abweichend von § 7 Absatz 1 Satz 2 Nummer 1 und 2 erhalten Leistungen nach diesem Buch auch Personen, die gemäß § 49 des Aufenthaltsgesetzes erkennungsdienstlich behandelt worden sind, eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes ausgestellt worden ist. § 7 Absatz 1 Satz 1 Nummer 4 und § 8 Absatz 2 sind nicht anzuwenden. Der Bewilligungszeitraum ist abweichend von § 41 Absatz 3 Satz 1 auf längstens sechs Monate zu verkürzen."
+      }
+    ]
+  },
+  {
+    "case": "R8-48",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_WOHNSITZREGELUNG",
+      "p": "governed_by",
+      "o": "norm:aufenthg_12a_1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2022-06-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_WOHNSITZREGELUNG",
+        "label": "Wohnsitzregelung / Wohnsitzauflage",
+        "definition": "Gesetzliche Verpflichtung für Inhaber einer Aufenthaltserlaubnis nach § 24 AufenthG, den Wohnsitz an einem bestimmten Ort oder in einem bestimmten Bundesland zu nehmen.",
+        "validity": {
+          "from": "2022-06-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_12a_1",
+        "fundstelle": "§ 12a Abs. 1 AufenthG",
+        "title": "Wohnsitzregelung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 12a Abs. 1 AufenthG",
+        "text": "(1) Zur Förderung seiner nachhaltigen Integration in die Lebensverhältnisse der Bundesrepublik Deutschland ist ein Ausländer, dem internationaler Schutz nach der Verordnung (EU) 2024/1347 zuerkannt worden ist oder dem nach §§ 22, 23, 24 Absatz 1 oder 25 Absatz 3 erstmalig eine Aufenthaltserlaubnis erteilt worden ist, verpflichtet, für den Zeitraum von drei Jahren ab Anerkennung oder Erteilung der Aufenthaltserlaubnis in dem Land seinen gewöhnlichen Aufenthalt (Wohnsitz) zu nehmen, in das er zur Durchführung seines Asylverfahrens oder im Rahmen seines Aufnahmeverfahrens zugewiesen oder gemäß § 24 Absatz 3 verteilt worden ist. Satz 1 findet keine Anwendung, wenn der Ausländer, sein Ehegatte, eingetragener Lebenspartner oder ein minderjähriges lediges Kind, mit dem er verwandt ist und in familiärer Lebensgemeinschaft lebt, eine sozialversicherungspflichtige Beschäftigung mit einem Umfang von mindestens 15 Stunden wöchentlich aufnimmt oder aufgenommen hat, durch die diese Person mindestens über ein Einkommen in Höhe des monatlichen durchschnittlichen Bedarfs nach den §§ 20 und 22 des Zweiten Buches Sozialgesetzbuch für eine Einzelperson verfügt, oder eine Berufsausbildung aufnimmt oder aufgenommen hat oder in einem Studien- oder Ausbildungsverhältnis steht oder einen Integrationskurs nach § 43, einen Berufssprachkurs nach § 45a, eine Qualifizierungsmaßnahme von einer Dauer von mindestens drei Monaten, die zu einer Berufsanerkennung führt, oder eine Weiterbildungsmaßnahme nach den §§ 81 und 82 des Dritten Buches Sozialgesetzbuch aufnimmt, aufgenommen oder abgeschlossen hat, sofern der Kurs oder die Maßnahme nicht an dem nach Satz 1 verpflichtenden Wohnsitz ohne Verzögerung durchgeführt oder fortgesetzt werden kann. Die Frist nach Satz 1 kann um den Zeitraum verlängert werden, für den der Ausländer seiner nach Satz 1 bestehenden Verpflichtung nicht nachkommt. Fallen die Gründe nach Satz 2 innerhalb von drei Monaten weg, wirkt die Verpflichtung zur Wohnsitznahme nach Satz 1 in dem Land fort, in das der Ausländer seinen Wohnsitz verlegt hat."
+      }
+    ]
+  },
+  {
+    "case": "R8-49",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_BA_APPROVAL",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_1",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_BA_APPROVAL",
+        "label": "Zustimmung der Bundesagentur für Arbeit",
+        "definition": "Erforderliche Zustimmung der Bundesagentur für Arbeit zur Erteilung eines Aufenthaltstitels oder einer Beschäftigungserlaubnis.",
+        "validity": {
+          "from": "2024-02-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_39_1",
+        "fundstelle": "§ 39 Abs. 1 AufenthG",
+        "title": "Zustimmung zur Beschäftigung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 39 Abs. 1 AufenthG",
+        "text": "(1) Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung setzt die Zustimmung der Bundesagentur für Arbeit voraus, es sei denn, die Zustimmung ist kraft Gesetzes, auf Grund der Beschäftigungsverordnung oder Bestimmung in einer zwischenstaatlichen Vereinbarung nicht erforderlich. Die Zustimmung kann erteilt werden, wenn dies durch ein Gesetz, die Beschäftigungsverordnung oder zwischenstaatliche Vereinbarung bestimmt ist."
+      }
+    ]
+  },
+  {
+    "case": "R8-50",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "concepts": [
+      {
+        "id": "ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT",
+        "label": "Zustimmung der Bundesagentur für Arbeit zur Beschäftigung",
+        "definition": "Erforderliches internes Einvernehmen/Zustimmungsverfahren der Bundesagentur für Arbeit vor Erteilung einer Beschäftigungserlaubnis durch die Ausländerbehörde.",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_39_1",
+        "fundstelle": "§ 39 Abs. 1 AufenthG",
+        "title": "Zustimmung zur Beschäftigung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 39 Abs. 1 AufenthG",
+        "text": "(1) Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung setzt die Zustimmung der Bundesagentur für Arbeit voraus, es sei denn, die Zustimmung ist kraft Gesetzes, auf Grund der Beschäftigungsverordnung oder Bestimmung in einer zwischenstaatlichen Vereinbarung nicht erforderlich. Die Zustimmung kann erteilt werden, wenn dies durch ein Gesetz, die Beschäftigungsverordnung oder zwischenstaatliche Vereinbarung bestimmt ist."
+      },
+      {
+        "fundstelle": "§ 61 Abs. 1 AsylG",
+        "text": "(1) Für die Dauer der Pflicht, in einer Aufnahmeeinrichtung zu wohnen, darf der Ausländer keine Erwerbstätigkeit ausüben. Abweichend von Satz 1 ist dem Ausländer drei Monate nach der Registrierung seines Asylantrags die Ausübung einer Beschäftigung zu erlauben, sofern 1. das Asylverfahren noch nicht unanfechtbar abgeschlossen ist und 2. die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist. Die Frist nach Satz 2 beträgt sechs Monate, wenn 1. ein Aufnahmegesuch gemäß Artikel 39 der Verordnung (EU) 2024/1351 gestellt wurde oder eine Wiederaufnahmemitteilung gemäß Artikel 41 der Verordnung (EU) 2024/1351 übermittelt wurde oder 2. dem Ausländer bereits in einem anderen Mitgliedstaat der Europäischen Union internationaler Schutz im Sinne des § 1 Absatz 1 Nummer 2 gewährt wurde, es sei denn die Bundesrepublik Deutschland ist verpflichtet, ein erneutes Asylverfahren durchzuführen. Die Erlaubnis soll nicht erteilt werden, wenn der Ausländer wiederholt oder in erheblicher Weise seinen Mitwirkungspflichten nach § 15 Absatz 2 sowie nach Artikel 9 Absatz 2 der Verordnung (EU) 2024/1348 und nach Artikel 17 Absatz 3 der Verordnung (EU) 2024/1351 unentschuldigt nicht nachgekommen ist. Sofern das beschleunigte Verfahren nach Artikel 42 Absatz 1 Unterabsatz 1 Buchstaben a bis f der Verordnung (EU) 2024/1348 zur Anwendung gelangt, wird die Erlaubnis zur Beschäftigung nicht erteilt oder eine bereits erteilte Erlaubnis widerrufen oder zurückgenommen. Ausländern, die seit mindestens sechs Monaten eine Duldung nach § 60a des Aufenthaltsgesetzes besitzen, soll die Ausübung einer Beschäftigung erlaubt werden, es sei denn, zum Zeitpunkt der Beantragung der Erlaubnis zur Ausübung einer Beschäftigung stehen konkrete Maßnahmen zur Aufenthaltsbeendigung, die in einem hinreichenden sachlichen und zeitlichen Zusammenhang zur Aufenthaltsbeendigung stehen, bevor; diese konkreten Maßnahmen zur Aufenthaltsbeendigung stehen bevor, wenn 1. eine ärztliche Untersuchung zur Feststellung der Reisefähigkeit veranlasst wurde, 2. der Ausländer einen Antrag zur Förderung einer freiwilligen Ausreise mit staatlichen Mitteln gestellt hat, 3. die Buchung von Transportmitteln für die Abschiebung eingeleitet wurde, 4. vergleichbar konkrete Vorbereitungsmaßnahmen zur Abschiebung des Ausländers eingeleitet wurden, es sei denn, es ist von vornherein absehbar, dass diese nicht zum Erfolg führen, oder 5. ein Verfahren zur Bestimmung des zuständigen Mitgliedstaates gemäß Artikel 38 Absatz 1 der Verordnung (EU) 2024/1351 eingeleitet wurde. Die Frist nach Satz 6 beträgt drei Monate, wenn die Voraussetzungen von § 60c Absatz 1 Satz 1 Nummer 2 des Aufenthaltsgesetzes vorliegen oder wenn die Identität des Ausländers durch Vorlage eines anerkannten und gültigen Passes oder Passersatzes geklärt ist. Die §§ 39, 40 Absatz 1 Nummer 1 und Absatz 2 und die §§ 41 und 42 des Aufenthaltsgesetzes gelten entsprechend für Ausländer nach den Sätzen 2 und 6. Abweichend von Satz 6 ist dem Ausländer die Ausübung einer Beschäftigung zu erlauben, sofern ihm vor der Duldung nach § 60a des Aufenthaltsgesetzes bereits während des Asylverfahrens die Ausübung einer Beschäftigung erlaubt wurde."
+      }
+    ]
+  },
+  {
+    "case": "R8-51",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_PRIORITY_CHECK",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_3",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_PRIORITY_CHECK",
+        "label": "Vorrangprüfung",
+        "definition": "Verfahren zur Ermittlung, ob bevorzugte Bewerber (z.B. inländische Arbeitsuchende oder SGB II-Bezieher) für eine konkrete Stelle zur Verfügung stehen.",
+        "validity": {
+          "from": "2024-02-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_39_3",
+        "fundstelle": "§ 39 Abs. 3 AufenthG",
+        "title": "Zustimmung zur Beschäftigung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 39 Abs. 3 AufenthG",
+        "text": "(3) Die Bundesagentur für Arbeit kann der Ausübung einer Beschäftigung durch einen Ausländer unabhängig von einer Qualifikation als Fachkraft zustimmen, wenn 1. der Ausländer nicht zu ungünstigeren Arbeitsbedingungen als vergleichbare inländische Arbeitnehmer beschäftigt wird, 2. die in § 16d Absatz 3, den §§ 19, 19b, 19c Absatz 3 oder § 19d Absatz 1 Nummer 1 oder durch die Beschäftigungsverordnung geregelten Voraussetzungen für die Zustimmung in Bezug auf die Ausübung der Beschäftigung vorliegen und 3. für die Beschäftigung deutsche Arbeitnehmer sowie Ausländer, die diesen hinsichtlich der Arbeitsaufnahme rechtlich gleichgestellt sind, oder andere Ausländer, die nach dem Recht der Europäischen Union einen Anspruch auf vorrangigen Zugang zum Arbeitsmarkt haben, nicht zur Verfügung stehen (Vorrangprüfung), soweit diese Prüfung durch die Beschäftigungsverordnung oder Gesetz vorgesehen ist."
+      }
+    ]
+  },
+  {
+    "case": "R8-52",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+      "p": "governed_by",
+      "o": "norm:aufenthg_4a_5",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+        "label": "Mitteilungs- und Auskunftspflicht des Arbeitgebers",
+        "definition": "Pflicht des Arbeitgebers zur Mitteilung der vorzeitigen Beendigung der Beschäftigung an die Ausländerbehörde sowie Pflicht zur Auskunftserteilung über Arbeitsbedingungen an die Bundesagentur für Arbeit.",
+        "validity": {
+          "from": "2024-02-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_4a_5",
+        "fundstelle": "§ 4a Abs. 5 AufenthG",
+        "title": "Zugang zur Erwerbstätigkeit",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 4a Abs. 5 AufenthG",
+        "text": "(5) Ein Ausländer darf nur beschäftigt oder mit anderen entgeltlichen Dienst- oder Werkleistungen beauftragt werden, wenn er einen Aufenthaltstitel besitzt und kein diesbezügliches Verbot oder keine diesbezügliche Beschränkung besteht. Ein Ausländer, der keinen Aufenthaltstitel besitzt, darf nur unter den Voraussetzungen des Absatzes 4 beschäftigt werden. Wer im Bundesgebiet einen Ausländer beschäftigt, muss 1. prüfen, ob die Voraussetzungen nach Satz 1 oder Satz 2 vorliegen, 2. für die Dauer der Beschäftigung eine Kopie des Aufenthaltstitels, der Arbeitserlaubnis der Bundesagentur für Arbeit oder der Bescheinigung über die Aufenthaltsgestattung oder über die Aussetzung der Abschiebung des Ausländers in elektronischer Form oder in Papierform aufbewahren und 3. der zuständigen Ausländerbehörde innerhalb von vier Wochen ab Kenntnis mitteilen, dass die Beschäftigung, für die ein Aufenthaltstitel nach Kapitel 2 Abschnitt 4 erteilt wurde, vorzeitig beendet wurde. Satz 3 Nummer 1 gilt auch für denjenigen, der einen Ausländer mit nachhaltigen entgeltlichen Dienst- oder Werkleistungen beauftragt, die der Ausländer auf Gewinnerzielung gerichtet ausübt."
+      }
+    ]
+  },
+  {
+    "case": "R8-53",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+      "p": "governed_by",
+      "o": "norm:aufenthg_39_4",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+        "label": "Mitteilungs- und Auskunftspflicht des Arbeitgebers",
+        "definition": "Pflicht des Arbeitgebers zur Mitteilung der vorzeitigen Beendigung der Beschäftigung an die Ausländerbehörde sowie Pflicht zur Auskunftserteilung über Arbeitsbedingungen an die Bundesagentur für Arbeit.",
+        "validity": {
+          "from": "2024-02-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_39_4",
+        "fundstelle": "§ 39 Abs. 4 AufenthG",
+        "title": "Zustimmung zur Beschäftigung",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 39 Abs. 4 AufenthG",
+        "text": "(4) Für die Erteilung der Zustimmung oder der Arbeitserlaubnis hat der Arbeitgeber der Bundesagentur für Arbeit Auskünfte in Bezug auf das Beschäftigungsverhältnis, insbesondere zum Arbeitsentgelt, zu den Arbeitszeiten und zu sonstigen Arbeitsbedingungen, zu der Sozialversicherungspflicht und zum Erfordernis einer Berufsausübungserlaubnis sowie im Fall der Saisonbeschäftigung zu Unterkunft, Mietbedingungen und Miethöhe, zu erteilen. Auf Aufforderung durch die Bundesagentur für Arbeit hat ein Arbeitgeber, der einen Ausländer beschäftigt oder beschäftigt hat, eine Auskunft nach Satz 1 innerhalb eines Monats zu erteilen."
+      }
+    ]
+  },
+  {
+    "case": "R8-54",
+    "optionA": null,
+    "optionB": {
+      "s": "concept:CONCEPT_EZB_DECLARATION",
+      "p": "governed_by",
+      "o": "norm:aufenthg_18_2",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      }
+    },
+    "concepts": [
+      {
+        "id": "CONCEPT_EZB_DECLARATION",
+        "label": "Erklärung zum Beschäftigungsverhältnis",
+        "definition": "Verbindliche Erklärung des Arbeitgebers über das Angebot eines konkreten Arbeitsplatzes und die tatsächliche Ausübung der Beschäftigung zur Vorlage bei Ausländerbehörden oder der Bundesagentur für Arbeit.",
+        "validity": {
+          "from": "2024-02-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_18_2",
+        "fundstelle": "§ 18 Abs. 2 AufenthG",
+        "title": "Grundsatz der Fachkräfteeinwanderung; allgemeine Bestimmungen",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 18 Abs. 2 AufenthG",
+        "text": "(2) Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung nach diesem Abschnitt setzt voraus, dass 1. ein konkretes Arbeitsplatzangebot vorliegt, 2. die Bundesagentur für Arbeit nach § 39 zugestimmt hat; dies gilt nicht, wenn durch Gesetz, zwischenstaatliche Vereinbarung oder durch die Beschäftigungsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist; in diesem Fall kann die Erteilung des Aufenthaltstitels auch versagt werden, wenn einer der Tatbestände des § 40 Absatz 2 oder 3 vorliegt, 3. eine Berufsausübungserlaubnis erteilt wurde oder zugesagt ist, soweit diese erforderlich ist, 4. die Gleichwertigkeit der Qualifikation festgestellt wurde oder ein anerkannter ausländischer oder ein einem deutschen Hochschulabschluss vergleichbarer ausländischer Hochschulabschluss vorliegt, soweit dies eine Voraussetzung für die Erteilung des Aufenthaltstitels ist, 4a. der Ausländer und der Arbeitgeber versichern, dass die Beschäftigung tatsächlich ausgeübt werden soll, und 5. in den Fällen der erstmaligen Erteilung eines Aufenthaltstitels nach § 18a oder § 18b nach Vollendung des 45. Lebensjahres des Ausländers die Höhe des Gehalts mindestens 55 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung entspricht, es sei denn, der Ausländer kann den Nachweis über eine angemessene Altersversorgung erbringen. Von den Voraussetzungen nach Satz 1 kann abgesehen werden, wenn ein öffentliches, insbesondere ein regionales, wirtschaftliches oder arbeitsmarktpolitisches Interesse an der Beschäftigung des Ausländers besteht, insbesondere, wenn die Gehaltsschwelle nur geringfügig unterschritten oder die Altersgrenze nur geringfügig überschritten wird. Das Bundesministerium des Innern, für Bau und Heimat gibt das Mindestgehalt für jedes Kalenderjahr jeweils bis zum 31. Dezember des Vorjahres im Bundesanzeiger bekannt."
+      }
+    ]
+  },
+  {
+    "case": "R8-55",
+    "optionA": {
+      "s": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+      "p": "governed_by",
+      "o": "norm:asylg_61_1",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+        "label": "Erlaubnis zur Ausübung einer Beschäftigung / Genehmigung der Ausländerbehörde",
+        "definition": "Verwaltungsakt/Verfahren zur Bewilligung einer Beschäftigungsaufnahme für Asylbewerber und Geduldete durch die Ausländerbehörde nach Ablauf der Wartezeit.",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "asylg_61_1",
+        "fundstelle": "§ 61 Abs. 1 AsylG",
+        "title": "Erwerbstätigkeit",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 61 Abs. 1 AsylG",
+        "text": "(1) Für die Dauer der Pflicht, in einer Aufnahmeeinrichtung zu wohnen, darf der Ausländer keine Erwerbstätigkeit ausüben. Abweichend von Satz 1 ist dem Ausländer drei Monate nach der Registrierung seines Asylantrags die Ausübung einer Beschäftigung zu erlauben, sofern 1. das Asylverfahren noch nicht unanfechtbar abgeschlossen ist und 2. die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist. Die Frist nach Satz 2 beträgt sechs Monate, wenn 1. ein Aufnahmegesuch gemäß Artikel 39 der Verordnung (EU) 2024/1351 gestellt wurde oder eine Wiederaufnahmemitteilung gemäß Artikel 41 der Verordnung (EU) 2024/1351 übermittelt wurde oder 2. dem Ausländer bereits in einem anderen Mitgliedstaat der Europäischen Union internationaler Schutz im Sinne des § 1 Absatz 1 Nummer 2 gewährt wurde, es sei denn die Bundesrepublik Deutschland ist verpflichtet, ein erneutes Asylverfahren durchzuführen. Die Erlaubnis soll nicht erteilt werden, wenn der Ausländer wiederholt oder in erheblicher Weise seinen Mitwirkungspflichten nach § 15 Absatz 2 sowie nach Artikel 9 Absatz 2 der Verordnung (EU) 2024/1348 und nach Artikel 17 Absatz 3 der Verordnung (EU) 2024/1351 unentschuldigt nicht nachgekommen ist. Sofern das beschleunigte Verfahren nach Artikel 42 Absatz 1 Unterabsatz 1 Buchstaben a bis f der Verordnung (EU) 2024/1348 zur Anwendung gelangt, wird die Erlaubnis zur Beschäftigung nicht erteilt oder eine bereits erteilte Erlaubnis widerrufen oder zurückgenommen. Ausländern, die seit mindestens sechs Monaten eine Duldung nach § 60a des Aufenthaltsgesetzes besitzen, soll die Ausübung einer Beschäftigung erlaubt werden, es sei denn, zum Zeitpunkt der Beantragung der Erlaubnis zur Ausübung einer Beschäftigung stehen konkrete Maßnahmen zur Aufenthaltsbeendigung, die in einem hinreichenden sachlichen und zeitlichen Zusammenhang zur Aufenthaltsbeendigung stehen, bevor; diese konkreten Maßnahmen zur Aufenthaltsbeendigung stehen bevor, wenn 1. eine ärztliche Untersuchung zur Feststellung der Reisefähigkeit veranlasst wurde, 2. der Ausländer einen Antrag zur Förderung einer freiwilligen Ausreise mit staatlichen Mitteln gestellt hat, 3. die Buchung von Transportmitteln für die Abschiebung eingeleitet wurde, 4. vergleichbar konkrete Vorbereitungsmaßnahmen zur Abschiebung des Ausländers eingeleitet wurden, es sei denn, es ist von vornherein absehbar, dass diese nicht zum Erfolg führen, oder 5. ein Verfahren zur Bestimmung des zuständigen Mitgliedstaates gemäß Artikel 38 Absatz 1 der Verordnung (EU) 2024/1351 eingeleitet wurde. Die Frist nach Satz 6 beträgt drei Monate, wenn die Voraussetzungen von § 60c Absatz 1 Satz 1 Nummer 2 des Aufenthaltsgesetzes vorliegen oder wenn die Identität des Ausländers durch Vorlage eines anerkannten und gültigen Passes oder Passersatzes geklärt ist. Die §§ 39, 40 Absatz 1 Nummer 1 und Absatz 2 und die §§ 41 und 42 des Aufenthaltsgesetzes gelten entsprechend für Ausländer nach den Sätzen 2 und 6. Abweichend von Satz 6 ist dem Ausländer die Ausübung einer Beschäftigung zu erlauben, sofern ihm vor der Duldung nach § 60a des Aufenthaltsgesetzes bereits während des Asylverfahrens die Ausübung einer Beschäftigung erlaubt wurde."
+      }
+    ]
+  },
+  {
+    "case": "R8-56",
+    "optionA": {
+      "s": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+      "p": "governed_by",
+      "o": "norm:aufenthg_60a_5b",
+      "applicability": {
+        "mode": "atemporal"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+        "label": "Erlaubnis zur Ausübung einer Beschäftigung / Genehmigung der Ausländerbehörde",
+        "definition": "Verwaltungsakt/Verfahren zur Bewilligung einer Beschäftigungsaufnahme für Asylbewerber und Geduldete durch die Ausländerbehörde nach Ablauf der Wartezeit.",
+        "validity": null
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_60a_5b",
+        "fundstelle": "§ 60a Abs. 5b AufenthG",
+        "title": "Vorübergehende Aussetzung der Abschiebung (Duldung)",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 60a Abs. 5b AufenthG",
+        "text": "(5b) Einem Ausländer, der eine Duldung besitzt, soll die Ausübung einer Erwerbstätigkeit erlaubt werden, wenn die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist. Satz 1 gilt nicht, wenn zum Zeitpunkt der Beantragung der Erlaubnis zur Ausübung einer Erwerbstätigkeit konkrete Maßnahmen zur Aufenthaltsbeendigung bevorstehen, die in einem hinreichenden sachlichen und zeitlichen Zusammenhang zur Aufenthaltsbeendigung stehen; diese konkreten Maßnahmen zur Aufenthaltsbeendigung stehen bevor, wenn 1. eine ärztliche Untersuchung zur Feststellung der Reisefähigkeit veranlasst wurde, 2. der Ausländer einen Antrag zur Förderung mit staatlichen Mitteln einer freiwilligen Ausreise gestellt hat, 3. die Buchung von Transportmitteln für die Abschiebung eingeleitet wurde, 4. vergleichbar konkrete Vorbereitungsmaßnahmen zur Abschiebung des Ausländers eingeleitet wurden, es sei denn, es ist von vornherein absehbar, dass diese nicht zum Erfolg führen, oder 5. ein Verfahren zur Bestimmung des zuständigen Mitgliedstaates gemäß Artikel 38 Absatz 1 der Verordnung (EU) 2024/1351 eingeleitet wurde."
+      }
+    ]
+  },
+  {
+    "case": "R8-57",
+    "optionA": {
+      "s": "concept:CONCEPT_CRIMINAL_LIABILITY_FRAUDULENT_PERMIT",
+      "p": "governed_by",
+      "o": "norm:aufenthg_95_2",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2024-02-01"
+      }
+    },
+    "optionB": null,
+    "concepts": [
+      {
+        "id": "CONCEPT_CRIMINAL_LIABILITY_FRAUDULENT_PERMIT",
+        "label": "Strafbarkeit von Falschangaben zur Beschaffung von Aufenthaltstiteln",
+        "definition": "Strafbarkeit wegen Vorspiegelung falscher Angaben zur Erlangung oder Aufrechterhaltung eines Aufenthaltstitels oder einer Duldung.",
+        "validity": {
+          "from": "2024-02-01",
+          "until": null
+        }
+      }
+    ],
+    "norms": [
+      {
+        "key": "aufenthg_95_2",
+        "fundstelle": "§ 95 Abs. 2 AufenthG",
+        "title": "Strafvorschriften",
+        "quellenstand": "2026-12-02"
+      }
+    ],
+    "quellenstand": "2026-12-02",
+    "statutes": [
+      {
+        "fundstelle": "§ 95 Abs. 2 AufenthG",
+        "text": "(2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer 1. entgegen § 11 Absatz 1 oder in Zuwiderhandlung einer vollziehbaren Anordnung nach § 11 Absatz 6 Satz 1 oder Absatz 7 Satz 1 a) in das Bundesgebiet einreist oder b) sich darin aufhält, 1a. einer vollstreckbaren gerichtlichen Anordnung nach § 56a Absatz 1 zuwiderhandelt und dadurch die kontinuierliche Feststellung seines Aufenthaltsortes durch eine in § 56a Absatz 3 genannte zuständige Stelle verhindert, 1b. entgegen § 85c Absatz 5 Satz 1 erster Halbsatz eine Mitteilung nicht richtig oder nicht vollständig macht, um eine Zustimmung zur Anerkennung einer Vaterschaft nach § 85c Absatz 1 zu erwirken oder eine so erlangte Zustimmung wissentlich zur Täuschung im Rechtsverkehr gebraucht oder 2. unrichtige oder unvollständige Angaben macht oder benutzt, um für sich oder einen anderen einen Aufenthaltstitel oder eine Duldung zu beschaffen oder das Erlöschen oder die nachträgliche Beschränkung des Aufenthaltstitels oder der Duldung abzuwenden oder eine so beschaffte Urkunde wissentlich zur Täuschung im Rechtsverkehr gebraucht."
+      }
+    ]
+  }
+]

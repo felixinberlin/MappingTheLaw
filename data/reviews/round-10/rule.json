@@ -1,0 +1,27 @@
+{
+  "round": "pruefrunde-10",
+  "fixedAt": "2026-12-22",
+  "fixedBefore": "erste Stimme der Runde 10",
+  "type": "informed review (not blind)",
+  "base": "0.6.0 (unpublished)",
+  "casesSha256": {
+    "a": "698fb0b80e671edc26ee4f7d51f12a4f8226faafd6517b8560aa962f1e58a50b",
+    "b": "bee0d3f5ec3c26d7d5bd0ddc321d15008bc9ef16dea40c48681c7173e6c96e13"
+  },
+  "countedProviders": [
+    "google",
+    "openai"
+  ],
+  "rule": "A change is made only if at least one Google and one OpenAI reviewer choose the same change with a valid quote, and at most one counted reviewer chooses anything else. Otherwise the graph stays as it is.",
+  "details": {
+    "add_link": "Same change = adopt. The period is the one named by at least one Google and one OpenAI reviewer; if there is none, the link gets mode 'unspecified'.",
+    "period": "Same change = the same applicability, whether it is the proposed one or another.",
+    "validity": "Same change = the same dates.",
+    "overlap": "Same change = the same relationIds removed. A removal that relies on a proposed precise link is made only if that link was adopted.",
+    "definition": "Same change = adopt. 'fix' counts as not adopted; the wordings are collected and become a short follow-up.",
+    "linkOffers": "Each offered link is counted on its own, whatever happens to the definition: listed in addLinks = adopt; period as for add_link."
+  },
+  "proposals": "Other ideas are collected for later. They are never adopted directly.",
+  "anthropic": "Votes from Claude models are listed, not counted: Claude built the cases and wrote the new proposals. The author model of the definitions waiting since round 2 is not recorded.",
+  "expert": "Model votes are no legal approval. evidenceStatus stays 'ausstehend'."
+}

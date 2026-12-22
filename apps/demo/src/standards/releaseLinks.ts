@@ -4,7 +4,7 @@ import { archivedRelease, release } from "@mappingthelaw/release-data";
 export const exampleReleaseVersion = archivedRelease.version;
 export const releaseVersion = release.version;
 /** Earlier releases whose download pages stay online. */
-export const earlierReleaseVersions = ["0.2.0", "0.3.0", "0.4.0"];
+export const earlierReleaseVersions = ["0.2.0", "0.3.0", "0.4.0", "0.5.0"];
 export const releaseVersions = [exampleReleaseVersion, ...earlierReleaseVersions, releaseVersion];
 export const releasePathFor = (version: string) => `data/releases/${version}`;
 export const releasePath = releasePathFor(releaseVersion);

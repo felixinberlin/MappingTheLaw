@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-22",
+  "note": "Korrekturen vor der Veröffentlichung. gpt-6.3-astra (OpenAI) hat den fertigen Stand gelesen und die Fehler benannt, claude-opus-5-6 (Anthropic) hat sie am Gesetzestext geprüft und eingetragen. Das ist keine Abstimmung und keine fachliche Freigabe.",
+  "review": {
+    "reviewer": "gpt-6.3-astra",
+    "provider": "openai",
+    "commit": "b9d9241dd600784b99815bf89942cdb8c4877e6c",
+    "verdict": "push_after_fixes"
+  },
+  "checkedBy": {
+    "reviewer": "claude-opus-5-6",
+    "provider": "anthropic"
+  },
+  "definitions": [
+    {
+      "case": "R10-D07",
+      "conceptId": "CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT",
+      "wording": "own",
+      "definition": "Für Personen, die nach § 74 SGB II mit einer Fiktionsbescheinigung Leistungen erhalten, ist der Bewilligungszeitraum abweichend von der Regel (ein Jahr) auf längstens sechs Monate zu verkürzen (§ 74 Abs. 1 Satz 3 SGB II).",
+      "reason": "Die Verkürzung steht in Satz 3, nicht in Satz 2: Satz 2 beginnt mit „§ 7“ und wurde beim Zählen übersehen."
+    },
+    {
+      "case": "R10-D09",
+      "conceptId": "CONCEPT_FIKTIONSBESCHEINIGUNG_SGB2",
+      "wording": "vote",
+      "definition": "Bescheinigung über die Wirkung eines Antrags auf eine Aufenthaltserlaubnis nach § 24 Abs. 1 AufenthG in den Fällen des § 81 Abs. 3 oder 4 AufenthG. Für die Sonderregelung zum Leistungszugang nach § 74 SGB II ist grundsätzlich eine erkennungsdienstliche Behandlung nach § 49 AufenthG erforderlich. Bei Ausstellung vom 25. Februar bis 31. Mai 2022 tritt die Datenspeicherung nach § 3 Abs. 1 AZR-Gesetz an ihre Stelle. Für das Nachholen der Behandlung gelten § 74 Abs. 3 und 4 SGB II.",
+      "reason": "Die Speicherung im Ausländerzentralregister ersetzt die erkennungsdienstliche Behandlung nur bei Bescheinigungen aus einem kurzen Zeitraum 2022."
+    },
+    {
+      "case": "R10-D11",
+      "conceptId": "CONCEPT_GRENZEN_MITWIRKUNG",
+      "wording": "vote",
+      "definition": "Die Pflichten nach §§ 60 bis 64 SGB I entfallen, soweit die Mitwirkung außer Verhältnis zur Leistung oder ihrer Erstattung steht, aus wichtigem Grund unzumutbar ist oder der Träger sich die Kenntnisse selbst mit geringerem Aufwand beschaffen kann als die betroffene Person. Untersuchungen und Behandlungen können abgelehnt werden, wenn ein Schaden für Leben oder Gesundheit im Einzelfall nicht mit hoher Wahrscheinlichkeit auszuschließen ist, erhebliche Schmerzen damit verbunden sind oder sie erheblich in die körperliche Unversehrtheit eingreifen. Angaben dürfen verweigert werden, wenn sie Antragstellende, Leistungsberechtigte oder die in § 65 Abs. 3 genannten nahestehenden Personen der Gefahr einer Straf- oder Bußgeldverfolgung aussetzen.",
+      "reason": "Schmerzen heben nicht jede Pflicht auf. § 65 Abs. 2 SGB I erlaubt nur, bestimmte Untersuchungen und Behandlungen abzulehnen."
+    },
+    {
+      "case": "R10-D14",
+      "conceptId": "CONCEPT_LOCAL_PRESENCE_REQUIREMENT",
+      "wording": "vote",
+      "definition": "Erwerbsfähige Leistungsberechtigte müssen grundsätzlich im näheren Bereich des zuständigen Jobcenters bleiben und dessen Mitteilungen und Aufforderungen werktäglich zur Kenntnis nehmen können. Für Aufenthalte außerhalb gelten die Ausnahmen des § 7b Abs. 2 und 3 SGB II. Wer wegen der Ausübung einer Erwerbstätigkeit abwesend ist, braucht keine Zustimmung. Nach heutiger Fassung gilt auch als nicht erreichbar, wer trotz schriftlicher Rechtsfolgenbelehrung oder Kenntnis der Folgen drei aufeinanderfolgenden Meldeaufforderungen des Jobcenters ohne Darlegung und Nachweis eines wichtigen Grundes nicht nachkommt.",
+      "reason": "Das Gesetz verlangt, Mitteilungen werktäglich zur Kenntnis nehmen zu können, nicht sofortiges Lesen, und gilt nur für erwerbsfähige Leistungsberechtigte."
+    },
+    {
+      "case": "R10-D15",
+      "conceptId": "CONCEPT_LOSS_OF_BENEFIT_CLAIM",
+      "wording": "vote",
+      "definition": "Halten sich erwerbsfähige Leistungsberechtigte außerhalb des näheren Bereichs auf und fehlt für diesen Zeitraum eine erforderliche Zustimmung des Jobcenters, haben sie für diese Zeit keinen Leistungsanspruch. Das betrifft auch die Zeit nach Ablauf der Zustimmung. Die Folgen für bestehende Bewilligungen und bereits ausgezahlte Leistungen sind gesondert zu prüfen.",
+      "reason": "Die Aussage, die Krankenversicherung ende für diese Tage, war falsch: § 5 Abs. 1 Nr. 2a SGB V erhält sie auch bei rückwirkender Aufhebung und Rückforderung."
+    },
+    {
+      "case": "R10-D24",
+      "conceptId": "CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+      "wording": "own",
+      "definition": "Ausübung einer selbständigen oder freiberuflichen Tätigkeit, auch in der Land- und Forstwirtschaft. Für Angaben zum Einkommen daraus gibt es im SGB II den Vordruck „Anlage EKS“.",
+      "reason": "Eine Pflicht, die Anlage EKS auszufüllen, folgt nicht aus § 60 Abs. 2 SGB I („sollen“)."
+    },
+    {
+      "case": "R10-D29",
+      "conceptId": "CONCEPT_SGB2_EINMALEINNAHME_SOFORTBONUS",
+      "wording": "vote",
+      "definition": "Soweit eine Bonuszahlung oder andere einmalige Einnahme als Einkommen zu berücksichtigen ist, zählt sie grundsätzlich im Zuflussmonat. Eine Nachzahlung für einen anderen Zeitraum als den Zuflussmonat wird ab dem Zuflussmonat gleichmäßig auf sechs Monate verteilt, wenn ihre Berücksichtigung den Leistungsanspruch im Zuflussmonat entfallen ließe.",
+      "reason": "Einnahmen zählen im Monat des Zuflusses. „Oder Folgemonat“ steht nicht im Gesetz. Die Verteilung auf sechs Monate gilt nur für bestimmte Nachzahlungen."
+    },
+    {
+      "case": "R10-D34",
+      "conceptId": "CONCEPT_SGB2_KD_MOVE_U25",
+      "wording": "vote",
+      "definition": "Nach einem Umzug vor dem 25. Geburtstag werden die Bedarfe für Unterkunft und Heizung bis zu diesem Geburtstag grundsätzlich nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Unterkunftsvertrags zugesichert hat. Er muss zusichern, wenn die Person aus schwerwiegenden sozialen Gründen nicht auf die elterliche Wohnung verwiesen werden kann, der Wohnungsbezug zur Eingliederung in den Arbeitsmarkt erforderlich ist oder ein ähnlich schwerwiegender Grund vorliegt. In diesen Fällen kann die Zusicherung entfallen, wenn es aus wichtigem Grund unzumutbar war, sie einzuholen.",
+      "reason": "Die Ausnahme in § 22 Abs. 5 Satz 3 SGB II und der Zeitpunkt vor Vertragsabschluss fehlten."
+    },
+    {
+      "case": "R10-D35",
+      "conceptId": "CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+      "wording": "vote",
+      "definition": "Minderung des Auszahlungsanspruchs wegen einer Pflichtverletzung oder eines Meldeversäumnisses. Bei Pflichtverletzungen oder wiederholten Meldeversäumnissen ab 1. Juli 2026 beträgt die Minderung des Grundsicherungsgeldes grundsätzlich 30 Prozent des maßgebenden Regelbedarfs. Verweigern erwerbsfähige Leistungsberechtigte willentlich eine zumutbare, tatsächlich und unmittelbar mögliche Arbeitsaufnahme, entfällt unter den Voraussetzungen des § 31a Abs. 7 SGB II der Anspruch in Höhe des Regelbedarfs. Bei außergewöhnlicher Härte unterbleibt die Minderung. Die Zahlbeträge für Unterkunft und Heizung bleiben geschützt. Für frühere Verstöße gelten die früheren Rechtsfolgen.",
+      "reason": "30 Prozent gelten bei Meldeversäumnissen erst ab der Wiederholung. Die Ausnahme bei Arbeitsverweigerung fehlte."
+    },
+    {
+      "case": "R10-D41",
+      "conceptId": "CONCEPT_U25_SONDERREGELUNG",
+      "wording": "vote",
+      "definition": "Nach einem Umzug vor dem 25. Geburtstag werden die Bedarfe für Unterkunft und Heizung bis zu diesem Geburtstag grundsätzlich nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Unterkunftsvertrags zugesichert hat. Er muss zusichern, wenn die Person aus schwerwiegenden sozialen Gründen nicht auf die elterliche Wohnung verwiesen werden kann, der Wohnungsbezug zur Eingliederung in den Arbeitsmarkt erforderlich ist oder ein ähnlich schwerwiegender Grund vorliegt. In diesen Fällen kann die Zusicherung entfallen, wenn es aus wichtigem Grund unzumutbar war, sie einzuholen.",
+      "reason": "Die Ausnahme in § 22 Abs. 5 Satz 3 SGB II und der Zeitpunkt vor Vertragsabschluss fehlten."
+    },
+    {
+      "case": "R10-D43",
+      "conceptId": "CONCEPT_VORDROCKE_EKS",
+      "wording": "own",
+      "definition": "Für Angaben zu erheblichen Tatsachen und Änderungen nach § 60 Abs. 1 Satz 1 Nr. 1 und 2 SGB I sollen die vorgesehenen Vordrucke benutzt werden. Stehen sie über öffentlich zugängliche Netze oder in einem Eingabegerät elektronisch bereit, sollen diese Fassungen vorrangig genutzt werden. Für Angaben zum Einkommen aus selbständiger Tätigkeit gibt es im SGB II den Vordruck „Anlage EKS“.",
+      "reason": "§ 60 Abs. 2 SGB I sagt „sollen“ und nennt die Anlage EKS nicht. Die behauptete Pflicht entfällt."
+    },
+    {
+      "case": "R10-D46",
+      "conceptId": "CONCEPT_WEITERBILDUNGSGELD_2023",
+      "wording": "vote",
+      "definition": "Arbeitslose Arbeitnehmerinnen und Arbeitnehmer erhalten bei einer nach § 81 SGB III geförderten Weiterbildung monatlich zusätzlich 150 Euro, wenn sie zu einem Abschluss in einem Ausbildungsberuf mit bundes- oder landesrechtlich festgelegter Ausbildungsdauer von mindestens zwei Jahren führt. Erwerbsfähige Leistungsberechtigte nach dem SGB II erhalten den Zuschuss auch im bestehenden Arbeitsverhältnis bei einer solchen Weiterbildung mit Förderung nach § 81 oder § 82 SGB III.",
+      "reason": "Nicht jede Weiterbildung mit Abschluss genügt: Sie muss gefördert sein und zu einem Ausbildungsberuf mit mindestens zweijähriger Ausbildung führen."
+    },
+    {
+      "case": "R10-D54",
+      "conceptId": "DEC_GRANT_FINAL_SGBII_41",
+      "wording": "own",
+      "definition": "Festsetzung und Gewährung von Leistungen zur Sicherung des Lebensunterhalts ohne Vorbehalt der Vorläufigkeit. Nach vorläufiger Bewilligung entscheidet der Träger bei einer Abweichung oder auf Antrag abschließend über den monatlichen Anspruch (§ 41a Abs. 3 SGB II). Unter den Voraussetzungen des § 41a Abs. 5 SGB II gelten vorläufig bewilligte Leistungen auch ohne weitere Entscheidung als abschließend festgesetzt. Ob eine rechtswidrige Bewilligung zurückgenommen werden darf, richtet sich nach § 45 SGB X.",
+      "reason": "Vertrauensschutz entsteht nicht automatisch, sondern nur nach § 45 Abs. 2 SGB X."
+    },
+    {
+      "case": "R10-D56",
+      "conceptId": "DEC_SANCTION_BREACH_SGBII_31",
+      "wording": "vote",
+      "definition": "Verwaltungsakt, der eine Pflichtverletzung und den Umfang der Minderung feststellt. Bei Pflichtverletzungen ab 1. Juli 2026 beträgt die Minderung des Grundsicherungsgeldes grundsätzlich 30 Prozent des maßgebenden Regelbedarfs. Verweigern erwerbsfähige Leistungsberechtigte willentlich eine zumutbare, tatsächlich und unmittelbar mögliche Arbeitsaufnahme, entfällt unter den Voraussetzungen des § 31a Abs. 7 SGB II der Anspruch in Höhe des Regelbedarfs. Bei außergewöhnlicher Härte unterbleibt die Minderung.",
+      "reason": "„Höchstens 30 Prozent“ stimmt bei willentlicher Arbeitsverweigerung nicht (§ 31a Abs. 7 SGB II)."
+    },
+    {
+      "case": "R10-D65",
+      "conceptId": "MELDEVERSAEMNIS_WIEDERHOLT",
+      "wording": "vote",
+      "definition": "Erneutes Versäumen eines Melde- oder Untersuchungstermins trotz schriftlicher Rechtsfolgenbelehrung oder Kenntnis der Folgen. Wird kein wichtiger Grund dargelegt und nachgewiesen, mindert sich das Grundsicherungsgeld grundsätzlich für einen Monat um 30 Prozent des maßgebenden Regelbedarfs. Die Minderungen sind zusammen auf 30 Prozent begrenzt. Bei außergewöhnlicher Härte entfällt die Minderung. Für drei aufeinanderfolgende versäumte Meldetermine des Jobcenters gelten die Sonderregeln in § 7b Abs. 4 und § 32 Abs. 3 SGB II.",
+      "reason": "Die Folge tritt nicht bei jedem weiteren Versäumnis ein: wichtiger Grund, Härte und § 32 Abs. 3 SGB II fehlten."
+    },
+    {
+      "case": "R10-D67",
+      "conceptId": "MINDERUNGSZEITRAUM_DAUER",
+      "wording": "vote",
+      "definition": "Die Minderung beginnt grundsätzlich mit dem Kalendermonat nach Wirksamwerden des feststellenden Verwaltungsakts. In den Fällen des § 31 Abs. 2 Nr. 3 SGB II beginnt sie mit der Sperrzeit oder dem Erlöschen des Arbeitslosengeldanspruchs. Für Verstöße ab 1. Juli 2026 dauert sie bei Pflichtverletzungen grundsätzlich drei Monate, bei wiederholten Meldeversäumnissen einen Monat. § 31b Abs. 2 und 3 SGB II regeln die vorzeitige Aufhebung und den Sonderfall der Arbeitsverweigerung. Für frühere Verstöße gelten die früheren Rechtsfolgen.",
+      "reason": "Drei Monate gelten erst für Verstöße ab 1. Juli 2026, bei Meldeversäumnissen ist es ein Monat."
+    },
+    {
+      "case": "R10-D70",
+      "conceptId": "PFLICHTVERLETZUNG_EIGENBEMUEHUNGEN__ROW_119",
+      "wording": "vote",
+      "definition": "Nach der ab 1. Juli 2026 geltenden Fassung liegt eine Pflichtverletzung vor, wenn erwerbsfähige Leistungsberechtigte trotz schriftlicher Rechtsfolgenbelehrung oder Kenntnis der Folgen die von der Agentur für Arbeit geforderten Eigenbemühungen nicht nachweisen. Das gilt nicht, wenn sie einen wichtigen Grund darlegen und nachweisen. Soweit über die bis 30. Juni 2026 geltenden Rechtsfolgen belehrt wurde, gilt die frühere Regelung zu Aufforderungen nach § 15 Abs. 5 oder 6 SGB II weiter.",
+      "reason": "Der fehlende Nachweis ist erst seit 1. Juli 2026 so geregelt. Vorher ging es um die Weigerung, einer Aufforderung nachzukommen.",
+      "validity": {
+        "from": "2026-07-01",
+        "until": null
+      }
+    },
+    {
+      "case": "R10-D73",
+      "conceptId": "RUECKNAHMEFRIST_DAUERWIRKUNG",
+      "wording": "vote",
+      "definition": "Ein rechtswidriger begünstigender Verwaltungsakt mit Dauerwirkung kann grundsätzlich bis zwei Jahre nach Bekanntgabe zurückgenommen werden. Bei Wiederaufnahmegründen nach § 45 Abs. 3 Satz 2 SGB X gilt diese Grenze nicht. Die Frist beträgt zehn Jahre ab Bekanntgabe bei zulässigem Widerrufsvorbehalt, bei Kenntnis oder grob fahrlässiger Unkenntnis der Rechtswidrigkeit oder wenn der Verwaltungsakt auf vorsätzlich oder grob fahrlässig in wesentlicher Hinsicht falschen oder unvollständigen Angaben des Begünstigten beruht. In diesen Fällen ist eine spätere Rücknahme bei laufenden Geldleistungen möglich, wenn sie mindestens bis zum Beginn des Rücknahmeverfahrens gezahlt wurden.",
+      "reason": "Zwei und zehn Jahre sind keine starren Grenzen nach gutem oder bösem Glauben. § 45 Abs. 3 Satz 2 und 4 SGB X lassen spätere Rücknahmen zu."
+    },
+    {
+      "case": "R10-D76",
+      "conceptId": "SGB10_P50_ABS4_VERJAEHRUNG",
+      "wording": "own",
+      "definition": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Bescheid über die Erstattung (§ 50 Abs. 3 SGB X) unanfechtbar geworden ist. Die Frist von 30 Jahren nach § 52 Abs. 2 SGB X gilt erst, wenn die Behörde während der laufenden Verjährung einen weiteren Verwaltungsakt zur Feststellung oder Durchsetzung des Anspruchs erlässt und dieser unanfechtbar wird.",
+      "reason": "Die vier Jahre beginnen erst mit dem Ende des Kalenderjahres. Der erste unanfechtbare Erstattungsbescheid löst keine 30 Jahre aus.",
+      "source": {
+        "title": "BSG, Urteil vom 4. März 2021, B 11 AL 5/20 R",
+        "url": "https://www.bsg.bund.de/SharedDocs/Downloads/DE/Entscheidungen/2021/2021_03_04_B_11_AL_05_20_R.pdf?__blob=publicationFile&v=2"
+      }
+    },
+    {
+      "case": "R10-D78",
+      "conceptId": "VERMITTLUNGSBUDGET",
+      "wording": "vote",
+      "definition": "Aus dem Vermittlungsbudget können Ausbildungsuchende, von Arbeitslosigkeit bedrohte Arbeitsuchende und Arbeitslose bei der Anbahnung oder Aufnahme einer versicherungspflichtigen Beschäftigung gefördert werden, wenn dies für die berufliche Eingliederung notwendig ist. Übernommen werden angemessene Kosten, soweit der Arbeitgeber gleichartige Leistungen nicht oder voraussichtlich nicht erbringt. Im SGB II kommt die Förderung auch für die Anbahnung und Aufnahme einer schulischen Berufsausbildung in Betracht.",
+      "reason": "Das Vermittlungsbudget ersetzt nicht alle Kosten für jede Arbeit. Die Leistung steht im Ermessen und umfasst angemessene Kosten."
+    },
+    {
+      "case": "R10-D86",
+      "conceptId": "decision.sanktion.pflichtverletzung__ROW_269",
+      "wording": "vote",
+      "definition": "Verwaltungsakt, der eine Pflichtverletzung und den Umfang der Minderung feststellt. Bei Pflichtverletzungen ab 1. Juli 2026 beträgt die Minderung des Grundsicherungsgeldes grundsätzlich 30 Prozent des maßgebenden Regelbedarfs. Verweigern erwerbsfähige Leistungsberechtigte willentlich eine zumutbare, tatsächlich und unmittelbar mögliche Arbeitsaufnahme, entfällt unter den Voraussetzungen des § 31a Abs. 7 SGB II der Anspruch in Höhe des Regelbedarfs. Bei außergewöhnlicher Härte unterbleibt die Minderung. Für frühere Pflichtverletzungen gelten die früheren Rechtsfolgen.",
+      "reason": "„Bis zu 30 Prozent“ stimmt bei willentlicher Arbeitsverweigerung nicht (§ 31a Abs. 7 SGB II)."
+    },
+    {
+      "conceptId": "LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG",
+      "wording": "own",
+      "definition": "Recht vom 28. März 2024 bis 27. März 2026: Der Leistungsanspruch entfiel in Höhe des Regelbedarfs für höchstens zwei Monate, wenn erwerbsfähige Leistungsberechtigte eine zumutbare, tatsächlich und unmittelbar mögliche Arbeit willentlich nicht aufnahmen und ihr Bürgergeld innerhalb des letzten Jahres wegen einer Pflichtverletzung nach § 31 Abs. 1 Satz 1 Nr. 2 oder Abs. 2 Nr. 3 oder 4 SGB II gemindert war. Die Neuregelung seit 23. April 2026 verlangt diese frühere Minderung nicht mehr.",
+      "reason": "Verlangt war eine frühere Minderung, nicht nur eine frühere Pflichtverletzung.",
+      "source": {
+        "title": "Bundesagentur für Arbeit, Weisung 202605006 vom 12.05.2026",
+        "url": "https://www.arbeitsagentur.de/datei/weisung-202605006_ba056798.pdf"
+      }
+    },
+    {
+      "conceptId": "DAUER_ENTZUG_ARBEITSVERWEIGERUNG__ROW_135",
+      "wording": "own",
+      "definition": "Recht vom 28. März 2024 bis 27. März 2026: Der Entzug des Regelbedarfs wurde aufgehoben, wenn die Möglichkeit der Arbeitsaufnahme nicht mehr bestand, spätestens mit Ablauf von zwei Monaten.",
+      "reason": "Die ausdrückliche Monatsregel steht erst in der Neufassung seit 23. April 2026.",
+      "source": {
+        "title": "Bundesagentur für Arbeit, Weisung 202605006 vom 12.05.2026",
+        "url": "https://www.arbeitsagentur.de/datei/weisung-202605006_ba056798.pdf"
+      }
+    }
+  ],
+  "dropLinks": [
+    {
+      "relationId": "rel:sha256:7b8852e68dcaa5b9902021939e917390d72934a024d388d3731b048d422e2ff4",
+      "case": "R10-D54",
+      "reason": "§ 41 Abs. 3 Satz 1 SGB II regelt die Dauer des Bewilligungszeitraums, nicht die Endgültigkeit der Entscheidung."
+    }
+  ],
+  "periods": [
+    {
+      "relationId": "rel:sha256:04b8fedb7fe9c789f2990c705d3e2bf7d616f9923a5abb82b59ccc9efbe94d35",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Der fehlende Nachweis von Eigenbemühungen steht erst seit 1. Juli 2026 in § 31 Abs. 1 Satz 1 Nr. 1 SGB II."
+    }
+  ],
+  "evidenceNote": "Der zitierte Teil steht wortgleich in der früheren und in der heutigen Fassung.",
+  "evidence": [
+    {
+      "relationId": "rel:sha256:12783bc8109217578d0599a2ab85b9690796654183c8d909afae70a22083ca42",
+      "replace": [
+        "§ 31a Abs. 7",
+        "§ 31b Abs. 3",
+        "§ 31b Abs. 2"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+          "quote": "wenn die Möglichkeit der Arbeitsaufnahme nicht mehr besteht, spätestens aber mit dem Ablauf eines Zeitraums von zwei Monaten"
+        },
+        {
+          "fundstelle": "§ 86 Satz 1 SGB II",
+          "quote": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben."
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:94e3e9f504cf1594f5d2a1ab56071f0ba21c278187f2b9aef720e2fd809d5fb1",
+      "replace": [
+        "§ 31a Abs. 7",
+        "§ 31b Abs. 3",
+        "§ 31b Abs. 2"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+          "quote": "wenn die Möglichkeit der Arbeitsaufnahme nicht mehr besteht, spätestens aber mit dem Ablauf eines Zeitraums von zwei Monaten"
+        },
+        {
+          "fundstelle": "§ 86 Satz 1 SGB II",
+          "quote": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben."
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:9c42cab9c7ceff4aa177c385dfb81d89c972d1bd46413802ea0c9b0b3d772105",
+      "replace": [
+        "§ 31a Abs. 7",
+        "§ 31b Abs. 3",
+        "§ 31b Abs. 2"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+          "quote": "wenn die Möglichkeit der Arbeitsaufnahme nicht mehr besteht, spätestens aber mit dem Ablauf eines Zeitraums von zwei Monaten"
+        },
+        {
+          "fundstelle": "§ 86 Satz 1 SGB II",
+          "quote": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben."
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:f06eaf76c102c9715087eae8d16334f257d5d550502b7084a27b245a18c96cd5",
+      "replace": [
+        "§ 31a Abs. 7",
+        "§ 31b Abs. 3",
+        "§ 31b Abs. 2"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+          "quote": "wenn die Möglichkeit der Arbeitsaufnahme nicht mehr besteht, spätestens aber mit dem Ablauf eines Zeitraums von zwei Monaten"
+        },
+        {
+          "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+          "quote": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes"
+        },
+        {
+          "fundstelle": "§ 86 Satz 1 SGB II",
+          "quote": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben."
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:e82afdcec8d3d2ec40869ff80e9c8b2167325a1d1c6eef1bbb1064ebd3c3113a",
+      "replace": [
+        "§ 31a Abs. 7",
+        "§ 31b Abs. 3",
+        "§ 31b Abs. 2"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+          "quote": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes"
+        },
+        {
+          "fundstelle": "§ 86 Satz 1 SGB II",
+          "quote": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben."
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:a2d6e642210c0e8ab81d3a188dda87ea7b9663d180575e49231974a663a979d1",
+      "replace": [
+        "§ 31a Abs. 7",
+        "§ 31b Abs. 3",
+        "§ 31b Abs. 2"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+          "quote": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes"
+        },
+        {
+          "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+          "quote": "wenn die Möglichkeit der Arbeitsaufnahme nicht mehr besteht, spätestens aber mit dem Ablauf eines Zeitraums von zwei Monaten"
+        },
+        {
+          "fundstelle": "§ 86 Satz 1 SGB II",
+          "quote": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben."
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:ca55e20dc8a420e347244d55def2a475f8c6f9d705d28fd1d8370f87b214c64e",
+      "replace": [
+        "§ 31a Abs. 7",
+        "§ 31b Abs. 3",
+        "§ 31b Abs. 2"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+          "quote": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes"
+        },
+        {
+          "fundstelle": "§ 31b Abs. 3 Satz 1 SGB II",
+          "quote": "wenn die Möglichkeit der Arbeitsaufnahme nicht mehr besteht, spätestens aber mit dem Ablauf eines Zeitraums von zwei Monaten"
+        },
+        {
+          "fundstelle": "§ 86 Satz 1 SGB II",
+          "quote": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben."
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:38c4df80834456c491a2dc0a7ec2be8f322c5b81fbe79a0c6a526fda1c6373bf",
+      "replace": [
+        "§ 32 Abs. 1"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+          "quote": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen"
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:81da8bfe1b229332eb1b566b8f3775a9da2be34968daadfd3923bd0baf62d994",
+      "replace": [
+        "§ 32 Abs. 1"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+          "quote": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen"
+        }
+      ]
+    },
+    {
+      "relationId": "rel:sha256:edff744b8591f2a351bbe03c280a66d55a857585c74b82d7b8ebd6f7155d32e4",
+      "replace": [
+        "§ 32 Abs. 1"
+      ],
+      "quotes": [
+        {
+          "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+          "quote": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen"
+        }
+      ]
+    }
+  ]
+}

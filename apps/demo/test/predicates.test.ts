@@ -2,10 +2,11 @@ import { describe, expect, it } from "vitest";
 import { PREDICATES, predicateInfo } from "@mappingthelaw/package-text";
 import { sample } from "../src/sample/index.js";
 
-// The vocabulary of knowledge as of 28.11.2026 (predicates.json 2.0.0 and
-// predicates-reviewer.json 1.2.0). If knowledge adds a type, this list and
-// PREDICATES change together.
+// The vocabulary of knowledge as of 12.12.2026 (predicates.json 2.0.0 and
+// predicates-reviewer.json 1.3.0, which adds asks_for). If knowledge adds a
+// type, this list and PREDICATES change together.
 const KNOWLEDGE_VOCABULARY = [
+  "asks_for",
   "broader_than",
   "close_match",
   "evidence_for",

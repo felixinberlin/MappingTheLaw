@@ -1,0 +1,711 @@
+{
+  "reviewer": "gpt-6.3-astra",
+  "provider": "openai",
+  "date": "2026-12-22",
+  "part": "a",
+  "casesSha256": "698fb0b80e671edc26ee4f7d51f12a4f8226faafd6517b8560aa962f1e58a50b",
+  "answers": [
+    {
+      "case": "R10-L01",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "reason": "Die erfolglose Aufforderung eröffnet dem Träger die Möglichkeit, den Antrag selbst zu stellen. § 65 Abs. 1 SGB II ordnet gerade die Aufforderung zur vorzeitigen Altersrente dieser Vorschrift zu, während § 12a die Antragspflicht einschließlich ihrer Aussetzung regelt.",
+      "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht",
+      "confidence": "high",
+      "betterIdea": "§ 65 Abs. 1 SGB II als Übergangsbeleg ergänzen. Für Aufforderungen vor 2023 schließt er einen Antrag des Trägers nach dem 31. Dezember 2022 aus."
+    },
+    {
+      "case": "R10-L02",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "reason": "Absatz 3 bestimmt die in der Definition genannte Regeldauer und die Gründe für eine Verkürzung des nächsten Bewilligungszeitraums. Das Antragserfordernis ergibt sich daneben aus § 37 Abs. 1 SGB II.",
+      "fundstelle": "§ 41 Abs. 3 Satz 2 SGB II",
+      "fragment": "Der Bewilligungszeitraum soll insbesondere in den Fällen regelmäßig auf sechs Monate verkürzt werden",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L03",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Für die Feststellung bestimmt Absatz 1 die Pflichtverletzungen und in Satz 2 den Ausschluss bei wichtigem Grund. Nummer 1 hat sich geändert und § 65a Abs. 3 SGB II lässt bei alter Belehrung die frühere Fassung weitergelten, sodass ein einheitlicher Beginn die Fallgruppen verfehlen würde.",
+      "fundstelle": "§ 31 Abs. 1 Satz 1 SGB II",
+      "fragment": "die von der Agentur für Arbeit geforderten Eigenbemühungen nicht nachweisen",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L04",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Absatz 2 liefert eigene Feststellungstatbestände wie die gezielte Vermögensminderung und Sperrzeitfälle, die §§ 31a und 31b SGB II voraussetzen. Der erste Geltungstag des Katalogs ist hier nicht belegt.",
+      "fundstelle": "§ 31 Abs. 2 Satz 1 SGB II",
+      "fragment": "Eine Pflichtverletzung von erwerbsfähigen Leistungsberechtigten ist auch anzunehmen",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L05",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Absatz 1a bestimmt den Zeitraum der Angemessenheitsprüfung, während Absatz 1 die Anerkennung der Aufwendungen regelt. Der Beginn dieser Fassung ist im Material nicht datiert.",
+      "fundstelle": "§ 22 Abs. 1a Satz 1 SGB II",
+      "fragment": "Die Angemessenheit der Aufwendungen für Unterkunft und Heizung wird für den Bewilligungszeitraum geprüft",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L06",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "reason": "Satz 3 bestimmt ausdrücklich den Umfang der beantragten Leistung und ergänzt damit die Liste gesonderter Anträge in § 37 Abs. 1 Satz 2 SGB II. Dieser Leistungsbestandteil steht wortgleich in der Fassung vom 1. Januar 2023.",
+      "fundstelle": "§ 19 Abs. 1 Satz 3 SGB II",
+      "fragment": "Die Leistungen umfassen den Regelbedarf, Mehrbedarfe und den Bedarf für Unterkunft und Heizung",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L07",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Bei zuvor angemessenen Kosten konkretisiert Satz 11 die Unzumutbarkeit für die weiter bewohnte Unterkunft nach einem Todesfall. Diese Mindestdauer lässt sich aus der allgemeinen Sechsmonatsregel in Satz 9 allein nicht ablesen.",
+      "fundstelle": "§ 22 Abs. 1 Satz 11 SGB II",
+      "fragment": "für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L08",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "§ 32 Abs. 2 Satz 1 SGB II erklärt die besonderen Regeln für anwendbar, die § 24 Abs. 1 SGB X um die Form der Anhörung ergänzen. Die frühere Fassung erfasste schon wiederholt versäumte Meldetermine, die besondere Gelegenheit beim dritten aufeinanderfolgenden Versäumnis belege ich ab Juli 2026.",
+      "fundstelle": "§ 31a Abs. 2 Satz 3 SGB II",
+      "fragment": "Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird",
+      "confidence": "medium",
+      "betterIdea": "Für den älteren Zeitraum die damalige Regel des § 31a Abs. 2 Satz 2 SGB II zusammen mit § 32 Abs. 2 Satz 1 SGB II dokumentieren."
+    },
+    {
+      "case": "R10-L09",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Bei einem Wechsel des maßgeblichen Gebiets verpflichtet Satz 2 den örtlich zuständigen Träger der neuen Unterkunft zur Zusicherung bei angemessenen Kosten. Satz 1 betrifft das Einholen, Satz 3 höhere Kosten.",
+      "fundstelle": "§ 22 Abs. 4 Satz 2 SGB II",
+      "fragment": "die Berücksichtigung der Aufwendungen für die neue Unterkunft zu, wenn diese angemessen sind",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L10",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Satz 3 trägt die Rechtsfolge der Karenzzeit. Satz 2 legt ihre Dauer fest und Satz 6 begrenzt die Anerkennung, wobei § 65 Abs. 2 SGB II nur auf Satz 2 verweist.",
+      "fundstelle": "§ 22 Abs. 1 Satz 3 SGB II",
+      "fragment": "Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L11",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Eine Unterbrechung von mindestens einem Monat verändert das Ende des in der Definition genannten Jahres. Satz 4 regelt die Berechnung dieser Verlängerung eigenständig.",
+      "fundstelle": "§ 22 Abs. 1 Satz 4 SGB II",
+      "fragment": "Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L12",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "reason": "Satz 5 bestimmt, wann nach einer Bezugspause ein neues Jahr beginnt. Anders als bei der Verlängerung nach Satz 4 kommt es auch auf leistungsfreie Zeiten nach dem SGB XII an.",
+      "fundstelle": "§ 22 Abs. 1 Satz 5 SGB II",
+      "fragment": "Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L13",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "reason": "Die Rückwirkung des Antrags auf den Monatsersten ist ein eigener Teil der Definition. Neben Absatz 1 lässt sich mit diesem Satz die allgemeine Regel genau belegen und der Gesamtverweis ersetzen.",
+      "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+      "fragment": "Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L14",
+      "decision": "keep",
+      "reason": "§ 3 Abs. 3 regelt die besondere Mahnung vor einer Vollstreckungsanordnung im Bundesverfahren. Die Definition umfasst auch erste Zahlungsaufforderungen und lässt den Vollstreckungsweg offen, sodass sich die zusätzliche Wochenfrist dem Brieftyp insgesamt nicht zuordnen lässt.",
+      "fundstelle": "§ 3 Abs. 3 VwVG",
+      "fragment": "mit einer Zahlungsfrist von einer weiteren Woche besonders gemahnt werden",
+      "confidence": "medium",
+      "betterIdea": "Die Mahnung vor der Vollstreckungsanordnung nach § 3 Abs. 3 VwVG im Anwendungsbereich von § 40 Abs. 8 SGB II abgrenzen. Für die Vollstreckung entsprechend der ZPO gesondert § 66 Abs. 4 Satz 2 SGB X prüfen."
+    },
+    {
+      "case": "R10-L15",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Absatz 1 legt den Beginn fest, Absatz 2 Satz 1 die definierte Regeldauer. Für Verstöße vor Juli 2026 bleibt nach § 65a Abs. 2 SGB II die frühere Staffel von einem bis drei Monaten maßgeblich.",
+      "fundstelle": "§ 31b Abs. 2 Satz 1 SGB II",
+      "fragment": "Der Minderungszeitraum beträgt drei Monate",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-L16",
+      "decision": "keep",
+      "reason": "Der Monat beim Meldeversäumnis ist eine eigene Sonderdauer. § 32 Abs. 2 Satz 1 SGB II verweist gerade nur auf die Absätze 1 und 4 des § 31b, während die vorliegende Definition die Dreimonatsregel beschreibt.",
+      "fundstelle": "§ 32 Abs. 2 Satz 2 SGB II",
+      "fragment": "Der Minderungszeitraum beträgt einen Monat",
+      "confidence": "medium",
+      "betterIdea": "Einen Unterbegriff für die einmonatige Dauer nach § 32 Abs. 2 Satz 2 SGB II anlegen oder die Definition ausdrücklich auf beide Arten der Minderung erweitern."
+    },
+    {
+      "case": "R10-V01",
+      "decision": "adopt",
+      "validity": {
+        "from": "2026-07-01",
+        "until": null
+      },
+      "reason": "Der Beginn im Folgemonat blieb gleich, die einheitliche Regeldauer von drei Monaten ersetzt aber erst für Pflichtverletzungen ab Juli 2026 die Staffel nach der früheren Fassung. § 65a Abs. 2 SGB II trennt nach dem Tag des Verstoßes.",
+      "fundstelle": "§ 31b Abs. 2 Satz 1 SGB II",
+      "fragment": "Der Minderungszeitraum beträgt drei Monate",
+      "confidence": "high",
+      "betterIdea": "Den Beginn nach § 31b Abs. 1 Satz 1 SGB II mit dem Wirksamwerden des Verwaltungsakts beschreiben und die Verbindungen zu Absatz 1 und zum Oberbegriff zeitlich anpassen. Für die historische Ausnahme in R10-V02 braucht es einen früheren oder fassungsneutralen Oberbegriff."
+    },
+    {
+      "case": "R10-V02",
+      "decision": "adopt",
+      "validity": {
+        "from": "2024-03-28",
+        "until": "2026-03-27"
+      },
+      "reason": "Der historische Unterbegriff zum Entzug mit vorausgegangener Minderung endet mit der ausdrücklichen Aufhebung. Die frühere Fassung von § 31b Abs. 3 Satz 1 enthielt die Zweimonatsgrenze, aber beim Wegfall der Arbeitsmöglichkeit noch keine ausdrückliche Wartezeit von einem Monat.",
+      "fundstelle": "§ 86 Satz 1 SGB II",
+      "fragment": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben",
+      "confidence": "high",
+      "betterIdea": "Den Klammerzusatz zur Monatsfrist aus der historischen Definition entfernen. Für die heutige Fassung des § 31b Abs. 3 Satz 1 SGB II mit ausdrücklicher Monatsfrist und unveränderter Höchstdauer einen eigenen Eintrag führen."
+    },
+    {
+      "case": "R10-V03",
+      "decision": "adopt",
+      "validity": {
+        "from": "2005-01-01",
+        "until": "2022-12-31"
+      },
+      "reason": "Die rentenrechtliche Übergangsregel nennt für den Bezug nach § 19 Abs. 1 Satz 1 SGB II ausdrücklich den letzten Tag unter der alten Bezeichnung. Die vorliegende Fassung vom 1. Januar 2023 nennt für denselben Personenkreis bereits Bürgergeld.",
+      "fundstelle": "§ 229 Abs. 4a Satz 1 SGB VI",
+      "fragment": "der Bezug von Arbeitslosengeld II bis zum 31. Dezember 2022 sowie der Bezug von Bürgergeld bis zum 30. Juni 2026",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-V04",
+      "decision": "adopt",
+      "validity": {
+        "from": "2005-01-01",
+        "until": "2022-12-31"
+      },
+      "reason": "§ 73 belegt die alte Bezeichnung im Juli 2022. Für nicht erwerbsfähige Mitglieder der Bedarfsgemeinschaft nennt § 19 Abs. 1 Satz 2 SGB II in der Fassung vom 1. Januar 2023 bereits Bürgergeld, sodass ich den bisherigen Begriff mit dem Vorjahr abschließe.",
+      "fundstelle": "§ 73 Satz 1 SGB II",
+      "fragment": "für den Monat Juli 2022 Anspruch auf Arbeitslosengeld II oder Sozialgeld haben",
+      "confidence": "medium",
+      "betterIdea": "Die Einschränkung für Ansprüche nach dem Vierten Kapitel SGB XII in § 19 Abs. 1 Satz 2 SGB II bei der Beschreibung des Nachfolgetatbestands mitführen."
+    },
+    {
+      "case": "R10-P01",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2023-01-01",
+        "until": "2026-06-30"
+      },
+      "reason": "Der alte § 32 sah zehn Prozent für einen Monat vor, der heutige Absatz 1 verlangt Wiederholung und nennt 30 Prozent. Die Begrenzung auf den Zeitraum des historischen Begriffs bezieht sich auf das Versäumnis, auch wenn der Bescheid später ergeht.",
+      "fundstelle": "§ 65a Abs. 2 Satz 1 SGB II",
+      "fragment": "die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32",
+      "confidence": "high",
+      "betterIdea": "Die am 1. Juli 2026 beginnende Verbindung dieses bis Juni befristeten Begriffs zu § 65a Abs. 2 SGB II liegt vollständig außerhalb seiner Gültigkeit. Die Übergangsnorm als Beleg oder beim eigenen Übergangsbegriff führen."
+    },
+    {
+      "case": "R10-P02",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2023-01-01",
+        "until": "2026-06-30"
+      },
+      "reason": "Der Verweis auf § 31b Abs. 1 trägt auch in der früheren Fassung Beginn und Feststellungsfrist. Hier begrenzt der historische Bescheid über zehn Prozent den Zeitraum der Verbindung, obwohl die Beginnregel fortbesteht.",
+      "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II",
+      "fragment": "§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P03",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Der frühere Satz 1 sah zehn Prozent vor und erst die dritte Stufe erreichte 30 Prozent. Die definierte Regelhöhe gilt nach der Abgrenzung des § 65a Abs. 2 SGB II für Pflichtverletzungen ab Juli 2026.",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-P04",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Satz 2 trägt den Teil des Oberbegriffs für Meldetermine schon in der früheren Fassung. Für diese Verbindung ist der vorgegebene Beginn des Oberbegriffs am 1. Juli 2026 maßgeblich.",
+      "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+      "fragment": "wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen",
+      "confidence": "high",
+      "betterIdea": "Die spätere Datierung des Oberbegriffs gegenüber dem Unterbegriff in R10-P05 überprüfen und für die andere Fallgruppe § 31 Abs. 1 Satz 2 SGB II ergänzen."
+    },
+    {
+      "case": "R10-P05",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "reason": "Darlegung und Nachweis des wichtigen Grundes stehen in beiden Fassungen unverändert in Satz 2. Den Beginn 2023 übernehme ich als Grenze des Begriffs, die Änderung von 2024 betraf laut Vermerk nur den Verweis in Absatz 2.",
+      "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+      "fragment": "Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen",
+      "confidence": "medium",
+      "betterIdea": "Die Zuordnung auf § 32 Abs. 1 Satz 2 SGB II präzisieren."
+    },
+    {
+      "case": "R10-P06",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2024-03-28",
+        "until": "2026-03-27"
+      },
+      "reason": "Die am 28. März 2024 eingeführte Fassung setzte eine vorangegangene Minderung wegen bestimmter Pflichtverletzungen innerhalb des letzten Jahres voraus. Mit Ablauf des 27. März 2026 endete diese Regel nach § 86 und im heutigen § 31a Abs. 7 Satz 1 fehlt die Voraussetzung.",
+      "fundstelle": "§ 86 Satz 1 SGB II",
+      "fragment": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben",
+      "confidence": "high",
+      "betterIdea": "Am historischen § 31a Abs. 7 Satz 1 SGB II die frühere Minderung genauer bezeichnen. Eine bloße frühere Pflichtverletzung genügte dafür nicht."
+    },
+    {
+      "case": "R10-P07",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2024-03-28",
+        "until": "2026-03-27"
+      },
+      "reason": "Die historische Verbindung endet mit dem aufgehobenen § 31b Abs. 3 wie der Begriff in R10-V02. Die heutige Monatsfrist bei Wegfall der Arbeitsmöglichkeit darf nicht als Wortlaut des früheren Satzes 1 belegt werden.",
+      "fundstelle": "§ 86 Satz 1 SGB II",
+      "fragment": "§ 31a Absatz 7 und § 31b Absatz 3 werden mit Ablauf des 27. März 2026 aufgehoben",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-P08",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "reason": "Die Gesamtgrenze für Wiederholungsfälle steht in beiden Fassungen in Satz 1 und ist bereits im Änderungsvermerk für 2023 angesprochen. Für den Beginn übernehme ich den Zeitraum des Begriffs, die seit Juli 2026 geänderte Einzelminderung ist davon unabhängig.",
+      "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+      "fragment": "auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P09",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Früher stand die Aufhebung in Satz 6, Satz 2 regelte die zweite Minderungsstufe. Erst ab Juli 2026 trägt genau die verknüpfte Satzadresse die Aufhebung.",
+      "fundstelle": "§ 31a Abs. 1 Satz 2 SGB II",
+      "fragment": "Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen",
+      "confidence": "high",
+      "betterIdea": "Für die frühere Fassung § 31a Abs. 1 Satz 6 SGB II gesondert belegen und die Mindestdauer nach § 31b Abs. 2 Satz 2 SGB II ergänzen."
+    },
+    {
+      "case": "R10-P10",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Die Bereiterklärung ist erst seit Juli 2026 in Satz 2 geregelt. In der alten Fassung verwies auch § 31b Abs. 2 Satz 2 SGB II hierfür auf Satz 6.",
+      "fundstelle": "§ 31a Abs. 1 Satz 2 SGB II",
+      "fragment": "oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen",
+      "confidence": "high",
+      "betterIdea": "Die Aussage zur sofortigen Aufhebung an § 31b Abs. 2 Satz 2 SGB II anpassen. Ist ein Monat noch nicht erreicht, erfolgt die Aufhebung erst nach dessen Ablauf."
+    },
+    {
+      "case": "R10-P11",
+      "decision": "offen",
+      "reason": "Der Eingangssatz zur Belehrung ist 2024 und heute gleich. Für den undatierten Begriff fehlt der Wortlaut vom 1. Januar 2023, insbesondere vor der im Änderungsvermerk genannten Neufassung von Nummer 1 im Juli 2023.",
+      "fundstelle": "§ 31 Abs. 1 Satz 1 SGB II",
+      "fragment": "trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P12",
+      "decision": "offen",
+      "reason": "Die beiden vorliegenden Fassungen enthalten die gleiche Belehrungsalternative, obwohl sich Wiederholung und Höhe geändert haben. Der Änderungsvermerk zum 1. Januar 2023 gibt den damaligen Eingangssatz nicht wieder und der Begriff selbst liefert kein Anfangsdatum.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P13",
+      "decision": "keep",
+      "reason": "Beide Fassungen regeln die Minderung wegen eines Meldeversäumnisses, der Begriff legt weder einen Prozentsatz noch eine Wiederholung fest. Die undatierte Zuordnung lässt die zeitliche Geltung des konkreten Zitats offen.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent",
+      "confidence": "medium",
+      "betterIdea": "Das Zitat zur Wiederholung und Höhe mit der zeitlichen Abgrenzung nach § 65a Abs. 2 SGB II versehen."
+    },
+    {
+      "case": "R10-P14",
+      "decision": "keep",
+      "reason": "Absatz 1 regelte den Zusammenhang zwischen Pflichtverletzung und Minderung schon unter der früheren Staffel. Der Stichtag in § 65a Abs. 2 SGB II betrifft die neue Höhe, während die Definition keinen Betrag vorgibt.",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P15",
+      "decision": "keep",
+      "reason": "Der Gesamtverweis bezeichnet die Regelung der Minderung einschließlich ihrer Ausschlussgründe. Die frühere Fassung enthielt bereits den Härteausschluss und die Minderung selbst, sodass die Änderung der Höhe keinen Neubeginn für diese allgemeine Zuordnung begründet.",
+      "fundstelle": "§ 31a Abs. 3 Satz 1 SGB II",
+      "fragment": "Eine Leistungsminderung erfolgt nicht, wenn sie im Einzelfall eine außergewöhnliche Härte bedeuten würde",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P16",
+      "decision": "keep",
+      "reason": "Beginn, Sonderbeginn und Feststellungsfrist stimmen im früheren und im heutigen Absatz 1 überein. Für die bislang undatierte Zuordnung belegt der Hinweis auf die Reform von Höhe und Dauer keinen eigenen Beginn der Feststellungsfrist am 1. Januar 2023.",
+      "fundstelle": "§ 31b Abs. 1 Satz 3 SGB II",
+      "fragment": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P17",
+      "decision": "keep",
+      "reason": "Die Obergrenze und der Schutz der Unterkunftszahlungen standen schon im früheren Absatz 4, die heutige Ein-Euro-Regel in Satz 3 fehlt dort. Für den ganzen Absatz und den undatierten Begriff lege ich daher keinen gemeinsamen Beginn im Januar 2023 fest.",
+      "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+      "fragment": "Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent",
+      "confidence": "medium",
+      "betterIdea": "Für die reine Gesamtgrenze § 31a Abs. 4 Satz 1 SGB II als engeren Beleg verwenden."
+    },
+    {
+      "case": "R10-P18",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Die ausdrücklich definierte Regelhöhe von 30 Prozent passt bei Meldeversäumnissen erst zur neuen Fassung ab Juli 2026. Zuvor waren es zehn Prozent auch ohne Wiederholung.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent",
+      "confidence": "high",
+      "betterIdea": "In der Definition das Erfordernis der Wiederholung nach § 32 Abs. 1 Satz 1 SGB II ergänzen."
+    },
+    {
+      "case": "R10-P19",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Die alte Staffel begann mit zehn Prozent und erreichte 30 Prozent erst bei weiteren Verstößen. Für die definierte Regelhöhe setzt § 65a Abs. 2 SGB II die Grenze nach dem Zeitpunkt der Pflichtverletzung.",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-P20",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Der Gesamtverweis muss zur ausdrücklich genannten Regelhöhe passen. Die frühere Gesamtobergrenze in Absatz 4 machte 30 Prozent noch nicht zur Regel für eine einzelne Pflichtverletzung.",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-P21",
+      "decision": "other",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Die Beginnregel blieb unverändert, doch dieser Begriff beschreibt die Minderung mit 30 Prozent als Regelfall. Erst ab Juli 2026 lässt sich die Beginnregel diesem konkret definierten Regelfall zuordnen, wie § 31a Abs. 1 Satz 1 und § 65a Abs. 2 SGB II zeigen.",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P22",
+      "decision": "other",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Die Gesamtgrenze bestand bereits unter der Staffel, während der Begriff 30 Prozent als Regelhöhe der einzelnen Minderung voraussetzt. Für die Kombination beider Regeln gilt die zeitliche Abgrenzung nach § 65a Abs. 2 SGB II ab Juli 2026.",
+      "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+      "fragment": "auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-P23",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Die Definition knüpft die Minderung an ein wiederholtes Versäumnis. Diese Voraussetzung fehlt im früheren § 32, dessen Rechtsfolgen nach § 65a Abs. 2 SGB II für Versäumnisse vor Juli 2026 fortgelten.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-P24",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Die Belehrung ist in beiden Fassungen enthalten, das in der Definition vorausgesetzte Wiederholungsmerkmal steht erst ab Juli 2026 in Satz 1. Der kurze bisherige Beleg bricht vor diesem Merkmal ab.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-P25",
+      "decision": "keep",
+      "reason": "Der Begriff erfasst allgemein die Rechtsfolge einer Pflichtverletzung. Schon die alte Staffel war in § 31a geregelt, während der Stichtag im Juli 2026 die im Beleg genannte Regelhöhe betrifft.",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich",
+      "confidence": "medium",
+      "betterIdea": "Den Bezug auf eingeforderte Absprachen anhand von § 31 Abs. 1 Satz 1 Nr. 1 und § 65a Abs. 3 SGB II nach alter und neuer Fassung differenzieren."
+    },
+    {
+      "case": "R10-P26",
+      "decision": "keep",
+      "reason": "Satz 1 trägt in beiden Fassungen die persönliche Anhörung auf Verlangen, die weiteren Anlässe unterscheiden sich. Der undatierte Sammelbegriff und der Änderungsvermerk belegen keinen gemeinsamen Beginn sämtlicher Anlässe am 1. Januar 2023.",
+      "fundstelle": "§ 31a Abs. 2 Satz 1 SGB II",
+      "fragment": "soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen",
+      "confidence": "medium",
+      "betterIdea": "Die Anhörung nach § 24 Abs. 1 SGB X und § 31a Abs. 2 SGB II von einer Aufforderung zur Mitwirkung trennen."
+    },
+    {
+      "case": "R10-P27",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2023-01-01",
+        "until": "2023-06-30"
+      },
+      "reason": "Das Halbjahr passt als Zeitfenster des Begriffs für neue Bewilligungszeiträume neben den am 31. Dezember 2022 laufenden Bestandsfällen. Die Befreiung umfasst den jeweiligen Bewilligungszeitraum und kann über Juni hinausreichen.",
+      "fundstelle": "§ 85 Satz 1 SGB II",
+      "fragment": "für am 31. Dezember 2022 laufende Bewilligungszeiträume oder Bewilligungszeiträume, die in der Zeit vom 1. Januar 2023 bis 30. Juni 2023 beginnen",
+      "confidence": "medium",
+      "betterIdea": "Bei § 85 Satz 1 SGB II den Stichtag für Bestandsfälle und das Eintrittsfenster von der Dauer der Befreiung getrennt ausweisen."
+    },
+    {
+      "case": "R10-P28",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2023-01-01",
+        "until": "2026-12-31"
+      },
+      "reason": "Satz 3 nennt beide Grenzen der Aussetzung der Pflicht zur vorzeitigen Inanspruchnahme einer Altersrente ausdrücklich. Das gesonderte Antragsverbot in § 65 Abs. 1 SGB II knüpft an Aufforderungen vor 2023 an.",
+      "fundstelle": "§ 12a Satz 3 SGB II",
+      "fragment": "Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026",
+      "confidence": "high",
+      "betterIdea": "Die Definition auf den Wegfall der Pflicht nach § 12a Satz 3 SGB II beschränken und die Altfälle des § 65 Abs. 1 SGB II getrennt erläutern."
+    },
+    {
+      "case": "R10-P29",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "reason": "Das allgemeine Antragserfordernis erfasst auch den nächsten Bewilligungszeitraum. Für diese undatierte Zuordnung ist kein besonderer zeitlicher Tatbestand der Weiterbewilligung erkennbar.",
+      "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+      "fragment": "Leistungen nach diesem Buch werden auf Antrag erbracht",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-O01",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:562bc3c8fc355086cddc37a22aa4a83c441f1b062d32c25988274f1ddf5a7f1e"
+      ],
+      "onlyIf": [],
+      "reason": "Der kurze Absatz enthält die gesamte Feststellung aus Satz 1 und grenzt sie in Satz 2 für bereits übermittelte Tatsachen und veränderte Umstände ein. Der Einzelverweis wiederholt den ersten Teil derselben Ermittlungspflicht.",
+      "fundstelle": "§ 15 Abs. 1 Satz 2 SGB II",
+      "fragment": "Tatsachen, über die die Agentur für Arbeit nach § 9a Satz 2 Nummer 2 des Dritten Buches unterrichtet wird, müssen nicht erneut festgestellt werden",
+      "confidence": "high",
+      "betterIdea": "Rehabilitationsbedarfe aus der Aufzählung in der Definition streichen, soweit diese allein § 15 Abs. 1 Satz 1 SGB II wiedergeben soll."
+    },
+    {
+      "case": "R10-O02",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:fff7445b566301c14210878ac75341fa0093b562ff0baaa02c77096ac66d1af7"
+      ],
+      "onlyIf": [
+        "R10-L13"
+      ],
+      "reason": "Absatz 1 erfasst das Antragserfordernis und die gesonderten Anträge, R10-L13 die Rückwirkung. Absatz 2 Satz 1 bildet den allgemeinen Ausgangspunkt und die Sätze 3 und 4 betreffen einen befristeten Heizkostenfall außerhalb der Definition.",
+      "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+      "fragment": "wirkt auf den Ersten des Monats zurück",
+      "confidence": "high",
+      "betterIdea": "Den Sonderantrag für einen einzelnen Heizkostenmonat separat nach § 37 Abs. 2 Sätze 3 und 4 SGB II erfassen, begrenzt auf Antragstellungen bis Ende 2023."
+    },
+    {
+      "case": "R10-O03",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:52f49964f1b44d099d9a780519c21f818c552dcb1b04e9bd360356cc9c4edc9a"
+      ],
+      "onlyIf": [
+        "R10-L09"
+      ],
+      "reason": "Satz 1 regelt die Einholung vor Vertragsschluss, R10-L09 die Erteilung beim Gebietswechsel und Satz 3 die schriftliche Vorabzusage für Mehrkosten. Satz 4 begrenzt den Bedarf beim nicht erforderlichen Umzug innerhalb des Gebiets und enthält keine weitere Zusicherungsregel.",
+      "fundstelle": "§ 22 Abs. 4 Satz 2 SGB II",
+      "fragment": "Bei einem Umzug in ein anderes für die Prüfung der Angemessenheit maßgebliches Gebiet",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-O04",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:0ebbabc5f1140e458cf76144dcc3cbc550bb91a7f62bde62412213ad77badf9e"
+      ],
+      "onlyIf": [
+        "R10-L07"
+      ],
+      "reason": "Die Sätze 9, 10 und 12 regeln die weitere Anerkennung, die Fristberechnung und die Unwirtschaftlichkeit, R10-L07 ergänzt den Schutz nach einem Todesfall. Damit sind die definierten Verfahrensregeln neben der Mitteilung nach Absatz 1a Satz 2 präzise belegt.",
+      "fundstelle": "§ 22 Abs. 1 Satz 11 SGB II",
+      "fragment": "für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar",
+      "confidence": "medium",
+      "betterIdea": "§ 22 Abs. 1 Satz 6 zweiter Halbsatz SGB II verweist bei kleiner gewordener Bedarfsgemeinschaft auf Satz 9. Diesen besonderen Anwendungsfall beim Beleg zu Satz 9 ergänzen."
+    },
+    {
+      "case": "R10-O05",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:0b84e5bacc68bd229d0b17529243b29702e2465cdf7d162dbe2f43ca0b4f39d2",
+        "rel:sha256:e59089e7a7ab80b4cd381fa786296f1bc8ed19d0fee3f1693178864c6a013704"
+      ],
+      "onlyIf": [],
+      "reason": "Absatz 7 regelt die Direktzahlung zusammenhängend, einschließlich der Beispiele für gefährdete Zweckverwendung und der schriftlichen Unterrichtung. Die Pflicht auf Antrag in Satz 1 und die Sollzahlung ohne gesicherte Zweckverwendung in Satz 2 sind darin vollständig enthalten und haben hier keine gesonderte zeitliche Reichweite.",
+      "fundstelle": "§ 22 Abs. 7 Satz 5 SGB II",
+      "fragment": "über eine Zahlung der Leistungen für die Unterkunft und Heizung an den Vermieter oder andere Empfangsberechtigte schriftlich zu unterrichten",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-O06",
+      "decision": "keep",
+      "onlyIf": [],
+      "reason": "Satz 2 ist der konkrete Bezugspunkt der Übergangsregeln in § 65 Abs. 2 und 4 SGB II, Satz 6 enthält die gesondert berechenbare Obergrenze. Auch mit R10-L10 bis R10-L12 zu Anerkennung, Verlängerung und Neubeginn bleibt der Absatz für die Ausnahmen von der Grenze in Satz 7 und den Ausschluss der Karenzzeit in Satz 8 erforderlich.",
+      "fundstelle": "§ 22 Abs. 1 Satz 8 SGB II",
+      "fragment": "die Sätze 2 und 3 gelten nicht",
+      "confidence": "medium",
+      "betterIdea": "§ 22 Abs. 1 Sätze 7 und 8 SGB II für die Ausnahmen und Satz 10 für die Nichtanrechnung auf die Kostensenkungsfrist einzeln prüfen, dann den Absatzverweis erneut bewerten."
+    },
+    {
+      "case": "R10-O07",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:a3a19e905c82670fd51b7ceaf207d02faf570d87d8e455fe7a8bbc03b01387d7",
+        "rel:sha256:ce2213c46f51a6d4d6de544e52282e4f3c012cc1167639aa225026ebec5c82f8"
+      ],
+      "onlyIf": [],
+      "reason": "Der Gesamtverweis erfasst neben Regelhöhe und Aufhebung in Absatz 1 sowie Gesamtgrenze und Zahlungsschutz in Absatz 4 auch den Härteausschluss und die ausdrückliche Abweichung bei Arbeitsverweigerung. Die beiden Teilverweise tragen für den ab Juli 2026 definierten Regelfall keine darüber hinausgehende Aussage.",
+      "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+      "fragment": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes",
+      "confidence": "medium",
+      "betterIdea": "Die Belege zu § 31a Abs. 1 Satz 1 und Abs. 4 Satz 1 SGB II am Gesamtverweis erhalten, damit Einzelhöhe und Gesamtgrenze unterscheidbar bleiben."
+    },
+    {
+      "case": "R10-O08",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:0d020b99525c64fe12aeec12a84a34f824d2384df2660047c0f883b713e5c9a9",
+        "rel:sha256:7a0b00be0f122309a97e9b02136cc1fdb31c1aa75eb077af6c2651d5fe9aec5a"
+      ],
+      "onlyIf": [],
+      "reason": "Für die Feststellung sind auch die persönliche Anhörung nach Absatz 2 und der Ausschluss bei außergewöhnlicher Härte nach Absatz 3 erheblich. Absatz 1 zur Rechtsfolge und Absatz 4 zur Begrenzung sind bereits vollständig im Gesamtverweis enthalten und grenzen hier keinen eigenen Zeitraum ab.",
+      "fundstelle": "§ 31a Abs. 2 Satz 1 SGB II",
+      "fragment": "Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen",
+      "confidence": "medium"
+    },
+    {
+      "case": "R10-O09",
+      "decision": "keep",
+      "onlyIf": [],
+      "reason": "Der Gesamtverweis trägt die Rücknahme trotz Bestandskraft und die Zuständigkeit nach den Absätzen 1 und 3. Absatz 4 ist daneben die genaue Bezugsnorm für die durch § 40 Abs. 1 Satz 2 Nr. 2 SGB II geänderte Nachzahlungsfrist und bestimmt in den Sätzen 2 und 3 den Jahresbeginn und den maßgeblichen Antrag.",
+      "fundstelle": "§ 44 Abs. 4 Satz 3 SGB X",
+      "fragment": "Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag",
+      "confidence": "medium",
+      "betterIdea": "Den Gesamtverweis durch gezielte Verweise auf § 44 Abs. 1 und 3 SGB X ersetzen, sobald Rücknahmevoraussetzungen und Zuständigkeit gesondert belegt sind."
+    },
+    {
+      "case": "R10-O10",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:8aa9f48d5a9aea4966f10302e430427d80fdccdb03fad78273432229d9d1ab68"
+      ],
+      "onlyIf": [],
+      "reason": "Satz 1 wiederholt den im Gesamtverweis enthaltenen Tatbestand mit Wiederholung und Minderungsbetrag. Schon für den in der Definition genannten wichtigen Grund braucht es Satz 2, hinzu kommen die Dauer und die Einschränkungen nach den Absätzen 2 und 3.",
+      "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+      "fragment": "Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen",
+      "confidence": "high",
+      "betterIdea": "Als engeren Ersatz für den definierten Tatbestand § 32 Abs. 1 SGB II mit beiden Sätzen prüfen."
+    },
+    {
+      "case": "R10-O11",
+      "decision": "remove",
+      "remove": [
+        "rel:sha256:2645e3bb3465073755f7254566d79e38ac59185dad8dd13861620683555d71d0"
+      ],
+      "onlyIf": [],
+      "reason": "Der Gesamtverweis enthält Förderkreis und Förderanlass aus Satz 1 und regelt zusätzlich die Kostenübernahme in Satz 3 sowie Umfang, Pauschalen und Ausschlüsse in Absatz 3. Der Einzelverweis lässt gerade die für die Definition entscheidende Kostenregel aus und fügt nichts hinzu.",
+      "fundstelle": "§ 44 Abs. 1 Satz 3 SGB III",
+      "fragment": "Die Förderung umfasst die Übernahme der angemessenen Kosten, soweit der Arbeitgeber gleichartige Leistungen nicht oder voraussichtlich nicht erbringen wird",
+      "confidence": "high",
+      "betterIdea": "Nach § 44 Abs. 1 Sätze 1 und 3 SGB III die mögliche Förderung durch Übernahme angemessener Kosten bei ausbleibender gleichartiger Arbeitgeberleistung beschreiben. Die Zusage einer Erstattung aller notwendigen Kosten streichen."
+    }
+  ],
+  "general": "Ich lese atemporal als Zuordnung ohne Datumsbehauptung. Bei einem fassungsneutralen Begriff kann sie trotz geänderter Beträge bestehen bleiben, wenn die Regelungsfunktion dieselbe bleibt. Die Belege für konkrete Beträge brauchen dann einen eigenen Fassungsstand. Bei § 65a Abs. 2 SGB II zählt das Datum des Verstoßes. Besonders bei R10-V01 und R10-V02 sollten vor der Übernahme auch die Beziehungen zwischen den Begriffen auf zeitliche Überschneidung geprüft werden. Der historische Entzug und die neue dreimonatige Regeldauer haben keinen gemeinsamen Zeitraum."
+}

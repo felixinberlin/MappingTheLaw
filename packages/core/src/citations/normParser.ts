@@ -187,6 +187,8 @@ const LAWS: LawRule[] = [
   { regex: /(?:WoGG|Wohngeldgesetz(?:e?s)?)/uy, law: () => 'WoGG' },
   { regex: /(?:BKGG|Bundeskindergeldgesetz(?:e?s)?)/uy, law: () => 'BKGG' },
   { regex: /VwZG/uy, law: () => 'VwZG' },
+  { regex: /(?:BEEG|Bundeselterngeld- und Elternzeitgesetz(?:e?s)?)(?:\s*\(BEEG\))?(?![\p{L}\p{N}])/uy, law: () => 'BEEG' },
+  { regex: /(?:VwVG|Verwaltungs-?[Vv]ollstreckungsgesetz(?:e?s)?)(?:\s*\(VwVG\))?(?![\p{L}\p{N}])/uy, law: () => 'VwVG' },
   { regex: /(?:Alg\s?II-V|ALG\s?II-V)/uy, law: () => 'Alg II-V' },
   { regex: /(?:GrusiGV|Grundsicherungsgeld-?[Vv]erordnung|Bürgergeld-?[Vv]erordnung|Bürgergeld-V)(?![\p{L}\p{N}])/uy, law: () => 'GrusiGV' },
   { regex: /(?:StGB|Strafgesetzbuch(?:e?s)?)(?:\s*\(StGB\))?(?![\p{L}\p{N}])/uy, law: () => 'StGB' },
@@ -199,7 +201,7 @@ const LAWS: LawRule[] = [
   { regex: /AsylG/uy, law: () => 'AsylG' },
 ];
 
-const LAW_SLUG: Partial<Record<string, string>> = { SGG: 'sgg', BGB: 'bgb', AO: 'ao_1977', EStG: 'estg', UStG: 'ustg_1980', GewO: 'gewo', WoGG: 'wogg', BKGG: 'bkgg_1996', VwZG: 'vwzg_2005', 'Alg II-V': 'algiiv_2008', StGB: 'stgb', KSchG: 'kschg', GwG: 'gwg_2017', PflegeZG: 'pflegezg', AufenthG: 'aufenthg_2004', AsylbLG: 'asylblg', AsylG: 'asylvfg_1992' };
+const LAW_SLUG: Partial<Record<string, string>> = { SGG: 'sgg', BGB: 'bgb', AO: 'ao_1977', EStG: 'estg', UStG: 'ustg_1980', GewO: 'gewo', WoGG: 'wogg', BKGG: 'bkgg_1996', VwZG: 'vwzg_2005', BEEG: 'beeg', VwVG: 'vwvg', 'Alg II-V': 'algiiv_2008', StGB: 'stgb', KSchG: 'kschg', GwG: 'gwg_2017', PflegeZG: 'pflegezg', AufenthG: 'aufenthg_2004', AsylbLG: 'asylblg', AsylG: 'asylvfg_1992' };
 const slugOf = (law: string): string | null => (law.startsWith('SGB ') ? SGB_SLUG[law.slice(4)] : LAW_SLUG[law]) ?? null;
 
 /** The official paragraph on gesetze-im-internet.de, or null for a law it does not publish under a known name. */

@@ -13,6 +13,17 @@ import "./styles.css";
 
 type ExplorerView = ComponentType<ExplorerProps>;
 
+const reviewSelected = () => import.meta.env.DEV && typeof window !== "undefined" &&
+  new URLSearchParams(window.location.search).get("pruefgraph") === "brennholz";
+
+async function loadGraph(selectedRelease: typeof release): Promise<GraphSource> {
+  if (import.meta.env.DEV && reviewSelected()) {
+    const graph = (await import("../../../data/reviews/brennholz/graph.ts")).reviewPackage();
+    return { graph, base: graph, kind: "file", fileName: pick("Prüfgraph Brennholz", "Review graph Brennholz") };
+  }
+  return selectedRelease.load();
+}
+
 /** A new graph starts a new view, so no state of the previous graph remains. */
 const sourceKey = ({ kind, fileName, graph }: GraphSource) => `${kind}:${fileName ?? ""}:${graph.package}:${graph.relations.length}:${graph.normLinks.length}`;
 
@@ -45,7 +56,7 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
   // The viewer brings Cytoscape along, so it and the release load after the page frame.
   useEffect(() => {
     let current = true;
-    Promise.all([selectedRelease.load(), import("./Explorer.js"), loadApp?.()]).then(
+    Promise.all([loadGraph(selectedRelease), import("./Explorer.js"), loadApp?.()]).then(
       ([loaded, view, hrefs]) => {
         if (!current) return;
         setApp(hrefs);
@@ -85,6 +96,9 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
         <p>{selectedRelease === archivedRelease
           ? <a href="./">{pick(`Release ${release.version} öffnen`, `Open release ${release.version}`)}</a>
           : <a href={`?release=${archivedRelease.version}`}>{pick(`Archiv: Release ${archivedRelease.version} öffnen`, `Archive: open release ${archivedRelease.version}`)}</a>}</p>
+        {import.meta.env.DEV && (
+          <p><a href="?pruefgraph=brennholz#concept=CONCEPT_SGB2_KD_ONETIME_HEATING">{pick("Prüfgraph Brennholz öffnen", "Open review graph Brennholz")}</a></p>
+        )}
         {source && View ? (
           <>
             <GraphLoader release={selectedRelease} source={source} onLoad={setSource} compact />

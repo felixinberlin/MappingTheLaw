@@ -1,6 +1,6 @@
 {
   "format": "semantic-predicates-v2",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "note": "Relation types outside the four-model round, which pins predicates.json by hash; adding one here leaves model votes untouched. An admitted reviewer asserts them (Studio, scripts/graph-decision.mjs); automation may propose them for review, never review them.",
   "predicates": [
     {
@@ -39,6 +39,17 @@
     {
       "id": "exception_to",
       "description": "Subject excludes or excuses the application of the object (e.g. a wichtiger Grund excluding a sanction or Meldeversäumnis) when established; it does not state whether the exception applies in a concrete case. Added 12 November 2026 (CLEAN D1 / Argon Votum).",
+      "subjectKinds": [
+        "concept"
+      ],
+      "objectKinds": [
+        "concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "asks_for",
+      "description": "Subject is a form that asks for the object document at a cited page and question; it says nothing about whether the document is legally required or may be asked for in a given case. Added 12 December 2026 (Félix: mechanical edges from our own form data), taken from the form, not voted on.",
       "subjectKinds": [
         "concept"
       ],

@@ -1,0 +1,1186 @@
+{
+  "reviewer": "Gemini Neon (High)",
+  "provider": "google",
+  "date": "2026-12-22",
+  "part": "b",
+  "casesSha256": "bee0d3f5ec3c26d7d5bd0ddc321d15008bc9ef16dea40c48681c7173e6c96e13",
+  "answers": [
+    {
+      "case": "R10-D01",
+      "decision": "fix",
+      "definition": "Verfahrensschritt vor Erlass eines Verwaltungsaktes, der in Rechte eines Beteiligten eingreift: Der Beteiligte erhält Gelegenheit, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern (§ 24 Abs. 1 SGB X; Ausnahmen regelt Abs. 2). Bei einer Rücknahme für die Vergangenheit nach § 45 Abs. 4 Satz 2 SGB X läuft die Jahresfrist seit Kenntnis der maßgeblichen Tatsachen; wann diese Kenntnis vorliegt, sagt das Gesetz nicht ausdrücklich.",
+      "addLinks": [],
+      "reason": "Der Vorschlag behebt richtig die Verengung auf Rücknahmen und die Verwechslung von Rechtsprechung mit Gesetzeswortlaut, lässt aber aus, dass die Jahresfrist des § 45 Abs. 4 Satz 2 SGB X nur für die Rücknahme für die Vergangenheit gilt. § 45 Abs. 4 Satz 2 SGB X regelt nicht die Anhörung nach § 24 SGB X und wird daher nicht verknüpft.",
+      "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2018-12-20 ist im Gesetzestext nicht belegt (§ 24 SGB X gilt länger); zudem Überschneidung mit procedure.anhoerung__ROW_262 prüfen."
+    },
+    {
+      "case": "R10-D02",
+      "decision": "fix",
+      "definition": "Anhörung nach § 24 SGB X, die vor der Feststellung einer Minderung persönlich erfolgen soll: auf Verlangen der erwerbsfähigen leistungsberechtigten Person sowie – für Verstöße ab dem 1. Juli 2026 – wenn psychische Erkrankungen bekannt sind oder andere Anhaltspunkte vorliegen, dass sie sich schriftlich nicht äußern kann, und (als Gelegenheit) bei Prüfung eines dritten aufeinanderfolgenden Meldeversäumnisses (§ 31a Abs. 2 SGB II). Für Verstöße vor dem 1. Juli 2026 galt stattdessen die Soll-Regelung bei wiederholten Pflichtverletzungen oder Meldeversäumnissen (§ 65a Abs. 2 SGB II).",
+      "addLinks": [],
+      "reason": "Der Vorschlag stellt richtig klar, dass § 31a Abs. 2 SGB II eine Soll-Vorschrift ist, bildet für einen seit 2023-01-01 gültigen Begriff aber ausschließlich die Fassung ab 1. Juli 2026 ab und ergänzt das nicht im Gesetz stehende „(mündlich)“. Die Übergangsabgrenzung nach § 65a Abs. 2 SGB II macht den Text zeitlich stimmig.",
+      "fundstelle": "§ 65a Abs. 2 Satz 1 SGB II",
+      "fragment": "Bei Pflichtverletzungen nach § 31 und Meldeversäumnissen nach § 32, die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung.",
+      "confidence": "high",
+      "betterIdea": "Die bestehende Kante zu § 31a Abs. 2 SGB II (ab 2023-01-01) umfasst zwei verschiedene Gesetzesfassungen (vor und ab 1. Juli 2026)."
+    },
+    {
+      "case": "R10-D03",
+      "decision": "fix",
+      "definition": "Übergangsregel zum Wechsel der Förderung der beruflichen Weiterbildung und der beruflichen Rehabilitation von den Jobcentern auf die Agenturen für Arbeit zum 1. Januar 2025 (§ 66a i. V. m. § 66 SGB II): Soweit nichts Abweichendes bestimmt ist, gilt bis zum Ende der Leistungen oder der Maßnahme das alte Recht weiter, wenn vor diesem Tag der Anspruch entstanden ist, die Leistung zuerkannt worden ist oder die Maßnahme begonnen hat und die Leistung bis zum Beginn der Maßnahme beantragt worden ist.",
+      "addLinks": [
+        {
+          "fundstelle": "§ 66 Abs. 1 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2025-01-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag ist deutlich genauer als der bisherige Text, lässt bei der dritten Alternative (§ 66 Abs. 1 Satz 1 Nr. 3 SGB II) aber die zwingende Bedingung weg, dass die Leistung bis zum Beginn der Maßnahme beantragt worden sein muss. § 66 Abs. 1 Satz 1 SGB II wird über § 66a Satz 1 SGB II unmittelbar in Bezug genommen und liefert erst die inhaltlichen Voraussetzungen.",
+      "fundstelle": "§ 66 Abs. 1 Satz 1 SGB II",
+      "fragment": "die Maßnahme begonnen hat, wenn die Leistung bis zum Beginn der Maßnahme beantragt worden ist.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D04",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag gibt § 78 Abs. 1 Satz 1 und 2 sowie § 113 Abs. 2 Nr. 2 SGB IX genau und verständlich wieder und erklärt erstmals, was die Assistenzleistung inhaltlich ist.",
+      "fundstelle": "§ 78 Abs. 1 Satz 1 SGB IX",
+      "fragment": "Zur selbstbestimmten und eigenständigen Bewältigung des Alltages einschließlich der Tagesstrukturierung werden Leistungen für Assistenz erbracht.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D05",
+      "decision": "fix",
+      "definition": "Zustimmung der Bundesagentur für Arbeit, die die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung voraussetzt, soweit sie nicht kraft Gesetzes, nach der Beschäftigungsverordnung oder einer zwischenstaatlichen Vereinbarung entfällt (§ 39 Abs. 1 AufenthG); auch eine Beschäftigungserlaubnis nach § 4a Abs. 2 AufenthG kann dem Vorbehalt dieser Zustimmung unterliegen.",
+      "addLinks": [
+        {
+          "fundstelle": "§ 4a Abs. 2 Satz 1 AufenthG",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag übersieht, dass bei einer Beschäftigungserlaubnis nach § 4a Abs. 2 Satz 1 AufenthG die Zustimmung nur vorbehalten sein kann („kann“ statt „einholen muss“) und § 39 Abs. 1 AufenthG nicht nur die Ausländerbehörde bindet. § 4a Abs. 2 Satz 1 AufenthG regelt unmittelbar den Zustimmungsvorbehalt bei der Beschäftigungserlaubnis; das Datum 2024-02-01 ist unbelegt, daher unspecified.",
+      "fundstelle": "§ 4a Abs. 2 Satz 1 AufenthG",
+      "fragment": "diese kann dem Vorbehalt der Zustimmung durch die Bundesagentur für Arbeit nach § 39 unterliegen.",
+      "confidence": "high",
+      "betterIdea": "Doppel zu ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT (R10-D85, exact_match); zudem ist das Startdatum 2024-02-01 im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D06",
+      "decision": "fix",
+      "definition": "Rückzahlungen und Guthaben, die dem Bedarf für Unterkunft und Heizung zuzuordnen sind; sie mindern die Aufwendungen für Unterkunft und Heizung nach dem Monat der Rückzahlung oder der Gutschrift. Rückzahlungen, die sich auf Kosten für Haushaltsenergie oder nicht anerkannte Aufwendungen für Unterkunft und Heizung beziehen, bleiben außer Betracht.",
+      "addLinks": [],
+      "reason": "Der Vorschlag verbessert den zeitlichen Bezug („nach dem Monat“) und ergänzt die Ausnahmen, verkürzt die zweite Ausnahme des § 22 Abs. 3 SGB II aber auf „Unterkunftskosten“ und lässt die Heizung weg.",
+      "fundstelle": "§ 22 Abs. 3 SGB II",
+      "fragment": "Rückzahlungen, die sich auf die Kosten für Haushaltsenergie oder nicht anerkannte Aufwendungen für Unterkunft und Heizung beziehen, bleiben außer Betracht.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2021-01-01 ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D07",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Bezeichnung und Definition grenzen den Sonderfall des § 74 Abs. 1 Satz 2 SGB II sauber vom allgemeinen verkürzten Bewilligungszeitraum nach § 41 Abs. 3 Satz 2 SGB II ab und entsprechen genau dem Gesetzeswortlaut.",
+      "fundstelle": "§ 74 Abs. 1 Satz 2 SGB II",
+      "fragment": "Der Bewilligungszeitraum ist abweichend von § 41 Absatz 3 Satz 1 auf längstens sechs Monate zu verkürzen.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D08",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag entfernt die unzutreffende Aussage zur Zusicherung von Arbeitslosengeld oder Grundsicherung und gibt § 81 Abs. 4 Satz 1 bis 3 SGB III genau wieder.",
+      "fundstelle": "§ 81 Abs. 4 Satz 1 SGB III",
+      "fragment": "Der Arbeitnehmerin oder dem Arbeitnehmer wird das Vorliegen der Voraussetzungen für eine Förderung bescheinigt (Bildungsgutschein).",
+      "confidence": "high",
+      "betterIdea": "Die Überschneidung der bestehenden Kanten § 81 Abs. 4 Satz 1 SGB III und § 81 Abs. 1, 4 SGB III prüfen."
+    },
+    {
+      "case": "R10-D09",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ordnet die Fiktionsbescheinigung zutreffend § 81 Abs. 5 AufenthG zu und grenzt die AZR-Übergangsregel des § 74 Abs. 3 Satz 1 SGB II zeitlich genau auf Ausstellungen zwischen 25.2.2022 und 31.5.2022 ein.",
+      "fundstelle": "§ 74 Abs. 3 Satz 1 SGB II",
+      "fragment": "mit der Maßgabe anzuwenden, dass anstelle der erkennungsdienstlichen Behandlung die Speicherung der Daten nach § 3 Absatz 1 des AZR-Gesetzes erfolgt ist.",
+      "confidence": "high",
+      "betterIdea": "Ergänzend könnte § 81 Abs. 5 AufenthG (Rechtsgrundlage der Bescheinigung selbst) geprüft und auf die behördliche Nachholpflicht bis 31.10.2022 (§ 74 Abs. 3 Satz 2 SGB II) hingewiesen werden."
+    },
+    {
+      "case": "R10-D10",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag trennt die SGB-II-Einkommensberechnung nach § 3 Abs. 2 und 4 GrusiGV klar vom steuerlichen Gewinn. § 3 Abs. 1 Satz 2 GrusiGV definiert jedoch die Betriebseinnahmen (eigener Begriff CONCEPT_BETRIEBSEINNAHMEN_EKS), nicht den Gewinn, und wird daher nicht verknüpft.",
+      "fundstelle": "§ 3 Abs. 2 Satz 1 GrusiGV",
+      "fragment": "von den Betriebseinnahmen die im Bewilligungszeitraum tatsächlich geleisteten notwendigen Ausgaben mit Ausnahme der nach § 11b des Zweiten Buches Sozialgesetzbuch abzusetzenden Beträge ohne Rücksicht auf steuerrechtliche Vorschriften abzusetzen",
+      "confidence": "high",
+      "betterIdea": "Für die Verteilung auf die Monate und den Abzug nach § 11b SGB II wäre § 3 Abs. 4 GrusiGV (oder § 3 GrusiGV insgesamt) passender als § 3 Abs. 1 Satz 2 GrusiGV."
+    },
+    {
+      "case": "R10-D11",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt das fehlende Aussageverweigerungsrecht bei Selbstbelastungsgefahr (§ 65 Abs. 3 SGB I) sowie erhebliche körperliche Eingriffe (§ 65 Abs. 2 Nr. 3 SGB I) und gibt alle drei Absätze des § 65 SGB I verständlich wieder.",
+      "fundstelle": "§ 65 Abs. 3 Satz 1 SGB I",
+      "fragment": "die Gefahr zuziehen würde, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden, können verweigert werden",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 ist im Gesetzestext nicht belegt (§ 65 SGB I ist wesentlich älter); in § 65 Abs. 2 Nr. 1 SGB I genügt zudem, dass ein Schaden nicht mit hoher Wahrscheinlichkeit ausgeschlossen werden kann."
+    },
+    {
+      "case": "R10-D12",
+      "decision": "fix",
+      "definition": "Plan, den die Agentur für Arbeit (das Jobcenter) im Einvernehmen mit dem kommunalen Träger unverzüglich nach der Potenzialanalyse gemeinsam mit der erwerbsfähigen leistungsberechtigten Person erstellen soll (§ 15 Abs. 2 SGB II). Er enthält ein persönliches Angebot der Beratung, Unterstützung oder Vermittlung und hält das Eingliederungsziel und die wesentlichen Schritte fest; die Person erhält ihn in Textform, und er soll spätestens alle sechs Monate gemeinsam aktualisiert und fortgeschrieben werden (§ 15 Abs. 3 SGB II). Erbringt die Person die Schritte nicht oder kommt kein Plan zustande, verpflichtet die Agentur für Arbeit sie seit dem 1. Juli 2026 durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen (§ 15a Abs. 2 und 3 SGB II).",
+      "addLinks": [],
+      "reason": "Der Satz „Die Person muss einen Kooperationsplan abschließen“ im Vorschlag steht nicht im Gesetz; außerdem ist § 15 Abs. 2 Satz 1 SGB II eine Soll-Vorschrift und die Verpflichtung per Verwaltungsakt nach § 15a SGB II gilt erst seit 1. Juli 2026. § 15a Abs. 2 Satz 1 SGB II regelt den eigenständigen Begriff VERPFLICHTUNG_VERWALTUNGSAKT_15A (nicht den Kooperationsplan selbst) und galt überdies nicht ab 2023-07-01.",
+      "fundstelle": "§ 15 Abs. 2 Satz 1 SGB II",
+      "fragment": "Die Agentur für Arbeit soll im Einvernehmen mit dem kommunalen Träger unverzüglich nach der Potenzialanalyse mit jeder erwerbsfähigen leistungsberechtigten Person unter Berücksichtigung der Feststellungen nach Absatz 1 gemeinsam einen Kooperationsplan erstellen.",
+      "confidence": "high",
+      "betterIdea": "§ 15a Abs. 2 Satz 1 SGB II gehört zu VERPFLICHTUNG_VERWALTUNGSAKT_15A (R10-D79) und gilt in dieser Fassung erst ab 2026-07-01."
+    },
+    {
+      "case": "R10-D13",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt zutreffend die Hauptberuflichkeit (§ 16c Abs. 1–3 SGB II), die Beschränkung von Abs. 2 auf bereits ausgeübte Tätigkeiten und die zweite Voraussetzung des Abs. 3 (dauerhafte Überwindung oder Verringerung der Hilfebedürftigkeit).",
+      "fundstelle": "§ 16c Abs. 3 Satz 1 SGB II",
+      "fragment": "wenn zu erwarten ist, dass die selbständige Tätigkeit wirtschaftlich tragfähig ist und die Hilfebedürftigkeit durch die selbständige Tätigkeit innerhalb eines angemessenen Zeitraums dauerhaft überwunden oder verringert wird",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D14",
+      "decision": "fix",
+      "definition": "Voraussetzung für Leistungen an erwerbsfähige Leistungsberechtigte (ab 15 Jahren, § 7 Abs. 1 SGB II): Sie müssen sich im näheren Bereich des zuständigen Jobcenters aufhalten und werktäglich dessen Mitteilungen und Aufforderungen zur Kenntnis nehmen können (§ 7b Abs. 1 SGB II). Für einen Aufenthalt außerhalb des näheren Bereichs ist grundsätzlich die Zustimmung des Jobcenters erforderlich, nicht jedoch bei Abwesenheiten aufgrund einer Erwerbstätigkeit (§ 7b Abs. 2 und 3 SGB II). Außerdem gilt als nicht erreichbar, wer trotz schriftlicher Rechtsfolgenbelehrung oder deren Kenntnis drei aufeinanderfolgenden Meldeaufforderungen ohne Darlegung und Nachweis eines wichtigen Grundes nicht nachkommt (§ 7b Abs. 4 SGB II).",
+      "addLinks": [
+        {
+          "fundstelle": "§ 7b Abs. 4 Satz 1 SGB II",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag verbessert die Definition deutlich, lässt aber die ausdrückliche Ausnahme des § 7b Abs. 2 Satz 3 SGB II aus (keine Zustimmung bei Abwesenheit wegen Erwerbstätigkeit). § 7b Abs. 4 Satz 1 SGB II regelt unmittelbar die gesetzliche Fiktion der Nichterreichbarkeit; da der Wortlaut jünger als 2023-08-08 sein kann, ist unspecified zu wählen.",
+      "fundstelle": "§ 7b Abs. 2 Satz 3 SGB II",
+      "fragment": "Für Abwesenheiten außerhalb des näheren Bereichs aufgrund der Ausübung einer Erwerbstätigkeit ist abweichend von Satz 1 keine Zustimmung des Jobcenters erforderlich.",
+      "confidence": "high",
+      "betterIdea": "Prüfen, ob § 7b Abs. 2 und 3 SGB II (oder § 7b SGB II insgesamt) ebenfalls verknüpft werden sollten; das Startdatum 2023-08-08 passt nicht zum später eingeführten Absatz 4."
+    },
+    {
+      "case": "R10-D15",
+      "decision": "fix",
+      "definition": "Erwerbsfähige Leistungsberechtigte, die sich ohne die erforderliche Zustimmung des Jobcenters außerhalb des näheren Bereichs aufhalten oder länger als genehmigt wegbleiben, sind nicht erreichbar und haben für diese Tage keinen Leistungsanspruch (§ 7b Abs. 1 bis 3 SGB II). Für bereits gezahlte Leistungen kommen die Aufhebung der Bewilligung und die Erstattung nach dem SGB X in Verbindung mit § 40 SGB II in Betracht. Das ist keine Leistungsminderung nach §§ 31 ff. SGB II. Davon zu unterscheiden ist § 7b Abs. 4 SGB II: Wer drei aufeinanderfolgende Meldeaufforderungen trotz schriftlicher Belehrung oder Kenntnis ohne nachgewiesenen wichtigen Grund versäumt, gilt als nicht erreichbar; der Leistungsanspruch entfällt ab dem auf die Feststellung folgenden Kalendermonat (im ersten Monat werden jedoch zunächst noch Leistungen ohne Regelbedarf erbracht).",
+      "addLinks": [],
+      "reason": "Der Vorschlag verkürzt § 7b Abs. 4 SGB II ungenau („entfällt dann ab dem Folgemonat“ statt ab dem auf die Feststellung folgenden Kalendermonat, und ohne den einmonatigen Fortbestand der Leistungen ohne Regelbedarf nach Satz 4). Weder der allgemeine Verfahrensverweis § 40 Abs. 1 Satz 1 SGB II noch die lediglich abgegrenzte Norm § 7b Abs. 4 Satz 2 SGB II regeln den Anspruchsausschluss bei ungenehmigter Abwesenheit.",
+      "fundstelle": "§ 7b Abs. 4 Satz 4 SGB II",
+      "fragment": "erhalten erwerbsfähige Leistungsberechtigte ab dem in Satz 2 genannten Zeitpunkt für einen Kalendermonat Grundsicherungsgeld mit Ausnahme von Leistungen zur Deckung des Regelbedarfs",
+      "confidence": "high",
+      "betterIdea": "Neben § 7b Abs. 2 SGB II wäre § 7b Abs. 3 SGB II (Abwesenheit ohne wichtigen Grund) eine passendere ergänzende Norm."
+    },
+    {
+      "case": "R10-D16",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 7b Abs. 4 Satz 2 SGB II",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag behebt den Tippfehler („Meletermin“), entfernt das nicht gesetzliche „Erst- oder Folgegespräch“ und bildet § 32, § 7b Abs. 4 sowie die Übergangsregel für Versäumnisse vor dem 1. Juli 2026 korrekt ab. § 7b Abs. 4 Satz 2 SGB II knüpft unmittelbar an die Feststellung des dritten versäumten Meldetermins an; weil dieser Absatz jünger als 2023-07-01 ist, ist unspecified richtig.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-07-01 ist nicht belegt; zudem wäre § 31b Abs. 1 Satz 1 SGB II (über § 32 Abs. 2 Satz 1 SGB II) für den feststellenden Verwaltungsakt einschlägig."
+    },
+    {
+      "case": "R10-D17",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag entspricht wörtlich § 67 Satz 1 SGB I, ergänzt die bisher fehlende Voraussetzung, dass die Leistungsvoraussetzungen vorliegen müssen, und streicht das ungesetzliche „vollständig“.",
+      "fundstelle": "§ 67 Satz 1 SGB I",
+      "fragment": "Wird die Mitwirkung nachgeholt und liegen die Leistungsvoraussetzungen vor, kann der Leistungsträger Sozialleistungen, die er nach § 66 versagt oder entzogen hat, nachträglich ganz oder teilweise erbringen.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 des Begriffs und der Kante zu § 67 SGB I ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D18",
+      "decision": "fix",
+      "definition": "Mitwirkungspflicht (Soll-Vorschrift): Wer Sozialleistungen beantragt oder erhält, soll auf Verlangen des zuständigen Leistungsträgers zur mündlichen Erörterung des Antrags oder zur Vornahme anderer für die Entscheidung über die Leistung notwendiger Maßnahmen persönlich erscheinen (§ 61 SGB I). Im SGB II gilt daneben die allgemeine Meldepflicht nach § 59 SGB II in Verbindung mit § 309 SGB III.",
+      "addLinks": [],
+      "reason": "§ 61 Satz 1 SGB I ist ausdrücklich als Soll-Vorschrift für Antragsteller und Leistungsbezieher gefasst, was das schlichte „Pflicht“ im Vorschlag verwischt. § 59 Satz 1 SGB II regelt die eigenständige allgemeine Meldepflicht (nicht das persönliche Erscheinen nach § 61 SGB I) und wird daher nicht verknüpft.",
+      "fundstelle": "§ 61 Satz 1 SGB I",
+      "fragment": "Wer Sozialleistungen beantragt oder erhält, soll auf Verlangen des zuständigen Leistungsträgers zur mündlichen Erörterung des Antrags oder zur Vornahme anderer für die Entscheidung über die Leistung notwendiger Maßnahmen persönlich erscheinen.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D19",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag streicht die in § 15 Abs. 1 SGB II nicht genannten „Rehabilitationsbedarfe“, gibt alle gesetzlichen Feststellungsinhalte genau wieder und ordnet die Potenzialanalyse richtig als Grundlage des Kooperationsplans ein.",
+      "fundstelle": "§ 15 Abs. 1 Satz 1 SGB II",
+      "fragment": "Die Agentur für Arbeit soll unverzüglich zusammen mit jeder erwerbsfähigen leistungsberechtigten Person die für die Eingliederung in Ausbildung oder Arbeit erforderlichen persönlichen Merkmale, die beruflichen Fähigkeiten und die Eignung feststellen",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D20",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ersetzt das unzutreffende Beispiel „SGB II-Bezieher“ durch den genauen Personenkreis aus § 39 Abs. 3 Nr. 3 AufenthG und benennt den Vorbehalt der Beschäftigungsverordnung bzw. eines Gesetzes.",
+      "fundstelle": "§ 39 Abs. 3 Satz 1 AufenthG",
+      "fragment": "deutsche Arbeitnehmer sowie Ausländer, die diesen hinsichtlich der Arbeitsaufnahme rechtlich gleichgestellt sind, oder andere Ausländer, die nach dem Recht der Europäischen Union einen Anspruch auf vorrangigen Zugang zum Arbeitsmarkt haben, nicht zur Verfügung stehen (Vorrangprüfung)",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2024-02-01 ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D21",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 7 Abs. 1 Satz 2 Nr. 3 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2022-06-01"
+          }
+        },
+        {
+          "fundstelle": "§ 1 Abs. 3 Satz 1 AsylbLG",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2022-06-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag erklärt den Rechtskreiswechsel klar aus dem Zusammenspiel von SGB-II-Ausschluss (§ 7 Abs. 1 Satz 2 Nr. 3 SGB II) und Ende der AsylbLG-Berechtigung (§ 1 Abs. 3 Satz 1 AsylbLG) und ordnet die Ukraine-Sonderregel richtig ein. Beide angebotenen Normen regeln unmittelbar diesen Übergang und ergänzen das auf 2022 befristete § 74 Abs. 5 SGB II.",
+      "fundstelle": "§ 7 Abs. 1 Satz 2 Nr. 3 SGB II",
+      "fragment": "Leistungsberechtigte nach § 1 des Asylbewerberleistungsgesetzes",
+      "confidence": "high",
+      "betterIdea": "Das Konzept-Startdatum 2022-06-01 gilt nur für die Ukraine-Sonderregelung (§ 74 SGB II), nicht für den allgemeinen Rechtskreiswechsel AsylbLG zu SGB II."
+    },
+    {
+      "case": "R10-D22",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 36a Abs. 1 Satz 1 SGB IV",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        },
+        {
+          "fundstelle": "§ 36a Abs. 2 Satz 2 SGB IV",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        },
+        {
+          "fundstelle": "§ 85 Abs. 2 Satz 3 SGG",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag korrigiert den Fehler „Selbstverwaltungsorgan“ zutreffend zu „besonderer Ausschuss“ nach § 36a SGB IV und gibt die Besetzungsregel des Abs. 2 Satz 2 genau wieder. Alle drei angebotenen Normen regeln Einrichtung, Besetzung und Stellung des Ausschusses im Vorverfahren unmittelbar.",
+      "fundstelle": "§ 36a Abs. 2 Satz 2 SGB IV",
+      "fragment": "Zu Mitgliedern der besonderen Ausschüsse können nur Personen bestellt werden, die die Voraussetzungen der Wählbarkeit als Organmitglied erfüllen",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D23",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag streicht das nicht im Gesetz stehende Kriterium „keine neuen Tatsachen“, bildet den Maßstab des § 44 Abs. 1 Satz 1 SGB X genau ab und nennt die SGB-II-Vierjahresfrist (§ 40 Abs. 1 Satz 2 Nr. 1 SGB II).",
+      "fundstelle": "§ 44 Abs. 1 Satz 1 SGB X",
+      "fragment": "bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist",
+      "confidence": "high",
+      "betterIdea": "Startdatum 2018-12-20 ist im Gesetz nicht belegt; Zusammenführung mit dem nahen Doppel DECISION_UEBERPRUEFUNGSABLEHNUNG (R10-D53) prüfen."
+    },
+    {
+      "case": "R10-D24",
+      "decision": "keep",
+      "addLinks": [],
+      "reason": "Der Vorschlag wechselt den Begriff von der „selbständigen oder freiberuflichen Tätigkeit“ zum „Einkommen aus selbständiger Arbeit“ und beschreibt damit einen anderen Gegenstand, was auch den Nachbarbeziehungen (Einstiegsgeld, § 16c SGB II) widerspricht. § 3 Abs. 1 Satz 1 und 2 GrusiGV regeln Einkommen bzw. Betriebseinnahmen, nicht die Tätigkeit selbst.",
+      "fundstelle": "§ 3 Abs. 1 Satz 1 GrusiGV",
+      "fragment": "Bei der Berechnung des Einkommens aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft ist von den Betriebseinnahmen auszugehen.",
+      "confidence": "high",
+      "betterIdea": "Die bestehende Definition sollte begrifflich bei der Tätigkeit bleiben, könnte aber künftig um Gewerbebetrieb ergänzt und so gefasst werden, dass die Anlage EKS als Verwaltungspraxis (§ 60 Abs. 2 SGB I) und nicht als Begriffsmerkmal erscheint."
+    },
+    {
+      "case": "R10-D25",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Die neue Bezeichnung und Definition trennen die Anhörung (§ 24 SGB X, § 31a Abs. 2 SGB II) sauber von der Mitwirkungsaufforderung (§ 66 Abs. 3 SGB I) und geben die Soll-Regel zur persönlichen Anhörung zutreffend wieder.",
+      "fundstelle": "§ 31a Abs. 2 Satz 1 SGB II",
+      "fragment": "Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.",
+      "confidence": "high",
+      "betterIdea": "Ja, mit der neuen Bezeichnung ist der Begriff weitgehend ein Doppel zu ANHOERUNG_MINDERUNG („Anhörung zum Eintritt einer Leistungsminderung“); beide Begriffe sollten zusammengeführt oder klar gegeneinander abgegrenzt werden."
+    },
+    {
+      "case": "R10-D26",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt die bislang fehlende Altersgrenze von 63 Jahren (§ 12a Satz 2 Nr. 1 SGB II) sowie die Aussetzung der Pflicht vom 1. Januar 2023 bis 31. Dezember 2026 (§ 12a Satz 3 SGB II) und ist vollständig zutreffend.",
+      "fundstelle": "§ 12a Satz 3 SGB II",
+      "fragment": "Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D27",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag streicht die im Gesetz nicht enthaltene Zwei-Wochen-Frist und bildet die Rechtsfolge des § 5 Abs. 3 Satz 1 SGB II („kann das Jobcenter ihn selbst stellen“) klar und genau ab.",
+      "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D28",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 65 Abs. 1 Satz 1 SGB II",
+          "applicability": {
+            "mode": "bounded",
+            "from": "2023-01-01",
+            "until": "2026-12-31"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag trennt präzise zwischen dem Wegfall der Pflicht der Leistungsberechtigten (§ 12a Satz 3 SGB II) und dem Antragsverbot für vor 2023 ergangene Aufforderungen (§ 65 Abs. 1 Satz 1 SGB II). § 65 Abs. 1 Satz 1 SGB II regelt unmittelbar den zweiten Teil des Begriffs und fügt gegenüber § 12a Satz 3 SGB II eigenständige Information hinzu.",
+      "fundstelle": "§ 65 Abs. 1 Satz 1 SGB II",
+      "fragment": "ist die Stellung eines entsprechenden Antrages durch die Träger nach diesem Buch nach dem 31. Dezember 2022 unzulässig.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D29",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 11 Abs. 2 Satz 1 SGB II",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        },
+        {
+          "fundstelle": "§ 11 Abs. 3 Satz 1 SGB II",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag streicht die überholte Verschiebung in den Folgemonat und gibt das Zuflussprinzip (§ 11 Abs. 2 Satz 1 SGB II) sowie die Sechsmonatsverteilung nur für Nachzahlungen (§ 11 Abs. 3 Satz 1 SGB II) genau wieder. Beide Normen regeln die Berücksichtigung einmaliger Einnahmen unmittelbar.",
+      "fundstelle": "§ 11 Abs. 3 Satz 1 SGB II",
+      "fragment": "Würde der Leistungsanspruch durch die Berücksichtigung einer als Nachzahlung zufließenden Einnahme, die nicht für den Monat des Zuflusses erbracht wird, in diesem Monat entfallen, so ist diese Einnahme auf einen Zeitraum von sechs Monaten gleichmäßig aufzuteilen",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D30",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag gibt § 22 Abs. 1 Satz 1, Abs. 1a und die Karenzzeitabgrenzung zutreffend wieder. § 22 Abs. 1a Satz 2 SGB II regelt jedoch das Informationsschreiben (eigener Begriff CONCEPT_SGB2_KD_INFO_LETTER), nicht unmittelbar den Maßstab der Angemessenheit.",
+      "fundstelle": "§ 22 Abs. 1a Satz 1 SGB II",
+      "fragment": "Die Angemessenheit der Aufwendungen für Unterkunft und Heizung wird für den Bewilligungszeitraum geprüft.",
+      "confidence": "high",
+      "betterIdea": "Statt § 22 Abs. 1a Satz 2 SGB II passt § 22 Abs. 1a Satz 1 SGB II (oder § 22 Abs. 1a SGB II) besser zu diesem Begriff."
+    },
+    {
+      "case": "R10-D31",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ersetzt das nicht gesetzliche „Zweckentfremdung“ durch den Wortlaut des § 22 Abs. 7 Satz 2 SGB II, unterscheidet Antrags- und Soll-Fall sauber und nutzt den geltenden Begriff Grundsicherungsgeld.",
+      "fundstelle": "§ 22 Abs. 7 Satz 2 SGB II",
+      "fragment": "Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 ist im Gesetzestext nicht belegt (und die Bezeichnung „Grundsicherungsgeld“ gilt seit 1. Juli 2026)."
+    },
+    {
+      "case": "R10-D32",
+      "decision": "fix",
+      "definition": "Zeitraum von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach dem SGB II bezogen werden (§ 22 Abs. 1 Satz 2 SGB II). In dieser Zeit werden die Bedarfe für die Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt, grundsätzlich jedoch nicht, soweit sie mehr als das Eineinhalbfache der abstrakt angemessenen Aufwendungen betragen (Ausnahmen im Einzelfall bei Unabweisbarkeit oder in Bedarfsgemeinschaften mit Kindern, § 22 Abs. 1 Satz 6 und 7 SGB II). Für die Heizung gilt die Karenzzeit nicht.",
+      "addLinks": [],
+      "reason": "Der Vorschlag benennt richtig die 1,5-fach-Obergrenze und die Ausnahme für Heizkosten, stellt die Obergrenze des § 22 Abs. 1 Satz 6 SGB II aber absolut dar und übergeht die Einzelfallausnahme des § 22 Abs. 1 Satz 7 SGB II.",
+      "fundstelle": "§ 22 Abs. 1 Satz 7 SGB II",
+      "fragment": "In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen.",
+      "confidence": "high",
+      "betterIdea": "Auch § 22 Abs. 1 Satz 8 SGB II schließt die Karenzzeit bei Überschreitung einer Quadratmeter-Obergrenze oder der zulässigen Miethöhe (§§ 556d–556g BGB) aus; zudem galt Satz 6 noch nicht ab 2023-01-01."
+    },
+    {
+      "case": "R10-D33",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Neue Bezeichnung und Definition folgen eng § 22 Abs. 1a Satz 2 SGB II, schließen Heizaufwendungen ein und verzichten auf die im Wortlaut nicht enthaltene Einordnung als „kein Verwaltungsakt“. § 22 Abs. 1a Satz 1 SGB II regelt die Angemessenheitsprüfung selbst (CONCEPT_SGB2_KDU_ANGEMESSENHEIT), nicht die Mitteilung.",
+      "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+      "fragment": "Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D34",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag korrigiert die falsche Einschränkung auf den Erstauszug aus dem Elternhaus und gibt die Zusicherungspflicht und ihre Gründe nach § 22 Abs. 5 Satz 1 und 2 SGB II zutreffend wieder.",
+      "fundstelle": "§ 22 Abs. 5 Satz 1 SGB II",
+      "fragment": "Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat.",
+      "confidence": "high",
+      "betterIdea": "Startdatum 2023-01-01 ist nicht belegt; Zusammenführung mit dem Doppel CONCEPT_U25_SONDERREGELUNG (R10-D41) prüfen; zudem erlaubt § 22 Abs. 5 Satz 3 SGB II das Absehen von der Zusicherung bei Unzumutbarkeit aus wichtigem Grund."
+    },
+    {
+      "case": "R10-D35",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag aktualisiert den Text auf das Grundsicherungsgeld und die seit 1. Juli 2026 geltenden Rechtsfolgen (30 Prozent bei Pflichtverletzung und wiederholtem Meldeversäumnis, Entfall des Regelbedarfs nach § 31a Abs. 7, Schutz der Unterkunfts- und Heizkosten nach Abs. 4 Satz 2).",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.",
+      "confidence": "high",
+      "betterIdea": "Starkes Doppel zu LEISTUNGSMINDERUNG_SGB_II (R10-D64); zudem könnten „unmittelbar möglich“ (§ 31a Abs. 7 Satz 2 SGB II) und die Übergangsregel des § 65a Abs. 2 SGB II für Verstöße vor dem 1. Juli 2026 ergänzt werden."
+    },
+    {
+      "case": "R10-D36",
+      "decision": "fix",
+      "definition": "Ermessensentscheidung des Leistungsträgers, Sozialleistungen bis zur Nachholung der Mitwirkung ganz oder teilweise zu versagen oder zu entziehen, wenn Mitwirkungspflichten nicht erfüllt werden, dadurch die Aufklärung des Sachverhalts erheblich erschwert wird und die Voraussetzungen der Leistung nicht nachgewiesen sind (§ 66 Abs. 1 SGB I); vorher muss schriftlich auf diese Folge hingewiesen und eine angemessene Frist gesetzt worden sein (§ 66 Abs. 3 SGB I).",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt richtig erhebliche Erschwerung, schriftlichen Hinweis und angemessene Frist, lässt aber anders als R10-D42 die zentrale gesetzliche Einschränkung aus § 66 Abs. 1 Satz 1 SGB I weg, dass die Voraussetzungen der Leistung nicht nachgewiesen sein dürfen.",
+      "fundstelle": "§ 66 Abs. 1 Satz 1 SGB I",
+      "fragment": "kann der Leistungsträger ohne weitere Ermittlungen die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen, soweit die Voraussetzungen der Leistung nicht nachgewiesen sind.",
+      "confidence": "high",
+      "betterIdea": "Starke Überschneidung mit CONCEPT_VERSAGUNG_ENTZIEHUNG (R10-D42), decision.versagung__ROW_270 (R10-D87) und DEC_REFUSAL_SGBI_66; Zusammenführung oder klare Abgrenzung prüfen."
+    },
+    {
+      "case": "R10-D37",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Bezeichnung und Definition beseitigen die unzutreffende Herleitung einer Prozessstandschaft aus § 75 SGG und treffen genau § 5 Abs. 3 Satz 1 SGB II i. V. m. § 12 Abs. 1 Nr. 1 SGB X. § 5 Abs. 3 Satz 1 SGB II ist die zentrale Sachnorm des Begriffs; weil der heutige Wortlaut („Leistungsberechtigte“, „trotz Aufforderung“) jünger als 2005-01-01 ist, ist unspecified zutreffend.",
+      "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D38",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag gibt § 46 Abs. 1 Satz 1 SGB I wortgetreu wieder, streicht die nicht im Gesetz stehenden Zusätze („voll geschäftsfähig“, „künftige oder noch nicht ausgezahlte“) und ergänzt die jederzeitige Widerrufbarkeit für die Zukunft.",
+      "fundstelle": "§ 46 Abs. 1 Satz 1 SGB I",
+      "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden; der Verzicht kann jederzeit mit Wirkung für die Zukunft widerrufen werden.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 des Begriffs und der Kante zu § 46 SGB I ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D39",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag entspricht genau § 46 Abs. 2 Satz 1 SGB I, streicht das ungesetzliche „unzulässig“ und stellt die Reichweite („soweit“) richtig dar.",
+      "fundstelle": "§ 46 Abs. 2 Satz 1 SGB I",
+      "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet oder Rechtsvorschriften umgangen werden.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D40",
+      "decision": "fix",
+      "definition": "Vorläufige Entscheidung über Geld- und Sachleistungen nach § 41a Abs. 1 SGB II, wenn zur Feststellung der Anspruchsvoraussetzungen voraussichtlich längere Zeit erforderlich ist und sie mit hinreichender Wahrscheinlichkeit vorliegen, oder wenn ein Anspruch dem Grunde nach besteht und zur Feststellung der Höhe voraussichtlich längere Zeit erforderlich ist (z. B. bei schwankendem Einkommen). Nach Ablauf des Bewilligungszeitraums wird abschließend entschieden, wenn die vorläufige Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person dies beantragt (§ 41a Abs. 3 Satz 1 SGB II).",
+      "addLinks": [],
+      "reason": "Der Vorschlag lässt die Voraussetzungen der hinreichenden Wahrscheinlichkeit bzw. des Anspruchs dem Grunde nach (§ 41a Abs. 1 Satz 1 SGB II) aus und behauptet zu absolut, es werde stets abschließend entschieden (entgegen § 41a Abs. 3 Satz 1 und Abs. 5 Satz 1 SGB II). § 41a Abs. 3 Satz 1 SGB II regelt die abschließende Entscheidung (eigene Begriffe), nicht die vorläufige Bewilligung.",
+      "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt.",
+      "confidence": "high",
+      "betterIdea": "Starke Überschneidung mit DECISION_TEMPORARY_SGB2_41A (R10-D52); statt § 41a Abs. 3 Satz 1 SGB II passt § 41a Abs. 2 Satz 1 SGB II besser zur vorläufigen Bewilligung."
+    },
+    {
+      "case": "R10-D41",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag berichtigt die zu enge Beschränkung auf den Erstbezug einer eigenen Unterkunft und gibt die Zusicherungspflicht sowie die Ausnahmen nach § 22 Abs. 5 SGB II zutreffend wieder.",
+      "fundstelle": "§ 22 Abs. 5 Satz 1 SGB II",
+      "fragment": "werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat",
+      "confidence": "high",
+      "betterIdea": "Startdatum 2021-01-01 ist im Gesetzestext nicht belegt; Zusammenführung mit CONCEPT_SGB2_KD_MOVE_U25 (R10-D34) prüfen; im Gesetz heißt es weiter „Vertrages über die Unterkunft“ statt „Mietvertrags“."
+    },
+    {
+      "case": "R10-D42",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt vollständig die fehlenden gesetzlichen Voraussetzungen des § 66 Abs. 1 Satz 1 und Abs. 3 Satz 1 SGB I (nicht nachgewiesene Anspruchsvoraussetzungen, schriftlicher Hinweis, angemessene Frist) und behebt die sprachliche Unschärfe.",
+      "fundstelle": "§ 66 Abs. 3 Satz 1 SGB I",
+      "fragment": "nachdem der Leistungsberechtigte auf diese Folge schriftlich hingewiesen worden ist und seiner Mitwirkungspflicht nicht innerhalb einer ihm gesetzten angemessenen Frist nachgekommen ist.",
+      "confidence": "high",
+      "betterIdea": "Startdatum 2023-01-01 des Begriffs und der Kante zu § 66 Abs. 1, 3 SGB I ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D43",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 60 Abs. 2 SGB I",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag bereinigt die Definition um nicht im Gesetz stehende Aussagen zu Pflichten und Rechtsfolgen und bildet § 60 Abs. 2 SGB I korrekt ab. Damit regelt § 60 Abs. 2 SGB I den Begriff unmittelbar; da Satz 2 (elektronische Formulare) jünger als 2023-01-01 ist, ist unspecified zu wählen.",
+      "fundstelle": "§ 60 Abs. 2 SGB I",
+      "fragment": "Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 des Begriffs ist im Gesetzestext nicht belegt; § 60 Abs. 2 Satz 2 SGB I regelt zudem den Vorrang elektronischer Formulare."
+    },
+    {
+      "case": "R10-D44",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 41a Abs. 7 Satz 1 SGB II",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        },
+        {
+          "fundstelle": "§ 41a Abs. 7 Satz 2 SGB II",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Bezeichnung und Definition beseitigen die Vermischung mit der Zusicherung (§ 34 SGB X) und geben die Kann-Entscheidung des § 41a Abs. 7 SGB II sowie die Begründungspflicht über Satz 2 i. V. m. Abs. 2 Satz 1 genau wieder. Beide Sätze regeln diesen Begriff unmittelbar.",
+      "fundstelle": "§ 41a Abs. 7 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen kann vorläufig entschieden werden, wenn 1. die Vereinbarkeit einer Vorschrift dieses Buches, von der die Entscheidung über den Antrag abhängt, mit höherrangigem Recht Gegenstand eines Verfahrens bei dem Bundesverfassungsgericht oder dem Gerichtshof der Europäischen Union ist",
+      "confidence": "high",
+      "betterIdea": "Die bestehende Kante zu § 328 SGB III sollte geprüft bzw. entfernt werden, da der Begriff nun klar auf § 41a Abs. 7 SGB II bezogen ist (alternativ könnten Satz 1 und 2 zu § 41a Abs. 7 SGB II zusammengefasst werden)."
+    },
+    {
+      "case": "R10-D45",
+      "decision": "fix",
+      "label": "Unverkürzte Dauer einer Vollzeit-Weiterbildung zum Berufsabschluss",
+      "definition": "Die Dauer einer Vollzeit-Weiterbildung zum Abschluss in einem allgemein anerkannten Ausbildungsberuf ist im Rahmen der Maßnahmezulassung angemessen, wenn sie gegenüber einer entsprechenden Berufsausbildung um mindestens ein Drittel verkürzt ist (zum Beispiel zwei statt drei Jahre). Sie ist auch unverkürzt angemessen, wenn die Maßnahme auf Personen ausgerichtet ist, bei denen wegen ihrer Eignung oder persönlichen Verhältnisse nur so eine erfolgreiche Teilnahme erwartet werden kann, oder wenn sie aufgrund bundes- oder landesrechtlicher Regelungen nicht um mindestens ein Drittel verkürzt werden kann (§ 180 Abs. 4 SGB III).",
+      "addLinks": [],
+      "reason": "Der Vorschlag verallgemeinert „drei statt zwei Jahre“ richtig auf die unverkürzte Dauer, gibt § 180 Abs. 4 Satz 2 SGB III aber ungenau wieder („keine Verkürzung erlaubt“ statt „nicht um mindestens ein Drittel verkürzt werden kann“) und verwendet in der Bezeichnung das im Gesetz nicht genannte Wort „Umschulung“.",
+      "fundstelle": "§ 180 Abs. 4 Satz 2 SGB III",
+      "fragment": "wenn sie auf Grund bundes- oder landesrechtlichen Regelungen nicht um mindestens ein Drittel verkürzt werden kann.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 ist im geladenen Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D46",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 87a Abs. 3 Satz 1 SGB III",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag nennt zutreffend die Voraussetzungen nach § 87a Abs. 1 bis 3 SGB III (Arbeitslosigkeit bzw. SGB-II-Bezug auch im Arbeitsverhältnis, mindestens zweijährige Ausbildungsdauer). § 87a Abs. 3 Satz 1 SGB III regelt die Erweiterung für erwerbsfähige Leistungsberechtigte nach dem SGB II unmittelbar; da 2023-01-01 nicht stimmt und das genaue Inkrafttreten von Abs. 3 nicht im Text steht, ist unspecified zu wählen.",
+      "fundstelle": "§ 87a Abs. 2 Satz 1 SGB III",
+      "fragment": "Arbeitslose Arbeitnehmerinnen und Arbeitnehmer erhalten bei Teilnahme an einer Weiterbildung nach Absatz 1 zusätzlich einen monatlichen Zuschuss in Höhe von 150 Euro (Weiterbildungsgeld).",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum des Begriffs sollte nicht 2023-01-01 sein, sondern erst 2023-07-01 (vgl. § 456 Abs. 1 SGB III)."
+    },
+    {
+      "case": "R10-D47",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag korrigiert den Tippfehler („Verpflgung“) und ordnet die Kostenarten genau entsprechend §§ 83 Abs. 1 und 84 Abs. 1 SGB III zu (sozialpädagogische Begleitung als Teil der Lehrgangskosten).",
+      "fundstelle": "§ 83 Abs. 1 Satz 1 SGB III",
+      "fragment": "Weiterbildungskosten sind die durch die Weiterbildung unmittelbar entstehenden 1. Lehrgangskosten und Kosten für die Eignungsfeststellung, 2. Fahrkosten, 3. Kosten für auswärtige Unterbringung und Verpflegung, 4. Kosten für die Betreuung von Kindern.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D48",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 81 Abs. 1a Satz 1 SGB III",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag gibt beide gesetzlichen Fallgruppen der Notwendigkeit aus § 81 Abs. 1 Satz 1 Nr. 1 und Abs. 1a Satz 1 SGB III genau wieder. § 81 Abs. 1a Satz 1 SGB III regelt die zweite Fallgruppe unmittelbar und ergänzt die bestehende Kante zu Abs. 1 Satz 1.",
+      "fundstelle": "§ 81 Abs. 1a Satz 1 SGB III",
+      "fragment": "Anerkannt wird die Notwendigkeit der Weiterbildung bei arbeitslosen Arbeitnehmerinnen und Arbeitnehmern auch, wenn durch den Erwerb erweiterter beruflicher Kompetenzen die individuelle Beschäftigungsfähigkeit verbessert wird",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D49",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Bezeichnung und Definition passen zum gesetzlichen Oberbegriff „Absetzbeträge“ in § 11b SGB II, statt alle Absetzungen irreführend als erwerbsbezogene Werbungskosten darzustellen, und verwenden die geltende Bezeichnung Grundsicherungsgeld.",
+      "fundstelle": "§ 11b Abs. 1 Satz 1 SGB II",
+      "fragment": "5. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben, 6. für Erwerbstätige ferner ein Betrag nach Absatz 3, 7. Aufwendungen zur Erfüllung gesetzlicher Unterhaltsverpflichtungen",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D50",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag korrigiert die falsche Beschränkung auf § 24 AufenthG auf alle von § 12a Abs. 1 AufenthG erfassten Schutzberechtigten und nennt richtig die SGB-II-Zuständigkeitsfolge. § 36 Abs. 2 Satz 1 SGB II regelt jedoch die örtliche Zuständigkeit im SGB II und nicht die Wohnsitzregelung selbst, weshalb er nicht verknüpft wird.",
+      "fundstelle": "§ 12a Abs. 1 Satz 1 AufenthG",
+      "fragment": "verpflichtet, für den Zeitraum von drei Jahren ab Anerkennung oder Erteilung der Aufenthaltserlaubnis in dem Land seinen gewöhnlichen Aufenthalt (Wohnsitz) zu nehmen",
+      "confidence": "high",
+      "betterIdea": "Statt § 36 Abs. 2 Satz 1 SGB II würden § 12a Abs. 2 und 3 AufenthG (oder § 12a AufenthG insgesamt) die Ortsauflage unmittelbar abbilden; zudem ist das Startdatum 2022-06-01 für die allgemeine Wohnsitzregelung nicht zutreffend (§ 12a Abs. 7 AufenthG nennt den 1.1.2016)."
+    },
+    {
+      "case": "R10-D51",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 65 Abs. 1 Satz 1 SGB X",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag ordnet § 2 Abs. 1 VwZG (einschließlich elektronischer Dokumente), § 65 SGB X und § 37 Abs. 5 SGB X richtig zu. § 65 Abs. 1 Satz 1 SGB X regelt unmittelbar die Geltung der §§ 2 bis 10 VwZG im Sozialverwaltungsrecht und ergänzt § 2 Abs. 1 VwZG.",
+      "fundstelle": "§ 65 Abs. 1 Satz 1 SGB X",
+      "fragment": "Soweit Zustellungen durch Behörden des Bundes, der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts vorgeschrieben sind, gelten die §§ 2 bis 10 des Verwaltungszustellungsgesetzes.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D52",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 41a Abs. 2 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag ergänzt die fehlenden Voraussetzungen des § 41a Abs. 1 Satz 1 SGB II (hinreichende Wahrscheinlichkeit bzw. Anspruch dem Grunde nach) sowie die Pflicht zur Angabe des Vorläufigkeitsgrundes (§ 41a Abs. 2 Satz 1 SGB II). § 41a Abs. 2 Satz 1 SGB II regelt unmittelbar eine zwingende Inhaltsvorgabe der vorläufigen Entscheidung.",
+      "fundstelle": "§ 41a Abs. 1 Satz 1 SGB II",
+      "fragment": "die Voraussetzungen für den Anspruch mit hinreichender Wahrscheinlichkeit vorliegen oder 2. ein Anspruch auf Geld- und Sachleistungen dem Grunde nach besteht",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2026-07-01 ist im Gesetzestext nicht belegt (§ 41a SGB II gilt schon länger); zudem starke Überschneidung mit CONCEPT_SGB2_VORLAUFIGE_LEISTUNG (R10-D40)."
+    },
+    {
+      "case": "R10-D53",
+      "decision": "fix",
+      "definition": "Verwaltungsakt einer Behörde (z. B. des Jobcenters), mit dem ein Antrag auf Überprüfung und Rücknahme eines nicht begünstigenden Bescheides nach § 44 SGB X abgelehnt wird.",
+      "addLinks": [],
+      "reason": "Der Vorschlag beseitigt richtig die veraltete Bezeichnung „ARGE“, verengt den allein mit § 44 SGB X verknüpften Begriff aber ohne Grund auf Bescheide des Jobcenters und auf „unanfechtbare, belastende“ statt „nicht begünstigende“ Verwaltungsakte.",
+      "fundstelle": "§ 44 Abs. 1 Satz 1 SGB X",
+      "fragment": "ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen.",
+      "confidence": "high",
+      "betterIdea": "Starkes Doppel zu CONCEPT_RUECKNAHME_ABLEHNUNG_SGB_X_44 (R10-D23); Zusammenführung prüfen."
+    },
+    {
+      "case": "R10-D54",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        },
+        {
+          "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag klärt das Zusammenspiel von regulärer Bewilligung (§ 41 Abs. 3 Satz 1 SGB II), abschließender Festsetzung (§ 41a Abs. 3 Satz 1 SGB II) und Rücknahmebeschränkungen nach dem SGB X. Beide SGB-II-Normen regeln den Begriff unmittelbar; § 45 Abs. 1 Satz 1 SGB X betrifft dagegen allgemein die Rücknahme begünstigender Verwaltungsakte und dient nur der Erläuterung.",
+      "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+      "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden (Bewilligungszeitraum).",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D55",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 85 Abs. 3 Satz 1 SGG",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag stellt richtig, dass ein Widerspruchsbescheid nur ergeht, soweit dem Widerspruch nicht abgeholfen wird (§ 85 Abs. 2 Satz 1 SGG), und nennt die Form- und Zuständigkeitsregeln zutreffend. § 85 Abs. 3 Satz 1 SGG regelt Form, Begründung und Bekanntgabe des Widerspruchsbescheids unmittelbar und ergänzt Abs. 2.",
+      "fundstelle": "§ 85 Abs. 3 Satz 1 SGG",
+      "fragment": "Der Widerspruchsbescheid ist schriftlich zu erlassen, zu begründen und den Beteiligten bekanntzugeben.",
+      "confidence": "high",
+      "betterIdea": "Auch § 85 Abs. 3 Satz 3 SGG (Klagebelehrung) bzw. § 85 Abs. 3 SGG insgesamt wäre einschlägig."
+    },
+    {
+      "case": "R10-D56",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        },
+        {
+          "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag passt genau zur Geltung ab 1. Juli 2026 (Grundsicherungsgeld, feste 30 Prozent nach § 31a Abs. 1 Satz 1, Entfall des Regelbedarfs bei Arbeitsverweigerung nach § 31a Abs. 7 SGB II). Beide angebotenen Normen regeln die Minderungshöhe unmittelbar ab 2026-07-01 (§ 65a Abs. 2 SGB II) und ergänzen § 31b Abs. 1 Satz 1 SGB II.",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.",
+      "confidence": "high",
+      "betterIdea": "Starke Überschneidung mit decision.sanktion.pflichtverletzung__ROW_269 (R10-D86) prüfen."
+    },
+    {
+      "case": "R10-D57",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 10 Abs. 5 BEEG",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Bezeichnung und Definition ersetzen die veralteten Begriffe „Alg II“ und „Hartz IV“ durch Grundsicherungsgeld und geben die Anrechnungsregel des § 10 Abs. 5 BEEG (einschließlich Elterngeld Plus) genau wieder. § 10 Abs. 5 BEEG ist die unmittelbar einschlägige Rechtsgrundlage.",
+      "fundstelle": "§ 10 Abs. 5 BEEG",
+      "fragment": "in Höhe des nach § 2 Absatz 1 berücksichtigten Einkommens aus Erwerbstätigkeit vor der Geburt bis zu 300 Euro im Monat als Einkommen unberücksichtigt",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D58",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag streicht das veraltete „Arbeitslosengeld II“ und gibt die Ermessensleistung, ihre Voraussetzungen und die Höchstdauer von 24 Monaten genau nach § 16b Abs. 1 Satz 1 und Abs. 2 Satz 1 SGB II wieder.",
+      "fundstelle": "§ 16b Abs. 1 Satz 1 SGB II",
+      "fragment": "Zur Überwindung von Hilfebedürftigkeit kann erwerbsfähigen Leistungsberechtigten bei Aufnahme einer sozialversicherungspflichtigen oder selbständigen Erwerbstätigkeit ein Einstiegsgeld erbracht werden",
+      "confidence": "high",
+      "betterIdea": "Optional ließe sich ergänzen, dass Einstiegsgeld auch bei Wegfall der Hilfebedürftigkeit erbracht werden kann (§ 16b Abs. 1 Satz 2 SGB II) und nur solange eine Erwerbstätigkeit besteht (§ 16b Abs. 2 Satz 1 SGB II)."
+    },
+    {
+      "case": "R10-D59",
+      "decision": "fix",
+      "definition": "Gesetzliche Obergrenze: Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 SGB II sind auf insgesamt 30 Prozent des maßgebenden Regelbedarfs begrenzt (§ 31a Abs. 4 Satz 1 SGB II). Eine Ausnahme gilt nach § 31a Abs. 7 SGB II (in dieser Form für Pflichtverletzungen ab dem 1. Juli 2026), wenn eine zumutbare, tatsächlich und unmittelbar mögliche Arbeit willentlich nicht aufgenommen wird: Dann entfällt der Anspruch in Höhe des Regelbedarfs.",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt zu Recht die Ausnahme des § 31a Abs. 7 SGB II, lässt aber das Merkmal „unmittelbar“ (§ 31a Abs. 7 Satz 2 SGB II) aus und grenzt für den seit 2023-01-01 gültigen Begriff nicht ab, dass diese Ausnahme erst ab 1. Juli 2026 in dieser Form gilt. § 31a Abs. 7 Satz 1 SGB II ist eine eigenständige Ausnahme mit eigenem Begriff (LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG) und galt zudem nicht ab 2023-01-01.",
+      "fundstelle": "§ 31a Abs. 7 Satz 2 SGB II",
+      "fragment": "Die Arbeitsaufnahme muss tatsächlich und unmittelbar möglich sein und willentlich verweigert werden.",
+      "confidence": "high",
+      "betterIdea": "Das Verhältnis sollte besser als Begriffsrelation LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG --[exception_to]--> HOECHSTGRENZE_MINDERUNG__ROW_130 abgebildet werden; falls § 31a Abs. 7 Satz 1 SGB II verknüpft würde, keinesfalls ab 2023-01-01, sondern erst ab 2026-07-01."
+    },
+    {
+      "case": "R10-D60",
+      "decision": "fix",
+      "definition": "Kommunale Leistung im Rahmen des SGB II (§ 6 Abs. 1 Satz 1 Nr. 2 SGB II): Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind (§ 22 Abs. 1 Satz 1 SGB II). Seit 2023 gilt für die Unterkunft eine einjährige Karenzzeit, in der die tatsächlichen Aufwendungen innerhalb der gesetzlichen Grenzen (§ 22 Abs. 1 Satz 2 bis 8 SGB II) anerkannt werden.",
+      "addLinks": [],
+      "reason": "Der Vorschlag übergeht bei der Zuständigkeit den Landesrechtsvorbehalt des § 6 Abs. 1 Satz 1 Nr. 2 SGB II und stellt für einen seit 2005-01-01 gültigen Begriff die Karenzzeit ohne zeitliche Einordnung und ohne die gesetzlichen Obergrenzen (§ 22 Abs. 1 Satz 6 bis 8 SGB II) dar. § 22 Abs. 1 Satz 3 SGB II gehört zum Sonderbegriff Karenzzeit (und galt nicht ab 2005), § 6 Abs. 1 Satz 1 SGB II regelt allgemein die Trägerschaft im gesamten SGB II.",
+      "fundstelle": "§ 22 Abs. 1 Satz 6 SGB II",
+      "fragment": "werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen",
+      "confidence": "high",
+      "betterIdea": "§ 6 Abs. 1 Satz 1 SGB II verwendet zudem den erst seit 1. Juli 2026 geltenden Begriff „Grundsicherungsgeld“ und passt zeitlich nicht zu 2005-01-01."
+    },
+    {
+      "case": "R10-D61",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 86b Abs. 3 Satz 1 SGG",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Bezeichnung und Definition beseitigen das im Gesetz nicht existierende Wort „Eilklage“, benennen richtig das Jobcenter sowie den Maßstab der wesentlichen Nachteile (§ 86b Abs. 2 Satz 2 SGG) und die Zulässigkeit vor Klageerhebung (§ 86b Abs. 3 Satz 1 SGG). § 86b Abs. 3 Satz 1 SGG regelt diesen Verfahrenszeitpunkt unmittelbar und ergänzt Abs. 2.",
+      "fundstelle": "§ 86b Abs. 2 Satz 2 SGG",
+      "fragment": "Einstweilige Anordnungen sind auch zur Regelung eines vorläufigen Zustands in Bezug auf ein streitiges Rechtsverhältnis zulässig, wenn eine solche Regelung zur Abwendung wesentlicher Nachteile nötig erscheint.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D62",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag entfernt die nicht von § 22 Abs. 6 SGB II umfassten Möbel- und Renovierungskosten und gibt Ermessen („können“), vorherige Zusicherung und Darlehens-Sollregelung für Kaution und Genossenschaftsanteile genau wieder. § 24 Abs. 3 Satz 1 SGB II betrifft Erstausstattungen und regelt Umzugskosten nicht.",
+      "fundstelle": "§ 22 Abs. 6 Satz 1 SGB II",
+      "fragment": "Wohnungsbeschaffungskosten und Umzugskosten können bei vorheriger Zusicherung durch den bis zum Umzug örtlich zuständigen kommunalen Träger als Bedarf anerkannt werden",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D63",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31 Abs. 1 Satz 1 SGB II",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag erstreckt den Begriff zutreffend auch auf Pflichtverletzungen (§ 31 Abs. 1 Satz 1 SGB II) und streicht das nicht im Gesetz stehende Beispiel. § 31 Abs. 1 Satz 1 SGB II regelt die Kenntnis der Rechtsfolgen bei Pflichtverletzungen unmittelbar; weil der Wortlaut der Nr. 1 und 3 jünger als 2023-01-01 ist, ist unspecified zu wählen.",
+      "fundstelle": "§ 31 Abs. 1 Satz 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte verletzen ihre Pflichten, wenn sie trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 ist nicht belegt; Kenntnis der Rechtsfolgen steht zudem auch in § 31 Abs. 2 Nr. 2 und § 7b Abs. 4 Satz 1 SGB II."
+    },
+    {
+      "case": "R10-D64",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag ersetzt die ungesetzlichen Begriffe „Sanktion“ und „verbindlich eingeforderte Absprachen“ und benennt zutreffend die Minderung des Grundsicherungsgeldes bei Pflichtverletzungen (§ 31) und wiederholten Meldeversäumnissen (§ 32). § 32 Abs. 1 Satz 1 SGB II ergänzt § 31a SGB II unmittelbar und gilt in der heutigen Fassung für Verstöße ab 2026-07-01 (§ 65a Abs. 2 SGB II).",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs",
+      "confidence": "high",
+      "betterIdea": "Weitgehendes Doppel zu CONCEPT_SGB2_LEISTUNGSMINDERUNG (R10-D35); Zusammenführung prüfen."
+    },
+    {
+      "case": "R10-D65",
+      "decision": "fix",
+      "definition": "Erneutes Nichtnachkommen einer Aufforderung des zuständigen Trägers, sich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, trotz schriftlicher Rechtsfolgenbelehrung oder deren Kenntnis und ohne dargelegten und nachgewiesenen wichtigen Grund (§ 32 Abs. 1 SGB II). Das Grundsicherungsgeld mindert sich jeweils um 30 Prozent des maßgebenden Regelbedarfs für einen Monat, insgesamt begrenzt auf 30 Prozent (§ 32 Abs. 2 Satz 2, § 31a Abs. 4 Satz 1 SGB II); bei drei aufeinanderfolgenden Meldeversäumnissen tritt stattdessen die Nichterreichbarkeit nach § 7b Abs. 4 SGB II ein (§ 32 Abs. 3 Satz 1 SGB II).",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag streicht zu Recht das ungesetzliche „ununterbrochener Leistungsbezug“, lässt aber Untersuchungstermine, die Schriftform der Belehrung und insbesondere die Ausnahme des § 32 Abs. 3 Satz 1 SGB II (keine Minderung beim dritten aufeinanderfolgenden Meldeversäumnis nach § 7b Abs. 4) weg. § 31a Abs. 4 Satz 1 SGB II regelt ausdrücklich die 30-Prozent-Obergrenze bei wiederholten Meldeversäumnissen nach § 32 SGB II ab 2026-07-01.",
+      "fundstelle": "§ 32 Abs. 3 Satz 1 SGB II",
+      "fragment": "Eine Minderung nach Absatz 1 Satz 1 erfolgt nicht in den Fällen des § 7b Absatz 4 Satz 1.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D66",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag streicht das im Gesetz nicht genannte „Aufhebung“, präzisiert auf wiederholte Meldeversäumnisse ab 1. Juli 2026 und gibt Beginn und einmonatige Dauer genau nach § 31b Abs. 1 Satz 1 i. V. m. § 32 Abs. 2 SGB II wieder.",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D67",
+      "decision": "fix",
+      "definition": "Regelung zur zeitlichen Bemessung der Minderung: Der Auszahlungsanspruch mindert sich grundsätzlich ab Beginn des Kalendermonats, der auf das Wirksamwerden des feststellenden Verwaltungsakts folgt (bei einer Sperrzeit nach § 31 Abs. 2 Nr. 3 SGB II ab Beginn der Sperrzeit oder Erlöschen des Anspruchs, § 31b Abs. 1 Satz 1 und 2 SGB II). Für Verstöße ab dem 1. Juli 2026 beträgt der Minderungszeitraum bei Pflichtverletzungen drei Monate (bei Arbeitsverweigerung nach § 31a Abs. 7 SGB II höchstens zwei Monate, § 31b Abs. 3 SGB II) und bei wiederholten Meldeversäumnissen einen Monat (§ 32 Abs. 2 Satz 2 SGB II); für frühere Verstöße galt die gestaffelte Dauer von einem, zwei oder drei Monaten (§ 65a Abs. 2 SGB II).",
+      "addLinks": [],
+      "reason": "Der Vorschlag stellt richtig auf das Wirksamwerden statt die Bekanntgabe ab, bildet für einen seit 2023-01-01 gültigen Begriff aber nur die Rechtslage ab 1. Juli 2026 ab und übergeht die Sperrzeit-Beginnregel (§ 31b Abs. 1 Satz 2) sowie die Höchstdauer bei Arbeitsverweigerung (§ 31b Abs. 3).",
+      "fundstelle": "§ 65a Abs. 2 Satz 1 SGB II",
+      "fragment": "Bei Pflichtverletzungen nach § 31 und Meldeversäumnissen nach § 32, die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D68",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31b Abs. 2 Satz 2 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag ergänzt zutreffend die Mindestdauer von einem Monat nach § 31b Abs. 2 Satz 2 SGB II. Diese Vorschrift regelt unmittelbar den Zeitpunkt der Aufhebung; wegen des geänderten Verweises auf „§ 31a Absatz 1 Satz 2“ (zuvor Satz 6) gilt der heutige Wortlaut ab 2026-07-01 (§ 65a Abs. 2 SGB II).",
+      "fundstelle": "§ 31b Abs. 2 Satz 2 SGB II",
+      "fragment": "ist die Minderung ab dem Zeitpunkt der Pflichterfüllung oder der Erklärung der Bereitschaft zur Pflichterfüllung aufzuheben, soweit der Minderungszeitraum mindestens einen Monat betragen hat, andernfalls nach Ablauf dieses Monats.",
+      "confidence": "high",
+      "betterIdea": "Starke Überschneidung mit NACHTRAEGLICHE_MITWIRKUNG__ROW_153 (R10-D69) prüfen."
+    },
+    {
+      "case": "R10-D69",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31b Abs. 2 Satz 2 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag berichtigt die unzutreffende „sofortige Aufhebung“ durch die Ein-Monats-Mindestdauer des § 31b Abs. 2 Satz 2 SGB II. Die Vorschrift regelt unmittelbar die Rechtsfolge der nachträglichen Pflichterfüllung oder Bereiterklärung und gilt in dieser Fassung (Verweis auf § 31a Abs. 1 Satz 2) ab 2026-07-01.",
+      "fundstelle": "§ 31b Abs. 2 Satz 2 SGB II",
+      "fragment": "ist die Minderung ab dem Zeitpunkt der Pflichterfüllung oder der Erklärung der Bereitschaft zur Pflichterfüllung aufzuheben, soweit der Minderungszeitraum mindestens einen Monat betragen hat",
+      "confidence": "high",
+      "betterIdea": "Starke Überschneidung mit NACHTRAEGLICHE_MITWIRKUNG__ROW_132 (R10-D68) prüfen."
+    },
+    {
+      "case": "R10-D70",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31 Abs. 1 Satz 2 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2023-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag gibt § 31 Abs. 1 Satz 1 Nr. 1 SGB II genau wieder und ergänzt den wichtigen Grund als tatbestandsausschließende Ausnahme (§ 31 Abs. 1 Satz 2 SGB II). Satz 2 regelt diese Ausnahme unmittelbar, ergänzt die bestehende Kante zu Satz 1 Nr. 1 und war im Wortlaut schon ab 2023-07-01 unverändert.",
+      "fundstelle": "§ 31 Abs. 1 Satz 2 SGB II",
+      "fragment": "Dies gilt nicht, wenn erwerbsfähige Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.",
+      "confidence": "high",
+      "betterIdea": "Die Gültigkeit des Begriffs und der bestehenden Kante zu § 31 Abs. 1 Satz 1 Nr. 1 SGB II sollte erst ab 2026-07-01 beginnen (zuvor betraf Nr. 1 Aufforderungen nach § 15 Abs. 5/6 SGB II; Übergangsregel in § 65a Abs. 3 SGB II)."
+    },
+    {
+      "case": "R10-D71",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31 Abs. 2 Satz 1 SGB II",
+          "applicability": {
+            "mode": "unspecified"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag trennt zutreffend zwischen Absatz 1 (mit schriftlicher Rechtsfolgenbelehrung oder Kenntnis und wichtigem Grund) und Absatz 2 (inkl. Sperrzeit) und streicht die ungesetzliche „Weigerung zur Mitwirkung“. § 31 Abs. 2 Satz 1 SGB II regelt die weiteren Tatbestände unmittelbar; wegen des Begriffs „Grundsicherungsgeld“ in Nr. 1 ist der Wortlaut jünger als 2023-01-01, daher unspecified.",
+      "fundstelle": "§ 31 Abs. 2 Satz 1 SGB II",
+      "fragment": "Eine Pflichtverletzung von erwerbsfähigen Leistungsberechtigten ist auch anzunehmen, wenn 1. sie nach Vollendung des 18. Lebensjahres ihr Einkommen oder Vermögen in der Absicht vermindert haben",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 ist im Gesetzestext nicht belegt; der Wortlaut von § 31 Abs. 1 Nr. 1 und Abs. 2 Nr. 1 („Grundsicherungsgeld“) gilt erst seit 1. Juli 2026."
+    },
+    {
+      "case": "R10-D72",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        },
+        {
+          "fundstelle": "§ 31a Abs. 1 Satz 3 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag richtet die Definition endlich an der Bezeichnung („Leistungsminderung“ im SGB II statt bloß SGB-III-Sperrzeit) aus und ergänzt die Ausnahme bei Meldeversäumnis-Sperrzeit (§ 31a Abs. 1 Satz 3 SGB II). Beide Sätze des § 31a Abs. 1 SGB II regeln die Rechtsfolge unmittelbar und gelten in dieser Fassung ab 2026-07-01 (§ 65a Abs. 2 SGB II).",
+      "fundstelle": "§ 31a Abs. 1 Satz 3 SGB II",
+      "fragment": "Abweichend von Satz 1 gelten bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 3 in Fällen einer Sperrzeit bei Meldeversäumnis nach § 159 Absatz 1 Satz 2 Nummer 8 des Dritten Buches die Rechtsfolgen des § 32.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2017-01-01 ist nicht belegt; zudem regelt § 31b Abs. 1 Satz 2 SGB II den besonderen Beginn der Minderung in den Fällen des § 31 Abs. 2 Nr. 3 SGB II."
+    },
+    {
+      "case": "R10-D73",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 45 Abs. 3 Satz 3 SGB X",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2018-12-20"
+          }
+        },
+        {
+          "fundstelle": "§ 45 Abs. 3 Satz 4 SGB X",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2018-12-20"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag korrigiert die ungenaue Kopplung der Zwei-Jahres-Frist an Gutgläubigkeit, nennt genau die Fälle der Zehn-Jahres-Frist (§ 45 Abs. 3 Satz 3 SGB X) und ergänzt die Weiterlaufregel für laufende Geldleistungen (Satz 4). Beide angebotenen Sätze regeln diese Fristen unmittelbar und ergänzen Satz 1.",
+      "fundstelle": "§ 45 Abs. 3 Satz 3 SGB X",
+      "fragment": "Bis zum Ablauf von zehn Jahren nach seiner Bekanntgabe kann ein rechtswidriger begünstigender Verwaltungsakt mit Dauerwirkung nach Absatz 2 zurückgenommen werden, wenn 1. die Voraussetzungen des Absatzes 2 Satz 3 Nr. 2 oder 3 gegeben sind",
+      "confidence": "high",
+      "betterIdea": "Startdatum 2018-12-20 ist im Gesetzestext nicht belegt; alternativ könnte § 45 Abs. 3 SGB X insgesamt verknüpft werden (einschließlich Satz 2 zu Wiederaufnahmegründen)."
+    },
+    {
+      "case": "R10-D74",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ersetzt das unscharfe „Beteiligung“ durch den gesetzlichen Gehalt des § 24 Abs. 1 Satz 1 SGB X (Gelegenheit zur Äußerung zu entscheidungserheblichen Tatsachen) und weist zutreffend auf die Ausnahmen in Abs. 2 hin.",
+      "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2018-12-20 ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D75",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag streicht den nicht im Gesetz stehenden Zusatz „nach nachträglichem Unwirksamwerden“ und ergänzt die entsprechende Geltung der §§ 45 und 48 SGB X aus § 50 Abs. 2 Satz 2 (im Index Satz 1) SGB X.",
+      "fundstelle": "§ 50 Abs. 2 Satz 1 SGB X",
+      "fragment": "Soweit Leistungen ohne Verwaltungsakt zu Unrecht erbracht worden sind, sind sie zu erstatten. §§ 45 und 48 gelten entsprechend.",
+      "confidence": "high",
+      "betterIdea": "Startdatum 2018-12-20 ist nicht belegt; zudem betreffen §§ 45 und 48 SGB X neben dem Vertrauensschutz auch Fristen und wesentliche Änderungen der Verhältnisse."
+    },
+    {
+      "case": "R10-D76",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 52 Abs. 2 Satz 1 SGB X",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2018-12-20"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag korrigiert den Fristbeginn der Vier-Jahres-Frist zutreffend auf den Ablauf des Kalenderjahres (§ 50 Abs. 4 Satz 1 SGB X) und gibt die 30-Jahres-Frist nach § 52 Abs. 2 Satz 1 SGB X sauber wieder. § 52 Abs. 2 Satz 1 SGB X wird in § 50 Abs. 4 Satz 2 SGB X ausdrücklich vorbehalten und regelt die 30-jährige Verjährung unmittelbar.",
+      "fundstelle": "§ 50 Abs. 4 Satz 1 SGB X",
+      "fragment": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2018-12-20 ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D77",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag streicht die im Wortlaut des § 65a Abs. 2 Satz 1 SGB II nicht enthaltene Aussage, alte Feststellungen zählten nicht als Vorversäumnisse, und gibt die Übergangsregel genau wieder.",
+      "fundstelle": "§ 65a Abs. 2 Satz 1 SGB II",
+      "fragment": "Bei Pflichtverletzungen nach § 31 und Meldeversäumnissen nach § 32, die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D78",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag korrigiert „Erstattung aller notwendigen Kosten“ zu „Ermessensleistung“ und „Übernahme der angemessenen Kosten“ nach § 44 Abs. 1 Satz 1 und 3 SGB III und ergänzt den Vorrang von Arbeitgeberleistungen.",
+      "fundstelle": "§ 44 Abs. 1 Satz 3 SGB III",
+      "fragment": "Die Förderung umfasst die Übernahme der angemessenen Kosten, soweit der Arbeitgeber gleichartige Leistungen nicht oder voraussichtlich nicht erbringen wird.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D79",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt den bislang fehlenden Fall der nicht wahrgenommenen Einladung (§ 15a Abs. 1 SGB II) und kennzeichnet genau dort zutreffend das Ermessen („kann“) gegenüber den gebundenen Verpflichtungen der Absätze 2 und 3.",
+      "fundstelle": "§ 15a Abs. 1 Satz 1 SGB II",
+      "fragment": "Wird eine Einladung zu einem Gespräch durch die erwerbsfähige leistungsberechtigte Person ohne wichtigen Grund nicht wahrgenommen, kann die Agentur für Arbeit diese Person durch schriftlichen Verwaltungsakt zu Folgendem verpflichten",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D80",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag gibt § 41a Abs. 3 Satz 3 bis 5 SGB II genau wieder und stellt richtig dar, dass der Ausschluss verspäteter Nachweise kraft Gesetzes gilt, statt eine besondere Präklusionswarnung in das Gesetz hineinzulesen.",
+      "fundstelle": "§ 41a Abs. 3 Satz 5 SGB II",
+      "fragment": "nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2026-07-01 ist im Gesetzestext nicht belegt (§ 41a Abs. 3 Satz 3–5 SGB II gilt schon länger)."
+    },
+    {
+      "case": "R10-D81",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt die Darlegungs- und Nachweislast der leistungsberechtigten Person nach § 31 Abs. 1 Satz 2 SGB II und stellt klar, dass der Begriff im Gesetz nicht abschließend definiert ist.",
+      "fundstelle": "§ 31 Abs. 1 Satz 2 SGB II",
+      "fragment": "Dies gilt nicht, wenn erwerbsfähige Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.",
+      "confidence": "high",
+      "betterIdea": "Das Startdatum 2023-01-01 ist im Gesetzestext nicht belegt."
+    },
+    {
+      "case": "R10-D82",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt die Darlegungs- und Nachweislast nach § 32 Abs. 1 Satz 2 SGB II, erfasst auch Untersuchungstermine und entfernt die nicht im Gesetz stehende „Interessenabwägung“.",
+      "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+      "fragment": "Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.",
+      "confidence": "high",
+      "betterIdea": "Die Beispiele (Arbeitsunfähigkeit, Vorstellung beim Arbeitgeber) stehen nicht im Gesetz; zudem schließt ein wichtiger Grund auch die fiktive Nichterreichbarkeit nach § 7b Abs. 4 Satz 1 SGB II aus, und § 32 Abs. 1 Satz 2 SGB II wäre als Normkante genauer als § 32 SGB II."
+    },
+    {
+      "case": "R10-D83",
+      "decision": "fix",
+      "definition": "Grund, der das Nichterfüllen einer Pflicht (§ 31 Abs. 1 Satz 2 SGB II), das Versäumen eines Meldetermins (§ 32 Abs. 1 Satz 2, § 7b Abs. 4 Satz 1 SGB II) oder das Nichtwahrnehmen einer Einladung (§ 15a Abs. 1 Satz 1 SGB II) rechtfertigt. Bei Pflichtverletzungen und Meldeversäumnissen muss die leistungsberechtigte Person den wichtigen Grund darlegen und nachweisen; das Gesetz nennt keine abschließende Liste.",
+      "addLinks": [],
+      "reason": "Der Vorschlag bezieht § 15a Abs. 1 Satz 1 SGB II ein, behauptet dann aber pauschal eine Darlegungs- und Nachweispflicht für alle genannten Fälle, obwohl § 15a Abs. 1 Satz 1 SGB II diese Formel nicht enthält. § 15a Abs. 1 Satz 1 SGB II regelt den Verpflichtungs-Verwaltungsakt und erwähnt den wichtigen Grund nur als negatives Tatbestandsmerkmal, sodass er diesen Begriff nicht unmittelbar regelt.",
+      "fundstelle": "§ 15a Abs. 1 Satz 1 SGB II",
+      "fragment": "Wird eine Einladung zu einem Gespräch durch die erwerbsfähige leistungsberechtigte Person ohne wichtigen Grund nicht wahrgenommen",
+      "confidence": "high",
+      "betterIdea": "Für diesen Oberbegriff wäre § 31 Abs. 1 Satz 2 SGB II neben § 32 Abs. 1 Satz 2 SGB II einschlägig; zudem Startdatum 2026-07-01 und Überschneidung mit WICHTIGER_GRUND__ROW_128 und __ROW_182 prüfen."
+    },
+    {
+      "case": "R10-D84",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag behebt den Tippfehler („Fristgewahrender“) und gibt Monatsfrist (§ 84 Abs. 1 Satz 1 SGG) und Vorverfahrenspflicht (§ 78 Abs. 1 Satz 1 SGG) genau wieder. § 78 Abs. 1 Satz 1 SGG regelt die Notwendigkeit des Vorverfahrens vor der Anfechtungsklage unmittelbar und ergänzt § 84 Abs. 1 SGG.",
+      "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+      "confidence": "high"
+    },
+    {
+      "case": "R10-D85",
+      "decision": "fix",
+      "definition": "Zustimmung der Bundesagentur für Arbeit, die für die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung vorausgesetzt wird, soweit sie nicht kraft Gesetzes, nach der Beschäftigungsverordnung oder durch zwischenstaatliche Vereinbarung entbehrlich ist (§ 39 Abs. 1 AufenthG); auch eine Beschäftigungserlaubnis kann dem Vorbehalt dieser Zustimmung unterliegen (§ 4a Abs. 2 AufenthG, § 61 AsylG).",
+      "addLinks": [],
+      "reason": "Wie in R10-D05 lässt der Vorschlag bei der Beschäftigungserlaubnis unberücksichtigt, dass diese nach § 4a Abs. 2 Satz 1 AufenthG dem Zustimmungsvorbehalt nur unterliegen kann. § 61 Abs. 2 Satz 1 AsylG betrifft nur einen engen Sonderfall im Asylverfahren und regelt nicht den allgemeinen Begriff der Zustimmung der Bundesagentur für Arbeit.",
+      "fundstelle": "§ 39 Abs. 1 Satz 1 AufenthG",
+      "fragment": "Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung setzt die Zustimmung der Bundesagentur für Arbeit voraus, es sei denn, die Zustimmung ist kraft Gesetzes, auf Grund der Beschäftigungsverordnung oder Bestimmung in einer zwischenstaatlichen Vereinbarung nicht erforderlich.",
+      "confidence": "high",
+      "betterIdea": "Exaktes Doppel zu CONCEPT_BA_APPROVAL (R10-D05); statt § 61 Abs. 2 Satz 1 AsylG passt § 4a Abs. 2 Satz 1 AufenthG als allgemeine Regel für Beschäftigungserlaubnisse."
+    },
+    {
+      "case": "R10-D86",
+      "decision": "adopt",
+      "addLinks": [
+        {
+          "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+          "applicability": {
+            "mode": "atemporal"
+          }
+        },
+        {
+          "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+          "applicability": {
+            "mode": "open_ended",
+            "from": "2026-07-01"
+          }
+        }
+      ],
+      "reason": "Der Vorschlag korrigiert „bis zu 30 %“, grenzt sauber ab 1. Juli 2026 auf das Grundsicherungsgeld ab und nennt alle Voraussetzungen des § 31a Abs. 7 SGB II vollständig. § 31b Abs. 1 Satz 1 SGB II regelt unmittelbar den feststellenden Verwaltungsakt (Wortlaut unverändert, atemporal), § 31a Abs. 7 Satz 1 SGB II den Entfall des Regelbedarfs ab 2026-07-01 (§ 65a Abs. 2 SGB II).",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt.",
+      "confidence": "high",
+      "betterIdea": "Starke Überschneidung mit DEC_SANCTION_BREACH_SGBII_31 (R10-D56) prüfen."
+    },
+    {
+      "case": "R10-D87",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag ergänzt vollständig die fehlenden Voraussetzungen des § 66 Abs. 1 Satz 1 und Abs. 3 Satz 1 SGB I (erhebliche Erschwerung, nicht nachgewiesene Voraussetzungen, bis zur Nachholung, schriftlicher Hinweis, angemessene Frist und Ermessen).",
+      "fundstelle": "§ 66 Abs. 1 Satz 1 SGB I",
+      "fragment": "kann der Leistungsträger ohne weitere Ermittlungen die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen, soweit die Voraussetzungen der Leistung nicht nachgewiesen sind.",
+      "confidence": "high",
+      "betterIdea": "Starke Überschneidung mit CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG (R10-D36), CONCEPT_VERSAGUNG_ENTZIEHUNG (R10-D42) und DEC_REFUSAL_SGBI_66."
+    },
+    {
+      "case": "R10-D88",
+      "decision": "adopt",
+      "addLinks": [],
+      "reason": "Der Vorschlag stellt richtig, dass Schuldenübernahme nach § 22 Abs. 8 SGB II nicht auf drohende Wohnungslosigkeit beschränkt ist (diese begründet die Soll-Regel des Satzes 2), gibt die Tilgungsregeln des § 42a Abs. 2 SGB II zutreffend wieder und kennzeichnet die BA-Weisung transparent als Verwaltungspraxis.",
+      "fundstelle": "§ 22 Abs. 8 Satz 1 SGB II",
+      "fragment": "können auch Schulden übernommen werden, soweit dies zur Sicherung der Unterkunft oder zur Behebung einer vergleichbaren Notlage gerechtfertigt ist.",
+      "confidence": "high",
+      "betterIdea": "Die technische ID housing.kdu.mischeigentum_kredit__ROW_275 passt nicht zum Thema Schuldenübernahme; zudem ist das Startdatum 2023-07-01 nicht einheitlich belegt (die 5-Prozent-Tilgung in § 42a Abs. 2 SGB II gilt ab 1. Juli 2023, § 22 Abs. 8 SGB II schon länger)."
+    }
+  ],
+  "general": "Systematische Beobachtungen aus Teil B: (1) Viele Begriffe tragen historisch übernommene, im Gesetz nicht belegte Startdaten (z. B. 2018-12-20, 2021-01-01, 2023-01-01, 2024-02-01), während die angebotenen linkOffers diese Daten blind kopieren, selbst wenn der heutige Wortlaut erst ab 1. Juli 2026 gilt (§§ 31, 31a, 31b, 32, 7b Abs. 4, 15a SGB II) oder später geändert wurde (§ 60 Abs. 2 Satz 2 SGB I, § 87a Abs. 3 SGB III). (2) Zahlreiche linkOffers stammen aus bloßen Abgrenzungs- oder Hintergrundhinweisen in den Definitionen und regeln den Begriff nicht unmittelbar (z. B. § 45 Abs. 4 Satz 2 SGB X bei § 24 SGB X, § 24 Abs. 3 SGB II bei Umzugskosten, § 36 Abs. 2 SGB II bei Wohnsitzregelung, § 45 Abs. 1 SGB X bei abschließender Bewilligung). (3) Mehrere Begriffspaare und -gruppen sind weitgehende Doppel und sollten zusammengeführt oder klarer abgegrenzt werden: CONCEPT_BA_APPROVAL / ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT; CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG / ANHOERUNG_MINDERUNG; CONCEPT_SGB2_KD_MOVE_U25 / CONCEPT_U25_SONDERREGELUNG; CONCEPT_RUECKNAHME_ABLEHNUNG_SGB_X_44 / DECISION_UEBERPRUEFUNGSABLEHNUNG; CONCEPT_SGB2_VORLAUFIGE_LEISTUNG / DECISION_TEMPORARY_SGB2_41A; CONCEPT_SGB2_LEISTUNGSMINDERUNG / LEISTUNGSMINDERUNG_SGB_II; DEC_SANCTION_BREACH_SGBII_31 / decision.sanktion.pflichtverletzung__ROW_269; NACHTRAEGLICHE_MITWIRKUNG__ROW_132 / __ROW_153; CONCEPT_VERSAGUNG_ENTZIEHUNG / CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG / decision.versagung__ROW_270 / DEC_REFUSAL_SGBI_66; WICHTIGER_GRUND__ROW_128 / __ROW_182 / __ROW_217. (4) In R10-D24 wechselte der Vorschlag den Gegenstand von „Tätigkeit“ zu „Einkommen“."
+}

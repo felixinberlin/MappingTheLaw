@@ -3,7 +3,7 @@
 // give their values, a structure review stays visible, and a foreign graph is matched only onto statements we hold.
 import { describe, expect, it } from 'vitest';
 import { editionOf, type EditionStatement } from '../src/knowledge/graphEdition.js';
-import { matchSnapshot, readSnapshot, SNAPSHOT_FORMAT } from '../src/knowledge/graphSnapshot.js';
+import { checkLayer, matchSnapshot, readSnapshot, SNAPSHOT_FORMAT } from '../src/knowledge/graphSnapshot.js';
 import { baseTuning, tunedEdition, type ProfilesFile } from '../src/knowledge/graphTuning.js';
 import type { GraphProfile, TruthScoring } from '../src/knowledge/weightedTruth.js';
 
@@ -51,6 +51,26 @@ describe('a snapshot edition', () => {
     });
     expect(changed.accepted.map(row => row.id)).toEqual(out.accepted.map(row => row.id));
     expect(changed.accepted[1].t).toBeLessThan(out.accepted[1].t!);
+  });
+});
+
+describe('our layer on top of a snapshot', () => {
+  const ours = [
+    { id: 'r1', s: 'concept:A', p: 'requires', o: 'concept:B' },
+    { id: 'l1', s: 'concept:FORM', p: 'asks_for', o: 'concept:A' },
+    { id: 'l2', s: 'concept:A', p: 'triggers', o: 'concept:B' },
+  ];
+  it('takes statements that touch a node outside the snapshot and refuses the others with a reason', () => {
+    expect(checkLayer(['l1', 'l2', 'r1', 'nope'], ours, new Set(['r1']))).toEqual({
+      statements: ['l1'],
+      refused: [{ id: 'l2', reason: 'between-snapshot-nodes' }, { id: 'r1', reason: 'in-snapshot' }, { id: 'nope', reason: 'unknown' }],
+    });
+  });
+  it('holds layer statements in the edition and says where each held row comes from', () => {
+    const statements = [st('released', { votes: votes('ja', 'ja', 'ja') }), st('extra', {}), st('out', {})];
+    const out = editionOf(statements, { profile, scoring, symmetric: new Set(), snapshot: new Set(['released']), layer: new Set(['extra']) });
+    expect(out.accepted.map(r => [r.id, r.from, r.rank])).toEqual([['released', 'release', 'supported'], ['extra', 'layer', 'supported']]);
+    expect(out.candidates.map(r => [r.id, r.from])).toEqual([['out', undefined]]);
   });
 });
 

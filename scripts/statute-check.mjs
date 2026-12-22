@@ -5,6 +5,7 @@
 //
 //   node scripts/statute-check.mjs --gii ~/Jobcenter-research/gii/2026-12-02 --release data/releases/0.1.0
 //   node scripts/statute-check.mjs --gii <dir> --release <dir> --index statutes.json   # also write the texts
+// Repeat --gii for laws that were saved on another day.
 //
 // Reports, per citation, whether the paragraph, Absatz and Satz exist and whether the provision is repealed.
 // Exit code 1 when a citation cannot be found.
@@ -16,18 +17,18 @@ import { loadLaws, resolveCitation } from "./lib/statutes.mjs";
 
 const { values } = parseArgs({
   options: {
-    gii: { type: "string" },
+    gii: { type: "string", multiple: true },
     release: { type: "string" },
     index: { type: "string" },
     quiet: { type: "boolean", default: false },
   },
 });
 if (!values.gii || !values.release) {
-  console.error("Usage: node scripts/statute-check.mjs --gii <folder of downloaded laws> --release <release folder> [--index <out.json>] [--quiet]");
+  console.error("Usage: node scripts/statute-check.mjs --gii <folder of downloaded laws> [--gii <another folder>] --release <release folder> [--index <out.json>] [--quiet]");
   process.exit(2);
 }
 
-const laws = loadLaws(resolve(values.gii));
+const laws = loadLaws(values.gii.map((dir) => resolve(dir)));
 const dir = resolve(values.release);
 const norms = JSON.parse(readFileSync(join(dir, "norms.json"), "utf8"));
 const relations = JSON.parse(readFileSync(join(dir, "relations.json"), "utf8"));
@@ -67,7 +68,7 @@ if (values.index) {
       };
     }
   }
-  writeFileSync(resolve(values.index), `${JSON.stringify({ retrieved: values.gii.match(/\d{4}-\d{2}-\d{2}/)?.[0] ?? null, sources, texts }, null, 1)}\n`);
+  writeFileSync(resolve(values.index), `${JSON.stringify({ retrieved: values.gii[0].match(/\d{4}-\d{2}-\d{2}/)?.[0] ?? null, sources, texts }, null, 1)}\n`);
   console.log(`Wrote ${Object.keys(texts).length} provisions to ${values.index}`);
 }
 process.exitCode = results.some((r) => r.status !== "ok" && r.status !== "repealed") ? 1 : 0;

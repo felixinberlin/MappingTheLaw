@@ -1,0 +1,3179 @@
+[
+  {
+    "case": "R9-01",
+    "concept": {
+      "id": "ANHOERUNG_MELDEVERSAEUMNIS",
+      "label": "Anhörung zum Meldeversäumnis",
+      "definition": "Verfahrensschritt zur Einholung von Stellungnahmen der leistungsberechtigten Person bezüglich des Sachverhalts und eventuell vorliegender wichtiger Gründe für das Nichterscheinen.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:510153e82017c93dbc47442947755516b8861da41eafa5a14db0c3d2b6118a4b",
+      "fundstelle": "§ 24 Abs. 1 SGB X",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__24.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+          "quellenstand": "2026-12-02",
+          "note": "„§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 31a Abs. 2 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen“"
+        }
+      ],
+      "normText": "(1) Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 4,
+        "agree": 4,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Die Anhörung vor einer Minderung wegen Meldeversäumnis ist die allgemeine Anhörung nach § 24 Abs. 1 SGB X; § 32 SGB II verweist über § 31a Abs. 2 SGB II ausdrücklich darauf."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:46a59e0a3d5d38ff34fb7305ea9c58c07a1c19755af096bc580ee4426541d0cd",
+        "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+            "url": "https://www.gesetze-im-internet.de/sgb_10/__24.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 40 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__40.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Für das Verfahren nach diesem Buch gilt das Zehnte Buch.“"
+          }
+        ],
+        "normText": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "§ 32 SGB II regelt das Meldeversäumnis selbst, nicht die Anhörung. Die Pflicht zur Anhörung vor einem belastenden Bescheid steht in § 24 Abs. 1 SGB X, das über § 40 Abs. 1 SGB II gilt."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Anhörung Beteiligter gemäß § 24 SGB X",
+      "Anhörung im Verwaltungsverfahren",
+      "Anhörung zum Eintritt einer Leistungsminderung",
+      "Aufforderung zur Mitwirkung / Anhörung bei Pflichtverletzung",
+      "Schriftliche Anhörung"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "ANHOERUNG_PERSOENLICH__ROW_150",
+        "label": "Persönliche Anhörung"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "ANHOERUNG_SCHRIFTLICH",
+        "label": "Schriftliche Anhörung"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "label": "Leistungsminderung / Sanktion"
+      },
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "ANHOERUNG_MINDERUNG",
+        "label": "Anhörung zum Eintritt einer Leistungsminderung"
+      },
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "procedure.anhoerung__ROW_262",
+        "label": "Anhörung im Verwaltungsverfahren"
+      },
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+        "label": "Aufforderung zur Mitwirkung / Anhörung bei Pflichtverletzung"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "label": "Feststellung einer Pflichtverletzung und Minderung (Sanktion)"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+        "label": "Minderungsbescheid wegen Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "MELDEVERSAEMNIS_WIEDERHOLT",
+        "label": "Wiederholtes Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "MELDEVERSAEMNIS",
+        "label": "Meldeversäumnis"
+      }
+    ]
+  },
+  {
+    "case": "R9-02",
+    "concept": {
+      "id": "CONCEPT_BETRIEBSKOSTEN_NACHFORDORDERUNG",
+      "label": "Betriebskostennachforderung",
+      "definition": "Anforderung einer Nachzahlung aus der jährlichen Betriebskostenabrechnung des Vermieters, die im Fälligkeitsmonat als Unterkunftsbedarf entsteht und geprüft wird.",
+      "validity": {
+        "from": "2021-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:5050218cfa28766910c0b332abc503efef818ef1f5d8a0bf2fea367b00123da8",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb2_22_1s1",
+          "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+        }
+      ],
+      "normText": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 6,
+        "agree": 6,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Eine Nachforderung aus der Betriebskostenabrechnung ist eine tatsächliche Aufwendung für die Unterkunft nach § 22 Abs. 1 Satz 1 SGB II. Das Wort selbst steht nicht im Gesetz."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:ec6daa1656d26a407730cf5f849bae1d0083ba2fe35b10498668e91ea0078bc4",
+        "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_22_1s1",
+            "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+          }
+        ],
+        "normText": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 4,
+          "agree": 4,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Eine Nachforderung aus der Betriebskostenabrechnung gehört zu den tatsächlichen Aufwendungen für die Unterkunft, die nach Satz 1 anerkannt werden, soweit sie angemessen sind."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Anerkennung von Garagen-/Stellplatzkosten als Unterkunftskosten",
+      "Angabe von Kosten bei Wohneigentum",
+      "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+      "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "Einrede gegen Kostensenkungsaufforderung",
+      "Karenzzeit für Unterkunftskosten",
+      "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "Kürzungsbescheid Unterkunftskosten",
+      "Privathaftpflichtversicherung als Unterkunftskosten"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "part_of",
+        "concept": "KDU_001",
+        "label": "Kosten der Unterkunft und Heizung"
+      }
+    ]
+  },
+  {
+    "case": "R9-03",
+    "concept": {
+      "id": "CONCEPT_POTENZIALANALYSE",
+      "label": "Potenzialanalyse",
+      "definition": "Unverzügliche Feststellung der für die Eingliederung in Ausbildung oder Arbeit erforderlichen persönlichen Merkmale, beruflichen Fähigkeiten, Eignung und individuellen Stärken sowie etwaiger Eingliederungserschwernisse oder Rehabilitationsbedarfe zusammen mit der erwerbsfähigen leistungsberechtigten Person.",
+      "validity": {
+        "from": "2023-07-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:9b3e1ba317d8c33852610eb9833bd659f6387f58a94085c54fdea9795fe92fc7",
+      "fundstelle": "§ 15 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-07-01"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 15 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__15.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Die Agentur für Arbeit soll unverzüglich zusammen mit jeder erwerbsfähigen leistungsberechtigten Person die für die Eingliederung in Ausbildung oder Arbeit erforderlichen persönlichen Merkmale, die beruflichen Fähigkeiten und die Eignung feststellen“"
+        }
+      ],
+      "normText": "(1) Die Agentur für Arbeit soll unverzüglich zusammen mit jeder erwerbsfähigen leistungsberechtigten Person die für die Eingliederung in Ausbildung oder Arbeit erforderlichen persönlichen Merkmale, die beruflichen Fähigkeiten und die Eignung feststellen; diese Feststellungen erstrecken sich auch auf die individuellen Stärken sowie darauf, ob und durch welche Umstände die berufliche Eingliederung voraussichtlich erschwert sein wird (Potenzialanalyse). Tatsachen, über die die Agentur für Arbeit nach § 9a Satz 2 Nummer 2 des Dritten Buches unterrichtet wird, müssen nicht erneut festgestellt werden, es sei denn, es liegen Anhaltspunkte dafür vor, dass sich Umstände, die für die Eingliederung maßgebend sind, verändert haben.",
+      "earlierModels": {
+        "asked": 3,
+        "answered": 3,
+        "agree": 3,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": "pruefrunde-2026-12-02"
+      },
+      "earlierDecision": {
+        "verdict": "andere_norm",
+        "note": "Die Potenzialanalyse ist in § 15 Abs. 1 SGB II geregelt; der Rest von § 15 betrifft den Kooperationsplan."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:562bc3c8fc355086cddc37a22aa4a83c441f1b062d32c25988274f1ddf5a7f1e",
+        "fundstelle": "§ 15 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 15 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__15.html",
+            "quellenstand": "2026-12-02",
+            "note": "„diese Feststellungen erstrecken sich auch auf die individuellen Stärken sowie darauf, ob und durch welche Umstände die berufliche Eingliederung voraussichtlich erschwert sein wird (Potenzialanalyse)“"
+          }
+        ],
+        "normText": "Die Agentur für Arbeit soll unverzüglich zusammen mit jeder erwerbsfähigen leistungsberechtigten Person die für die Eingliederung in Ausbildung oder Arbeit erforderlichen persönlichen Merkmale, die beruflichen Fähigkeiten und die Eignung feststellen; diese Feststellungen erstrecken sich auch auf die individuellen Stärken sowie darauf, ob und durch welche Umstände die berufliche Eingliederung voraussichtlich erschwert sein wird (Potenzialanalyse).",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die Definition stimmt im Kern; „Rehabilitationsbedarfe“ nennt § 15 Abs. 1 SGB II nicht und wurde gestrichen. Das Anfangsdatum ist übernommen; eine Inkrafttretensregel ist im geladenen Text nicht enthalten."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_KOOPERATIONSPLAN",
+        "label": "Kooperationsplan"
+      },
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "CONCEPT_EINLADUNG_PRASENZ",
+        "label": "Einladung zum Erst- oder Folgegespräch"
+      }
+    ]
+  },
+  {
+    "case": "R9-04",
+    "concept": {
+      "id": "CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+      "label": "Aufforderung zur Mitwirkung / Anhörung bei Pflichtverletzung",
+      "definition": "Verfahrensschritt oder Anhörung vor Verhängung einer Leistungsminderung oder Entzug von Leistungen aufgrund von Meldeversäumnissen oder Pflichtverletzungen.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:e65220ae6b003ddd5703206cf8826fe5142cb89c0805f13022019f88d41f9c2d",
+      "fundstelle": "§ 24 Abs. 1 SGB X",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb10_24_1s1",
+          "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__24.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 31a Abs. 2 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.“"
+        }
+      ],
+      "normText": "(1) Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 4,
+        "agree": 4,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Die Anhörung vor einer Minderung ist die allgemeine Anhörung nach § 24 SGB X; das SGB II verweist ausdrücklich darauf und ergänzt nur, wann sie persönlich stattfinden soll."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:cab7375669aa81529276307ce388ff446e24476fc9ba8457d207c7099bb51384",
+        "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb10_24_1s1",
+            "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+            "url": "https://www.gesetze-im-internet.de/sgb_10/__24.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 40 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__40.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Für das Verfahren nach diesem Buch gilt das Zehnte Buch.“"
+          }
+        ],
+        "normText": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "Die Anhörung vor einer Minderung regelt nicht § 32 SGB II, sondern § 24 Abs. 1 SGB X, das über § 40 Abs. 1 SGB II für Jobcenter gilt."
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:2884e5b10c3bf784c851500d108caeea0f3613899125dcbaafc357232a888d21",
+        "fundstelle": "§ 31a Abs. 2 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31a Abs. 2 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.“"
+          },
+          {
+            "kind": "authored",
+            "normKey": "sgb10_24",
+            "fundstelle": "§ 24 Abs. 1 SGB X",
+            "url": "https://www.gesetze-im-internet.de/sgb_10/__24.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.“"
+          }
+        ],
+        "normText": "(2) Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen. Eine persönliche Anhörung soll erfolgen, wenn der Agentur für Arbeit psychische Erkrankungen von erwerbsfähigen Leistungsberechtigten bekannt sind oder andere Anhaltspunkte dafür vorliegen, dass die erwerbsfähigen Leistungsberechtigen nicht in der Lage sind, sich zu den für die Entscheidung über die Minderung erheblichen Tatsachen in einer schriftlichen Anhörung zu äußern. Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "Die Anhörung vor einer Minderung steht in § 31a Abs. 2 (zusammen mit § 24 SGB X), nicht in § 31 Abs. 1. § 31 Abs. 1 beschreibt nur, was eine Pflichtverletzung ist."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [
+      "Anhörung Beteiligter gemäß § 24 SGB X",
+      "Anhörung im Verwaltungsverfahren",
+      "Anhörung zum Eintritt einer Leistungsminderung",
+      "Anhörung zum Meldeversäumnis",
+      "Schriftliche Anhörung"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "label": "Leistungsminderung / Sanktion"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "ANHOERUNG_SCHRIFTLICH",
+        "label": "Schriftliche Anhörung"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "label": "Feststellung einer Pflichtverletzung und Minderung (Sanktion)"
+      },
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "procedure.anhoerung__ROW_262",
+        "label": "Anhörung im Verwaltungsverfahren"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "ANHOERUNG_MELDEVERSAEUMNIS",
+        "label": "Anhörung zum Meldeversäumnis"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "ANHOERUNG_PERSOENLICH__ROW_150",
+        "label": "Persönliche Anhörung"
+      }
+    ]
+  },
+  {
+    "case": "R9-05",
+    "concept": {
+      "id": "CONCEPT_SGB2_ANTRAG",
+      "label": "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts",
+      "definition": "Der Antrag ist die wesentliche Voraussetzung zur Gewährung von Grundsicherungsleistungen nach dem SGB II. Er wirkt grundsätzlich auf den ersten Tag des Monats der Antragstellung zurück.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:fff7445b566301c14210878ac75341fa0093b562ff0baaa02c77096ac66d1af7",
+      "fundstelle": "§ 37 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück.“"
+        }
+      ],
+      "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen. (2) Leistungen nach diesem Buch werden nicht für Zeiten vor der Antragstellung erbracht. Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück. Wird ein Antrag auf Leistungen zur Sicherung des Lebensunterhalts für einen einzelnen Monat gestellt, in dem aus Jahresabrechnungen von Heizenergiekosten oder aus der angemessenen Bevorratung mit Heizmitteln resultierende Aufwendungen für die Heizung fällig sind, wirkt dieser Antrag, wenn er bis zum Ablauf des dritten Monats nach dem Fälligkeitsmonat gestellt wird, auf den Ersten des Fälligkeitsmonats zurück. Satz 3 gilt nur für Anträge, die bis zum 31. Dezember 2023 gestellt werden.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "§ 37 SGB II regelt das Antragserfordernis und die Rückwirkung auf den Monatsersten."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:542a7e41837a469869b489b5ca182931ffa951fa4de4ea5d1023070fa0da9581",
+        "fundstelle": "§ 37 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 2 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück.“"
+          }
+        ],
+        "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 37 Abs. 1 SGB II regelt, dass Leistungen nur auf Antrag erbracht werden."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Antragstellung auf Bedarfe für Unterkunft und Heizung",
+      "Rücknahme des Antrags auf Sozialleistungen",
+      "Weiterbewilligungsantrag"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "CONCEPT_ANLAGE_VM",
+        "label": "Anlage VM – Vermögen der Personen der Bedarfsgemeinschaft"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "CONCEPT_BEDARFSGEMEINSCHAFT",
+        "label": "Bedarfsgemeinschaft"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND",
+        "label": "Antragstellung auf laufende Leistungen zur Sicherung des Lebensunterhalts"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "CONCEPT_SGB2_WEITERBEWILLIGUNG",
+        "label": "Weiterbewilligungsantrag"
+      },
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "CONCEPT_ANLAGE_EK",
+        "label": "Anlage EK – Einkommen einer Person der Bedarfsgemeinschaft ab 15 Jahren"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_RUECKNAHME_ANTRAG",
+        "label": "Rücknahme des Antrags auf Sozialleistungen"
+      },
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "CONCEPT_SGB2_KD_APPLICATION",
+        "label": "Antragstellung auf Bedarfe für Unterkunft und Heizung"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_IDENTITAETSPRUEFUNG",
+        "label": "Identitätsprüfung bei Erstantragstellung"
+      }
+    ]
+  },
+  {
+    "case": "R9-06",
+    "concept": {
+      "id": "CONCEPT_SGB2_AUFFORDERUNG_ALTERSRENTE",
+      "label": "Aufforderung zur Beantragung einer vorzeitigen Altersrente",
+      "definition": "Verwaltungsakt, mit dem der Leistungsträger den Hilfebedürftigen zur Inanspruchnahme einer vorzeitigen Altersrente auffordert, um die Hilfebedürftigkeit zu beseitigen.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:a605b2e5c555eada24b27f7170249280b275afa74bb6c7e3acf54a594b852f54",
+      "fundstelle": "§ 12a SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 12a Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__12a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Abweichend von Satz 1 sind Leistungsberechtigte nicht verpflichtet, 1. bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 12a Satz 3 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__12a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 65 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__65.html",
+          "quellenstand": "2026-12-02",
+          "note": "„nach § 5 Absatz 3 Satz 1 Leistungsberechtigte aufgefordert haben, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen“"
+        }
+      ],
+      "normText": "Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Anspruch zu nehmen und die dafür erforderlichen Anträge zu stellen, sofern dies zur Vermeidung, Beseitigung, Verkürzung oder Verminderung der Hilfebedürftigkeit erforderlich ist. Abweichend von Satz 1 sind Leistungsberechtigte nicht verpflichtet, 1. bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen oder 2. Wohngeld nach dem Wohngeldgesetz oder Kinderzuschlag nach dem Bundeskindergeldgesetz in Anspruch zu nehmen, wenn dadurch nicht die Hilfebedürftigkeit aller Mitglieder der Bedarfsgemeinschaft für einen zusammenhängenden Zeitraum von mindestens drei Monaten beseitigt würde. Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "§ 12a SGB II regelt, ob und ab welchem Alter jemand eine vorzeitige Altersrente beantragen muss; die Aufforderung selbst steht in § 5 Abs. 3 SGB II. Bis 31.12.2026 besteht diese Pflicht nach § 12a Satz 3 nicht."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:399a23853cb6b537db3d339d51394a6b88d7ca2c636619d9dbe1f85f22dd3240",
+        "fundstelle": "§ 12a Satz 2 Nr. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 12a Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__12a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 12a Satz 3 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__12a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__5.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen“"
+          }
+        ],
+        "normText": "Abweichend von Satz 1 sind Leistungsberechtigte nicht verpflichtet, 1. bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen oder 2. Wohngeld nach dem Wohngeldgesetz oder Kinderzuschlag nach dem Bundeskindergeldgesetz in Anspruch zu nehmen, wenn dadurch nicht die Hilfebedürftigkeit aller Mitglieder der Bedarfsgemeinschaft für einen zusammenhängenden Zeitraum von mindestens drei Monaten beseitigt würde.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "Ob jemand eine vorzeitige Altersrente beantragen muss, regelt § 12a SGB II; § 5 Abs. 3 SGB II regelt nur, was nach einer Aufforderung geschieht. Bis 31. Dezember 2026 besteht nach § 12a Satz 3 SGB II keine Pflicht zur vorzeitigen Altersrente."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Aufforderung zur Beantragung vorrangiger Leistungen",
+      "Vorrangige Leistungen"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "CONCEPT_VORRANGIGE_LEISTUNGEN",
+        "label": "Vorrangige Leistungen"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "CONCEPT_AUSSCHLUSS_ALTERSRENTE",
+        "label": "Leistungsausschluss wegen Altersrente"
+      },
+      {
+        "direction": "in",
+        "p": "exception_to",
+        "concept": "CONCEPT_SGB2_AUSNAHME_VORRANG_ALTERSRENTE_HIST",
+        "label": "Aussetzung des Vorrangs der vorgezogenen Altersrente (2023–2026)"
+      },
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+        "label": "Aufforderung zur Beantragung vorrangiger Leistungen"
+      }
+    ]
+  },
+  {
+    "case": "R9-07",
+    "concept": {
+      "id": "CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+      "label": "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+      "definition": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind (§ 22 Abs. 1 Satz 1 SGB II); die örtliche Angemessenheitsgrenze bestimmt, ob ein Kostensenkungsverfahren folgt.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:ee0d93a4072b9ea68bef20ed4297ebae3d963d5345d4c01810c965dbb47a4339",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb2_22_1s1",
+          "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+        },
+        {
+          "kind": "authored",
+          "normKey": "sgb2_22_senkung",
+          "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen“"
+        }
+      ],
+      "normText": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 4,
+        "agree": 4,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Die Angemessenheit und die anschließende Kostensenkung sind über mehrere Sätze von § 22 Abs. 1 verteilt geregelt. Deshalb passt der ganze Absatz als Fundstelle."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:ff344d662f625890aafcbd51d880498814117513a1515b3ea8cd6c0700213968",
+        "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_22_1s1",
+            "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+          }
+        ],
+        "normText": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Satz 1 enthält genau die Regel, dass Kosten für Unterkunft und Heizung nur übernommen werden, soweit sie angemessen sind."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Anerkennung von Garagen-/Stellplatzkosten als Unterkunftskosten",
+      "Angabe von Kosten bei Wohneigentum",
+      "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "Betriebskostennachforderung",
+      "Einrede gegen Kostensenkungsaufforderung",
+      "Karenzzeit für Unterkunftskosten",
+      "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "Kürzungsbescheid Unterkunftskosten",
+      "Privathaftpflichtversicherung als Unterkunftskosten"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "triggers",
+        "concept": "CONCEPT_KOSTENSENKUNG_AUFFORDERUNG",
+        "label": "Kostensenkungsaufforderung"
+      },
+      {
+        "direction": "in",
+        "p": "evidence_for",
+        "concept": "KDU_SCHLUESSSIGES_KONZEPT",
+        "label": "Schlüssiges Konzept"
+      },
+      {
+        "direction": "in",
+        "p": "exception_to",
+        "concept": "CONCEPT_SGB2_KD_GRACE_PERIOD",
+        "label": "Karenzzeit für Unterkunftskosten"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_KD_INFO_LETTER",
+        "label": "Informationsschreiben bei unangemessenen Unterkunftsaufwendungen"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "KDU_001",
+        "label": "Kosten der Unterkunft und Heizung"
+      }
+    ]
+  },
+  {
+    "case": "R9-08",
+    "concept": {
+      "id": "CONCEPT_SGB2_KDU_GARAGE_STELLPLATZ",
+      "label": "Anerkennung von Garagen-/Stellplatzkosten als Unterkunftskosten",
+      "definition": "Übernahme von Kosten für einen Garagen- oder Tiefgaragenstellplatz als Teil der Unterkunftskosten, wenn die Wohnung ohne Garage nicht anmietbar ist und die Gesamtkosten angemessen sind.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:ce3bfddb42d72e5454fc65a4799c12514e8cc0ed1660fd14c1222fa923821717",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb2_22_1s1",
+          "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+        }
+      ],
+      "normText": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Die Grundlage steht in § 22 Abs. 1 SGB II, genauer in Satz 1; dafür gibt es schon eine eigene Verbindung. Die Bedingungen für Garagenkosten stammen aus der Rechtsprechung."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:a2ce5699b401d5a4e043fa10ba4e63ed0e542c1d6a98c56da716e823a142854f",
+        "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_22_1s1",
+            "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+          }
+        ],
+        "normText": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Grundlage ist § 22 Abs. 1 Satz 1 SGB II. Die Bedingungen für Garagenkosten (Wohnung nur mit Garage zu mieten) stehen nicht im Gesetz, sondern stammen aus der Rechtsprechung."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Angabe von Kosten bei Wohneigentum",
+      "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+      "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "Betriebskostennachforderung",
+      "Einrede gegen Kostensenkungsaufforderung",
+      "Karenzzeit für Unterkunftskosten",
+      "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "Kürzungsbescheid Unterkunftskosten",
+      "Privathaftpflichtversicherung als Unterkunftskosten"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "evidence_for",
+        "concept": "ANLAGE_KDU",
+        "label": "Anlage KDU (Bedarfe für Unterkunft und Heizung)"
+      }
+    ]
+  },
+  {
+    "case": "R9-09",
+    "concept": {
+      "id": "CONCEPT_SGB2_KDU_PRIVATHAFTPFLICHT",
+      "label": "Privathaftpflichtversicherung als Unterkunftskosten",
+      "definition": "Anerkennung von Prämien für eine Mietsachschäden abdeckende Privathaftpflichtversicherung als Bedarf für Unterkunft, sofern deren Nachweis mietvertraglich vereinbart ist.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:75f36697d43453f03905ca02fefb236ddb72e5697f2a61db3b4a6daa69a54bd0",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb2_22_1s1",
+          "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+        }
+      ],
+      "normText": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Grundlage ist § 22 Abs. 1 Satz 1 SGB II. Dass eine Haftpflichtversicherung dazugehört, wenn der Mietvertrag sie verlangt, steht nicht im Gesetz; das stammt aus der Rechtsprechung."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:d1e3bc0fbbd9dfd2251978f03c7ea677da4b0a3c4db7f6e009aef58d4cbfaec2",
+        "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_22_1s1",
+            "fundstelle": "§ 22 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.“"
+          }
+        ],
+        "normText": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Satz 1 ist die Grundlage für die Wohnkosten. Dass die Haftpflichtprämie dazugehört, wenn der Mietvertrag sie verlangt, steht nicht im Gesetz."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Anerkennung von Garagen-/Stellplatzkosten als Unterkunftskosten",
+      "Angabe von Kosten bei Wohneigentum",
+      "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+      "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "Betriebskostennachforderung",
+      "Einrede gegen Kostensenkungsaufforderung",
+      "Karenzzeit für Unterkunftskosten",
+      "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "Kürzungsbescheid Unterkunftskosten"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "evidence_for",
+        "concept": "ANLAGE_KDU",
+        "label": "Anlage KDU (Bedarfe für Unterkunft und Heizung)"
+      }
+    ]
+  },
+  {
+    "case": "R9-10",
+    "concept": {
+      "id": "CONCEPT_SGB2_KD_APPLICATION",
+      "label": "Antragstellung auf Bedarfe für Unterkunft und Heizung",
+      "definition": "Grundsätzliches Erfordernis eines Antrags zur Gewährung von Sozialleistungen nach dem SGB II. Vom Grundantrag auf Leistungen zur Sicherung des Lebensunterhalts sind die Aufwendungen für Unterkunft und Heizung in der Regel umfasst.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:7e004c14b8e74d7d23dd7178197067459ba9c4c4c99da1eb807d2f874ec69906",
+      "fundstelle": "§ 37 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 37 Abs. 1 Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 19 Abs. 1 Satz 3 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__19.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Die Leistungen umfassen den Regelbedarf, Mehrbedarfe und den Bedarf für Unterkunft und Heizung.“"
+        }
+      ],
+      "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 8,
+        "reject": 1,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Auch Unterkunft und Heizung werden nur auf Antrag erbracht (§ 37 Abs. 1 SGB II) und sind nicht unter den gesondert zu beantragenden Leistungen. Der Beginn 1. Januar 2023 ergibt sich aus dem Gesetzestext nicht."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:3aef2acd4f1ba83ee278e379f094410a676b11c740b1b7db0fa9177afe0752f5",
+        "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+          }
+        ],
+        "normText": "Leistungen nach diesem Buch werden auf Antrag erbracht.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Unterkunft und Heizung sind nicht unter den gesondert zu beantragenden Leistungen genannt, deshalb deckt der Grundantrag sie ab. Das Antragserfordernis gab es schon vor 2023. Das Anfangsdatum 1. Januar 2023 ist nicht belegt und deshalb nicht gesetzt."
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:b378cfcdcfa6843bd7df668b842acdd4f3d07c43ae812f0abeb0287ef3278f7d",
+        "fundstelle": "§ 37 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.“"
+          }
+        ],
+        "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen. (2) Leistungen nach diesem Buch werden nicht für Zeiten vor der Antragstellung erbracht. Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück. Wird ein Antrag auf Leistungen zur Sicherung des Lebensunterhalts für einen einzelnen Monat gestellt, in dem aus Jahresabrechnungen von Heizenergiekosten oder aus der angemessenen Bevorratung mit Heizmitteln resultierende Aufwendungen für die Heizung fällig sind, wirkt dieser Antrag, wenn er bis zum Ablauf des dritten Monats nach dem Fälligkeitsmonat gestellt wird, auf den Ersten des Fälligkeitsmonats zurück. Satz 3 gilt nur für Anträge, die bis zum 31. Dezember 2023 gestellt werden.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 37 SGB II verlangt einen Antrag; Unterkunft und Heizung sind nicht unter den gesondert zu beantragenden Leistungen. Der Beginn 1. Januar 2023 ergibt sich aus dem Gesetzestext nicht."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [
+      "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts",
+      "Weiterbewilligungsantrag"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "ANLAGE_KDU",
+        "label": "Anlage KDU (Bedarfe für Unterkunft und Heizung)"
+      },
+      {
+        "direction": "out",
+        "p": "part_of",
+        "concept": "CONCEPT_SGB2_ANTRAG",
+        "label": "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts"
+      }
+    ]
+  },
+  {
+    "case": "R9-11",
+    "concept": {
+      "id": "CONCEPT_SGB2_KD_APPLICATION",
+      "label": "Antragstellung auf Bedarfe für Unterkunft und Heizung",
+      "definition": "Grundsätzliches Erfordernis eines Antrags zur Gewährung von Sozialleistungen nach dem SGB II. Vom Grundantrag auf Leistungen zur Sicherung des Lebensunterhalts sind die Aufwendungen für Unterkunft und Heizung in der Regel umfasst.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:b378cfcdcfa6843bd7df668b842acdd4f3d07c43ae812f0abeb0287ef3278f7d",
+      "fundstelle": "§ 37 SGB II",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 37 Abs. 1 Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.“"
+        }
+      ],
+      "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen. (2) Leistungen nach diesem Buch werden nicht für Zeiten vor der Antragstellung erbracht. Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück. Wird ein Antrag auf Leistungen zur Sicherung des Lebensunterhalts für einen einzelnen Monat gestellt, in dem aus Jahresabrechnungen von Heizenergiekosten oder aus der angemessenen Bevorratung mit Heizmitteln resultierende Aufwendungen für die Heizung fällig sind, wirkt dieser Antrag, wenn er bis zum Ablauf des dritten Monats nach dem Fälligkeitsmonat gestellt wird, auf den Ersten des Fälligkeitsmonats zurück. Satz 3 gilt nur für Anträge, die bis zum 31. Dezember 2023 gestellt werden.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "§ 37 SGB II verlangt einen Antrag; Unterkunft und Heizung sind nicht unter den gesondert zu beantragenden Leistungen. Der Beginn 1. Januar 2023 ergibt sich aus dem Gesetzestext nicht."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:3aef2acd4f1ba83ee278e379f094410a676b11c740b1b7db0fa9177afe0752f5",
+        "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+          }
+        ],
+        "normText": "Leistungen nach diesem Buch werden auf Antrag erbracht.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Unterkunft und Heizung sind nicht unter den gesondert zu beantragenden Leistungen genannt, deshalb deckt der Grundantrag sie ab. Das Antragserfordernis gab es schon vor 2023. Das Anfangsdatum 1. Januar 2023 ist nicht belegt und deshalb nicht gesetzt."
+        }
+      },
+      {
+        "relationId": "rel:sha256:7e004c14b8e74d7d23dd7178197067459ba9c4c4c99da1eb807d2f874ec69906",
+        "fundstelle": "§ 37 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 19 Abs. 1 Satz 3 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__19.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Die Leistungen umfassen den Regelbedarf, Mehrbedarfe und den Bedarf für Unterkunft und Heizung.“"
+          }
+        ],
+        "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 8,
+          "reject": 1,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Auch Unterkunft und Heizung werden nur auf Antrag erbracht (§ 37 Abs. 1 SGB II) und sind nicht unter den gesondert zu beantragenden Leistungen. Der Beginn 1. Januar 2023 ergibt sich aus dem Gesetzestext nicht."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts",
+      "Rücknahme des Antrags auf Sozialleistungen",
+      "Weiterbewilligungsantrag"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "ANLAGE_KDU",
+        "label": "Anlage KDU (Bedarfe für Unterkunft und Heizung)"
+      },
+      {
+        "direction": "out",
+        "p": "part_of",
+        "concept": "CONCEPT_SGB2_ANTRAG",
+        "label": "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts"
+      }
+    ]
+  },
+  {
+    "case": "R9-12",
+    "concept": {
+      "id": "CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+      "label": "Zusicherung zum Umzug",
+      "definition": "Verwaltungsakt, mit dem der kommunale Träger vor Abschluss eines Vertrages über eine neue Unterkunft die Übernahme der künftigen Ausgaben zusichert.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:52f49964f1b44d099d9a780519c21f818c552dcb1b04e9bd360356cc9c4edc9a",
+      "fundstelle": "§ 22 Abs. 4 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb2_22_4s1",
+          "fundstelle": "§ 22 Abs. 4 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 4 Satz 3 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Höhere als angemessene Aufwendungen für die Unterkunft werden nach einem Umzug nur dann als Bedarf anerkannt, wenn der nach Satz 1 zuständige Träger die Anerkennung vorab schriftlich zugesichert hat.“"
+        }
+      ],
+      "normText": "(4) Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen. Bei einem Umzug in ein anderes für die Prüfung der Angemessenheit maßgebliches Gebiet sichert der für die neue Unterkunft örtlich zuständige kommunale Träger die Berücksichtigung der Aufwendungen für die neue Unterkunft zu, wenn diese angemessen sind. Höhere als angemessene Aufwendungen für die Unterkunft werden nach einem Umzug nur dann als Bedarf anerkannt, wenn der nach Satz 1 zuständige Träger die Anerkennung vorab schriftlich zugesichert hat. Bei einem Umzug innerhalb des für die Prüfung der Angemessenheit maßgeblichen Gebiets wird höchstens der bisherige Bedarf für die Unterkunft anerkannt, wenn der Umzug nicht erforderlich ist oder war.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 4,
+        "agree": 4,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Die Zusicherung vor dem Abschluss eines neuen Mietvertrags steht genau in § 22 Abs. 4 SGB II."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:0aa512a359d42b1c31b3b9077d02a1dd4223af8c695d4556af48af4c84193e88",
+        "fundstelle": "§ 22 Abs. 4 Satz 3 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 4 Satz 3 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Höhere als angemessene Aufwendungen für die Unterkunft werden nach einem Umzug nur dann als Bedarf anerkannt, wenn der nach Satz 1 zuständige Träger die Anerkennung vorab schriftlich zugesichert hat.“"
+          }
+        ],
+        "normText": "Höhere als angemessene Aufwendungen für die Unterkunft werden nach einem Umzug nur dann als Bedarf anerkannt, wenn der nach Satz 1 zuständige Träger die Anerkennung vorab schriftlich zugesichert hat.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die Definition entspricht § 22 Abs. 4 SGB II. § 22 Abs. 6 SGB II betrifft die gesonderte Zusicherung für Umzugs- und Wohnungsbeschaffungskosten. Die Zusicherung gab es schon vor 2023, das Datum 1. Januar 2023 ist nicht belegt."
+        }
+      },
+      {
+        "relationId": "rel:sha256:19e3f4291ecc3d184dff4b276fccc82840d4ecebcf9443620da6b149a8dc1f6a",
+        "fundstelle": "§ 22 Abs. 4 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 4 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 6 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Wohnungsbeschaffungskosten und Umzugskosten können bei vorheriger Zusicherung durch den bis zum Umzug örtlich zuständigen kommunalen Träger als Bedarf anerkannt werden“"
+          }
+        ],
+        "normText": "Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "Die Zusicherung für die künftigen Wohnkosten (so die Definition) steht in Absatz 4. Absatz 6 betrifft eine andere Zusicherung, nämlich für Umzugskosten, Kaution und Genossenschaftsanteile."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "CONCEPT_SGB2_KD_COST_REDUCTION",
+        "label": "Kostensenkungsverfahren und Kostensenkungsaufforderung"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "KDU_UMZUGSKOSTEN",
+        "label": "Kosten des Wohnungswechsels / Umzugskosten"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_KD_MOVE_U25",
+        "label": "Umzug von Personen unter 25 Jahren"
+      },
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "CONCEPT_VERWALTUNGSAKT_BESCHEID",
+        "label": "Verwaltungsakt (Bescheid)"
+      }
+    ]
+  },
+  {
+    "case": "R9-13",
+    "concept": {
+      "id": "CONCEPT_SGB2_KD_COST_REDUCTION",
+      "label": "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "definition": "Verfahren, wenn Unterkunfts- oder Heizkosten über dem angemessenen Umfang liegen: Der kommunale Träger teilt das mit und erklärt Dauer und Voraussetzungen der weiteren Anerkennung. Die unangemessenen Kosten werden weiter anerkannt, solange eine Senkung nicht möglich oder nicht zumutbar ist, in der Regel jedoch längstens sechs Monate. Für die Unterkunft beginnt diese Frist erst nach der Karenzzeit. Eine Senkung muss nicht verlangt werden, wenn ein Umzug unwirtschaftlich wäre.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:0ebbabc5f1140e458cf76144dcc3cbc550bb91a7f62bde62412213ad77badf9e",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb2_22_senkung",
+          "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate“"
+        }
+      ],
+      "normText": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 8,
+        "reject": 1,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Das Kostensenkungsverfahren steht in § 22 Abs. 1 SGB II, genauer in Satz 9 (in der Regel höchstens sechs Monate)."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:524e6a456df56088f525b475ac647cdb7616dd90c422ca9c546f5142ec451856",
+        "fundstelle": "§ 22 Abs. 1 Satz 12 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 1 Satz 12 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden“"
+          }
+        ],
+        "normText": "Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die sechs Monate sind im Gesetz keine Frist im Schreiben, sondern die Höchstdauer, für die unangemessene Kosten in der Regel noch übernommen werden. Die Mitteilungspflicht und die Karenzzeit fehlen in der bisherigen Definition. Kostensenkungen gab es schon vor 2023, das Datum 1. Januar 2023 ist nicht belegt."
+        }
+      },
+      {
+        "relationId": "rel:sha256:5cb97bb7b9ed7f01fa8dce99afbc915e2a936860d8aae3cc08d718a677a8c5be",
+        "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_22_senkung",
+            "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate“"
+          }
+        ],
+        "normText": "Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Satz 9 ist die Grundregel für das Senken zu hoher Kosten, mit einer Frist von in der Regel höchstens sechs Monaten."
+        }
+      },
+      {
+        "relationId": "rel:sha256:6ad6447c095619391c4acc3f340cad6725ad7c201188c3fb033161d09c6da244",
+        "fundstelle": "§ 22 Abs. 1 Satz 10 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 1 Satz 10 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist.“"
+          }
+        ],
+        "normText": "Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die sechs Monate sind im Gesetz keine Frist im Schreiben, sondern die Höchstdauer, für die unangemessene Kosten in der Regel noch übernommen werden. Die Mitteilungspflicht und die Karenzzeit fehlen in der bisherigen Definition. Kostensenkungen gab es schon vor 2023, das Datum 1. Januar 2023 ist nicht belegt."
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:658a46317761ae34f02fb7b07c3bcd8faef285dadf6ee7744fc4def37ecfb601",
+        "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit“"
+          }
+        ],
+        "normText": "Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die sechs Monate sind im Gesetz keine Frist im Schreiben, sondern die Höchstdauer, für die unangemessene Kosten in der Regel noch übernommen werden. Die Mitteilungspflicht und die Karenzzeit fehlen in der bisherigen Definition. Kostensenkungen gab es schon vor 2023, das Datum 1. Januar 2023 ist nicht belegt."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [
+      "Anerkennung von Garagen-/Stellplatzkosten als Unterkunftskosten",
+      "Angabe von Kosten bei Wohneigentum",
+      "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+      "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "Betriebskostennachforderung",
+      "Einrede gegen Kostensenkungsaufforderung",
+      "Karenzzeit für Unterkunftskosten",
+      "Kürzungsbescheid Unterkunftskosten",
+      "Privathaftpflichtversicherung als Unterkunftskosten"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "exception_to",
+        "concept": "CONCEPT_SGB2_KD_GRACE_PERIOD",
+        "label": "Karenzzeit für Unterkunftskosten"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "KDU_001",
+        "label": "Kosten der Unterkunft und Heizung"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "CONCEPT_BEDARFSGEMEINSCHAFT",
+        "label": "Bedarfsgemeinschaft"
+      },
+      {
+        "direction": "out",
+        "p": "triggers",
+        "concept": "CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+        "label": "Zusicherung zum Umzug"
+      },
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "CONCEPT_KOSTENSENKUNG_AUFFORDERUNG",
+        "label": "Kostensenkungsaufforderung"
+      }
+    ]
+  },
+  {
+    "case": "R9-14",
+    "concept": {
+      "id": "CONCEPT_SGB2_KD_DIRECT_PAYMENT",
+      "label": "Direktzahlung der Miete/Heizkosten an Dritte",
+      "definition": "Zahlung der Leistungen für Unterkunft und Heizung direkt an den Vermieter oder den Energielieferanten auf Antrag oder von Amts wegen bei Zweckentfremdung.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:817b00faef9006941215d95ec0681ff19b90c8032372140fd1f584cad68feb6c",
+      "fundstelle": "§ 22 Abs. 7 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 7 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 7 Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist.“"
+        }
+      ],
+      "normText": "(7) Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen. Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist. Das ist insbesondere der Fall, wenn 1. Mietrückstände bestehen, die zu einer außerordentlichen Kündigung des Mietverhältnisses berechtigen, 2. Energiekostenrückstände bestehen, die zu einer Unterbrechung der Energieversorgung berechtigen, 3. konkrete Anhaltspunkte für ein krankheits- oder suchtbedingtes Unvermögen der leistungsberechtigten Person bestehen, die Mittel zweckentsprechend zu verwenden, oder 4. konkrete Anhaltspunkte dafür bestehen, dass die im Schuldnerverzeichnis eingetragene leistungsberechtigte Person die Mittel nicht zweckentsprechend verwendet, 5. in den Fällen des § 7b Absatz 4 eine nicht erreichbare Person Leistungen erhält oder mit anderen Personen in einer Bedarfsgemeinschaft lebt. Im Fall des Satzes 3 Nummer 5 ist der auf die nicht erreichbare Person entfallende Anteil der Bedarfe für Unterkunft und Heizung auf die übrigen Mitglieder der Bedarfsgemeinschaft zu verteilen. Der kommunale Träger hat die leistungsberechtigte Person über eine Zahlung der Leistungen für die Unterkunft und Heizung an den Vermieter oder andere Empfangsberechtigte schriftlich zu unterrichten.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 4,
+        "agree": 4,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Die Direktzahlung auf Antrag oder bei Zweckentfremdung steht in § 22 Abs. 7 SGB II."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:0b84e5bacc68bd229d0b17529243b29702e2465cdf7d162dbe2f43ca0b4f39d2",
+        "fundstelle": "§ 22 Abs. 7 Satz 2 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 7 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist.“"
+          }
+        ],
+        "normText": "Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die Definition entspricht § 22 Abs. 7 SGB II: Auf Antrag muss direkt gezahlt werden, und ohne Antrag soll es geschehen, wenn das Geld sonst nicht sicher für die Miete verwendet wird. Das Datum 1. Januar 2023 ist im Gesetzestext nicht belegt."
+        }
+      },
+      {
+        "relationId": "rel:sha256:e59089e7a7ab80b4cd381fa786296f1bc8ed19d0fee3f1693178864c6a013704",
+        "fundstelle": "§ 22 Abs. 7 Satz 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 7 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen.“"
+          }
+        ],
+        "normText": "Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die Definition entspricht § 22 Abs. 7 SGB II: Auf Antrag muss direkt gezahlt werden, und ohne Antrag soll es geschehen, wenn das Geld sonst nicht sicher für die Miete verwendet wird. Das Datum 1. Januar 2023 ist im Gesetzestext nicht belegt."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Antrag auf Direktüberweisung an Vermieterin/Vermieter"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "CONCEPT_SGB2_KD_RENT_DEBTS",
+        "label": "Übernahme von Miet- und Stromschulden"
+      },
+      {
+        "direction": "out",
+        "p": "requires",
+        "concept": "KDU_001",
+        "label": "Kosten der Unterkunft und Heizung"
+      }
+    ]
+  },
+  {
+    "case": "R9-15",
+    "concept": {
+      "id": "CONCEPT_SGB2_KD_GRACE_PERIOD",
+      "label": "Karenzzeit für Unterkunftskosten",
+      "definition": "Einjähriger Zeitraum ab Beginn des Leistungsbezugs, in dem die Bedarfe für die Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt werden, sofern sie nicht die gesetzliche Obergrenze überschreiten.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:ff332d573ca5128ccee36fd8c8494bd6c67020b93ffdde026c5b98c70d395561",
+      "fundstelle": "§ 22 Abs. 1 SGB II",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 1 Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 22 Abs. 1 Satz 3 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt.“"
+        }
+      ],
+      "normText": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Die Karenzzeit ist in § 22 Abs. 1 geregelt (Sätze 2 bis 7 und 10). Der ganze Absatz passt deshalb als Fundstelle."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:12cb415ec51051381ad3c8e500e252778cd26ce027ed51107fb3ec56bc6bce43",
+        "fundstelle": "§ 22 Abs. 1 Satz 2 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 22 Abs. 1 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats“"
+          }
+        ],
+        "normText": "Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die „gesetzliche Obergrenze“ ist das Eineinhalbfache der angemessenen Kosten nach § 22 Abs. 1 Satz 6 SGB II, und die Karenzzeit betrifft nur die Unterkunft. Dass sie ab 2023 gilt, zeigt die Übergangsregel in § 65 Abs. 2 SGB II. Wann Satz 6 in Kraft trat, steht nicht im Wortlaut."
+        }
+      },
+      {
+        "relationId": "rel:sha256:ba30e37d0c1f3fdd77cf252559b6e419d2c4e7379686faf61de3b0f25c25236e",
+        "fundstelle": "§ 22 Abs. 1 Satz 6 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_22_1s6",
+            "fundstelle": "§ 22 Abs. 1 Satz 6 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+            "quellenstand": "2026-12-02",
+            "note": "„werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen“"
+          }
+        ],
+        "normText": "Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die „gesetzliche Obergrenze“ ist das Eineinhalbfache der angemessenen Kosten nach § 22 Abs. 1 Satz 6 SGB II, und die Karenzzeit betrifft nur die Unterkunft. Dass sie ab 2023 gilt, zeigt die Übergangsregel in § 65 Abs. 2 SGB II. Wann Satz 6 in Kraft trat, steht nicht im Wortlaut."
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:136ae315510ac79f5324b23dd54342d2b3f326f11155a26032c181d919a74bde",
+        "fundstelle": "§ 65 Abs. 4 Satz 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 65 Abs. 4 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__65.html",
+            "quellenstand": "2026-12-02",
+            "note": "„§ 22 Absatz 1 Satz 2 gilt nicht in den Fällen, in denen in einem der vorangegangenen Bewilligungszeiträume für die aktuell bewohnte Unterkunft die angemessenen und nicht die tatsächlichen Aufwendungen als Bedarf anerkannt wurden.“"
+          }
+        ],
+        "normText": "§ 22 Absatz 1 Satz 2 gilt nicht in den Fällen, in denen in einem der vorangegangenen Bewilligungszeiträume für die aktuell bewohnte Unterkunft die angemessenen und nicht die tatsächlichen Aufwendungen als Bedarf anerkannt wurden.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "note": "Die „gesetzliche Obergrenze“ ist das Eineinhalbfache der angemessenen Kosten nach § 22 Abs. 1 Satz 6 SGB II, und die Karenzzeit betrifft nur die Unterkunft. Dass sie ab 2023 gilt, zeigt die Übergangsregel in § 65 Abs. 2 SGB II. Wann Satz 6 in Kraft trat, steht nicht im Wortlaut."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [
+      "Anerkennung von Garagen-/Stellplatzkosten als Unterkunftskosten",
+      "Angabe von Kosten bei Wohneigentum",
+      "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+      "Anlage KDU (Bedarfe für Unterkunft und Heizung)",
+      "Betriebskostennachforderung",
+      "Einrede gegen Kostensenkungsaufforderung",
+      "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+      "Kürzungsbescheid Unterkunftskosten",
+      "Privathaftpflichtversicherung als Unterkunftskosten"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "exception_to",
+        "concept": "CONCEPT_SGB2_KD_COST_REDUCTION",
+        "label": "Kostensenkungsverfahren und Kostensenkungsaufforderung"
+      },
+      {
+        "direction": "in",
+        "p": "exception_to",
+        "concept": "CONCEPT_SGB2_KD_MAX_LIMIT",
+        "label": "Obergrenze für unangemessene Unterkunftsaufwendungen (1,5-faches)"
+      },
+      {
+        "direction": "out",
+        "p": "exception_to",
+        "concept": "CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+        "label": "Angemessenheit der Bedarfe für Unterkunft und Heizung"
+      }
+    ]
+  },
+  {
+    "case": "R9-16",
+    "concept": {
+      "id": "CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+      "label": "Leistungsminderung / Sanktion",
+      "definition": "Gesetzlich vorgesehene Kürzung des Regelbedarfs um in der Regel 30 Prozent bei Pflichtverletzungen oder Meldeversäumnissen ohne wichtigen Grund.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:32a50c2199e7808ff76091e7231387bbb77fd0968429995e21f2ab1f2c04944c",
+      "fundstelle": "§ 31a SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.“"
+        }
+      ],
+      "normText": "(1) Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs. Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen. Abweichend von Satz 1 gelten bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 3 in Fällen einer Sperrzeit bei Meldeversäumnis nach § 159 Absatz 1 Satz 2 Nummer 8 des Dritten Buches die Rechtsfolgen des § 32. (2) Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen. Eine persönliche Anhörung soll erfolgen, wenn der Agentur für Arbeit psychische Erkrankungen von erwerbsfähigen Leistungsberechtigten bekannt sind oder andere Anhaltspunkte dafür vorliegen, dass die erwerbsfähigen Leistungsberechtigen nicht in der Lage sind, sich zu den für die Entscheidung über die Minderung erheblichen Tatsachen in einer schriftlichen Anhörung zu äußern. Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird. (3) Eine Leistungsminderung erfolgt nicht, wenn sie im Einzelfall eine außergewöhnliche Härte bedeuten würde. (4) Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt. Die sich rechnerisch ergebenden Zahlbeträge für die Kosten der Unterkunft und Heizung dürfen durch eine Leistungsminderung nicht verringert werden. Sofern sich nur aufgrund einer Leistungsminderung oder wegen des Entfalls des Leistungsanspruchs in Höhe des Regelbedarfes nach Absatz 7 rechnerisch kein Leistungsanspruch ergeben würde, wird für die Dauer der Leistungsminderung, des Entfalls oder des Entzuges Grundsicherungsgeld in Höhe von monatlich 1 Euro bewilligt. (5) Für nicht erwerbsfähige Leistungsberechtigte gelten die Absätze 1 bis 4 bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 1 und 2 entsprechend. (6) Erwerbsfähige Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, sollen innerhalb von vier Wochen nach Feststellung einer Leistungsminderung ein Beratungsangebot erhalten, in dem die Inhalte des Kooperationsplans überprüft und bei Bedarf fortgeschrieben werden. (7) Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes, wenn erwerbsfähige Leistungsberechtigte eine zumutbare Arbeit nicht aufnehmen. Die Arbeitsaufnahme muss tatsächlich und unmittelbar möglich sein und willentlich verweigert werden. In diesem Fall soll das Grundsicherungsgeld, soweit es für die Bedarfe für Unterkunft und Heizung erbracht wird, für die gesamte Bedarfsgemeinschaft an den Vermieter oder andere Empfangsberechtigte gezahlt werden. Absatz 1 Satz 2, die Absätze 2 und 3 sowie § 31 Absatz 1 Satz 2 finden Anwendung.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "§ 31a regelt, was bei einer Pflichtverletzung passiert: Das Grundsicherungsgeld mindert sich um 30 Prozent des Regelbedarfs."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:a3a19e905c82670fd51b7ceaf207d02faf570d87d8e455fe7a8bbc03b01387d7",
+        "fundstelle": "§ 31a Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.“"
+          }
+        ],
+        "normText": "(1) Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs. Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen. Abweichend von Satz 1 gelten bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 3 in Fällen einer Sperrzeit bei Meldeversäumnis nach § 159 Absatz 1 Satz 2 Nummer 8 des Dritten Buches die Rechtsfolgen des § 32.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "§ 31 Abs. 1 beschreibt nur, was eine Pflichtverletzung ist. Die Kürzung selbst, also die Leistungsminderung, regelt § 31a Abs. 1 (bei Meldeversäumnissen § 32)."
+        }
+      },
+      {
+        "relationId": "rel:sha256:ce2213c46f51a6d4d6de544e52282e4f3c012cc1167639aa225026ebec5c82f8",
+        "fundstelle": "§ 31a Abs. 4 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.“"
+          }
+        ],
+        "normText": "(4) Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt. Die sich rechnerisch ergebenden Zahlbeträge für die Kosten der Unterkunft und Heizung dürfen durch eine Leistungsminderung nicht verringert werden. Sofern sich nur aufgrund einer Leistungsminderung oder wegen des Entfalls des Leistungsanspruchs in Höhe des Regelbedarfes nach Absatz 7 rechnerisch kein Leistungsanspruch ergeben würde, wird für die Dauer der Leistungsminderung, des Entfalls oder des Entzuges Grundsicherungsgeld in Höhe von monatlich 1 Euro bewilligt.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 31a Abs. 4 regelt die Obergrenze von 30 Prozent für Minderungen und betrifft damit einen Teil dieses Begriffs. Die Grundregel steht in § 31a Abs. 1."
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:5308bf484857463c1e315ef3561751a9da5170876bc0a9af8a84c621b9e78b60",
+        "fundstelle": "§ 31b Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31b.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31b Abs. 1 Satz 3 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31b.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.“"
+          }
+        ],
+        "normText": "(1) Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt. In den Fällen des § 31 Absatz 2 Nummer 3 tritt die Minderung mit Beginn der Sperrzeit oder mit dem Erlöschen des Anspruchs nach dem Dritten Buch ein. Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 31b Abs. 1 regelt, ab wann die Minderung wirkt und dass sie nur innerhalb von sechs Monaten festgestellt werden darf."
+        }
+      },
+      {
+        "relationId": "rel:sha256:5d603d6c978430a4169f8df416e7c581ef50e78c9666161718c3bc6af2ab740a",
+        "fundstelle": "§ 32 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+            "quellenstand": "2026-12-02",
+            "note": "„mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 32 Abs. 2 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Der Minderungszeitraum beträgt einen Monat.“"
+          }
+        ],
+        "normText": "(1) Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs. Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen. (2) § 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend. Der Minderungszeitraum beträgt einen Monat. (3) Eine Minderung nach Absatz 1 Satz 1 erfolgt nicht in den Fällen des § 7b Absatz 4 Satz 1. In den Fällen des § 7b Absatz 4 Satz 5 ist der Regelbedarf in der nach Absatz 1 Satz 1 und Absatz 2 Satz 2 geminderten Höhe zu erbringen. (4) Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten. § 59 und § 309 des Dritten Buches bleiben unberührt.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Die Minderung wegen Meldeversäumnissen ist in § 32 SGB II geregelt; daneben regeln §§ 31a, 31b SGB II die Minderung bei Pflichtverletzungen."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [
+      "Feststellung einer Pflichtverletzung und Minderung (Sanktion)",
+      "Leistungsminderung SGB II"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "close_match",
+        "concept": "CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+        "label": "Feststellung einer Pflichtverletzung und Minderung (Sanktion)"
+      },
+      {
+        "direction": "in",
+        "p": "exception_to",
+        "concept": "AUSSERGEWOEHNLICHE_HAERTE__ROW_131",
+        "label": "Ausschluss der Minderung bei außergewöhnlicher Härte"
+      },
+      {
+        "direction": "out",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+        "label": "Aufforderung zur Mitwirkung / Anhörung bei Pflichtverletzung"
+      },
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "MINDERUNGSZEITRAUM_DAUER",
+        "label": "Minderungszeitraum und Beginn"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+        "label": "Minderungsbescheid wegen Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+        "label": "Minderungsbescheid wegen wiederholtem Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "AUSSCHLUSSFRIST_MINDERUNG__ROW_136",
+        "label": "Ausschlussfrist für Feststellung der Minderung"
+      },
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "HOECHSTGRENZE_MINDERUNG__ROW_130",
+        "label": "Begrenzung der Leistungsminderung auf 30 Prozent"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "UEBERGANGSREGELUNG_MELDEVERSAEMNIS",
+        "label": "Übergangsregelung für Meldeversäumnisse"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "ANHOERUNG_MELDEVERSAEUMNIS",
+        "label": "Anhörung zum Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "exception_to",
+        "concept": "SCHLICHTUNGSVERFAHREN_SGB2",
+        "label": "Schlichtungsverfahren"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG",
+        "label": "Entzug des Regelbedarfs bei Arbeitsverweigerung"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "LEISTUNGSMINDERUNG_30_PROZENT",
+        "label": "Minderung des Grundsicherungsgeldes um 30 Prozent"
+      },
+      {
+        "direction": "in",
+        "p": "close_match",
+        "concept": "LEISTUNGSMINDERUNG_SGB_II",
+        "label": "Leistungsminderung SGB II"
+      }
+    ]
+  },
+  {
+    "case": "R9-17",
+    "concept": {
+      "id": "CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+      "label": "Feststellung einer Pflichtverletzung und Minderung (Sanktion)",
+      "definition": "Minderung des Leistungsanspruchs wegen einer Pflichtverletzung oder eines Meldeversäumnisses gem. §§ 31, 31a, 32 SGB II.",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:dd2699d3cecb2ece96459aaa3dfc9e43f8d91c7bcb604b22f236d060d2084b89",
+      "fundstelle": "§ 31a SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "normKey": "sgb2_31a_1s1",
+          "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.“"
+        }
+      ],
+      "normText": "(1) Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs. Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen. Abweichend von Satz 1 gelten bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 3 in Fällen einer Sperrzeit bei Meldeversäumnis nach § 159 Absatz 1 Satz 2 Nummer 8 des Dritten Buches die Rechtsfolgen des § 32. (2) Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen. Eine persönliche Anhörung soll erfolgen, wenn der Agentur für Arbeit psychische Erkrankungen von erwerbsfähigen Leistungsberechtigten bekannt sind oder andere Anhaltspunkte dafür vorliegen, dass die erwerbsfähigen Leistungsberechtigen nicht in der Lage sind, sich zu den für die Entscheidung über die Minderung erheblichen Tatsachen in einer schriftlichen Anhörung zu äußern. Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird. (3) Eine Leistungsminderung erfolgt nicht, wenn sie im Einzelfall eine außergewöhnliche Härte bedeuten würde. (4) Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt. Die sich rechnerisch ergebenden Zahlbeträge für die Kosten der Unterkunft und Heizung dürfen durch eine Leistungsminderung nicht verringert werden. Sofern sich nur aufgrund einer Leistungsminderung oder wegen des Entfalls des Leistungsanspruchs in Höhe des Regelbedarfes nach Absatz 7 rechnerisch kein Leistungsanspruch ergeben würde, wird für die Dauer der Leistungsminderung, des Entfalls oder des Entzuges Grundsicherungsgeld in Höhe von monatlich 1 Euro bewilligt. (5) Für nicht erwerbsfähige Leistungsberechtigte gelten die Absätze 1 bis 4 bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 1 und 2 entsprechend. (6) Erwerbsfähige Leistungsberechtigte, die das 25. Lebensjahr noch nicht vollendet haben, sollen innerhalb von vier Wochen nach Feststellung einer Leistungsminderung ein Beratungsangebot erhalten, in dem die Inhalte des Kooperationsplans überprüft und bei Bedarf fortgeschrieben werden. (7) Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes, wenn erwerbsfähige Leistungsberechtigte eine zumutbare Arbeit nicht aufnehmen. Die Arbeitsaufnahme muss tatsächlich und unmittelbar möglich sein und willentlich verweigert werden. In diesem Fall soll das Grundsicherungsgeld, soweit es für die Bedarfe für Unterkunft und Heizung erbracht wird, für die gesamte Bedarfsgemeinschaft an den Vermieter oder andere Empfangsberechtigte gezahlt werden. Absatz 1 Satz 2, die Absätze 2 und 3 sowie § 31 Absatz 1 Satz 2 finden Anwendung.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 4,
+        "agree": 4,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "§ 31a regelt die Minderung des Grundsicherungsgeldes bei einer Pflichtverletzung."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:0d020b99525c64fe12aeec12a84a34f824d2384df2660047c0f883b713e5c9a9",
+        "fundstelle": "§ 31a Abs. 4 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.“"
+          }
+        ],
+        "normText": "(4) Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt. Die sich rechnerisch ergebenden Zahlbeträge für die Kosten der Unterkunft und Heizung dürfen durch eine Leistungsminderung nicht verringert werden. Sofern sich nur aufgrund einer Leistungsminderung oder wegen des Entfalls des Leistungsanspruchs in Höhe des Regelbedarfes nach Absatz 7 rechnerisch kein Leistungsanspruch ergeben würde, wird für die Dauer der Leistungsminderung, des Entfalls oder des Entzuges Grundsicherungsgeld in Höhe von monatlich 1 Euro bewilligt.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 31a Abs. 4 regelt die Obergrenze für Minderungen wegen Pflichtverletzungen und Meldeversäumnissen und betrifft damit einen Teil dieses Begriffs. Die Grundregel der Minderung steht in § 31a Abs. 1."
+        }
+      },
+      {
+        "relationId": "rel:sha256:7a0b00be0f122309a97e9b02136cc1fdb31c1aa75eb077af6c2651d5fe9aec5a",
+        "fundstelle": "§ 31a Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_31a_1s1",
+            "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.“"
+          }
+        ],
+        "normText": "(1) Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs. Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen. Abweichend von Satz 1 gelten bei Pflichtverletzungen nach § 31 Absatz 2 Nummer 3 in Fällen einer Sperrzeit bei Meldeversäumnis nach § 159 Absatz 1 Satz 2 Nummer 8 des Dritten Buches die Rechtsfolgen des § 32.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "Die Minderung selbst regelt § 31a Abs. 1 (bei Meldeversäumnissen § 32). § 31 Abs. 1 beschreibt nur, was als Pflichtverletzung gilt."
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:08e284efbc78a1853d5b56b97740a14f1bb6bc5797039ee6dedb5337d057cf30",
+        "fundstelle": "§ 32 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+            "quellenstand": "2026-12-02",
+            "note": "„wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs.“"
+          }
+        ],
+        "normText": "(1) Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs. Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen. (2) § 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend. Der Minderungszeitraum beträgt einen Monat. (3) Eine Minderung nach Absatz 1 Satz 1 erfolgt nicht in den Fällen des § 7b Absatz 4 Satz 1. In den Fällen des § 7b Absatz 4 Satz 5 ist der Regelbedarf in der nach Absatz 1 Satz 1 und Absatz 2 Satz 2 geminderten Höhe zu erbringen. (4) Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten. § 59 und § 309 des Dritten Buches bleiben unberührt.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 5,
+          "agree": 4,
+          "reject": 1,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Der Begriff umfasst auch Minderungen wegen Meldeversäumnis, und diese regelt § 32."
+        }
+      },
+      {
+        "relationId": "rel:sha256:99064ca7805a38be32fca1d9447a32207b7202138c66b2d220518c2d4c116544",
+        "fundstelle": "§ 31b Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31b.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt.“"
+          },
+          {
+            "kind": "authored",
+            "normKey": "sgb2_31b_1s3",
+            "fundstelle": "§ 31b Abs. 1 Satz 3 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31b.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.“"
+          }
+        ],
+        "normText": "(1) Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt. In den Fällen des § 31 Absatz 2 Nummer 3 tritt die Minderung mit Beginn der Sperrzeit oder mit dem Erlöschen des Anspruchs nach dem Dritten Buch ein. Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 4,
+          "agree": 4,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 31b Abs. 1 regelt, wann die Minderung beginnt und bis wann sie festgestellt werden darf, und betrifft damit diesen Begriff."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [
+      "Leistungsminderung / Sanktion",
+      "Leistungsminderung SGB II"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "close_match",
+        "concept": "CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "label": "Leistungsminderung / Sanktion"
+      },
+      {
+        "direction": "out",
+        "p": "requires",
+        "concept": "CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG",
+        "label": "Aufforderung zur Mitwirkung / Anhörung bei Pflichtverletzung"
+      },
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "PFLICHTVERLETZUNG_SPERRZEIT_SGB_III",
+        "label": "Leistungsminderung bei Sperrzeit im SGB III"
+      },
+      {
+        "direction": "in",
+        "p": "part_of",
+        "concept": "AUSSCHLUSSFRIST_MINDERUNG__ROW_136",
+        "label": "Ausschlussfrist für Feststellung der Minderung"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG",
+        "label": "Entzug des Regelbedarfs bei Arbeitsverweigerung"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+        "label": "Minderungsbescheid wegen Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "ANHOERUNG_MELDEVERSAEUMNIS",
+        "label": "Anhörung zum Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "PFLICHTVERLETZUNG_SGB2",
+        "label": "Pflichtverletzung"
+      },
+      {
+        "direction": "in",
+        "p": "triggers",
+        "concept": "MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+        "label": "Minderungsbescheid wegen wiederholtem Meldeversäumnis"
+      }
+    ]
+  },
+  {
+    "case": "R9-18",
+    "concept": {
+      "id": "CONCEPT_SGB2_WEITERBEWILLIGUNG",
+      "label": "Weiterbewilligungsantrag",
+      "definition": "Antrag auf Leistungen für den nächsten Bewilligungszeitraum; Leistungen werden auf Antrag erbracht (§ 37 Abs. 1 SGB II) und in der Regel für ein Jahr bewilligt, in bestimmten Fällen für sechs Monate (§ 41 Abs. 3 SGB II).",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:e154cc182260d3dd063530de1c3d177c37764a46bf26d2a5e16a755d9b69a90a",
+      "fundstelle": "§ 37 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+        }
+      ],
+      "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen. (2) Leistungen nach diesem Buch werden nicht für Zeiten vor der Antragstellung erbracht. Der Antrag auf Leistungen zur Sicherung des Lebensunterhalts wirkt auf den Ersten des Monats zurück. Wird ein Antrag auf Leistungen zur Sicherung des Lebensunterhalts für einen einzelnen Monat gestellt, in dem aus Jahresabrechnungen von Heizenergiekosten oder aus der angemessenen Bevorratung mit Heizmitteln resultierende Aufwendungen für die Heizung fällig sind, wirkt dieser Antrag, wenn er bis zum Ablauf des dritten Monats nach dem Fälligkeitsmonat gestellt wird, auf den Ersten des Fälligkeitsmonats zurück. Satz 3 gilt nur für Anträge, die bis zum 31. Dezember 2023 gestellt werden.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Auch für einen weiteren Bewilligungszeitraum gilt das Antragserfordernis nach § 37 SGB II."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:4c8897e245e2f877023509f1abf301f027759b3e97d43e55cd825488c04303f1",
+        "fundstelle": "§ 37 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__37.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungen nach diesem Buch werden auf Antrag erbracht.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__41.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden (Bewilligungszeitraum).“"
+          }
+        ],
+        "normText": "(1) Leistungen nach diesem Buch werden auf Antrag erbracht. Leistungen nach § 24 Absatz 1 und 3 und Leistungen für die Bedarfe nach § 28 Absatz 5 sind gesondert zu beantragen.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 9,
+          "agree": 9,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Auch für jeden neuen Bewilligungszeitraum werden Leistungen nur auf Antrag erbracht (§ 37 Abs. 1 SGB II); den Weiterbewilligungsantrag nennt das Gesetz aber nicht ausdrücklich."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Antragstellung auf Bedarfe für Unterkunft und Heizung",
+      "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts",
+      "Rücknahme des Antrags auf Sozialleistungen"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "CONCEPT_SGB2_ANTRAG",
+        "label": "Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT",
+        "label": "Verkürzter Bewilligungszeitraum"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "CONCEPT_SGB2_KONTOAUSZUGSPFLICHT",
+        "label": "Pflicht zur Vorlage von Kontoauszügen"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+        "label": "Vorläufige Bewilligung von Leistungen"
+      }
+    ]
+  },
+  {
+    "case": "R9-19",
+    "concept": {
+      "id": "HOECHSTGRENZE_MINDERUNG__ROW_130",
+      "label": "Begrenzung der Leistungsminderung auf 30 Prozent",
+      "definition": "Gesetzliche Obergrenze, nach der Leistungsminderungen bei wiederholten Pflichtverletzungen oder Meldeversäumnissen insgesamt 30 Prozent des Regelbedarfs nicht übersteigen dürfen.",
+      "validity": {
+        "from": "2023-01-01",
+        "until": null
+      }
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:2f25a45d05522c56bd1d7439446b402cf3a4d40c561ac195ed489746c463a79e",
+      "fundstelle": "§ 31a Abs. 4 SGB II",
+      "applicability": {
+        "mode": "unspecified"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.“"
+        }
+      ],
+      "normText": "(4) Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt. Die sich rechnerisch ergebenden Zahlbeträge für die Kosten der Unterkunft und Heizung dürfen durch eine Leistungsminderung nicht verringert werden. Sofern sich nur aufgrund einer Leistungsminderung oder wegen des Entfalls des Leistungsanspruchs in Höhe des Regelbedarfes nach Absatz 7 rechnerisch kein Leistungsanspruch ergeben würde, wird für die Dauer der Leistungsminderung, des Entfalls oder des Entzuges Grundsicherungsgeld in Höhe von monatlich 1 Euro bewilligt.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "§ 31a Abs. 4 Satz 1 begrenzt Minderungen bei wiederholten Pflichtverletzungen oder Meldeversäumnissen auf insgesamt 30 Prozent des Regelbedarfs."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:52445f2bb9385ddf82c1c9a6b7429ae7862d7af1c899bc5df31f2a8ea680e444",
+        "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+        "applicability": {
+          "mode": "unspecified"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 31a Abs. 4 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__31a.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.“"
+          }
+        ],
+        "normText": "Leistungsminderungen bei wiederholten Pflichtverletzungen oder wiederholten Meldeversäumnissen nach § 32 sind auf insgesamt 30 Prozent des nach § 20 maßgebenden Regelbedarfs begrenzt.",
+        "earlierModels": {
+          "asked": 3,
+          "answered": 3,
+          "agree": 3,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-02"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "note": "Die Obergrenze von insgesamt 30 Prozent steht genau in § 31a Abs. 4 Satz 1."
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Feststellung einer Pflichtverletzung und Minderung (Sanktion)",
+      "Leistungsminderung / Sanktion"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "part_of",
+        "concept": "CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+        "label": "Leistungsminderung / Sanktion"
+      }
+    ]
+  },
+  {
+    "case": "R9-20",
+    "concept": {
+      "id": "KDU_UEBERPRUEFUNGSANTRAG",
+      "label": "Überprüfungsantrag gem. § 44 SGB X",
+      "definition": "Antrag auf Überprüfung bereits bestandskräftiger Bescheide (§ 44 SGB X), um vorenthaltene Leistungen für die Vergangenheit rückwirkend erstattet zu bekommen (im SGB II rückwirkend für längstens ein Jahr ab Jahresbeginn der Antragstellung, § 40 Abs. 1 Satz 2 Nr. 2 SGB II).",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:59b31ade7acca973dd69c3cd99e70d4d1575d4b1c94e85bcbaf49b6a68ade122",
+      "fundstelle": "§ 44 SGB X",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 44 Abs. 1 Satz 1 SGB X",
+          "url": "https://www.gesetze-im-internet.de/sgb_10/__44.html",
+          "quellenstand": "2026-12-02",
+          "note": "„ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen.“"
+        },
+        {
+          "kind": "authored",
+          "normKey": "sgb2_40",
+          "fundstelle": "§ 40 Abs. 1 Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__40.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Abweichend von Satz 1 gilt § 44 des Zehnten Buches mit der Maßgabe“"
+        }
+      ],
+      "normText": "(1) Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist, und soweit deshalb Sozialleistungen zu Unrecht nicht erbracht oder Beiträge zu Unrecht erhoben worden sind, ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen. Dies gilt nicht, wenn der Verwaltungsakt auf Angaben beruht, die der Betroffene vorsätzlich in wesentlicher Beziehung unrichtig oder unvollständig gemacht hat. (2) Im Übrigen ist ein rechtswidriger nicht begünstigender Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, ganz oder teilweise mit Wirkung für die Zukunft zurückzunehmen. Er kann auch für die Vergangenheit zurückgenommen werden. (3) Über die Rücknahme entscheidet nach Unanfechtbarkeit des Verwaltungsaktes die zuständige Behörde; dies gilt auch dann, wenn der zurückzunehmende Verwaltungsakt von einer anderen Behörde erlassen worden ist. (4) Ist ein Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen worden, werden Sozialleistungen nach den Vorschriften der besonderen Teile dieses Gesetzbuches längstens für einen Zeitraum bis zu vier Jahren vor der Rücknahme erbracht. Dabei wird der Zeitpunkt der Rücknahme von Beginn des Jahres an gerechnet, in dem der Verwaltungsakt zurückgenommen wird. Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 4,
+        "agree": 4,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Der Überprüfungsantrag zielt auf die Rücknahme eines bestandskräftigen Bescheids nach § 44 SGB X. Im SGB II gilt die Vorschrift mit Änderungen aus § 40 SGB II."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:65b4527776a932085a41debc3ce29466b5d0a48836be64c75544d982516fe323",
+        "fundstelle": "§ 44 Abs. 4 SGB X",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 44 Abs. 4 Satz 1 SGB X",
+            "url": "https://www.gesetze-im-internet.de/sgb_10/__44.html",
+            "quellenstand": "2026-12-02",
+            "note": "„werden Sozialleistungen nach den Vorschriften der besonderen Teile dieses Gesetzbuches längstens für einen Zeitraum bis zu vier Jahren vor der Rücknahme erbracht.“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 44 Abs. 4 Satz 3 SGB X",
+            "url": "https://www.gesetze-im-internet.de/sgb_10/__44.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag.“"
+          },
+          {
+            "kind": "authored",
+            "normKey": "sgb2_40",
+            "fundstelle": "§ 40 Abs. 1 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__40.html",
+            "quellenstand": "2026-12-02",
+            "note": "„2. anstelle des Zeitraums von vier Jahren nach Absatz 4 Satz 1 ein Zeitraum von einem Jahr tritt.“"
+          }
+        ],
+        "normText": "(4) Ist ein Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen worden, werden Sozialleistungen nach den Vorschriften der besonderen Teile dieses Gesetzbuches längstens für einen Zeitraum bis zu vier Jahren vor der Rücknahme erbracht. Dabei wird der Zeitpunkt der Rücknahme von Beginn des Jahres an gerechnet, in dem der Verwaltungsakt zurückgenommen wird. Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 4,
+          "agree": 4,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "Absatz 4 regelt, wie weit rückwirkend nachgezahlt wird, und gehört damit zum Überprüfungsantrag. Im SGB II ersetzt § 40 SGB II die vier Jahre durch ein Jahr."
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:a7c064975c66ae05da4bf746b45b4e996b14bb611459ec429f2eee004d4678e2",
+        "fundstelle": "§ 40 Abs. 1 Satz 2 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_40",
+            "fundstelle": "§ 40 Abs. 1 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__40.html",
+            "quellenstand": "2026-12-02",
+            "note": "„ausreichend ist, wenn die Rücknahme innerhalb dieses Zeitraums beantragt wird, 2. anstelle des Zeitraums von vier Jahren nach Absatz 4 Satz 1 ein Zeitraum von einem Jahr tritt“"
+          }
+        ],
+        "normText": "Abweichend von Satz 1 gilt § 44 des Zehnten Buches mit der Maßgabe, dass 1. rechtswidrige nicht begünstigende Verwaltungsakte nach den Absätzen 1 und 2 nicht später als vier Jahre nach Ablauf des Jahres, in dem der Verwaltungsakt bekanntgegeben wurde, zurückzunehmen sind; ausreichend ist, wenn die Rücknahme innerhalb dieses Zeitraums beantragt wird, 2. anstelle des Zeitraums von vier Jahren nach Absatz 4 Satz 1 ein Zeitraum von einem Jahr tritt.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 4,
+          "agree": 4,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 40 Abs. 1 Satz 2 SGB II regelt für das Bürgergeld, bis wann der Überprüfungsantrag gestellt werden kann und dass höchstens ein Jahr rückwirkend nachgezahlt wird; Grundnorm bleibt § 44 SGB X."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [
+      "Ablehnung des Überprüfungsantrages",
+      "Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+      "Antrag auf Überprüfung nach § 44 SGB X durch das Jobcenter"
+    ],
+    "neighbours": [
+      {
+        "direction": "out",
+        "p": "triggers",
+        "concept": "CONCEPT_RUECKNAHME_ABLEHNUNG_SGB_X_44",
+        "label": "Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "APPEAL_REVIEWDOC_SGB2_41A",
+        "label": "Widerspruch und Überprüfungsantrag bei § 41a SGB II"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "CONCEPT_SGB2_WIDERSPRUCH",
+        "label": "Widerspruch gegen einen Verwaltungsakt"
+      },
+      {
+        "direction": "out",
+        "p": "triggers",
+        "concept": "CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+        "label": "Rücknahme- / Zugunstenbescheid nach § 44 SGB X"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_RUECKNAHME_ABLEHNUNG_SGB_X_44",
+        "label": "Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X"
+      }
+    ]
+  },
+  {
+    "case": "R9-21",
+    "concept": {
+      "id": "MELDEVERSAEMNIS",
+      "label": "Meldeversäumnis",
+      "definition": "Nichterscheinen trotz schriftlicher Belehrung über die Rechtsfolgen (oder deren Kenntnis) auf eine Aufforderung des Jobcenters, sich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen; bei wiederholtem Versäumnis ohne dargelegten und nachgewiesenen wichtigen Grund mindert sich das Grundsicherungsgeld (§ 32 Abs. 1 SGB II).",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:44422e8b1308d51a0b7ea174a069f67d1b028f92c4fd120ca0cd53cd896feaa3",
+      "fundstelle": "§ 32 SGB II",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach“"
+        },
+        {
+          "kind": "authored",
+          "normKey": "sgb2_32_1s2",
+          "fundstelle": "§ 32 Abs. 1 Satz 2 SGB II",
+          "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen.“"
+        }
+      ],
+      "normText": "(1) Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs. Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen. (2) § 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend. Der Minderungszeitraum beträgt einen Monat. (3) Eine Minderung nach Absatz 1 Satz 1 erfolgt nicht in den Fällen des § 7b Absatz 4 Satz 1. In den Fällen des § 7b Absatz 4 Satz 5 ist der Regelbedarf in der nach Absatz 1 Satz 1 und Absatz 2 Satz 2 geminderten Höhe zu erbringen. (4) Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten. § 59 und § 309 des Dritten Buches bleiben unberührt.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 9,
+        "agree": 9,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "§ 32 SGB II regelt das Meldeversäumnis: Wer einer Meldeaufforderung trotz Belehrung wiederholt nicht nachkommt, bekommt eine Minderung, außer bei wichtigem Grund."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:8aa9f48d5a9aea4966f10302e430427d80fdccdb03fad78273432229d9d1ab68",
+        "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "normKey": "sgb2_32_1s1",
+            "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__32.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden“"
+          }
+        ],
+        "normText": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs.",
+        "earlierModels": {
+          "asked": 2,
+          "answered": 2,
+          "agree": 2,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-12"
+        },
+        "earlierDecision": {
+          "verdict": "neu",
+          "round": "pruefrunde-2026-12-12"
+        }
+      }
+    ],
+    "otherGovernedBy": [],
+    "conceptsOnSameBroadNorm": [
+      "Erstes Meldeversäumnis",
+      "Feststellung einer Pflichtverletzung und Minderung (Sanktion)",
+      "Feststellungsbescheid über Meldeversäumnis",
+      "Kenntnis über die Rechtsfolgen",
+      "Leistungsminderung / Sanktion",
+      "Meldeaufforderung",
+      "Minderungsbescheid wegen Meldeversäumnis",
+      "Minderungsbescheid wegen wiederholtem Meldeversäumnis",
+      "Rechtsfolgenbelehrung bei Meldeversäumnis",
+      "Wichtiger Grund für Meldeversäumnis",
+      "Wiederholtes Meldeversäumnis"
+    ],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG",
+        "label": "Feststellungsbescheid über Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "KENNTNIS_DER_RECHTSFOLGEN",
+        "label": "Kenntnis über die Rechtsfolgen"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "MELDEVERSAEMNIS_WIEDERHOLT",
+        "label": "Wiederholtes Meldeversäumnis"
+      },
+      {
+        "direction": "out",
+        "p": "broader_than",
+        "concept": "MELDEVERSAEMNIS_ERSTES",
+        "label": "Erstes Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "exception_to",
+        "concept": "WICHTIGER_GRUND__ROW_182",
+        "label": "Wichtiger Grund für Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "requires",
+        "concept": "LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+        "label": "Minderungsbescheid wegen Meldeversäumnis"
+      },
+      {
+        "direction": "out",
+        "p": "related_to",
+        "concept": "RECHTSFOLGENBELEHRUNG_MELDEVERSAEUMNIS",
+        "label": "Rechtsfolgenbelehrung bei Meldeversäumnis"
+      },
+      {
+        "direction": "out",
+        "p": "requires",
+        "concept": "MELDEAUFFORDERUNG__ROW_210",
+        "label": "Meldeaufforderung"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "UEBERGANGSREGELUNG_MELDEVERSAEMNIS",
+        "label": "Übergangsregelung für Meldeversäumnisse"
+      },
+      {
+        "direction": "out",
+        "p": "triggers",
+        "concept": "ANHOERUNG_MELDEVERSAEUMNIS",
+        "label": "Anhörung zum Meldeversäumnis"
+      },
+      {
+        "direction": "out",
+        "p": "triggers",
+        "concept": "LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+        "label": "Minderungsbescheid wegen Meldeversäumnis"
+      },
+      {
+        "direction": "out",
+        "p": "triggers",
+        "concept": "CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG",
+        "label": "Feststellungsbescheid über Meldeversäumnis"
+      },
+      {
+        "direction": "in",
+        "p": "related_to",
+        "concept": "ARBEITSUNFAEHIGKEITSBESCHEINIGUNG",
+        "label": "Ärztliche Arbeitsunfähigkeitsbescheinigung"
+      }
+    ]
+  },
+  {
+    "case": "R9-22",
+    "concept": {
+      "id": "VERMITTLUNGSBUDGET",
+      "label": "Vermittlungsbudget",
+      "definition": "Förderleistung zur Erstattung aller zur Aufnahme oder Anbahnung einer Arbeit notwendigen Kosten (z. B. Bewerbungs- oder Fahrtkosten).",
+      "validity": null
+    },
+    "broadLink": {
+      "relationId": "rel:sha256:a96100208995fbc5818b2beaa2ed04cee4c6e4a3e23e0c0ff0cf444b34196cba",
+      "fundstelle": "§ 44 SGB III",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "evidence": [
+        {
+          "kind": "authored",
+          "fundstelle": "§ 44 Abs. 1 Satz 1 SGB III",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__44.html",
+          "quellenstand": "2026-12-02",
+          "note": "„können aus dem Vermittlungsbudget der Agentur für Arbeit bei der Anbahnung oder Aufnahme einer versicherungspflichtigen Beschäftigung gefördert werden, wenn dies für die berufliche Eingliederung notwendig ist“"
+        },
+        {
+          "kind": "authored",
+          "fundstelle": "§ 44 Abs. 1 Satz 3 SGB III",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__44.html",
+          "quellenstand": "2026-12-02",
+          "note": "„Die Förderung umfasst die Übernahme der angemessenen Kosten, soweit der Arbeitgeber gleichartige Leistungen nicht oder voraussichtlich nicht erbringen wird.“"
+        }
+      ],
+      "normText": "(1) Ausbildungsuchende, von Arbeitslosigkeit bedrohte Arbeitsuchende und Arbeitslose können aus dem Vermittlungsbudget der Agentur für Arbeit bei der Anbahnung oder Aufnahme einer versicherungspflichtigen Beschäftigung gefördert werden, wenn dies für die berufliche Eingliederung notwendig ist. Sie sollen insbesondere bei der Erreichung der in der Eingliederungsvereinbarung festgelegten Eingliederungsziele unterstützt werden. Die Förderung umfasst die Übernahme der angemessenen Kosten, soweit der Arbeitgeber gleichartige Leistungen nicht oder voraussichtlich nicht erbringen wird. (2) Nach Absatz 1 kann auch die Anbahnung oder die Aufnahme einer versicherungspflichtigen Beschäftigung mit einer Arbeitszeit von mindestens 15 Stunden wöchentlich in einem anderen Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz gefördert werden. (3) Die Agentur für Arbeit entscheidet über den Umfang der zu erbringenden Leistungen; sie kann Pauschalen festlegen. Leistungen zur Sicherung des Lebensunterhalts sind ausgeschlossen. Die Förderung aus dem Vermittlungsbudget darf die anderen Leistungen nach diesem Buch nicht aufstocken, ersetzen oder umgehen. (4) Die Absätze 1 bis 3 gelten entsprechend für die in § 39a genannten Personen.",
+      "earlierModels": {
+        "asked": 10,
+        "answered": 5,
+        "agree": 5,
+        "reject": 0,
+        "counterProposal": 0,
+        "round": null
+      },
+      "earlierDecision": {
+        "verdict": "bestaetigt",
+        "note": "Das Vermittlungsbudget ist in § 44 SGB III geregelt. Übernommen werden die angemessenen Kosten, nicht ‚alle‘ notwendigen Kosten."
+      }
+    },
+    "moreSpecificLinks": [
+      {
+        "relationId": "rel:sha256:2645e3bb3465073755f7254566d79e38ac59185dad8dd13861620683555d71d0",
+        "fundstelle": "§ 44 Abs. 1 Satz 1 SGB III",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 44 Abs. 1 Satz 1 SGB III",
+            "url": "https://www.gesetze-im-internet.de/sgb_3/__44.html",
+            "quellenstand": "2026-12-02",
+            "note": "„aus dem Vermittlungsbudget der Agentur für Arbeit bei der Anbahnung oder Aufnahme einer versicherungspflichtigen Beschäftigung gefördert werden“"
+          }
+        ],
+        "normText": "Ausbildungsuchende, von Arbeitslosigkeit bedrohte Arbeitsuchende und Arbeitslose können aus dem Vermittlungsbudget der Agentur für Arbeit bei der Anbahnung oder Aufnahme einer versicherungspflichtigen Beschäftigung gefördert werden, wenn dies für die berufliche Eingliederung notwendig ist.",
+        "earlierModels": {
+          "asked": 2,
+          "answered": 2,
+          "agree": 2,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": "pruefrunde-2026-12-12"
+        },
+        "earlierDecision": {
+          "verdict": "andere_norm",
+          "round": "pruefrunde-2026-12-12"
+        }
+      }
+    ],
+    "otherGovernedBy": [
+      {
+        "relationId": "rel:sha256:efae4507744ee053dfad0915f6dad3d9bc511cec6ff5818222b46ef40fb8c070",
+        "fundstelle": "§ 16 Abs. 1 SGB II",
+        "applicability": {
+          "mode": "atemporal"
+        },
+        "evidence": [
+          {
+            "kind": "authored",
+            "fundstelle": "§ 16 Abs. 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__16.html",
+            "quellenstand": "2026-12-02",
+            "note": "„dass die Förderung aus dem Vermittlungsbudget auch die anderen Leistungen nach dem Zweiten Buch nicht aufstocken, ersetzen oder umgehen darf“"
+          },
+          {
+            "kind": "authored",
+            "fundstelle": "§ 16 Abs. 1 Satz 2 SGB II",
+            "url": "https://www.gesetze-im-internet.de/sgb_2/__16.html",
+            "quellenstand": "2026-12-02",
+            "note": "„Sie kann folgende Leistungen des Dritten Kapitels des Dritten Buches erbringen: […] 2. Leistungen zur Aktivierung und beruflichen Eingliederung nach dem Zweiten Abschnitt“"
+          }
+        ],
+        "normText": "(1) Zur Eingliederung in Arbeit erbringt die Agentur für Arbeit Leistungen nach § 35 des Dritten Buches. Sie kann folgende Leistungen des Dritten Kapitels des Dritten Buches erbringen: 1. die übrigen Leistungen der Beratung und Vermittlung nach dem Ersten Abschnitt mit Ausnahme der Leistung nach § 31a, 2. Leistungen zur Aktivierung und beruflichen Eingliederung nach dem Zweiten Abschnitt, 3. Leistungen zur Berufsausbildung nach dem Vierten Unterabschnitt des Dritten Abschnitts und Leistungen nach den §§ 48a und 54a Absatz 1 bis 5, 4. (weggefallen) 5. Leistungen zur Aufnahme einer sozialversicherungspflichtigen Beschäftigung nach dem Ersten Unterabschnitt des Fünften Abschnitts. § 1 Absatz 2 Nummer 4 sowie die §§ 36 und 76 des Dritten Buches sind entsprechend anzuwenden.",
+        "earlierModels": {
+          "asked": 10,
+          "answered": 5,
+          "agree": 5,
+          "reject": 0,
+          "counterProposal": 0,
+          "round": null
+        },
+        "earlierDecision": {
+          "verdict": "bestaetigt",
+          "note": "§ 16 SGB II nennt das Vermittlungsbudget ausdrücklich; es gehört zu den Leistungen zur Aktivierung und beruflichen Eingliederung des SGB III."
+        }
+      }
+    ],
+    "conceptsOnSameBroadNorm": [],
+    "neighbours": [
+      {
+        "direction": "in",
+        "p": "broader_than",
+        "concept": "CONCEPT_LEISTUNGEN_ZUR_AKTIVIERUNG_UND_BERUFLICHEN_EINGLIEDERUNG",
+        "label": "Leistungen zur Aktivierung und beruflichen Eingliederung"
+      }
+    ]
+  }
+]

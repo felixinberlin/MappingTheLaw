@@ -40,6 +40,9 @@ export interface GraphEdge {
   combined: { taskKey: string; subject: GraphNode; object: GraphNode; humanReviewed: boolean }[];
   /** Who proposed it when nobody has reviewed it yet (a trust-ledger assertion by automation, GW-12). */
   proposedBy?: string;
+  /** In a snapshot edition: the release holds it, or our own layer (`layer` names which one). */
+  from?: 'release' | 'layer';
+  layer?: string;
   /** A person rejected this statement, or replaced it by a reviewed one between the same nodes (candidates only). */
   humanDecision?: HumanDecision;
   /** In a support view (GW-10): how many of the models chose this statement's predicate, and which. */
@@ -55,6 +58,8 @@ export interface RelationRow {
   humanDecision?: { verdict: string; by: string[]; predicate?: string };
   proposedBy?: string;
   kept?: string;
+  from?: string;
+  layer?: string;
   t?: number;
 }
 
@@ -92,6 +97,7 @@ export function graphEdges(rows: readonly RelationRow[], node: (key: string) => 
     models: r.models, endorsedBy: r.endorsedBy ?? [], via: r.via ?? [],
     combined: (r.combined ?? []).map(c => ({ taskKey: c.id, subject: node(c.s), object: node(c.o), humanReviewed: c.reviewed })),
     ...(r.proposedBy ? { proposedBy: r.proposedBy } : {}),
+    ...(r.from === 'release' ? { from: 'release' as const } : r.from === 'layer' ? { from: 'layer' as const, ...(r.layer ? { layer: r.layer } : {}) } : {}),
     ...(r.humanDecision ? { humanDecision: { verdict: r.humanDecision.verdict === 'rejected' ? 'rejected' : 'replaced', by: r.humanDecision.by, ...(r.humanDecision.predicate ? { predicate: r.humanDecision.predicate } : {}) } } : {}),
   }));
 }

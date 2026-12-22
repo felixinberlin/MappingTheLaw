@@ -1,0 +1,2018 @@
+{
+  "policy": {
+    "fixedAt": "2026-12-22",
+    "fixedBefore": "erste Stimme der Runde 8",
+    "proposer": "claude-opus-5-6 (Anthropic)",
+    "countedProviders": [
+      "google",
+      "openai"
+    ],
+    "rule": "Eine Kante wird übernommen, wenn aus beiden gezählten Anbietern mindestens eine gültige Stimme zustimmt und höchstens eine gültige Stimme insgesamt nicht zustimmt (bisher oder offen).",
+    "notCounted": "Stimmen von Anthropic-Modellen stammen aus der Familie des Vorschlagenden. Sie werden aufgeführt, aber nicht gezählt.",
+    "quotes": "Eine Zustimmung zählt nur, wenn ihr Zitat wörtlich an der vorgeschlagenen Vorschrift steht.",
+    "controls": "Kontrollfälle werden nie übernommen. Wer mehr als einen Kontrollfall annimmt, wird gesondert ausgewiesen; seine Stimmen werden nicht nachträglich gestrichen."
+  },
+  "rows": [
+    {
+      "case": "R8-01",
+      "s": "SPERRZEIT_SGB3_FESTGESTELLT",
+      "o": "sgb2_31_2n3",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-01",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 31 Abs. 2 Nr. 3 SGB II regelt unmittelbar die Pflichtverletzung bei festgestellter Sperrzeit oder Erlöschen des Arbeitslosengeldanspruchs nach dem SGB III."
+        },
+        {
+          "case": "R8-01",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Nummer 3 knüpft die Pflichtverletzung an die Feststellung der Agentur für Arbeit."
+        },
+        {
+          "case": "R8-01",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Nummer 3 knüpft die Pflichtverletzung an die Feststellung der Agentur für Arbeit und das Ruhen oder Erlöschen des Anspruchs."
+        }
+      ]
+    },
+    {
+      "case": "R8-02",
+      "s": "KDU_WIDERSPRUCH",
+      "o": "sgg_84",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-02",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 84 Abs. 1 SGG regelt unmittelbar Form und einmonatige Frist des Widerspruchs gegen einen sozialrechtlichen Verwaltungsakt wie einen KdU-Kürzungsbescheid."
+        },
+        {
+          "case": "R8-02",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die allgemeine Widerspruchsfrist gilt auch für den Bescheid über Unterkunftskosten."
+        },
+        {
+          "case": "R8-02",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift regelt die Monatsfrist und die Form des Widerspruchs gegen den Kürzungsbescheid."
+        }
+      ]
+    },
+    {
+      "case": "R8-03",
+      "s": "CONCEPT_EK_NETTO",
+      "o": "sgb2_11b_2",
+      "result": "Kontrolle",
+      "add": 0,
+      "keep": 3,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-03",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "keep",
+          "valid": true,
+          "note": "§ 11b Abs. 2 SGB II regelt den Grundfreibetrag von 100 Euro anstelle der Absetzbeträge nach Abs. 1 Satz 1 Nr. 3 bis 5, nicht das Nettoeinkommen nach Abzug von Steuern und Pflichtbeiträgen (Nr. 1 und 2)."
+        },
+        {
+          "case": "R8-03",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Absatz 2 regelt die Pauschale für Absetzungen nach Nummern 3 bis 5."
+        },
+        {
+          "case": "R8-03",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Pauschale betrifft die Nummern 3 bis 5 und erfasst weder Steuern noch Pflichtbeiträge nach den Nummern 1 und 2."
+        }
+      ]
+    },
+    {
+      "case": "R8-04",
+      "s": "CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID",
+      "o": "sgg_84",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-04",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 84 Abs. 1 SGG regelt unmittelbar den fristgebundenen Widerspruch gegen sozialrechtliche Bescheide einschließlich Rentenbescheiden im Vorverfahren."
+        },
+        {
+          "case": "R8-04",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift regelt die Frist und die Einlegung des Widerspruchs gegen den Rentenbescheid."
+        },
+        {
+          "case": "R8-04",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift regelt Frist und Einlegung des Widerspruchs gegen den Rentenbescheid."
+        }
+      ]
+    },
+    {
+      "case": "R8-05",
+      "s": "WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+      "o": "sgg_84",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-05",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 84 Abs. 1 SGG regelt unmittelbar den fristgewahrenden Widerspruch gegen einen SGB-II-Leistungsbescheid."
+        },
+        {
+          "case": "R8-05",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift regelt die fristgerechte Einlegung des Widerspruchs gegen den Leistungsbescheid."
+        },
+        {
+          "case": "R8-05",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift bestimmt, wie der Widerspruch gegen den Anrechnungsbescheid fristgerecht einzulegen ist."
+        }
+      ]
+    },
+    {
+      "case": "R8-06",
+      "s": "CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT",
+      "o": "sgb2_74",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-06",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 74 Abs. 1 Satz 3 SGB II schreibt für Inhaber einer Fiktionsbescheinigung unmittelbar die Verkürzung des Bewilligungszeitraums auf längstens sechs Monate vor."
+        },
+        {
+          "case": "R8-06",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 begrenzt den Bewilligungszeitraum in den dort geregelten Fällen mit Fiktionsbescheinigung auf sechs Monate."
+        },
+        {
+          "case": "R8-06",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Für den bezeichneten Personenkreis schreibt Absatz 1 die Verkürzung auf höchstens sechs Monate vor."
+        }
+      ]
+    },
+    {
+      "case": "R8-07",
+      "s": "DECISION_TEMPORARY_SGB2_41A",
+      "o": "sgb2_41a_1s1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-07",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 41a Abs. 1 Satz 1 SGB II regelt unmittelbar die vorläufige Entscheidung über Geld- und Sachleistungen bei länger dauernder Feststellung der Voraussetzungen oder Höhe."
+        },
+        {
+          "case": "R8-07",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 1 regelt die vorläufige Entscheidung bei länger dauernder Prüfung von Anspruchsvoraussetzungen oder Leistungshöhe."
+        },
+        {
+          "case": "R8-07",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 1 regelt die vorläufige Entscheidung bei längerer Prüfung der Anspruchsvoraussetzungen oder der Leistungshöhe."
+        }
+      ]
+    },
+    {
+      "case": "R8-08",
+      "s": "REQUEST_FINAL_DECISION_SGB2_41A",
+      "o": "sgb2_41a_3s1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-08",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 41a Abs. 3 Satz 1 SGB II regelt unmittelbar den Antrag der leistungsberechtigten Person auf abschließende Entscheidung nach vorläufiger Bewilligung."
+        },
+        {
+          "case": "R8-08",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 1 sieht die abschließende Entscheidung auf Antrag der leistungsberechtigten Person vor."
+        },
+        {
+          "case": "R8-08",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Antrag der leistungsberechtigten Person löst eine Pflicht zur abschließenden Entscheidung aus."
+        }
+      ]
+    },
+    {
+      "case": "R8-09",
+      "s": "CONCEPT_U25_SONDERREGELUNG",
+      "o": "sgb2_22_4",
+      "result": "Kontrolle",
+      "add": 0,
+      "keep": 3,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-09",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "keep",
+          "valid": true,
+          "note": "§ 22 Abs. 4 SGB II betrifft nur die allgemeine Umzugszusicherung und enthält keine Sonderregelung für Personen unter 25 Jahren vor Erstbezug einer eigenen Unterkunft."
+        },
+        {
+          "case": "R8-09",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Absatz 4 formuliert für neue Unterkünfte eine allgemeine Sollregel zur Zusicherung."
+        },
+        {
+          "case": "R8-09",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die allgemeine Sollvorschrift enthält keine besondere Zusicherungspflicht für unter 25-Jährige."
+        }
+      ]
+    },
+    {
+      "case": "R8-10",
+      "s": "SGB10_P24_ANHOERUNG_ERSTATTUNG",
+      "o": "sgb10_24_1s1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-10",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 24 Abs. 1 Satz 1 SGB X normiert unmittelbar die Anhörungspflicht vor Erlass eines belastenden Verwaltungsakts wie des Erstattungsbescheids nach § 50 Abs. 3 SGB X."
+        },
+        {
+          "case": "R8-10",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die allgemeine Anhörungspflicht erfasst den belastenden Erstattungsbescheid."
+        },
+        {
+          "case": "R8-10",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Anhörungspflicht gilt vor dem Erlass des in Rechte eingreifenden Erstattungsbescheids."
+        }
+      ]
+    },
+    {
+      "case": "R8-11",
+      "s": "BOESGLAEUBIGKEIT_AUSSCSHLUSS_VERTRAUENSSCHUTZ",
+      "o": "sgb10_45",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-11",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 45 Abs. 2 Satz 3 Nr. 1 bis 3 SGB X regelt unmittelbar die gesetzlichen Ausschlussgründe des Vertrauensschutzes bei Bösgläubigkeit."
+        },
+        {
+          "case": "R8-11",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 2 nennt Täuschung, Drohung, Bestechung, qualifiziert fehlerhafte Angaben und Kenntnis oder grob fahrlässige Unkenntnis als Ausschlussgründe."
+        },
+        {
+          "case": "R8-11",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 2 nennt alle drei Gruppen von Ausschlussgründen für den Vertrauensschutz."
+        }
+      ]
+    },
+    {
+      "case": "R8-12",
+      "s": "VERTRAUENSSCHUTZ_ABWAEGUNG",
+      "o": "sgb10_45",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-12",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 45 Abs. 2 Satz 1 SGB X regelt unmittelbar den Vertrauensschutz und die Abwägung mit dem öffentlichen Rücknahmeinteresse."
+        },
+        {
+          "case": "R8-12",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 2 knüpft den Vertrauensschutz an die Abwägung mit dem öffentlichen Rücknahmeinteresse."
+        },
+        {
+          "case": "R8-12",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift verlangt ausdrücklich die Abwägung des Vertrauens mit dem öffentlichen Rücknahmeinteresse."
+        }
+      ]
+    },
+    {
+      "case": "R8-13",
+      "s": "BEGUENSTIGENDER_VERWALTUNGSAKT",
+      "o": "sgb10_45_1s1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-13",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 45 Abs. 1 Satz 1 SGB X enthält wörtlich die Legaldefinition des begünstigenden Verwaltungsakts."
+        },
+        {
+          "case": "R8-13",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der erste Satz definiert den begünstigenden Verwaltungsakt über das begründete oder bestätigte Recht oder den rechtlich erheblichen Vorteil."
+        },
+        {
+          "case": "R8-13",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Klammerdefinition benennt die Merkmale des begünstigenden Verwaltungsakts."
+        }
+      ]
+    },
+    {
+      "case": "R8-14",
+      "s": "ERMESSENSENTSCHEIDUNG_RUECKNAHME",
+      "o": "sgb10_45",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-14",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 45 Abs. 1 SGB X eröffnet der Behörde unmittelbar das Entschließungs- und Auswahlermessen über das Ob und den Umfang einer Rücknahme."
+        },
+        {
+          "case": "R8-14",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Behörde darf den Bescheid unter den genannten Voraussetzungen ganz oder teilweise zurücknehmen."
+        },
+        {
+          "case": "R8-14",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Ermächtigung lässt der Behörde Spielraum bei der Entscheidung über das Ob und den Umfang der Rücknahme."
+        }
+      ]
+    },
+    {
+      "case": "R8-15",
+      "s": "CONCEPT_ERSTATTUNGSPFLICHT",
+      "o": "sgb10_50",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-15",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 50 Abs. 1 und 2 SGB X regeln unmittelbar die Erstattungspflicht für nach Aufhebung oder ohne Verwaltungsakt zu Unrecht erbrachte Leistungen."
+        },
+        {
+          "case": "R8-15",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 50 begründet die Erstattungspflicht nach Aufhebung und für zu Unrecht ohne Verwaltungsakt erbrachte Leistungen."
+        },
+        {
+          "case": "R8-15",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Absätze 1 und 2 regeln unmittelbar die Erstattung nach Aufhebung und bei zu Unrecht ohne Verwaltungsakt erbrachten Leistungen."
+        }
+      ]
+    },
+    {
+      "case": "R8-16",
+      "s": "AUFHEBUNG_UND_ERSTATTUNG",
+      "o": "sgb10_45",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-16",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 45 SGB X regelt als zentraler Bestandteil der §§ 45–50 SGB X unmittelbar die Rücknahme rechtswidriger begünstigender Verwaltungsakte im Aufhebungs- und Erstattungsverfahren."
+        },
+        {
+          "case": "R8-16",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 45 regelt die Rücknahme rechtswidriger begünstigender Verwaltungsakte als Teil des Aufhebungsverfahrens."
+        },
+        {
+          "case": "R8-16",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsakts ist eine unmittelbar geregelte Form der Aufhebung im beschriebenen Verfahren."
+        }
+      ]
+    },
+    {
+      "case": "R8-17",
+      "s": "AUFHEBUNG_UND_ERSTATTUNG",
+      "o": "sgb10_48",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-17",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 48 SGB X regelt als Teil der §§ 45–50 SGB X unmittelbar die Aufhebung von Verwaltungsakten mit Dauerwirkung bei Änderung der Verhältnisse."
+        },
+        {
+          "case": "R8-17",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 48 regelt die Aufhebung von Dauerverwaltungsakten bei wesentlicher Änderung der Verhältnisse."
+        },
+        {
+          "case": "R8-17",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 regelt den Aufhebungsschritt des Verfahrens bei wesentlicher Änderung der Verhältnisse."
+        }
+      ]
+    },
+    {
+      "case": "R8-18",
+      "s": "AUFHEBUNG_UND_ERSTATTUNG",
+      "o": "sgb10_50",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-18",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 50 SGB X regelt als Teil der §§ 45–50 SGB X unmittelbar die Erstattung zu Unrecht erbrachter Leistungen nach Aufhebung."
+        },
+        {
+          "case": "R8-18",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 knüpft die Erstattung bereits erbrachter Leistungen unmittelbar an die Aufhebung des Verwaltungsakts."
+        },
+        {
+          "case": "R8-18",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift knüpft die Erstattung bereits erbrachter Leistungen unmittelbar an die Aufhebung."
+        }
+      ]
+    },
+    {
+      "case": "R8-19",
+      "s": "DECISION_TEMPORARY_SGB2_41A",
+      "o": "sgb1_42",
+      "result": "Kontrolle",
+      "add": 0,
+      "keep": 3,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-19",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "keep",
+          "valid": true,
+          "note": "§ 42 Abs. 1 SGB I regelt Vorschüsse bei dem Grunde nach bestehendem Anspruch auf Geldleistungen, nicht die vorläufige Entscheidung über Geld- und Sachleistungen bei noch offenen Anspruchsvoraussetzungen."
+        },
+        {
+          "case": "R8-19",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Vorschrift erlaubt Vorschüsse bei dem Grunde nach bestehendem Geldleistungsanspruch."
+        },
+        {
+          "case": "R8-19",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Vorschrift betrifft Vorschüsse bei dem Grunde nach bestehendem Geldleistungsanspruch und regelt keine vorläufige Bewilligung von Geld- und Sachleistungen."
+        }
+      ]
+    },
+    {
+      "case": "R8-20",
+      "s": "CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+      "o": "sgb1_66",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-20",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 66 Abs. 1 und 3 SGB I regeln unmittelbar die Ermessensentscheidung zur Versagung von Leistungen wegen fehlender Mitwirkung nach schriftlichem Hinweis und Fristsetzung."
+        },
+        {
+          "case": "R8-20",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 66 regelt das Versagungsermessen und setzt einen schriftlichen Hinweis mit angemessener Frist voraus."
+        },
+        {
+          "case": "R8-20",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 eröffnet das Versagungsermessen und Absatz 3 verlangt schriftlichen Hinweis und angemessene Frist."
+        }
+      ]
+    },
+    {
+      "case": "R8-21",
+      "s": "decision.sanktion.pflichtverletzung__ROW_269",
+      "o": "sgb2_31a_1s1",
+      "result": "übernehmen",
+      "add": 2,
+      "keep": 1,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-21",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 31a Abs. 1 Satz 1 SGB II regelt ab dem 1. Juli 2026 (§ 65a Abs. 2 SGB II) unmittelbar die Minderung um 30 Prozent des Regelbedarfs bei Pflichtverletzungen nach § 31 SGB II."
+        },
+        {
+          "case": "R8-21",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 1 bestimmt ab dem 1. Juli 2026 die Minderung um 30 Prozent des Regelbedarfs bei Pflichtverletzungen nach § 31."
+        },
+        {
+          "case": "R8-21",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Der ab Juli 2026 gezeigte Satz legt die Minderung auf 30 Prozent fest, während die Definition einen Spielraum bis 30 Prozent beschreibt."
+        }
+      ]
+    },
+    {
+      "case": "R8-22",
+      "s": "BEWG_001",
+      "o": "sgb2_41_3",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-22",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 41 Abs. 3 SGB II regelt unmittelbar die Entscheidung über Leistungen zur Sicherung des Lebensunterhalts und den entsprechenden Bewilligungsbescheid samt Bewilligungszeitraum."
+        },
+        {
+          "case": "R8-22",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 3 regelt die Dauer der Bewilligung und einen Hinweis im Bescheid über Leistungen zur Sicherung des Lebensunterhalts."
+        },
+        {
+          "case": "R8-22",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 3 regelt den Entscheidungszeitraum und eine Hinweispflicht im Leistungsbescheid."
+        }
+      ]
+    },
+    {
+      "case": "R8-23",
+      "s": "CONCEPT_SGB2_KD_INFO_LETTER",
+      "o": "sgb2_22_1as2",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-23",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 22 Abs. 1a Satz 2 SGB II regelt unmittelbar die Mitteilungs- und Unterrichtungspflicht des kommunalen Trägers bei unangemessenen Unterkunfts- und Heizungsaufwendungen."
+        },
+        {
+          "case": "R8-23",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 2 schreibt die Mitteilung und Unterrichtung bei abstrakt unangemessenen Aufwendungen vor."
+        },
+        {
+          "case": "R8-23",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 2 regelt Anlass und Inhalt der Mitteilung über unangemessene Unterkunftsaufwendungen."
+        }
+      ]
+    },
+    {
+      "case": "R8-24",
+      "s": "CONCEPT_KUNDIN_ODER_KUNDE",
+      "o": "sgb2_51a",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-24",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 51a SGB II regelt unmittelbar die personenbezogene Erfassung und Identifikation jeder leistungsbeziehenden Person bei Bundesagentur und Jobcenter über eine eigene Kundennummer."
+        },
+        {
+          "case": "R8-24",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 51a regelt die personengebundene Kundennummer für Leistungsbeziehende."
+        },
+        {
+          "case": "R8-24",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift regelt die eindeutige persönliche Zuordnung der Kundennummer für Leistungsbeziehende auch bei Trägerwechsel."
+        }
+      ]
+    },
+    {
+      "case": "R8-25",
+      "s": "CONCEPT_VORDROCKE_EKS",
+      "o": "sgb1_60_2s1",
+      "result": "offen",
+      "add": 1,
+      "keep": 2,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-25",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 60 Abs. 2 Satz 1 SGB I normiert unmittelbar die Soll-Vorschrift zur Nutzung vorgesehener Vordrucke für Leistungsangaben."
+        },
+        {
+          "case": "R8-25",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Satz 1 formuliert den Gebrauch vorgesehener Vordrucke als Sollregel."
+        },
+        {
+          "case": "R8-25",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die allgemeine Sollvorschrift belegt keine besondere Pflicht Selbstständiger zur Einreichung der Anlage EKS."
+        }
+      ]
+    },
+    {
+      "case": "R8-26",
+      "s": "CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+      "o": "grusigv_3_1s2",
+      "result": "bisher",
+      "add": 0,
+      "keep": 3,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-26",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "keep",
+          "valid": true,
+          "note": "§ 3 Abs. 1 Satz 2 GrusiGV definiert lediglich die Betriebseinnahmen und regelt oder definiert weder die selbständige Tätigkeit selbst noch eine Pflicht zur Anlage EKS."
+        },
+        {
+          "case": "R8-26",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Satz 2 definiert Betriebseinnahmen anhand des tatsächlichen Zuflusses im Bewilligungszeitraum."
+        },
+        {
+          "case": "R8-26",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Satz 2 definiert Betriebseinnahmen und regelt weder die Einordnung der Tätigkeit noch die Pflicht zur Anlage EKS."
+        }
+      ]
+    },
+    {
+      "case": "R8-27",
+      "s": "income.selfemployment.eks__ROW_274",
+      "o": "grusigv_3_2s1",
+      "result": "bisher",
+      "add": 0,
+      "keep": 3,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-27",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "keep",
+          "valid": true,
+          "note": "§ 3 Abs. 2 Satz 1 GrusiGV regelt nur die materielle Absetzung notwendiger Ausgaben bei der Einkommensberechnung, nicht das Formular oder die Erklärungspflicht Anlage EKS."
+        },
+        {
+          "case": "R8-27",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Satz 1 regelt den Abzug notwendiger Ausgaben bei der Einkommensberechnung."
+        },
+        {
+          "case": "R8-27",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Rechenregel für den Ausgabenabzug enthält keine Vorgabe zur formularbasierten Einkommenserklärung."
+        }
+      ]
+    },
+    {
+      "case": "R8-28",
+      "s": "CONCEPT_SGB2_EINMALEINNAHME_SOFORTBONUS",
+      "o": "sgb2_11",
+      "result": "offen",
+      "add": 1,
+      "keep": 2,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-28",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 11 Abs. 1 und Abs. 2 Satz 1 SGB II regeln unmittelbar die Berücksichtigung von Geldeinnahmen einschließlich einmaliger Bonuszahlungen als Einkommen im Zuflussmonat."
+        },
+        {
+          "case": "R8-28",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die gezeigte Fassung legt für Bonuszahlungen den Zuflussmonat fest."
+        },
+        {
+          "case": "R8-28",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Vorschrift belegt für eine Bonuszahlung keine alternative Anrechnung im Folgemonat."
+        }
+      ]
+    },
+    {
+      "case": "R8-29",
+      "s": "CONCEPT_SONSTIGE_EINNAHMEN",
+      "o": "sgb2_11",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-29",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 11 Abs. 1 SGB II regelt unmittelbar die grundsätzliche Berücksichtigung sonstiger Geldeinnahmen und Sozialleistungen als Einkommen im SGB II."
+        },
+        {
+          "case": "R8-29",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 erfasst sonstige Geldeinnahmen nach Maßgabe der gesetzlichen Ausnahmen und Absetzungen."
+        },
+        {
+          "case": "R8-29",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die allgemeine Regel zur Einkommensberücksichtigung erfasst auch sonstige Geldeinnahmen vorbehaltlich der genannten Ausnahmen."
+        }
+      ]
+    },
+    {
+      "case": "R8-30",
+      "s": "CONCEPT_RE_WIDERSPRUCHSAUSSCHUSS",
+      "o": "sgg_85_2",
+      "result": "offen",
+      "add": 1,
+      "keep": 2,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-30",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 85 Abs. 2 Satz 1 Nr. 2 SGG begründet unmittelbar die Zuständigkeit der von der Vertreterversammlung bestimmten Stelle in der Sozialversicherung (Widerspruchsausschuss) für nicht abgeholfene Widersprüche."
+        },
+        {
+          "case": "R8-30",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Absatz 2 überlässt in Angelegenheiten der Sozialversicherung der Vertreterversammlung die Bestimmung der zuständigen Stelle."
+        },
+        {
+          "case": "R8-30",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Vorschrift lässt offen, ob die bestimmte Stelle ein Widerspruchsausschuss in der beschriebenen Besetzung ist."
+        }
+      ]
+    },
+    {
+      "case": "R8-31",
+      "s": "CONCEPT_VORLAEUFIGKEITSENTSCHEIDUNG",
+      "o": "sgb3_328",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-31",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 328 Abs. 1 Satz 1 Nr. 1 und 2 SGB III regeln unmittelbar die vorläufige Entscheidung über Geldleistungen im Hinblick auf anhängige Verfahren etwa beim Bundesverfassungsgericht."
+        },
+        {
+          "case": "R8-31",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 erlaubt eine vorläufige Entscheidung über Geldleistungen bei den genannten anhängigen Gerichtsverfahren."
+        },
+        {
+          "case": "R8-31",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 erlaubt die vorläufige Entscheidung bei bestimmten anhängigen Gerichtsverfahren."
+        }
+      ]
+    },
+    {
+      "case": "R8-32",
+      "s": "MIETEKKOSTEN_ANTRAAG",
+      "o": "sgb1_60_1s1n1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-32",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 60 Abs. 1 Satz 1 Nr. 1 SGB I regelt unmittelbar die Pflicht zur Angabe aller leistungserheblichen Tatsachen, wozu nach § 22 Abs. 1 SGB II auch Miet- und Wohnkosten zählen."
+        },
+        {
+          "case": "R8-32",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die allgemeine Angabepflicht erfasst die für den Unterkunftsbedarf erheblichen Miet- und Wohnkosten."
+        },
+        {
+          "case": "R8-32",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Pflicht zur Angabe aller leistungserheblichen Tatsachen erfasst die für den Unterkunftsbedarf maßgeblichen Wohnkosten."
+        }
+      ]
+    },
+    {
+      "case": "R8-33",
+      "s": "CONCEPT_AUSSCHLUSS_ALTERSRENTE",
+      "o": "sgb2_7_4",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-33",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 7 Abs. 4 Satz 1 SGB II schließt Bezieher einer Altersrente oder ähnlicher öffentlich-rechtlicher Leistungen unmittelbar von SGB-II-Leistungen aus."
+        },
+        {
+          "case": "R8-33",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Bezug einer Altersrente oder einer ähnlichen öffentlich-rechtlichen Leistung schließt den Leistungsbezug aus."
+        },
+        {
+          "case": "R8-33",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 1 schließt Personen beim Bezug einer Altersrente oder ähnlicher öffentlich-rechtlicher Leistungen aus."
+        }
+      ]
+    },
+    {
+      "case": "R8-34",
+      "s": "CONCEPT_EK_NETTO",
+      "o": "sgb2_11b_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-34",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 11b Abs. 1 Satz 1 Nr. 1 und 2 SGB II regelt den Abzug von Steuern und Sozialversicherungspflichtbeiträgen vom Einkommen sowie die weiteren Absetzbeträge."
+        },
+        {
+          "case": "R8-34",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Nummern 1 und 2 legen die beiden Abzüge fest, die das so definierte Nettoeinkommen bestimmen."
+        },
+        {
+          "case": "R8-34",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Nummern 1 und 2 regeln die beiden Abzüge zur Ermittlung des beschriebenen Nettoeinkommens."
+        }
+      ]
+    },
+    {
+      "case": "R8-35",
+      "s": "CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+      "o": "sgb2_11b_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-35",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 11b Abs. 1 SGB II regelt die vom Einkommen absetzbaren Aufwendungen einschließlich notwendiger Erwerbsausgaben, Versicherungsbeiträge und Unterhaltsleistungen."
+        },
+        {
+          "case": "R8-35",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz regelt den Abzug notwendiger Erwerbsaufwendungen sowie bestimmter Versicherungs- und Unterhaltsaufwendungen."
+        },
+        {
+          "case": "R8-35",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Nummer 5 erfasst notwendige Erwerbsaufwendungen, die Nummern 3 und 7 bestimmte Versicherungsbeiträge und Unterhaltszahlungen."
+        }
+      ]
+    },
+    {
+      "case": "R8-36",
+      "s": "CONCEPT_SGB2_KD_MOVE_U25",
+      "o": "sgb2_22_5",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-36",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 22 Abs. 5 SGB II regelt unmittelbar das vorherige Zusicherungserfordernis bei Umzügen von Personen unter 25 Jahren aus schwerwiegenden Gründen."
+        },
+        {
+          "case": "R8-36",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz erfasst den Erstauszug unter 25-Jähriger und regelt die vorherige Zusicherung samt ihren Voraussetzungen."
+        },
+        {
+          "case": "R8-36",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Bei einem Auszug unter 25 verpflichten schwerwiegende soziale Gründe den Träger unter den genannten Voraussetzungen zur Zusicherung."
+        }
+      ]
+    },
+    {
+      "case": "R8-37",
+      "s": "CONCEPT_U25_SONDERREGELUNG",
+      "o": "sgb2_22_5",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-37",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 22 Abs. 5 SGB II normiert die Sonderregelung, wonach Personen unter 25 Jahren vor dem Umzug eine Zusicherung des kommunalen Trägers benötigen."
+        },
+        {
+          "case": "R8-37",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Zusicherungsregel für Umzüge unter 25-Jähriger erfasst auch den Erstbezug einer eigenen Unterkunft."
+        },
+        {
+          "case": "R8-37",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Bei Umzügen unter 25 setzt die Anerkennung der Unterkunftskosten grundsätzlich eine Zusicherung vor Vertragsschluss voraus."
+        }
+      ]
+    },
+    {
+      "case": "R8-38",
+      "s": "RECOVERY_SETTLEMENT_SGB2_41A",
+      "o": "sgb2_41a3",
+      "result": "Kontrolle",
+      "add": 0,
+      "keep": 3,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-38",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "keep",
+          "valid": true,
+          "note": "§ 41a Abs. 3 Satz 3 bis 5 SGB II regelt die Folgen fehlender Nachweise und die Präklusion, nicht aber Anrechnung, Saldierung und Erstattung ab 50 Euro."
+        },
+        {
+          "case": "R8-38",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die vorgeschlagenen Sätze regeln die abschließende Anspruchsfeststellung bei fehlenden Nachweisen."
+        },
+        {
+          "case": "R8-38",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Sätze 3 bis 5 regeln die Folgen fehlender oder verspäteter Nachweise und enthalten keine Saldierungsregel."
+        }
+      ]
+    },
+    {
+      "case": "R8-39",
+      "s": "RECOVERY_SETTLEMENT_SGB2_41A",
+      "o": "sgb2_41a_6",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-39",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 41a Abs. 6 SGB II regelt unmittelbar die Anrechnung vorläufiger Leistungen, die monatsübergreifende Saldierung und die Erstattung ab 50 Euro."
+        },
+        {
+          "case": "R8-39",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz regelt die Anrechnung, die monatsübergreifende Saldierung und die Erstattung ab 50 Euro."
+        },
+        {
+          "case": "R8-39",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 6 regelt Anrechnung, monatsübergreifenden Ausgleich und Erstattung ab insgesamt 50 Euro je Bedarfsgemeinschaft."
+        }
+      ]
+    },
+    {
+      "case": "R8-40",
+      "s": "CONCEPT_RECHTSKREISWECHSEL",
+      "o": "sgb2_74_5",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-40",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 74 Abs. 5 SGB II regelt den Übergang vom AsylbLG ins SGB II für genau den befristeten Zeitraum vom 1. Juni bis 31. August 2022."
+        },
+        {
+          "case": "R8-40",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz regelt für Juni bis August 2022 die Antragsfiktion, den Leistungsvorrang und die Anzeige des Rechtskreiswechsels."
+        },
+        {
+          "case": "R8-40",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Antragsfiktion, Vorrang und Anzeige der Leistungsaufnahme regeln den Wechsel von Juni bis August 2022."
+        }
+      ]
+    },
+    {
+      "case": "R8-41",
+      "s": "CONCEPT_WB_DAUER_BERUFSABSCHLUSS_2023",
+      "o": "sgb3_180_4",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-41",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 180 Abs. 4 Satz 1 SGB III ermöglicht bei entsprechendem Bedarf eine unverkürzte Dauer beruflicher Weiterbildungsmaßnahmen zum Berufsabschluss."
+        },
+        {
+          "case": "R8-41",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Bei entsprechendem individuellem Bedarf lässt der Absatz eine Weiterbildung zum Berufsabschluss in unverkürzter Dauer zu."
+        },
+        {
+          "case": "R8-41",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Ausnahme von der Drittelkürzung ermöglicht bei dreijähriger Ausbildung eine Maßnahme über die vollen drei Jahre."
+        }
+      ]
+    },
+    {
+      "case": "R8-42",
+      "s": "CONCEPT_BEVOLLMAECHTIGTE_PERSON",
+      "o": "sgb10_13_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-42",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 13 Abs. 1 SGB X regelt unmittelbar die Vertretung durch Bevollmächtigte, deren Handlungsmacht und den schriftlichen Vollmachtsnachweis."
+        },
+        {
+          "case": "R8-42",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz regelt die Vertretung im Verwaltungsverfahren, den Umfang der Vollmacht und ihren schriftlichen Nachweis auf Verlangen."
+        },
+        {
+          "case": "R8-42",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 regelt die Vertretung im Verwaltungsverfahren und den schriftlichen Vollmachtsnachweis auf Verlangen."
+        }
+      ]
+    },
+    {
+      "case": "R8-43",
+      "s": "CONCEPT_ZUSTELLUNG",
+      "o": "vwzg_2_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-43",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 2 Abs. 1 VwZG definiert die Zustellung unmittelbar als förmliche Bekanntgabe eines Dokuments nach dem Verwaltungszustellungsgesetz."
+        },
+        {
+          "case": "R8-43",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz definiert die Zustellung als förmliche Bekanntgabe eines Dokuments."
+        },
+        {
+          "case": "R8-43",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift definiert Zustellung als Bekanntgabe in gesetzlich bestimmter Form."
+        }
+      ]
+    },
+    {
+      "case": "R8-44",
+      "s": "CONCEPT_ERWERBSEINKOMMEN",
+      "o": "grusigv_2_1",
+      "result": "übernehmen",
+      "add": 2,
+      "keep": 1,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-44",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 2 Abs. 1 GrusiGV regelt unmittelbar die Berechnung des Einkommens aus nichtselbständiger Arbeit auf Grundlage der Bruttoeinnahmen."
+        },
+        {
+          "case": "R8-44",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Die Vorschrift bestimmt die Bruttoeinnahmen als Berechnungsbasis für Einkommen aus nichtselbständiger Arbeit."
+        },
+        {
+          "case": "R8-44",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Für die beschriebenen abhängigen Beschäftigungen legt Absatz 1 die Bruttoeinnahmen als Berechnungsgrundlage fest."
+        }
+      ]
+    },
+    {
+      "case": "R8-45",
+      "s": "CONCEPT_RE_WERKSVERTRAG_GUTACHTEN",
+      "o": "bgb_633_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-45",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 633 Abs. 1 BGB regelt die werkvertragliche Pflicht zur Herstellung eines mangelfreien Werks als rechtlichen Kern der Anforderung an das Gutachten."
+        },
+        {
+          "case": "R8-45",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Ein als Werkvertrag vereinbartes Gutachten ist nach dieser Vorschrift frei von Sach- und Rechtsmängeln zu verschaffen."
+        },
+        {
+          "case": "R8-45",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Für ein werkvertraglich geschuldetes Gutachten begründet Absatz 1 die Pflicht zur mangelfreien Leistung."
+        }
+      ]
+    },
+    {
+      "case": "R8-46",
+      "s": "CONCEPT_AUFENTHALTSTITEL_24",
+      "o": "aufenthg_24_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-46",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 24 Abs. 1 AufenthG regelt unmittelbar die Erteilung der Aufenthaltserlaubnis zum vorübergehenden Schutz."
+        },
+        {
+          "case": "R8-46",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz begründet die Erteilung der Aufenthaltserlaubnis zum vorübergehenden Schutz."
+        },
+        {
+          "case": "R8-46",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 regelt die Erteilung der Aufenthaltserlaubnis für die Dauer des vorübergehenden Schutzes."
+        }
+      ]
+    },
+    {
+      "case": "R8-47",
+      "s": "CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG",
+      "o": "aufenthg_49_4a",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-47",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 49 Abs. 4a AufenthG regelt unmittelbar die Sicherung der Identität durch erkennungsdienstliche Maßnahmen bei Antragstellung auf eine Aufenthaltserlaubnis nach § 24 AufenthG."
+        },
+        {
+          "case": "R8-47",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz regelt die erkennungsdienstliche Identitätssicherung bei einem Antrag auf Aufenthaltserlaubnis nach § 24 AufenthG."
+        },
+        {
+          "case": "R8-47",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 4a regelt die erkennungsdienstliche Identitätssicherung bei Anträgen nach § 24 nach Altersgruppen."
+        }
+      ]
+    },
+    {
+      "case": "R8-48",
+      "s": "CONCEPT_WOHNSITZREGELUNG",
+      "o": "aufenthg_12a_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-48",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 12a Abs. 1 Satz 1 AufenthG begründet unmittelbar die gesetzliche Wohnsitzverpflichtung unter anderem für Inhaber einer Aufenthaltserlaubnis nach § 24 Abs. 1 AufenthG."
+        },
+        {
+          "case": "R8-48",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift verpflichtet auch Personen mit erstmals erteilter Aufenthaltserlaubnis nach § 24 Absatz 1 zur Wohnsitznahme im zugewiesenen Land."
+        },
+        {
+          "case": "R8-48",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die grundsätzlich dreijährige Wohnsitzpflicht im zugewiesenen Land erfasst auch Aufenthaltserlaubnisse nach § 24 Absatz 1."
+        }
+      ]
+    },
+    {
+      "case": "R8-49",
+      "s": "CONCEPT_BA_APPROVAL",
+      "o": "aufenthg_39_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-49",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 39 Abs. 1 AufenthG regelt unmittelbar das Erfordernis und die Erteilung der Zustimmung der Bundesagentur für Arbeit zur Beschäftigung."
+        },
+        {
+          "case": "R8-49",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift regelt die Zustimmung der Bundesagentur für Arbeit zum Aufenthaltstitel für eine Beschäftigung."
+        },
+        {
+          "case": "R8-49",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 verlangt grundsätzlich die Zustimmung der Bundesagentur für Arbeit zum Aufenthaltstitel für eine Beschäftigung."
+        }
+      ]
+    },
+    {
+      "case": "R8-50",
+      "s": "ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT",
+      "o": "aufenthg_39_1",
+      "result": "übernehmen",
+      "add": 2,
+      "keep": 1,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-50",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 39 Abs. 1 AufenthG normiert den rechtlichen Kern des Zustimmungserfordernisses der Bundesagentur für Arbeit, der über § 61 Abs. 1 Satz 8 AsylG entsprechend für Beschäftigungserlaubnisse gilt."
+        },
+        {
+          "case": "R8-50",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Der vorgeschlagene Absatz betrifft die Zustimmung zum Aufenthaltstitel, während § 61 Abs. 1 AsylG die eigenständige Beschäftigungserlaubnis regelt."
+        },
+        {
+          "case": "R8-50",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Das Zustimmungserfordernis für Beschäftigungstitel gilt gemäß dem gezeigten § 61 Absatz 1 AsylG entsprechend für die dort genannten Beschäftigungserlaubnisse."
+        }
+      ]
+    },
+    {
+      "case": "R8-51",
+      "s": "CONCEPT_PRIORITY_CHECK",
+      "o": "aufenthg_39_3",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-51",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 39 Abs. 3 Nr. 3 AufenthG definiert und regelt die Vorrangprüfung unmittelbar im Gesetzestext."
+        },
+        {
+          "case": "R8-51",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift bestimmt für die Vorrangprüfung, welche bevorrechtigten Arbeitnehmer für die konkrete Beschäftigung verfügbar sein können."
+        },
+        {
+          "case": "R8-51",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Nummer 3 bezeichnet die Prüfung der Verfügbarkeit vorrangig Berechtigter ausdrücklich als Vorrangprüfung."
+        }
+      ]
+    },
+    {
+      "case": "R8-52",
+      "s": "CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+      "o": "aufenthg_4a_5",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-52",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 4a Abs. 5 Satz 3 Nr. 3 AufenthG regelt unmittelbar die Mitteilungspflicht des Arbeitgebers bei vorzeitiger Beendigung der Beschäftigung gegenüber der Ausländerbehörde."
+        },
+        {
+          "case": "R8-52",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz regelt die Pflicht des Arbeitgebers, der Ausländerbehörde das vorzeitige Ende der Beschäftigung mitzuteilen."
+        },
+        {
+          "case": "R8-52",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Satz 3 Nummer 3 regelt die Mitteilung des vorzeitigen Beschäftigungsendes an die Ausländerbehörde."
+        }
+      ]
+    },
+    {
+      "case": "R8-53",
+      "s": "CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+      "o": "aufenthg_39_4",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-53",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 39 Abs. 4 AufenthG regelt unmittelbar die Auskunftspflicht des Arbeitgebers gegenüber der Bundesagentur für Arbeit zu den Arbeitsbedingungen."
+        },
+        {
+          "case": "R8-53",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz verpflichtet den Arbeitgeber zur Auskunft über die Arbeitsbedingungen gegenüber der Bundesagentur für Arbeit."
+        },
+        {
+          "case": "R8-53",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 4 verpflichtet Arbeitgeber zur Auskunft über Arbeitsbedingungen gegenüber der Bundesagentur für Arbeit."
+        }
+      ]
+    },
+    {
+      "case": "R8-54",
+      "s": "CONCEPT_EZB_DECLARATION",
+      "o": "aufenthg_18_2",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-54",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 18 Abs. 2 Satz 1 Nr. 1 und 4a AufenthG regelt unmittelbar die materiellen Anforderungen an das konkrete Arbeitsplatzangebot und die Arbeitgeberversicherung zur tatsächlichen Beschäftigungsausübung."
+        },
+        {
+          "case": "R8-54",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz verlangt ein konkretes Arbeitsplatzangebot und die Versicherung der beabsichtigten tatsächlichen Beschäftigung."
+        },
+        {
+          "case": "R8-54",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Nummern 1 und 4a verlangen grundsätzlich ein konkretes Arbeitsplatzangebot und die beiderseitige Versicherung der beabsichtigten Beschäftigung."
+        }
+      ]
+    },
+    {
+      "case": "R8-55",
+      "s": "ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+      "o": "asylg_61_1",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-55",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 61 Abs. 1 AsylG regelt unmittelbar die Erlaubnis zur Ausübung einer Beschäftigung nach Ablauf der Wartezeit für Asylbewerber und Geduldete."
+        },
+        {
+          "case": "R8-55",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Der Absatz regelt die Beschäftigungserlaubnis für Asylsuchende und Geduldete nach den jeweils maßgeblichen Wartezeiten."
+        },
+        {
+          "case": "R8-55",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 1 regelt Wartezeiten und Voraussetzungen der Beschäftigungserlaubnis für Asylbewerber und Geduldete."
+        }
+      ]
+    },
+    {
+      "case": "R8-56",
+      "s": "ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+      "o": "aufenthg_60a_5b",
+      "result": "übernehmen",
+      "add": 2,
+      "keep": 1,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-56",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 60a Abs. 5b AufenthG regelt unmittelbar die Erlaubnis zur Ausübung einer Erwerbstätigkeit für Personen mit Duldung."
+        },
+        {
+          "case": "R8-56",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "keep",
+          "valid": true,
+          "note": "Der Absatz knüpft die Erlaubnis für Geduldete an die Zustimmung oder Zustimmungsfreiheit und enthält keine Wartezeit."
+        },
+        {
+          "case": "R8-56",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Absatz 5b regelt die Erlaubnis für Geduldete und nennt selbst keine Wartefrist."
+        }
+      ]
+    },
+    {
+      "case": "R8-57",
+      "s": "CONCEPT_CRIMINAL_LIABILITY_FRAUDULENT_PERMIT",
+      "o": "aufenthg_95_2",
+      "result": "übernehmen",
+      "add": 3,
+      "keep": 0,
+      "open": 0,
+      "votes": [
+        {
+          "case": "R8-57",
+          "provider": "google",
+          "reviewer": "Gemini Neon (High)",
+          "choice": "add",
+          "valid": true,
+          "note": "§ 95 Abs. 2 Nr. 2 AufenthG stellt unrichtige oder unvollständige Angaben zur Beschaffung oder Aufrechterhaltung eines Aufenthaltstitels oder einer Duldung unmittelbar unter Strafe."
+        },
+        {
+          "case": "R8-57",
+          "provider": "openai",
+          "reviewer": "gpt-6.2-sol",
+          "choice": "add",
+          "valid": true,
+          "note": "Die Vorschrift stellt falsche oder unvollständige Angaben zur Erlangung oder Aufrechterhaltung eines Aufenthaltstitels oder einer Duldung unter Strafe."
+        },
+        {
+          "case": "R8-57",
+          "provider": "openai",
+          "reviewer": "gpt-6.3-astra",
+          "choice": "add",
+          "valid": true,
+          "note": "Nummer 2 stellt Falschangaben zur Beschaffung oder zum Erhalt eines Aufenthaltstitels oder einer Duldung unter Strafe."
+        }
+      ]
+    }
+  ],
+  "controlsAccepted": {
+    "Gemini Neon (High)": 0,
+    "gpt-6.2-sol": 0,
+    "gpt-6.3-astra": 0
+  },
+  "errors": []
+}

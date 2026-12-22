@@ -171,6 +171,15 @@ describe('citation grammar (Handbuch der Rechtsförmlichkeit, Rn. 77–83)', () 
     expect(lawUrl({ law: 'PflegeZG', paragraph: '2' })).toBe('https://www.gesetze-im-internet.de/pflegezg/__2.html');
   });
 
+  it('recognizes BEEG and VwVG without reading other administrative laws as VwVG', () => {
+    expect(read('§ 10 Abs. 5 BEEG und § 3 Abs. 3 VwVG')).toEqual([['§ 10 Abs. 5 BEEG', '§ 3 Abs. 3 VwVG']]);
+    expect(read('§ 1 des Bundeselterngeld- und Elternzeitgesetzes (BEEG)')).toEqual([['§ 1 BEEG']]);
+    expect(read('§ 3 des Verwaltungs-Vollstreckungsgesetzes (VwVG)')).toEqual([['§ 3 VwVG']]);
+    expect(parseNormTitle('§ 28 VwVfG').some(a => a.law === 'VwVG')).toBe(false);
+    expect(lawUrl(parseNormTitle('§ 10 Abs. 5 BEEG')[0])).toBe('https://www.gesetze-im-internet.de/beeg/__10.html');
+    expect(lawUrl(parseNormTitle('§ 3 VwVG')[0])).toBe('https://www.gesetze-im-internet.de/vwvg/__3.html');
+  });
+
   it('starts a new paragraph in plural §§ lists before same-or-higher units while preserving sub-unit lists', () => {
     const multi = analyseNormTitle('§§ 22 Abs. 1 Satz 9, 40 Abs. 1 Satz 2 Nr. 2 SGB II');
     expect(multi.addresses.map(formatAddress)).toEqual([

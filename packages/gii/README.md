@@ -6,7 +6,7 @@ Offline reader for the federal statute XML that [gesetze-im-internet.de](https:/
 | --- | --- |
 | `parseGiiLaw` | Reads one law: abbreviation, official abbreviation, title, build date, status lines, and every paragraph or article with title, wording, Absätze and sentences |
 | `findNorm`, `findAbsatz` | Look up `§ 22` and its `Abs. 1` |
-| `splitSentences` | Counts sentences ("Satz") with a cautious rule; see the limits |
+| `splitSentences` | Counts sentences ("Satz") with a cautious rule; see the limits. A sentence may start with "§"; `{ provisionStarts: false }` gives the count used before 22.12.2026 |
 | `containsQuote`, `normalizeWording` | Check that a quoted passage occurs in the wording; `[…]` marks an omission |
 
 All functions work in Node and in browsers. They read no files and make no network requests: download the archive yourself and pass the XML text.

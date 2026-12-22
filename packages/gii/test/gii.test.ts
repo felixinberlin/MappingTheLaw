@@ -33,6 +33,14 @@ describe("parseGiiLaw", () => {
     ]);
   });
 
+  it("starts a sentence at a provision, and can still count as before 22.12.2026", () => {
+    const text = "(1) Leistungen erhalten Personen nach § 7. § 8 Absatz 2 ist nicht anzuwenden. §§ 3 und 4 gelten nach Abs. 2 Nr. 1. Der Zeitraum ist zu verkürzen.";
+    expect(splitSentences(text)).toEqual([
+      "Leistungen erhalten Personen nach § 7.", "§ 8 Absatz 2 ist nicht anzuwenden.", "§§ 3 und 4 gelten nach Abs. 2 Nr. 1.", "Der Zeitraum ist zu verkürzen.",
+    ]);
+    expect(splitSentences(text, { provisionStarts: false })).toHaveLength(2);
+  });
+
   it("marks repealed provisions and unnumbered texts", () => {
     expect(findNorm(law, "8")!.repealed).toBe(true);
     const single = findNorm(law, "9")!;

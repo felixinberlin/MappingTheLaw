@@ -76,3 +76,17 @@ describe('a structure review', () => {
     expect(legal.kept).toBeUndefined();
   });
 });
+
+describe('where a statement of a snapshot edition comes from', () => {
+  it('keeps release or layer, and the layer id only for a layer row', () => {
+    const [released, layered, plain] = graphEdges([
+      row('r', ['ja', null, null, null], { rank: 'supported', from: 'release', layer: 'ignored' }),
+      row('l', [null, null, null, null], { rank: 'supported', state: 'PROPOSED', from: 'layer', layer: 'forms', proposedBy: 'form-extract' }),
+      row('p', ['ja', 'ja', 'ja', 'ja'], { rank: 'supported' }),
+    ], node);
+    expect(released).toMatchObject({ from: 'release' });
+    expect(released.layer).toBeUndefined();
+    expect(layered).toMatchObject({ from: 'layer', layer: 'forms', proposedBy: 'form-extract' });
+    expect(plain.from).toBeUndefined();
+  });
+});

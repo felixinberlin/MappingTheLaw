@@ -37,6 +37,7 @@ export const REVIEW_PROPAGATION: Readonly<Record<string, PropagationRule>> = {
   close_match: { carries: 'none', reason: 'similarity is not dependency' },
   supersedes: { carries: 'none', reason: 'an older and a newer version are each read against their own period' },
   identifies: { carries: 'none', reason: 'a number names its object and says nothing about rights or duties' },
+  asks_for: { carries: 'none', reason: 'a form asking for a proof says nothing about the law behind either' },
 };
 
 /** Legal dates, both ends inclusive; null is open on that side. */

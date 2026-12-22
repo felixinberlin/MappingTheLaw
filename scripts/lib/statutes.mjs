@@ -8,14 +8,23 @@ import { join } from "node:path";
 import { parseNormTitle } from "../../packages/core/dist/index.js";
 import { containsQuote, findAbsatz, findNorm, parseGiiLaw } from "../../packages/gii/dist/index.js";
 
-/** Loads every law in the folder; keys are the names citations use ("SGB II", "SGG", "GrusiGV" …). */
-export function loadLaws(folder) {
+/**
+ * Loads every law in the folder; keys are the names citations use ("SGB II", "SGG", "GrusiGV" …).
+ * `sentenceOptions` ({ provisionStarts: false }) reads the sentence count that rounds before 22.12.2026 were built with.
+ * Several folders (archives of different days) are read together; the same law in two of them is an error.
+ */
+export function loadLaws(folders, sentenceOptions) {
   const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"];
   const laws = new Map();
-  for (const slug of readdirSync(folder, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
+  const seen = new Set();
+  const found = [folders].flat().flatMap((folder) => readdirSync(folder, { withFileTypes: true })
+    .filter((d) => d.isDirectory()).map((d) => ({ folder, slug: d.name })));
+  for (const { folder, slug } of found.sort((a, b) => (a.slug < b.slug ? -1 : 1))) {
     const xmlName = readdirSync(join(folder, slug)).find((f) => f.endsWith(".xml"));
     if (!xmlName) continue;
-    const law = parseGiiLaw(readFileSync(join(folder, slug, xmlName), "utf8"));
+    if (seen.has(slug)) throw new Error(`The law ${slug} is in more than one folder`);
+    seen.add(slug);
+    const law = parseGiiLaw(readFileSync(join(folder, slug, xmlName), "utf8"), sentenceOptions);
     const zip = join(folder, slug, "xml.zip");
     const source = {
       slug,

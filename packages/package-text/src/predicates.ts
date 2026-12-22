@@ -52,6 +52,14 @@ export const PREDICATES = {
     symmetric: false,
     object: "concept",
   },
+  asks_for: {
+    short: "fragt nach",
+    sentence: "{s} fragt nach {o}.",
+    description:
+      "Ein Vordruck verlangt an der genannten Stelle diesen Nachweis. Ob er rechtlich nötig ist oder im Einzelfall verlangt werden darf, sagt die Verbindung nicht.",
+    symmetric: false,
+    object: "concept",
+  },
   identifies: {
     short: "kennzeichnet",
     sentence: "{s} kennzeichnet {o}.",

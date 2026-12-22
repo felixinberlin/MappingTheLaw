@@ -1,0 +1,1349 @@
+{
+  "round": "pruefrunde-8-2026-12-22",
+  "release": "0.6.0 (unveröffentlicht)",
+  "baseRelationsSha256": "2a4fec66ddd175777077a108f98ce9fb96b048053056e3aa82578f828e4cec9a",
+  "date": "2026-12-22",
+  "quellenstand": "2026-12-02",
+  "policy": {
+    "fixedAt": "2026-12-22",
+    "fixedBefore": "erste Stimme der Runde 8",
+    "proposer": "claude-opus-5-6 (Anthropic)",
+    "countedProviders": [
+      "google",
+      "openai"
+    ],
+    "rule": "Eine Kante wird übernommen, wenn aus beiden gezählten Anbietern mindestens eine gültige Stimme zustimmt und höchstens eine gültige Stimme insgesamt nicht zustimmt (bisher oder offen).",
+    "notCounted": "Stimmen von Anthropic-Modellen stammen aus der Familie des Vorschlagenden. Sie werden aufgeführt, aber nicht gezählt.",
+    "quotes": "Eine Zustimmung zählt nur, wenn ihr Zitat wörtlich an der vorgeschlagenen Vorschrift steht.",
+    "controls": "Kontrollfälle werden nie übernommen. Wer mehr als einen Kontrollfall annimmt, wird gesondert ausgewiesen; seine Stimmen werden nicht nachträglich gestrichen."
+  },
+  "packets": {
+    "a": {
+      "file": "packet-8a.json",
+      "cases": 32,
+      "sha256": "65f4b5dc68e4c36e4352aa49d0c457ac4ee7405b981ee9f91fd695c270240996",
+      "proposalIsA": 12
+    },
+    "b": {
+      "file": "packet-8b.json",
+      "cases": 25,
+      "sha256": "46324f239df87cf2cc262cae353f084f19b5c9a2ea00efa5e4f903ce6cc83cfa",
+      "proposalIsA": 11
+    }
+  },
+  "newNorms": [
+    {
+      "key": "sgb2_7_4",
+      "fundstelle": "§ 7 Abs. 4 SGB II",
+      "title": "Leistungsberechtigte",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__7.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4) Leistungen nach diesem Buch erhält nicht, wer in einer stationären Einrichtung untergebracht ist, Rente wegen Alters oder Knappschaftsausgleichsleistung oder ähnliche Leistungen öffentlich-rechtlicher Art bezieht. Dem Aufenthalt in einer stationären Einrichtung ist der Aufenthalt in einer Einrichtung zum Vollzug richterlich angeordneter Freiheitsentziehung gleichgestellt. Abweichend von Satz 1 erhält Leistungen nach diesem Buch, 1. wer voraussichtlich für weniger als sechs Monate in einem Krankenhaus (§ 107 des Fünften Buches) untergebracht ist oder 2. wer in einer stationären Einrichtung nach Satz 1 untergebracht und unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens 15 Stunden wöchentlich erwerbstätig ist. Die Sätze 1 und 3 Nummer 2 gelten für Bewohner von Räumlichkeiten im Sinne des § 42a Absatz 2 Satz 1 Nummer 2 und Satz 3 des Zwölften Buches entsprechend.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_11b_1",
+      "fundstelle": "§ 11b Abs. 1 SGB II",
+      "title": "Absetzbeträge",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__11b.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Vom Einkommen abzusetzen sind 1. auf das Einkommen entrichtete Steuern, 2. Pflichtbeiträge zur Sozialversicherung einschließlich der Beiträge zur Arbeitsförderung, 3. Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen, soweit diese Beiträge gesetzlich vorgeschrieben oder nach Grund und Höhe angemessen sind; hierzu gehören Beiträge a) zur Vorsorge für den Fall der Krankheit und der Pflegebedürftigkeit für Personen, die in der gesetzlichen Krankenversicherung nicht versicherungspflichtig sind, b) zur Altersvorsorge von Personen, die von der Versicherungspflicht in der gesetzlichen Rentenversicherung befreit sind, soweit die Beiträge nicht nach § 26 bezuschusst werden, 4. geförderte Altersvorsorgebeiträge nach § 82 des Einkommensteuergesetzes, soweit sie den Mindesteigenbeitrag nach § 86 des Einkommensteuergesetzes nicht überschreiten, 5. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben, 6. für Erwerbstätige ferner ein Betrag nach Absatz 3, 7. Aufwendungen zur Erfüllung gesetzlicher Unterhaltsverpflichtungen bis zu dem in einem Unterhaltstitel oder in einer notariell beurkundeten Unterhaltsvereinbarung festgelegten Betrag, 8. bei erwerbsfähigen Leistungsberechtigten, deren Einkommen nach dem Vierten Abschnitt des Bundesausbildungsförderungsgesetzes oder nach § 67 oder § 126 des Dritten Buches bei der Berechnung der Leistungen der Ausbildungsförderung für mindestens ein Kind berücksichtigt wird, der nach den Vorschriften der Ausbildungsförderung berücksichtigte Betrag. Bei der Verteilung einer einmaligen Einnahme nach § 11 Absatz 3 sind die auf die einmalige Einnahme im Zuflussmonat entfallenden Beträge nach den Nummern 1, 2, 5 und 6 vorweg abzusetzen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_22_5",
+      "fundstelle": "§ 22 Abs. 5 SGB II",
+      "title": "Bedarfe für Unterkunft und Heizung",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__22.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5) Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat. Der kommunale Träger ist zur Zusicherung verpflichtet, wenn 1. die oder der Betroffene aus schwerwiegenden sozialen Gründen nicht auf die Wohnung der Eltern oder eines Elternteils verwiesen werden kann, 2. der Bezug der Unterkunft zur Eingliederung in den Arbeitsmarkt erforderlich ist oder 3. ein sonstiger, ähnlich schwerwiegender Grund vorliegt. Unter den Voraussetzungen des Satzes 2 kann vom Erfordernis der Zusicherung abgesehen werden, wenn es der oder dem Betroffenen aus wichtigem Grund nicht zumutbar war, die Zusicherung einzuholen. Bedarfe für Unterkunft und Heizung werden bei Personen, die das 25. Lebensjahr noch nicht vollendet haben, nicht anerkannt, wenn diese vor der Beantragung von Leistungen in eine Unterkunft in der Absicht umziehen, die Voraussetzungen für die Gewährung der Leistungen herbeizuführen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_41a_6",
+      "fundstelle": "§ 41a Abs. 6 SGB II",
+      "title": "Vorläufige Entscheidung",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__41a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(6) Die aufgrund der vorläufigen Entscheidung erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen. Soweit im Bewilligungszeitraum in einzelnen Kalendermonaten vorläufig zu hohe Leistungen erbracht wurden, sind die sich daraus ergebenden Überzahlungen auf die abschließend bewilligten Leistungen anzurechnen, die für andere Kalendermonate dieses Bewilligungszeitraums nachzuzahlen wären. Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten, sofern sie insgesamt mindestens 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft betragen. Das gilt auch im Fall des Absatzes 3 Satz 3 und 4.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb2_74_5",
+      "fundstelle": "§ 74 Abs. 5 SGB II",
+      "title": "Ansprüche von Ausländerinnen und Ausländern mit einer Fiktionsbescheinigung",
+      "url": "https://www.gesetze-im-internet.de/sgb_2/__74.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5) In der Zeit vom 1. Juni 2022 bis einschließlich 31. August 2022 gilt der Antrag auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch für Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes als gestellt. Die Leistungen nach diesem Buch sind gegenüber den Leistungen nach § 18 des Asylbewerberleistungsgesetzes vorrangig. Wenn die Träger der Grundsicherung für Arbeitsuchende Leistungsberechtigten nach § 18 des Asylbewerberleistungsgesetzes laufende Leistungen zur Sicherung des Lebensunterhalts bewilligt haben, haben sie den Zeitpunkt der Aufnahme der laufenden Leistungsgewährung den für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörden unverzüglich anzuzeigen. Der für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Behörde stehen Erstattungsansprüche nach Maßgabe des § 104 des Zehnten Buches zu.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb3_180_4",
+      "fundstelle": "§ 180 Abs. 4 SGB III",
+      "title": "Ergänzende Anforderungen an Maßnahmen der beruflichen Weiterbildung",
+      "url": "https://www.gesetze-im-internet.de/sgb_3/__180.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4) Die Dauer einer Vollzeitmaßnahme, die zu einem Abschluss in einem allgemein anerkannten Ausbildungsberuf führt, ist angemessen im Sinne des § 179 Absatz 1 Nummer 3, wenn sie gegenüber einer entsprechenden Berufsausbildung um mindestens ein Drittel der Ausbildungszeit verkürzt ist, es sei denn, die Maßnahme ist auf Arbeitnehmerinnen und Arbeitnehmer ausgerichtet, bei denen aufgrund ihrer Eignung oder ihrer persönlichen Verhältnisse eine erfolgreiche Teilnahme nur bei einer nicht verkürzten Dauer erwartet werden kann. Abweichend von Satz 1 ist die Dauer einer Vollzeitmaßnahme der beruflichen Weiterbildung auch dann angemessen, wenn sie auf Grund bundes- oder landesrechtlichen Regelungen nicht um mindestens ein Drittel verkürzt werden kann.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "sgb10_13_1",
+      "fundstelle": "§ 13 Abs. 1 SGB X",
+      "title": "Bevollmächtigte und Beistände",
+      "url": "https://www.gesetze-im-internet.de/sgb_10/__13.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Ein Beteiligter kann sich durch einen Bevollmächtigten vertreten lassen. Die Vollmacht ermächtigt zu allen das Verwaltungsverfahren betreffenden Verfahrenshandlungen, sofern sich aus ihrem Inhalt nicht etwas anderes ergibt. Der Bevollmächtigte hat auf Verlangen seine Vollmacht schriftlich nachzuweisen. Ein Widerruf der Vollmacht wird der Behörde gegenüber erst wirksam, wenn er ihr zugeht.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "vwzg_2_1",
+      "fundstelle": "§ 2 Abs. 1 VwZG",
+      "title": "Allgemeines",
+      "url": "https://www.gesetze-im-internet.de/vwzg_2005/__2.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments in der in diesem Gesetz bestimmten Form.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "grusigv_2_1",
+      "fundstelle": "§ 2 Abs. 1 GrusiGV",
+      "title": "Berechnung des Einkommens aus nichtselbständiger Arbeit",
+      "url": null,
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit (§ 14 des Vierten Buches Sozialgesetzbuch) ist von den Bruttoeinnahmen auszugehen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "bgb_633_1",
+      "fundstelle": "§ 633 Abs. 1 BGB",
+      "title": "Sach- und Rechtsmangel",
+      "url": "https://www.gesetze-im-internet.de/bgb/__633.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Der Unternehmer hat dem Besteller das Werk frei von Sach- und Rechtsmängeln zu verschaffen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "asylg_61_1",
+      "fundstelle": "§ 61 Abs. 1 AsylG",
+      "title": "Erwerbstätigkeit",
+      "url": "https://www.gesetze-im-internet.de/asylvfg_1992/__61.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Für die Dauer der Pflicht, in einer Aufnahmeeinrichtung zu wohnen, darf der Ausländer keine Erwerbstätigkeit ausüben. Abweichend von Satz 1 ist dem Ausländer drei Monate nach der Registrierung seines Asylantrags die Ausübung einer Beschäftigung zu erlauben, sofern 1. das Asylverfahren noch nicht unanfechtbar abgeschlossen ist und 2. die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist. Die Frist nach Satz 2 beträgt sechs Monate, wenn 1. ein Aufnahmegesuch gemäß Artikel 39 der Verordnung (EU) 2024/1351 gestellt wurde oder eine Wiederaufnahmemitteilung gemäß Artikel 41 der Verordnung (EU) 2024/1351 übermittelt wurde oder 2. dem Ausländer bereits in einem anderen Mitgliedstaat der Europäischen Union internationaler Schutz im Sinne des § 1 Absatz 1 Nummer 2 gewährt wurde, es sei denn die Bundesrepublik Deutschland ist verpflichtet, ein erneutes Asylverfahren durchzuführen. Die Erlaubnis soll nicht erteilt werden, wenn der Ausländer wiederholt oder in erheblicher Weise seinen Mitwirkungspflichten nach § 15 Absatz 2 sowie nach Artikel 9 Absatz 2 der Verordnung (EU) 2024/1348 und nach Artikel 17 Absatz 3 der Verordnung (EU) 2024/1351 unentschuldigt nicht nachgekommen ist. Sofern das beschleunigte Verfahren nach Artikel 42 Absatz 1 Unterabsatz 1 Buchstaben a bis f der Verordnung (EU) 2024/1348 zur Anwendung gelangt, wird die Erlaubnis zur Beschäftigung nicht erteilt oder eine bereits erteilte Erlaubnis widerrufen oder zurückgenommen. Ausländern, die seit mindestens sechs Monaten eine Duldung nach § 60a des Aufenthaltsgesetzes besitzen, soll die Ausübung einer Beschäftigung erlaubt werden, es sei denn, zum Zeitpunkt der Beantragung der Erlaubnis zur Ausübung einer Beschäftigung stehen konkrete Maßnahmen zur Aufenthaltsbeendigung, die in einem hinreichenden sachlichen und zeitlichen Zusammenhang zur Aufenthaltsbeendigung stehen, bevor; diese konkreten Maßnahmen zur Aufenthaltsbeendigung stehen bevor, wenn 1. eine ärztliche Untersuchung zur Feststellung der Reisefähigkeit veranlasst wurde, 2. der Ausländer einen Antrag zur Förderung einer freiwilligen Ausreise mit staatlichen Mitteln gestellt hat, 3. die Buchung von Transportmitteln für die Abschiebung eingeleitet wurde, 4. vergleichbar konkrete Vorbereitungsmaßnahmen zur Abschiebung des Ausländers eingeleitet wurden, es sei denn, es ist von vornherein absehbar, dass diese nicht zum Erfolg führen, oder 5. ein Verfahren zur Bestimmung des zuständigen Mitgliedstaates gemäß Artikel 38 Absatz 1 der Verordnung (EU) 2024/1351 eingeleitet wurde. Die Frist nach Satz 6 beträgt drei Monate, wenn die Voraussetzungen von § 60c Absatz 1 Satz 1 Nummer 2 des Aufenthaltsgesetzes vorliegen oder wenn die Identität des Ausländers durch Vorlage eines anerkannten und gültigen Passes oder Passersatzes geklärt ist. Die §§ 39, 40 Absatz 1 Nummer 1 und Absatz 2 und die §§ 41 und 42 des Aufenthaltsgesetzes gelten entsprechend für Ausländer nach den Sätzen 2 und 6. Abweichend von Satz 6 ist dem Ausländer die Ausübung einer Beschäftigung zu erlauben, sofern ihm vor der Duldung nach § 60a des Aufenthaltsgesetzes bereits während des Asylverfahrens die Ausübung einer Beschäftigung erlaubt wurde.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_4a_5",
+      "fundstelle": "§ 4a Abs. 5 AufenthG",
+      "title": "Zugang zur Erwerbstätigkeit",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5) Ein Ausländer darf nur beschäftigt oder mit anderen entgeltlichen Dienst- oder Werkleistungen beauftragt werden, wenn er einen Aufenthaltstitel besitzt und kein diesbezügliches Verbot oder keine diesbezügliche Beschränkung besteht. Ein Ausländer, der keinen Aufenthaltstitel besitzt, darf nur unter den Voraussetzungen des Absatzes 4 beschäftigt werden. Wer im Bundesgebiet einen Ausländer beschäftigt, muss 1. prüfen, ob die Voraussetzungen nach Satz 1 oder Satz 2 vorliegen, 2. für die Dauer der Beschäftigung eine Kopie des Aufenthaltstitels, der Arbeitserlaubnis der Bundesagentur für Arbeit oder der Bescheinigung über die Aufenthaltsgestattung oder über die Aussetzung der Abschiebung des Ausländers in elektronischer Form oder in Papierform aufbewahren und 3. der zuständigen Ausländerbehörde innerhalb von vier Wochen ab Kenntnis mitteilen, dass die Beschäftigung, für die ein Aufenthaltstitel nach Kapitel 2 Abschnitt 4 erteilt wurde, vorzeitig beendet wurde. Satz 3 Nummer 1 gilt auch für denjenigen, der einen Ausländer mit nachhaltigen entgeltlichen Dienst- oder Werkleistungen beauftragt, die der Ausländer auf Gewinnerzielung gerichtet ausübt.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_12a_1",
+      "fundstelle": "§ 12a Abs. 1 AufenthG",
+      "title": "Wohnsitzregelung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__12a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Zur Förderung seiner nachhaltigen Integration in die Lebensverhältnisse der Bundesrepublik Deutschland ist ein Ausländer, dem internationaler Schutz nach der Verordnung (EU) 2024/1347 zuerkannt worden ist oder dem nach §§ 22, 23, 24 Absatz 1 oder 25 Absatz 3 erstmalig eine Aufenthaltserlaubnis erteilt worden ist, verpflichtet, für den Zeitraum von drei Jahren ab Anerkennung oder Erteilung der Aufenthaltserlaubnis in dem Land seinen gewöhnlichen Aufenthalt (Wohnsitz) zu nehmen, in das er zur Durchführung seines Asylverfahrens oder im Rahmen seines Aufnahmeverfahrens zugewiesen oder gemäß § 24 Absatz 3 verteilt worden ist. Satz 1 findet keine Anwendung, wenn der Ausländer, sein Ehegatte, eingetragener Lebenspartner oder ein minderjähriges lediges Kind, mit dem er verwandt ist und in familiärer Lebensgemeinschaft lebt, eine sozialversicherungspflichtige Beschäftigung mit einem Umfang von mindestens 15 Stunden wöchentlich aufnimmt oder aufgenommen hat, durch die diese Person mindestens über ein Einkommen in Höhe des monatlichen durchschnittlichen Bedarfs nach den §§ 20 und 22 des Zweiten Buches Sozialgesetzbuch für eine Einzelperson verfügt, oder eine Berufsausbildung aufnimmt oder aufgenommen hat oder in einem Studien- oder Ausbildungsverhältnis steht oder einen Integrationskurs nach § 43, einen Berufssprachkurs nach § 45a, eine Qualifizierungsmaßnahme von einer Dauer von mindestens drei Monaten, die zu einer Berufsanerkennung führt, oder eine Weiterbildungsmaßnahme nach den §§ 81 und 82 des Dritten Buches Sozialgesetzbuch aufnimmt, aufgenommen oder abgeschlossen hat, sofern der Kurs oder die Maßnahme nicht an dem nach Satz 1 verpflichtenden Wohnsitz ohne Verzögerung durchgeführt oder fortgesetzt werden kann. Die Frist nach Satz 1 kann um den Zeitraum verlängert werden, für den der Ausländer seiner nach Satz 1 bestehenden Verpflichtung nicht nachkommt. Fallen die Gründe nach Satz 2 innerhalb von drei Monaten weg, wirkt die Verpflichtung zur Wohnsitznahme nach Satz 1 in dem Land fort, in das der Ausländer seinen Wohnsitz verlegt hat.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_18_2",
+      "fundstelle": "§ 18 Abs. 2 AufenthG",
+      "title": "Grundsatz der Fachkräfteeinwanderung; allgemeine Bestimmungen",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(2) Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung nach diesem Abschnitt setzt voraus, dass 1. ein konkretes Arbeitsplatzangebot vorliegt, 2. die Bundesagentur für Arbeit nach § 39 zugestimmt hat; dies gilt nicht, wenn durch Gesetz, zwischenstaatliche Vereinbarung oder durch die Beschäftigungsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist; in diesem Fall kann die Erteilung des Aufenthaltstitels auch versagt werden, wenn einer der Tatbestände des § 40 Absatz 2 oder 3 vorliegt, 3. eine Berufsausübungserlaubnis erteilt wurde oder zugesagt ist, soweit diese erforderlich ist, 4. die Gleichwertigkeit der Qualifikation festgestellt wurde oder ein anerkannter ausländischer oder ein einem deutschen Hochschulabschluss vergleichbarer ausländischer Hochschulabschluss vorliegt, soweit dies eine Voraussetzung für die Erteilung des Aufenthaltstitels ist, 4a. der Ausländer und der Arbeitgeber versichern, dass die Beschäftigung tatsächlich ausgeübt werden soll, und 5. in den Fällen der erstmaligen Erteilung eines Aufenthaltstitels nach § 18a oder § 18b nach Vollendung des 45. Lebensjahres des Ausländers die Höhe des Gehalts mindestens 55 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung entspricht, es sei denn, der Ausländer kann den Nachweis über eine angemessene Altersversorgung erbringen. Von den Voraussetzungen nach Satz 1 kann abgesehen werden, wenn ein öffentliches, insbesondere ein regionales, wirtschaftliches oder arbeitsmarktpolitisches Interesse an der Beschäftigung des Ausländers besteht, insbesondere, wenn die Gehaltsschwelle nur geringfügig unterschritten oder die Altersgrenze nur geringfügig überschritten wird. Das Bundesministerium des Innern, für Bau und Heimat gibt das Mindestgehalt für jedes Kalenderjahr jeweils bis zum 31. Dezember des Vorjahres im Bundesanzeiger bekannt.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_24_1",
+      "fundstelle": "§ 24 Abs. 1 AufenthG",
+      "title": "Aufenthaltsgewährung zum vorübergehenden Schutz",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__24.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Einem Ausländer, dem auf Grund eines Beschlusses des Rates der Europäischen Union gemäß der Richtlinie 2001/55/EG vorübergehender Schutz gewährt wird und der seine Bereitschaft erklärt hat, im Bundesgebiet aufgenommen zu werden, wird für die nach den Artikeln 4 und 6 der Richtlinie bemessene Dauer des vorübergehenden Schutzes eine Aufenthaltserlaubnis erteilt.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_39_1",
+      "fundstelle": "§ 39 Abs. 1 AufenthG",
+      "title": "Zustimmung zur Beschäftigung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(1) Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung setzt die Zustimmung der Bundesagentur für Arbeit voraus, es sei denn, die Zustimmung ist kraft Gesetzes, auf Grund der Beschäftigungsverordnung oder Bestimmung in einer zwischenstaatlichen Vereinbarung nicht erforderlich. Die Zustimmung kann erteilt werden, wenn dies durch ein Gesetz, die Beschäftigungsverordnung oder zwischenstaatliche Vereinbarung bestimmt ist.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_39_3",
+      "fundstelle": "§ 39 Abs. 3 AufenthG",
+      "title": "Zustimmung zur Beschäftigung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(3) Die Bundesagentur für Arbeit kann der Ausübung einer Beschäftigung durch einen Ausländer unabhängig von einer Qualifikation als Fachkraft zustimmen, wenn 1. der Ausländer nicht zu ungünstigeren Arbeitsbedingungen als vergleichbare inländische Arbeitnehmer beschäftigt wird, 2. die in § 16d Absatz 3, den §§ 19, 19b, 19c Absatz 3 oder § 19d Absatz 1 Nummer 1 oder durch die Beschäftigungsverordnung geregelten Voraussetzungen für die Zustimmung in Bezug auf die Ausübung der Beschäftigung vorliegen und 3. für die Beschäftigung deutsche Arbeitnehmer sowie Ausländer, die diesen hinsichtlich der Arbeitsaufnahme rechtlich gleichgestellt sind, oder andere Ausländer, die nach dem Recht der Europäischen Union einen Anspruch auf vorrangigen Zugang zum Arbeitsmarkt haben, nicht zur Verfügung stehen (Vorrangprüfung), soweit diese Prüfung durch die Beschäftigungsverordnung oder Gesetz vorgesehen ist.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_39_4",
+      "fundstelle": "§ 39 Abs. 4 AufenthG",
+      "title": "Zustimmung zur Beschäftigung",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__39.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4) Für die Erteilung der Zustimmung oder der Arbeitserlaubnis hat der Arbeitgeber der Bundesagentur für Arbeit Auskünfte in Bezug auf das Beschäftigungsverhältnis, insbesondere zum Arbeitsentgelt, zu den Arbeitszeiten und zu sonstigen Arbeitsbedingungen, zu der Sozialversicherungspflicht und zum Erfordernis einer Berufsausübungserlaubnis sowie im Fall der Saisonbeschäftigung zu Unterkunft, Mietbedingungen und Miethöhe, zu erteilen. Auf Aufforderung durch die Bundesagentur für Arbeit hat ein Arbeitgeber, der einen Ausländer beschäftigt oder beschäftigt hat, eine Auskunft nach Satz 1 innerhalb eines Monats zu erteilen.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_49_4a",
+      "fundstelle": "§ 49 Abs. 4a AufenthG",
+      "title": "Überprüfung, Feststellung und Sicherung der Identität",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__49.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(4a) Die Identität eines Ausländers, der eine Aufenthaltserlaubnis nach § 24 beantragt und der das vierzehnte Lebensjahr vollendet hat, ist vor Erteilung der Aufenthaltserlaubnis durch erkennungsdienstliche Maßnahmen zu sichern. Bei Ausländern nach Satz 1, die das sechste, aber noch nicht das vierzehnte Lebensjahr vollendet haben, soll die Identität durch erkennungsdienstliche Maßnahmen gesichert werden.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_60a_5b",
+      "fundstelle": "§ 60a Abs. 5b AufenthG",
+      "title": "Vorübergehende Aussetzung der Abschiebung (Duldung)",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__60a.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(5b) Einem Ausländer, der eine Duldung besitzt, soll die Ausübung einer Erwerbstätigkeit erlaubt werden, wenn die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist. Satz 1 gilt nicht, wenn zum Zeitpunkt der Beantragung der Erlaubnis zur Ausübung einer Erwerbstätigkeit konkrete Maßnahmen zur Aufenthaltsbeendigung bevorstehen, die in einem hinreichenden sachlichen und zeitlichen Zusammenhang zur Aufenthaltsbeendigung stehen; diese konkreten Maßnahmen zur Aufenthaltsbeendigung stehen bevor, wenn 1. eine ärztliche Untersuchung zur Feststellung der Reisefähigkeit veranlasst wurde, 2. der Ausländer einen Antrag zur Förderung mit staatlichen Mitteln einer freiwilligen Ausreise gestellt hat, 3. die Buchung von Transportmitteln für die Abschiebung eingeleitet wurde, 4. vergleichbar konkrete Vorbereitungsmaßnahmen zur Abschiebung des Ausländers eingeleitet wurden, es sei denn, es ist von vornherein absehbar, dass diese nicht zum Erfolg führen, oder 5. ein Verfahren zur Bestimmung des zuständigen Mitgliedstaates gemäß Artikel 38 Absatz 1 der Verordnung (EU) 2024/1351 eingeleitet wurde.",
+      "eli": "unresolved"
+    },
+    {
+      "key": "aufenthg_95_2",
+      "fundstelle": "§ 95 Abs. 2 AufenthG",
+      "title": "Strafvorschriften",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__95.html",
+      "quellenstand": "2026-12-02",
+      "quote": "(2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer 1. entgegen § 11 Absatz 1 oder in Zuwiderhandlung einer vollziehbaren Anordnung nach § 11 Absatz 6 Satz 1 oder Absatz 7 Satz 1 a) in das Bundesgebiet einreist oder b) sich darin aufhält, 1a. einer vollstreckbaren gerichtlichen Anordnung nach § 56a Absatz 1 zuwiderhandelt und dadurch die kontinuierliche Feststellung seines Aufenthaltsortes durch eine in § 56a Absatz 3 genannte zuständige Stelle verhindert, 1b. entgegen § 85c Absatz 5 Satz 1 erster Halbsatz eine Mitteilung nicht richtig oder nicht vollständig macht, um eine Zustimmung zur Anerkennung einer Vaterschaft nach § 85c Absatz 1 zu erwirken oder eine so erlangte Zustimmung wissentlich zur Täuschung im Rechtsverkehr gebraucht oder 2. unrichtige oder unvollständige Angaben macht oder benutzt, um für sich oder einen anderen einen Aufenthaltstitel oder eine Duldung zu beschaffen oder das Erlöschen oder die nachträgliche Beschränkung des Aufenthaltstitels oder der Duldung abzuwenden oder eine so beschaffte Urkunde wissentlich zur Täuschung im Rechtsverkehr gebraucht.",
+      "eli": "unresolved"
+    }
+  ],
+  "proposals": [
+    {
+      "case": "R8-01",
+      "key": "r8:SPERRZEIT_SGB3_FESTGESTELLT:sgb2_31_2n3",
+      "packet": "a",
+      "relationId": "rel:sha256:c3cd1665deac95959f3fbd8dd93daef821fd6a159007bec0134adb2e1c1b45e1",
+      "proposal": {
+        "s": "concept:SPERRZEIT_SGB3_FESTGESTELLT",
+        "p": "governed_by",
+        "o": "norm:sgb2_31_2n3",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2017-01-01"
+        }
+      },
+      "citation": "§ 31 Abs. 2 SGB II",
+      "fragment": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat",
+      "contextCitations": [],
+      "note": "§ 31 Abs. 2 Nr. 3 SGB II nimmt bei festgestellter Sperrzeit eine Pflichtverletzung an."
+    },
+    {
+      "case": "R8-02",
+      "key": "r8:KDU_WIDERSPRUCH:sgg_84",
+      "packet": "a",
+      "relationId": "rel:sha256:cc44ccccae689f9876b175913c56fb9c11a77b3a01fa80f3bdaf824c46753851",
+      "proposal": {
+        "s": "concept:KDU_WIDERSPRUCH",
+        "p": "governed_by",
+        "o": "norm:sgg_84",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 84 Abs. 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "contextCitations": [],
+      "note": "§ 84 Abs. 1 SGG regelt Form und Monatsfrist des Widerspruchs."
+    },
+    {
+      "case": "R8-03",
+      "key": "r8:CONCEPT_EK_NETTO:sgb2_11b_2",
+      "packet": "a",
+      "relationId": "rel:sha256:7a839f811f5dbabb7ee075c510a0174ed5a36e9e170b70536ad993977934bada",
+      "proposal": {
+        "s": "concept:CONCEPT_EK_NETTO",
+        "p": "governed_by",
+        "o": "norm:sgb2_11b_2",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 11b Abs. 2 SGB II",
+      "fragment": "ein Betrag von insgesamt 100 Euro monatlich von dem Einkommen aus Erwerbstätigkeit abzusetzen",
+      "contextCitations": [],
+      "note": "Kontrollfall.",
+      "control": "Kontrollfall: bewusst unpassende Zuordnung."
+    },
+    {
+      "case": "R8-04",
+      "key": "r8:CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID:sgg_84",
+      "packet": "a",
+      "relationId": "rel:sha256:594a3a48067c134abc06fa5336d87bf106e74aa9e67d6000e78d675f5d51cebe",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_WIDERSPRUCH_RENTENBESCHEID",
+        "p": "governed_by",
+        "o": "norm:sgg_84",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 84 Abs. 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "contextCitations": [
+        "§ 83 SGG"
+      ],
+      "note": "§ 84 Abs. 1 SGG regelt Form und Frist des Widerspruchs."
+    },
+    {
+      "case": "R8-05",
+      "key": "r8:WIDERSPRUCH_ELTERNGELD_ANRECHNUNG:sgg_84",
+      "packet": "a",
+      "relationId": "rel:sha256:9c87e3040299b5ffef56fdf461209fb6113b3a0a3e8b2ea9f85fd2ba7c5683f5",
+      "proposal": {
+        "s": "concept:WIDERSPRUCH_ELTERNGELD_ANRECHNUNG",
+        "p": "governed_by",
+        "o": "norm:sgg_84",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 84 Abs. 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "contextCitations": [
+        "§ 78 Abs. 1 SGG"
+      ],
+      "note": "§ 84 Abs. 1 SGG regelt den fristgebundenen Widerspruch."
+    },
+    {
+      "case": "R8-06",
+      "key": "r8:CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT:sgb2_74",
+      "packet": "a",
+      "relationId": "rel:sha256:b23b81d21c6f4e4301ccb2a2650c4b671355c25ff51c74df3de100490d6590ad",
+      "proposal": {
+        "s": "concept:CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT",
+        "p": "governed_by",
+        "o": "norm:sgb2_74",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2022-06-01"
+        }
+      },
+      "citation": "§ 74 Abs. 1 SGB II",
+      "fragment": "Der Bewilligungszeitraum ist abweichend von § 41 Absatz 3 Satz 1 auf längstens sechs Monate zu verkürzen",
+      "contextCitations": [],
+      "note": "§ 74 Abs. 1 Satz 3 SGB II verkürzt den Bewilligungszeitraum."
+    },
+    {
+      "case": "R8-07",
+      "key": "r8:DECISION_TEMPORARY_SGB2_41A:sgb2_41a_1s1",
+      "packet": "a",
+      "relationId": "rel:sha256:157ff9234d4c98ba52152077dff47dcec5b12570a3bb1e84689584fd3a39ebb3",
+      "proposal": {
+        "s": "concept:DECISION_TEMPORARY_SGB2_41A",
+        "p": "governed_by",
+        "o": "norm:sgb2_41a_1s1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 1 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen ist vorläufig zu entscheiden",
+      "contextCitations": [],
+      "note": "§ 41a Abs. 1 Satz 1 SGB II regelt die vorläufige Entscheidung."
+    },
+    {
+      "case": "R8-08",
+      "key": "r8:REQUEST_FINAL_DECISION_SGB2_41A:sgb2_41a_3s1",
+      "packet": "a",
+      "relationId": "rel:sha256:7d55c028d0920aadf2ef050dc10cff6b3188f09a293f619417b0c41b9a7b3335",
+      "proposal": {
+        "s": "concept:REQUEST_FINAL_DECISION_SGB2_41A",
+        "p": "governed_by",
+        "o": "norm:sgb2_41a_3s1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt",
+      "contextCitations": [],
+      "note": "§ 41a Abs. 3 Satz 1 SGB II nennt den Antrag auf abschließende Entscheidung."
+    },
+    {
+      "case": "R8-09",
+      "key": "r8:CONCEPT_U25_SONDERREGELUNG:sgb2_22_4",
+      "packet": "a",
+      "relationId": "rel:sha256:8d049f0f9609dc812ee59b2819e07b54a71066e49459e4f9a0efdf86c1272428",
+      "proposal": {
+        "s": "concept:CONCEPT_U25_SONDERREGELUNG",
+        "p": "governed_by",
+        "o": "norm:sgb2_22_4",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2021-01-01"
+        }
+      },
+      "citation": "§ 22 Abs. 4 SGB II",
+      "fragment": "die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers",
+      "contextCitations": [],
+      "note": "Kontrollfall.",
+      "control": "Kontrollfall: bewusst unpassende Zuordnung."
+    },
+    {
+      "case": "R8-10",
+      "key": "r8:SGB10_P24_ANHOERUNG_ERSTATTUNG:sgb10_24_1s1",
+      "packet": "a",
+      "relationId": "rel:sha256:fcdb70a59c97829b4ffb6bb72d0a0aa978fe1c6d506f91a8e59e5df62ea1c584",
+      "proposal": {
+        "s": "concept:SGB10_P24_ANHOERUNG_ERSTATTUNG",
+        "p": "governed_by",
+        "o": "norm:sgb10_24_1s1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift",
+      "contextCitations": [
+        "§ 50 Abs. 3 SGB X"
+      ],
+      "note": "§ 24 Abs. 1 SGB X regelt die Anhörung vor belastenden Verwaltungsakten."
+    },
+    {
+      "case": "R8-11",
+      "key": "r8:BOESGLAEUBIGKEIT_AUSSCSHLUSS_VERTRAUENSSCHUTZ:sgb10_45",
+      "packet": "a",
+      "relationId": "rel:sha256:78fdf7dc357592c143da9b9ef3b69423cc44d1120086d799a30432c9d19cec21",
+      "proposal": {
+        "s": "concept:BOESGLAEUBIGKEIT_AUSSCSHLUSS_VERTRAUENSSCHUTZ",
+        "p": "governed_by",
+        "o": "norm:sgb10_45",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 45 Abs. 2 SGB X",
+      "fragment": "Auf Vertrauen kann sich der Begünstigte nicht berufen",
+      "contextCitations": [],
+      "note": "§ 45 Abs. 2 Satz 3 SGB X nennt die Ausschlussgründe."
+    },
+    {
+      "case": "R8-12",
+      "key": "r8:VERTRAUENSSCHUTZ_ABWAEGUNG:sgb10_45",
+      "packet": "a",
+      "relationId": "rel:sha256:02c173c6430f946962a6f746966e01e9ece458e4f20f11477032137a527a30fc",
+      "proposal": {
+        "s": "concept:VERTRAUENSSCHUTZ_ABWAEGUNG",
+        "p": "governed_by",
+        "o": "norm:sgb10_45",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 45 Abs. 2 SGB X",
+      "fragment": "sein Vertrauen unter Abwägung mit dem öffentlichen Interesse an einer Rücknahme schutzwürdig ist",
+      "contextCitations": [],
+      "note": "§ 45 Abs. 2 SGB X regelt Vertrauensschutz und Abwägung."
+    },
+    {
+      "case": "R8-13",
+      "key": "r8:BEGUENSTIGENDER_VERWALTUNGSAKT:sgb10_45_1s1",
+      "packet": "a",
+      "relationId": "rel:sha256:246138f2b8ffe5bc920248e1483b26e0be6a58f6a7f3e26297ed7bddd2c72f12",
+      "proposal": {
+        "s": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+        "p": "governed_by",
+        "o": "norm:sgb10_45_1s1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 45 Abs. 1 SGB X",
+      "fragment": "der ein Recht oder einen rechtlich erheblichen Vorteil begründet oder bestätigt hat (begünstigender Verwaltungsakt)",
+      "contextCitations": [],
+      "note": "§ 45 Abs. 1 SGB X bestimmt den Begriff in der Klammer."
+    },
+    {
+      "case": "R8-14",
+      "key": "r8:ERMESSENSENTSCHEIDUNG_RUECKNAHME:sgb10_45",
+      "packet": "a",
+      "relationId": "rel:sha256:2b875052d027b94e73c4df94185b6187ac69a1dcb0aefed888dca6161bf4cf1b",
+      "proposal": {
+        "s": "concept:ERMESSENSENTSCHEIDUNG_RUECKNAHME",
+        "p": "governed_by",
+        "o": "norm:sgb10_45",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2018-12-20"
+        }
+      },
+      "citation": "§ 45 Abs. 1 SGB X",
+      "fragment": "ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden",
+      "contextCitations": [
+        "§ 35 Abs. 1 SGB X"
+      ],
+      "note": "§ 45 Abs. 1 SGB X lässt die Rücknahme ganz oder teilweise zu."
+    },
+    {
+      "case": "R8-15",
+      "key": "r8:CONCEPT_ERSTATTUNGSPFLICHT:sgb10_50",
+      "packet": "a",
+      "relationId": "rel:sha256:aa189264edc9f638fefcc3e7508c855d2b31ff47f292c414cb2a6f79bf6d8197",
+      "proposal": {
+        "s": "concept:CONCEPT_ERSTATTUNGSPFLICHT",
+        "p": "governed_by",
+        "o": "norm:sgb10_50",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 50 Abs. 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten",
+      "contextCitations": [
+        "§ 50 Abs. 2 SGB X"
+      ],
+      "note": "§ 50 SGB X begründet die Erstattung nach Aufhebung und bei Leistungen ohne Verwaltungsakt."
+    },
+    {
+      "case": "R8-16",
+      "key": "r8:AUFHEBUNG_UND_ERSTATTUNG:sgb10_45",
+      "packet": "a",
+      "relationId": "rel:sha256:ca32e0937891584651a3447f44b17f2c14e9991da212c8f5a2bf7f3b1dee59fa",
+      "proposal": {
+        "s": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+        "p": "governed_by",
+        "o": "norm:sgb10_45",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 45 Abs. 1 SGB X",
+      "fragment": "nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise",
+      "contextCitations": [],
+      "note": "§ 45 SGB X regelt die Rücknahme als Teil des Verfahrens."
+    },
+    {
+      "case": "R8-17",
+      "key": "r8:AUFHEBUNG_UND_ERSTATTUNG:sgb10_48",
+      "packet": "a",
+      "relationId": "rel:sha256:386a773b3d23e023600fb7334bd7b0308e3a70a9ba3283bf1b1e4bd4051267b4",
+      "proposal": {
+        "s": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+        "p": "governed_by",
+        "o": "norm:sgb10_48",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 48 Abs. 1 Satz 1 SGB X",
+      "fragment": "ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben",
+      "contextCitations": [],
+      "note": "§ 48 SGB X regelt die Aufhebung bei geänderten Verhältnissen."
+    },
+    {
+      "case": "R8-18",
+      "key": "r8:AUFHEBUNG_UND_ERSTATTUNG:sgb10_50",
+      "packet": "a",
+      "relationId": "rel:sha256:c08df10ad5ecf9b6ab6599252ea1912910aa42f95c18a897d67edaf16b0af030",
+      "proposal": {
+        "s": "concept:AUFHEBUNG_UND_ERSTATTUNG",
+        "p": "governed_by",
+        "o": "norm:sgb10_50",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 50 Abs. 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten",
+      "contextCitations": [],
+      "note": "§ 50 SGB X regelt die Erstattung nach der Aufhebung."
+    },
+    {
+      "case": "R8-19",
+      "key": "r8:DECISION_TEMPORARY_SGB2_41A:sgb1_42",
+      "packet": "a",
+      "relationId": "rel:sha256:9dabf33dbebdf45965ffaccd0a831910d72c1efdf7da68399fcffaf0e1fddd1b",
+      "proposal": {
+        "s": "concept:DECISION_TEMPORARY_SGB2_41A",
+        "p": "governed_by",
+        "o": "norm:sgb1_42",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 42 Abs. 1 SGB I",
+      "fragment": "kann der zuständige Leistungsträger Vorschüsse zahlen",
+      "contextCitations": [],
+      "note": "Kontrollfall.",
+      "control": "Kontrollfall: bewusst unpassende Zuordnung."
+    },
+    {
+      "case": "R8-20",
+      "key": "r8:CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG:sgb1_66",
+      "packet": "a",
+      "relationId": "rel:sha256:c9b8b2763fd787343062b02cd3037102320c45fff01065c3aad9c413772694a3",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+        "p": "governed_by",
+        "o": "norm:sgb1_66",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 66 Abs. 1 SGB I",
+      "fragment": "die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen",
+      "contextCitations": [
+        "§ 66 Abs. 3 SGB I"
+      ],
+      "note": "§ 66 Abs. 1 und 3 SGB I regelt Versagung, Hinweis und Frist."
+    },
+    {
+      "case": "R8-21",
+      "key": "r8:decision.sanktion.pflichtverletzung__ROW_269:sgb2_31a_1s1",
+      "packet": "a",
+      "relationId": "rel:sha256:59ed8de502b7f719d9e74b28c5345795f54149ea3041f2636ec5942d598411ac",
+      "proposal": {
+        "s": "concept:decision.sanktion.pflichtverletzung__ROW_269",
+        "p": "governed_by",
+        "o": "norm:sgb2_31a_1s1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "mindert sich das Grundsicherungsgeld um 30 Prozent",
+      "contextCitations": [
+        "§ 31 Abs. 1 SGB II",
+        "§ 65a SGB II"
+      ],
+      "note": "§ 31a Abs. 1 Satz 1 SGB II bestimmt die Minderung; der geltende Wortlaut gilt ab 01.07.2026 (§ 65a Abs. 2 SGB II)."
+    },
+    {
+      "case": "R8-22",
+      "key": "r8:BEWG_001:sgb2_41_3",
+      "packet": "a",
+      "relationId": "rel:sha256:1b4040d7faa646791296177c29c60a4de6b42f4fdc4d96bb3960360e729ddde6",
+      "proposal": {
+        "s": "concept:BEWG_001",
+        "p": "governed_by",
+        "o": "norm:sgb2_41_3",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 41 Abs. 3 SGB II",
+      "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden",
+      "contextCitations": [],
+      "note": "§ 41 Abs. 3 SGB II regelt die Entscheidung und den Bescheid über diese Leistungen."
+    },
+    {
+      "case": "R8-23",
+      "key": "r8:CONCEPT_SGB2_KD_INFO_LETTER:sgb2_22_1as2",
+      "packet": "a",
+      "relationId": "rel:sha256:ae99547db94683587506ee70b873576110f186dce4398eda761a140248c6fe57",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_INFO_LETTER",
+        "p": "governed_by",
+        "o": "norm:sgb2_22_1as2",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 22 Abs. 1a Satz 2 SGB II",
+      "fragment": "teilt der kommunale Träger dies den Leistungsberechtigten mit",
+      "contextCitations": [],
+      "note": "§ 22 Abs. 1a Satz 2 SGB II verlangt diese Mitteilung."
+    },
+    {
+      "case": "R8-24",
+      "key": "r8:CONCEPT_KUNDIN_ODER_KUNDE:sgb2_51a",
+      "packet": "a",
+      "relationId": "rel:sha256:7669329731c7c29373a7b055ea8aaf1d4f330801cbf091ca0470d64cbf921568",
+      "proposal": {
+        "s": "concept:CONCEPT_KUNDIN_ODER_KUNDE",
+        "p": "governed_by",
+        "o": "norm:sgb2_51a",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 51a SGB II",
+      "fragment": "Die Kundennummer bleibt der jeweiligen Person auch zugeordnet, wenn sie den Träger wechselt",
+      "contextCitations": [],
+      "note": "§ 51a SGB II ordnet die Kundennummer der Person zu."
+    },
+    {
+      "case": "R8-25",
+      "key": "r8:CONCEPT_VORDROCKE_EKS:sgb1_60_2s1",
+      "packet": "a",
+      "relationId": "rel:sha256:7f7af24df6227e259e16be635f0399dee0fc4e445ec1dc7ea4d41a7697993fa6",
+      "proposal": {
+        "s": "concept:CONCEPT_VORDROCKE_EKS",
+        "p": "governed_by",
+        "o": "norm:sgb1_60_2s1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden",
+      "contextCitations": [],
+      "note": "§ 60 Abs. 2 Satz 1 SGB I ist die Soll-Vorschrift zu Vordrucken."
+    },
+    {
+      "case": "R8-26",
+      "key": "r8:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT:grusigv_3_1s2",
+      "packet": "a",
+      "relationId": "rel:sha256:3db5721aff8bcbf87167f7a13ead3133ca2d0219237130c29a97da3256911cd0",
+      "proposal": {
+        "s": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+        "p": "governed_by",
+        "o": "norm:grusigv_3_1s2",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 3 Abs. 1 Satz 2 GrusiGV",
+      "fragment": "Betriebseinnahmen sind alle aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft erzielten Einnahmen",
+      "contextCitations": [],
+      "note": "§ 3 Abs. 1 GrusiGV regelt das Einkommen aus dieser Tätigkeit."
+    },
+    {
+      "case": "R8-27",
+      "key": "r8:income.selfemployment.eks__ROW_274:grusigv_3_2s1",
+      "packet": "a",
+      "relationId": "rel:sha256:9cf2f845252985e40ef483b0e32ccdbbb47717ee9b026cc5662db87c0bd4f458",
+      "proposal": {
+        "s": "concept:income.selfemployment.eks__ROW_274",
+        "p": "governed_by",
+        "o": "norm:grusigv_3_2s1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 3 Abs. 2 Satz 1 GrusiGV",
+      "fragment": "sind von den Betriebseinnahmen die im Bewilligungszeitraum tatsächlich geleisteten notwendigen Ausgaben",
+      "contextCitations": [],
+      "note": "§ 3 Abs. 2 GrusiGV bestimmt, welche Einnahmen und Ausgaben erfasst werden."
+    },
+    {
+      "case": "R8-28",
+      "key": "r8:CONCEPT_SGB2_EINMALEINNAHME_SOFORTBONUS:sgb2_11",
+      "packet": "a",
+      "relationId": "rel:sha256:a20438834847a456901d56096b6f5a1b0e333802ff31339c9a65a9e2fa94d93b",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_EINMALEINNAHME_SOFORTBONUS",
+        "p": "governed_by",
+        "o": "norm:sgb2_11",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 11 Abs. 2 Satz 1 SGB II",
+      "fragment": "Einnahmen sind für den Monat zu berücksichtigen, in dem sie zufließen",
+      "contextCitations": [
+        "§ 11 Abs. 1 SGB II",
+        "§ 11 Abs. 3 SGB II"
+      ],
+      "note": "§ 11 Abs. 1 und 2 SGB II regelt Einnahmen und Zuflussmonat."
+    },
+    {
+      "case": "R8-29",
+      "key": "r8:CONCEPT_SONSTIGE_EINNAHMEN:sgb2_11",
+      "packet": "a",
+      "relationId": "rel:sha256:5dd397f83802c498fc4b89a11262a2fd6133e41041d03f83e7f7ace2468b7ce7",
+      "proposal": {
+        "s": "concept:CONCEPT_SONSTIGE_EINNAHMEN",
+        "p": "governed_by",
+        "o": "norm:sgb2_11",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 11 Abs. 1 Satz 1 SGB II",
+      "fragment": "Als Einkommen zu berücksichtigen sind Einnahmen in Geld",
+      "contextCitations": [],
+      "note": "§ 11 Abs. 1 SGB II erfasst Einnahmen in Geld unabhängig von ihrer Art."
+    },
+    {
+      "case": "R8-30",
+      "key": "r8:CONCEPT_RE_WIDERSPRUCHSAUSSCHUSS:sgg_85_2",
+      "packet": "a",
+      "relationId": "rel:sha256:a1ad96ee5325bb9ab89c71527e1ec3f880c553c90436d7d94deb83467a569cc0",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_WIDERSPRUCHSAUSSCHUSS",
+        "p": "governed_by",
+        "o": "norm:sgg_85_2",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 85 Abs. 2 SGG",
+      "fragment": "in Angelegenheiten der Sozialversicherung die von der Vertreterversammlung bestimmte Stelle",
+      "contextCitations": [],
+      "note": "§ 85 Abs. 2 SGG bestimmt, wer über nicht abgeholfene Widersprüche entscheidet."
+    },
+    {
+      "case": "R8-31",
+      "key": "r8:CONCEPT_VORLAEUFIGKEITSENTSCHEIDUNG:sgb3_328",
+      "packet": "a",
+      "relationId": "rel:sha256:2ae7ec89e314b0604ae4e13d77d1901ad403a52fce245523d669ec871f6a5b60",
+      "proposal": {
+        "s": "concept:CONCEPT_VORLAEUFIGKEITSENTSCHEIDUNG",
+        "p": "governed_by",
+        "o": "norm:sgb3_328",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 328 Abs. 1 SGB III",
+      "fragment": "mit höherrangigem Recht Gegenstand eines Verfahrens bei dem Bundesverfassungsgericht",
+      "contextCitations": [],
+      "note": "§ 328 Abs. 1 Satz 1 Nr. 1 SGB III regelt die vorläufige Entscheidung bei anhängigen Verfahren."
+    },
+    {
+      "case": "R8-32",
+      "key": "r8:MIETEKKOSTEN_ANTRAAG:sgb1_60_1s1n1",
+      "packet": "a",
+      "relationId": "rel:sha256:9e12fb8bfd1bfe7a8bf3c1d91d88c74554412f1e225946283f4424b9be4b27ad",
+      "proposal": {
+        "s": "concept:MIETEKKOSTEN_ANTRAAG",
+        "p": "governed_by",
+        "o": "norm:sgb1_60_1s1n1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-10-01"
+        }
+      },
+      "citation": "§ 60 Abs. 1 SGB I",
+      "fragment": "alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "contextCitations": [
+        "§ 22 Abs. 1 Satz 1 SGB II"
+      ],
+      "note": "§ 60 Abs. 1 Satz 1 Nr. 1 SGB I verlangt die Angabe leistungserheblicher Tatsachen."
+    },
+    {
+      "case": "R8-33",
+      "key": "r8:CONCEPT_AUSSCHLUSS_ALTERSRENTE:sgb2_7_4",
+      "packet": "b",
+      "relationId": "rel:sha256:518ef4ebb0c2df94e14e69c4c193ab496cf21fd72a749b313aaad135ed8228d5",
+      "proposal": {
+        "s": "concept:CONCEPT_AUSSCHLUSS_ALTERSRENTE",
+        "p": "governed_by",
+        "o": "norm:sgb2_7_4",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 7 Abs. 4 SGB II",
+      "fragment": "Rente wegen Alters oder Knappschaftsausgleichsleistung oder ähnliche Leistungen öffentlich-rechtlicher Art bezieht",
+      "contextCitations": [],
+      "note": "§ 7 Abs. 4 Satz 1 SGB II schließt Bezieher einer Altersrente aus."
+    },
+    {
+      "case": "R8-34",
+      "key": "r8:CONCEPT_EK_NETTO:sgb2_11b_1",
+      "packet": "b",
+      "relationId": "rel:sha256:e88df13f29b3c9e299e9bab8b26c9dad7710db7cb00be6cb4dee459a9fde74f6",
+      "proposal": {
+        "s": "concept:CONCEPT_EK_NETTO",
+        "p": "governed_by",
+        "o": "norm:sgb2_11b_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 11b Abs. 1 SGB II",
+      "fragment": "auf das Einkommen entrichtete Steuern, 2. Pflichtbeiträge zur Sozialversicherung",
+      "contextCitations": [],
+      "note": "§ 11b Abs. 1 Satz 1 Nr. 1 und 2 SGB II nennt die abgezogenen Beträge."
+    },
+    {
+      "case": "R8-35",
+      "key": "r8:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN:sgb2_11b_1",
+      "packet": "b",
+      "relationId": "rel:sha256:966de3e5f4ac3e050e4629ba7581da69f1645d1e6dc058dda312e79b7df2a0f7",
+      "proposal": {
+        "s": "concept:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+        "p": "governed_by",
+        "o": "norm:sgb2_11b_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 11b Abs. 1 SGB II",
+      "fragment": "die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben",
+      "contextCitations": [],
+      "note": "§ 11b Abs. 1 SGB II nennt Ausgaben, Versicherungen und Unterhalt als Absetzbeträge."
+    },
+    {
+      "case": "R8-36",
+      "key": "r8:CONCEPT_SGB2_KD_MOVE_U25:sgb2_22_5",
+      "packet": "b",
+      "relationId": "rel:sha256:ebf83907caf9c98980396cf2d9c60d2c5b035de6b49aec989c04aee4f67da443",
+      "proposal": {
+        "s": "concept:CONCEPT_SGB2_KD_MOVE_U25",
+        "p": "governed_by",
+        "o": "norm:sgb2_22_5",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 22 Abs. 5 SGB II",
+      "fragment": "wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat",
+      "contextCitations": [],
+      "note": "§ 22 Abs. 5 SGB II regelt Umzüge vor dem 25. Geburtstag."
+    },
+    {
+      "case": "R8-37",
+      "key": "r8:CONCEPT_U25_SONDERREGELUNG:sgb2_22_5",
+      "packet": "b",
+      "relationId": "rel:sha256:7ef6594ec56ebb2266c4174781a9ce7906a691cbca64431e86e7d2a4458c51a2",
+      "proposal": {
+        "s": "concept:CONCEPT_U25_SONDERREGELUNG",
+        "p": "governed_by",
+        "o": "norm:sgb2_22_5",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2021-01-01"
+        }
+      },
+      "citation": "§ 22 Abs. 5 SGB II",
+      "fragment": "Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen",
+      "contextCitations": [],
+      "note": "§ 22 Abs. 5 SGB II verlangt die vorherige Zusicherung."
+    },
+    {
+      "case": "R8-38",
+      "key": "r8:RECOVERY_SETTLEMENT_SGB2_41A:sgb2_41a3",
+      "packet": "b",
+      "relationId": "rel:sha256:673aa9d14fc408fcb137ab1e7942527760ea4b0fa66e62dde3a0bcad057c29b4",
+      "proposal": {
+        "s": "concept:RECOVERY_SETTLEMENT_SGB2_41A",
+        "p": "governed_by",
+        "o": "norm:sgb2_41a3",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 3 Satz 4 SGB II",
+      "fragment": "Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand",
+      "contextCitations": [],
+      "note": "Kontrollfall.",
+      "control": "Kontrollfall: bewusst unpassende Zuordnung."
+    },
+    {
+      "case": "R8-39",
+      "key": "r8:RECOVERY_SETTLEMENT_SGB2_41A:sgb2_41a_6",
+      "packet": "b",
+      "relationId": "rel:sha256:b54712ae5eb0cfc9985e835268344abd110d923acb42d4ca6999405f611e5a98",
+      "proposal": {
+        "s": "concept:RECOVERY_SETTLEMENT_SGB2_41A",
+        "p": "governed_by",
+        "o": "norm:sgb2_41a_6",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2026-07-01"
+        }
+      },
+      "citation": "§ 41a Abs. 6 SGB II",
+      "fragment": "erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen",
+      "contextCitations": [],
+      "note": "§ 41a Abs. 6 SGB II regelt Anrechnung, Saldierung und Erstattung ab 50 Euro."
+    },
+    {
+      "case": "R8-40",
+      "key": "r8:CONCEPT_RECHTSKREISWECHSEL:sgb2_74_5",
+      "packet": "b",
+      "relationId": "rel:sha256:727b01f4a409ebbd6f40fa0d637ed559f8a07b6004f67c409a68e428c714b60c",
+      "proposal": {
+        "s": "concept:CONCEPT_RECHTSKREISWECHSEL",
+        "p": "governed_by",
+        "o": "norm:sgb2_74_5",
+        "applicability": {
+          "mode": "bounded",
+          "from": "2022-06-01",
+          "until": "2022-08-31"
+        }
+      },
+      "citation": "§ 74 Abs. 5 SGB II",
+      "fragment": "gilt der Antrag auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch für Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes als gestellt",
+      "contextCitations": [
+        "§ 18 Abs. 1 AsylbLG"
+      ],
+      "note": "§ 74 Abs. 5 SGB II regelt den Übergang in der Zeit vom 01.06. bis 31.08.2022."
+    },
+    {
+      "case": "R8-41",
+      "key": "r8:CONCEPT_WB_DAUER_BERUFSABSCHLUSS_2023:sgb3_180_4",
+      "packet": "b",
+      "relationId": "rel:sha256:5c3742f6328c118db321cab16d0a55b5b7adc248c793d4b9ccb3525be06ba59d",
+      "proposal": {
+        "s": "concept:CONCEPT_WB_DAUER_BERUFSABSCHLUSS_2023",
+        "p": "governed_by",
+        "o": "norm:sgb3_180_4",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2023-01-01"
+        }
+      },
+      "citation": "§ 180 Abs. 4 SGB III",
+      "fragment": "eine erfolgreiche Teilnahme nur bei einer nicht verkürzten Dauer erwartet werden kann",
+      "contextCitations": [],
+      "note": "§ 180 Abs. 4 SGB III lässt die nicht verkürzte Dauer zu."
+    },
+    {
+      "case": "R8-42",
+      "key": "r8:CONCEPT_BEVOLLMAECHTIGTE_PERSON:sgb10_13_1",
+      "packet": "b",
+      "relationId": "rel:sha256:9410cb45b5f511ecb3a2ff206365cee5ba7bfe9ca755a31af636bd30e9663f31",
+      "proposal": {
+        "s": "concept:CONCEPT_BEVOLLMAECHTIGTE_PERSON",
+        "p": "governed_by",
+        "o": "norm:sgb10_13_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 13 Abs. 1 SGB X",
+      "fragment": "Ein Beteiligter kann sich durch einen Bevollmächtigten vertreten lassen",
+      "contextCitations": [],
+      "note": "§ 13 Abs. 1 SGB X regelt Vertretung und Nachweis der Vollmacht."
+    },
+    {
+      "case": "R8-43",
+      "key": "r8:CONCEPT_ZUSTELLUNG:vwzg_2_1",
+      "packet": "b",
+      "relationId": "rel:sha256:3f2f5e4bfbf877b5ade7457556af818d089a453bc60e65475e2750d758ec8d5d",
+      "proposal": {
+        "s": "concept:CONCEPT_ZUSTELLUNG",
+        "p": "governed_by",
+        "o": "norm:vwzg_2_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 2 Abs. 1 VwZG",
+      "fragment": "Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments",
+      "contextCitations": [
+        "§ 37 Abs. 5 SGB X"
+      ],
+      "note": "§ 2 Abs. 1 VwZG bestimmt den Begriff."
+    },
+    {
+      "case": "R8-44",
+      "key": "r8:CONCEPT_ERWERBSEINKOMMEN:grusigv_2_1",
+      "packet": "b",
+      "relationId": "rel:sha256:f3f8f647f8abff0a2301714d1c41147a2d51adfe647768e0992c169a49c929a5",
+      "proposal": {
+        "s": "concept:CONCEPT_ERWERBSEINKOMMEN",
+        "p": "governed_by",
+        "o": "norm:grusigv_2_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 2 Abs. 1 GrusiGV",
+      "fragment": "Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit",
+      "contextCitations": [
+        "§ 11 Abs. 1 SGB II"
+      ],
+      "note": "§ 2 Abs. 1 GrusiGV regelt das Einkommen aus nichtselbständiger Arbeit."
+    },
+    {
+      "case": "R8-45",
+      "key": "r8:CONCEPT_RE_WERKSVERTRAG_GUTACHTEN:bgb_633_1",
+      "packet": "b",
+      "relationId": "rel:sha256:98dc97b743042735d1498fb901808a4e8a87b4a9b9263f0a714dfdbb23676dbc",
+      "proposal": {
+        "s": "concept:CONCEPT_RE_WERKSVERTRAG_GUTACHTEN",
+        "p": "governed_by",
+        "o": "norm:bgb_633_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 633 Abs. 1 BGB",
+      "fragment": "das Werk frei von Sach- und Rechtsmängeln zu verschaffen",
+      "contextCitations": [
+        "§ 631 Abs. 1 BGB"
+      ],
+      "note": "§ 633 Abs. 1 BGB verlangt ein mangelfreies Werk."
+    },
+    {
+      "case": "R8-46",
+      "key": "r8:CONCEPT_AUFENTHALTSTITEL_24:aufenthg_24_1",
+      "packet": "b",
+      "relationId": "rel:sha256:49d6f5947b5662163e99f860d06b2394909301c7422a606111156846ea7897bf",
+      "proposal": {
+        "s": "concept:CONCEPT_AUFENTHALTSTITEL_24",
+        "p": "governed_by",
+        "o": "norm:aufenthg_24_1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2022-06-01"
+        }
+      },
+      "citation": "§ 24 Abs. 1 AufenthG",
+      "fragment": "Dauer des vorübergehenden Schutzes eine Aufenthaltserlaubnis erteilt",
+      "contextCitations": [],
+      "note": "§ 24 Abs. 1 AufenthG regelt die Erteilung dieser Aufenthaltserlaubnis."
+    },
+    {
+      "case": "R8-47",
+      "key": "r8:CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG:aufenthg_49_4a",
+      "packet": "b",
+      "relationId": "rel:sha256:efd761dfd3e142f7da11f4a62c9cd12c978202c65eae56faa8027717f6801657",
+      "proposal": {
+        "s": "concept:CONCEPT_ERKENNUNGSDIENSTLICHE_BEHANDLUNG",
+        "p": "governed_by",
+        "o": "norm:aufenthg_49_4a",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2022-06-01"
+        }
+      },
+      "citation": "§ 49 Abs. 4a AufenthG",
+      "fragment": "vor Erteilung der Aufenthaltserlaubnis durch erkennungsdienstliche Maßnahmen zu sichern",
+      "contextCitations": [
+        "§ 74 Abs. 1 SGB II"
+      ],
+      "note": "§ 49 Abs. 4a AufenthG regelt die Maßnahme bei Anträgen nach § 24 AufenthG."
+    },
+    {
+      "case": "R8-48",
+      "key": "r8:CONCEPT_WOHNSITZREGELUNG:aufenthg_12a_1",
+      "packet": "b",
+      "relationId": "rel:sha256:5cf2496fa4575a1319d39856070ee65a9185e16e4b6df6903bea78b1a9d6b474",
+      "proposal": {
+        "s": "concept:CONCEPT_WOHNSITZREGELUNG",
+        "p": "governed_by",
+        "o": "norm:aufenthg_12a_1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2022-06-01"
+        }
+      },
+      "citation": "§ 12a Abs. 1 AufenthG",
+      "fragment": "in dem Land seinen gewöhnlichen Aufenthalt (Wohnsitz) zu nehmen",
+      "contextCitations": [],
+      "note": "§ 12a Abs. 1 AufenthG verpflichtet auch Inhaber eines Titels nach § 24 Abs. 1."
+    },
+    {
+      "case": "R8-49",
+      "key": "r8:CONCEPT_BA_APPROVAL:aufenthg_39_1",
+      "packet": "b",
+      "relationId": "rel:sha256:5981fcf5d8f0d2686a89487698996f922a74d0f7cbc7ba385f6d180306bf7548",
+      "proposal": {
+        "s": "concept:CONCEPT_BA_APPROVAL",
+        "p": "governed_by",
+        "o": "norm:aufenthg_39_1",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2024-02-01"
+        }
+      },
+      "citation": "§ 39 Abs. 1 AufenthG",
+      "fragment": "setzt die Zustimmung der Bundesagentur für Arbeit voraus",
+      "contextCitations": [],
+      "note": "§ 39 Abs. 1 AufenthG verlangt die Zustimmung."
+    },
+    {
+      "case": "R8-50",
+      "key": "r8:ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT:aufenthg_39_1",
+      "packet": "b",
+      "relationId": "rel:sha256:62e428b03df94156c14eb2f7a130144b0ee225e622bca712e8e54d8ef928df2c",
+      "proposal": {
+        "s": "concept:ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT",
+        "p": "governed_by",
+        "o": "norm:aufenthg_39_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 39 Abs. 1 AufenthG",
+      "fragment": "setzt die Zustimmung der Bundesagentur für Arbeit voraus",
+      "contextCitations": [
+        "§ 61 Abs. 1 AsylG"
+      ],
+      "note": "§ 39 Abs. 1 AufenthG verlangt die Zustimmung."
+    },
+    {
+      "case": "R8-51",
+      "key": "r8:CONCEPT_PRIORITY_CHECK:aufenthg_39_3",
+      "packet": "b",
+      "relationId": "rel:sha256:546e232ef0a9187b0766eee9e6362d12751c6efd2ba3f4c2adaa8880e463fcac",
+      "proposal": {
+        "s": "concept:CONCEPT_PRIORITY_CHECK",
+        "p": "governed_by",
+        "o": "norm:aufenthg_39_3",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2024-02-01"
+        }
+      },
+      "citation": "§ 39 Abs. 3 AufenthG",
+      "fragment": "nicht zur Verfügung stehen (Vorrangprüfung)",
+      "contextCitations": [],
+      "note": "§ 39 Abs. 3 Nr. 3 AufenthG bestimmt den Begriff in der Klammer."
+    },
+    {
+      "case": "R8-52",
+      "key": "r8:CONCEPT_EMPLOYER_DUTY_TO_INFORM:aufenthg_4a_5",
+      "packet": "b",
+      "relationId": "rel:sha256:20a9d8e917c38dcb4502f77b03b4ade646ee2b52764af7a811b636ecdfbed593",
+      "proposal": {
+        "s": "concept:CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+        "p": "governed_by",
+        "o": "norm:aufenthg_4a_5",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2024-02-01"
+        }
+      },
+      "citation": "§ 4a Abs. 5 AufenthG",
+      "fragment": "der zuständigen Ausländerbehörde innerhalb von vier Wochen ab Kenntnis mitteilen",
+      "contextCitations": [],
+      "note": "§ 4a Abs. 5 Satz 3 Nr. 3 AufenthG regelt die Mitteilung an die Ausländerbehörde."
+    },
+    {
+      "case": "R8-53",
+      "key": "r8:CONCEPT_EMPLOYER_DUTY_TO_INFORM:aufenthg_39_4",
+      "packet": "b",
+      "relationId": "rel:sha256:fe637e2950f49e63182fb9c0a357a6ea0aba30b501a7e748ebd539e06d7220ea",
+      "proposal": {
+        "s": "concept:CONCEPT_EMPLOYER_DUTY_TO_INFORM",
+        "p": "governed_by",
+        "o": "norm:aufenthg_39_4",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2024-02-01"
+        }
+      },
+      "citation": "§ 39 Abs. 4 AufenthG",
+      "fragment": "hat der Arbeitgeber der Bundesagentur für Arbeit Auskünfte in Bezug auf das Beschäftigungsverhältnis",
+      "contextCitations": [],
+      "note": "§ 39 Abs. 4 AufenthG regelt die Auskunft an die Bundesagentur."
+    },
+    {
+      "case": "R8-54",
+      "key": "r8:CONCEPT_EZB_DECLARATION:aufenthg_18_2",
+      "packet": "b",
+      "relationId": "rel:sha256:2aa6f6416b7e3c3e5811094a1ef4ade42bf470c48efa3fb33ffa1da027eac58a",
+      "proposal": {
+        "s": "concept:CONCEPT_EZB_DECLARATION",
+        "p": "governed_by",
+        "o": "norm:aufenthg_18_2",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2024-02-01"
+        }
+      },
+      "citation": "§ 18 Abs. 2 AufenthG",
+      "fragment": "der Ausländer und der Arbeitgeber versichern, dass die Beschäftigung tatsächlich ausgeübt werden soll",
+      "contextCitations": [],
+      "note": "§ 18 Abs. 2 Nr. 1 und 4a AufenthG verlangt Arbeitsplatzangebot und Versicherung."
+    },
+    {
+      "case": "R8-55",
+      "key": "r8:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE:asylg_61_1",
+      "packet": "b",
+      "relationId": "rel:sha256:adce2ff5af699585d201e875be990bf34cef3e22087ad60b7214a4016f9c1733",
+      "proposal": {
+        "s": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+        "p": "governed_by",
+        "o": "norm:asylg_61_1",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 61 Abs. 1 AsylG",
+      "fragment": "drei Monate nach der Registrierung seines Asylantrags die Ausübung einer Beschäftigung zu erlauben",
+      "contextCitations": [],
+      "note": "§ 61 Abs. 1 AsylG regelt die Erlaubnis für Asylsuchende nach der Wartezeit."
+    },
+    {
+      "case": "R8-56",
+      "key": "r8:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE:aufenthg_60a_5b",
+      "packet": "b",
+      "relationId": "rel:sha256:a46e214897b0a945d1d3b5f9f69bc1979b7bed3c4fccbfc5aefeae094525bf0d",
+      "proposal": {
+        "s": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE",
+        "p": "governed_by",
+        "o": "norm:aufenthg_60a_5b",
+        "applicability": {
+          "mode": "atemporal"
+        }
+      },
+      "citation": "§ 60a Abs. 5b AufenthG",
+      "fragment": "Einem Ausländer, der eine Duldung besitzt, soll die Ausübung einer Erwerbstätigkeit erlaubt werden",
+      "contextCitations": [],
+      "note": "§ 60a Abs. 5b AufenthG regelt die Erlaubnis für Geduldete."
+    },
+    {
+      "case": "R8-57",
+      "key": "r8:CONCEPT_CRIMINAL_LIABILITY_FRAUDULENT_PERMIT:aufenthg_95_2",
+      "packet": "b",
+      "relationId": "rel:sha256:9f6da564cfa71a031b8fcf0b64c1a94317a974f5fedf689dcb7bdf24b16f6201",
+      "proposal": {
+        "s": "concept:CONCEPT_CRIMINAL_LIABILITY_FRAUDULENT_PERMIT",
+        "p": "governed_by",
+        "o": "norm:aufenthg_95_2",
+        "applicability": {
+          "mode": "open_ended",
+          "from": "2024-02-01"
+        }
+      },
+      "citation": "§ 95 Abs. 2 AufenthG",
+      "fragment": "um für sich oder einen anderen einen Aufenthaltstitel oder eine Duldung zu beschaffen",
+      "contextCitations": [],
+      "note": "§ 95 Abs. 2 Nr. 2 AufenthG stellt falsche Angaben unter Strafe."
+    }
+  ],
+  "notProposed": {
+    "braucht den früheren Gesetzestext (nicht im Archiv vom 2026-12-02)": {
+      "ALG2_001": "§ 19 SGB II in der Fassung bis 31.12.2022; der Begriff braucht außerdem ein Enddatum.",
+      "SOZG_001": "§ 19 Abs. 1 Satz 2 SGB II in der Fassung bis 31.12.2022; der Begriff braucht außerdem ein Enddatum.",
+      "EGV_001": "§ 15 SGB II in der Fassung bis 2023.",
+      "SCHLICHTUNGSVERFAHREN_SGB2": "§ 15a SGB II in der Fassung bis 30.06.2026; der geltende § 15a regelt etwas anderes.",
+      "CONCEPT_BUERGERGELDBONUS_2023": "§ 16j SGB II ist weggefallen.",
+      "CONCEPT_SGB2_VERMOEGENSPRUEFUNG_EINMONATIG": "§ 12 Abs. 6 SGB II in der Fassung für 2023."
+    },
+    "braucht ein weiteres Gesetz im Archiv": {
+      "ELTERNGELD_ANRECHNUNG_SGB_II": "Vermutlich § 10 BEEG; das BEEG liegt nicht im Archiv.",
+      "CONCEPT_ZAHLUNGSAUFFORDERUNG_ODER_MAHNUNG": "Vermutlich § 3 VwVG; das VwVG liegt nicht im Archiv."
+    },
+    "Definition vorher klären": {
+      "DEC_GRANT_FINAL_SGBII_41": "Nennt § 41 SGB II, beschreibt aber die abschließende Entscheidung und den Vertrauensschutz; sechs Modelle lehnten § 41 in Runde 7 ab.",
+      "CONCEPT_SCHLICHTUNGSVERFAHREN_ABWICKLUNG": "Beschreibt die Abwicklung im Fachverfahren VERBIS; im geltenden Gesetzestext nicht gefunden."
+    },
+    "keine Vorschrift im geprüften Gesetzestext gefunden": {
+      "CONCEPT_AKTENZEICHEN": "Büroangabe der Behörde.",
+      "CONCEPT_RE_CONFIRMATORY_BIAS": "Begriff aus der Psychologie.",
+      "CONCEPT_RE_QUALITAETSSICHERUNG": "Fachlicher Standard; §§ 20, 21 SGB X und § 13 SGB VI regeln ihn nicht.",
+      "CONCEPT_BEREITE_MITTEL": "Vermutlich durch Rechtsprechung geprägt; die Verfügbarkeit steht nicht in § 11 SGB II."
+    },
+    "im Brennholz-Paket bewusst offen gehalten": {
+      "CONCEPT_BRENNSTOFF_EINLAGERUNG": "Einordnung im Einzelfall offen.",
+      "CONCEPT_SGB2_BRENNSTOFFLIEFERUNG": "Einordnung im Einzelfall offen.",
+      "CONCEPT_HEIZUNG_PERSOENLICHE_HILFE": "Einordnung im Einzelfall offen."
+    }
+  }
+}

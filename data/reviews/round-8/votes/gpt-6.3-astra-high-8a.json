@@ -1,0 +1,231 @@
+{
+  "reviewer": "gpt-6.3-astra",
+  "date": "2026-12-22",
+  "packetSha256": "65f4b5dc68e4c36e4352aa49d0c457ac4ee7405b981ee9f91fd695c270240996",
+  "answers": [
+    {
+      "case": "R8-01",
+      "pick": "B",
+      "fundstelle": "§ 31 Abs. 2 SGB II",
+      "fragment": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat",
+      "note": "Nummer 3 knüpft die Pflichtverletzung an die Feststellung der Agentur für Arbeit und das Ruhen oder Erlöschen des Anspruchs."
+    },
+    {
+      "case": "R8-02",
+      "pick": "B",
+      "fundstelle": "§ 84 Abs. 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "note": "Die Vorschrift regelt die Monatsfrist und die Form des Widerspruchs gegen den Kürzungsbescheid."
+    },
+    {
+      "case": "R8-03",
+      "pick": "A",
+      "fundstelle": "§ 11b Abs. 2 SGB II",
+      "fragment": "anstelle der Beträge nach Absatz 1 Satz 1 Nummer 3 bis 5",
+      "note": "Die Pauschale betrifft die Nummern 3 bis 5 und erfasst weder Steuern noch Pflichtbeiträge nach den Nummern 1 und 2."
+    },
+    {
+      "case": "R8-04",
+      "pick": "B",
+      "fundstelle": "§ 84 Abs. 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "note": "Die Vorschrift regelt Frist und Einlegung des Widerspruchs gegen den Rentenbescheid."
+    },
+    {
+      "case": "R8-05",
+      "pick": "A",
+      "fundstelle": "§ 84 Abs. 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "note": "Die Vorschrift bestimmt, wie der Widerspruch gegen den Anrechnungsbescheid fristgerecht einzulegen ist."
+    },
+    {
+      "case": "R8-06",
+      "pick": "B",
+      "fundstelle": "§ 74 Abs. 1 SGB II",
+      "fragment": "Der Bewilligungszeitraum ist abweichend von § 41 Absatz 3 Satz 1 auf längstens sechs Monate zu verkürzen.",
+      "note": "Für den bezeichneten Personenkreis schreibt Absatz 1 die Verkürzung auf höchstens sechs Monate vor."
+    },
+    {
+      "case": "R8-07",
+      "pick": "A",
+      "fundstelle": "§ 41a Abs. 1 Satz 1 SGB II",
+      "fragment": "Über die Erbringung von Geld- und Sachleistungen ist vorläufig zu entscheiden",
+      "note": "Satz 1 regelt die vorläufige Entscheidung bei längerer Prüfung der Anspruchsvoraussetzungen oder der Leistungshöhe."
+    },
+    {
+      "case": "R8-08",
+      "pick": "A",
+      "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt",
+      "note": "Der Antrag der leistungsberechtigten Person löst eine Pflicht zur abschließenden Entscheidung aus."
+    },
+    {
+      "case": "R8-09",
+      "pick": "A",
+      "fundstelle": "§ 22 Abs. 4 SGB II",
+      "fragment": "Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung",
+      "note": "Die allgemeine Sollvorschrift enthält keine besondere Zusicherungspflicht für unter 25-Jährige."
+    },
+    {
+      "case": "R8-10",
+      "pick": "B",
+      "fundstelle": "§ 24 Abs. 1 Satz 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben",
+      "note": "Die Anhörungspflicht gilt vor dem Erlass des in Rechte eingreifenden Erstattungsbescheids."
+    },
+    {
+      "case": "R8-11",
+      "pick": "A",
+      "fundstelle": "§ 45 Abs. 2 SGB X",
+      "fragment": "Auf Vertrauen kann sich der Begünstigte nicht berufen, soweit 1. er den Verwaltungsakt durch arglistige Täuschung, Drohung oder Bestechung erwirkt hat",
+      "note": "Absatz 2 nennt alle drei Gruppen von Ausschlussgründen für den Vertrauensschutz."
+    },
+    {
+      "case": "R8-12",
+      "pick": "B",
+      "fundstelle": "§ 45 Abs. 2 SGB X",
+      "fragment": "sein Vertrauen unter Abwägung mit dem öffentlichen Interesse an einer Rücknahme schutzwürdig ist",
+      "note": "Die Vorschrift verlangt ausdrücklich die Abwägung des Vertrauens mit dem öffentlichen Rücknahmeinteresse."
+    },
+    {
+      "case": "R8-13",
+      "pick": "B",
+      "fundstelle": "§ 45 Abs. 1 SGB X",
+      "fragment": "ein Recht oder einen rechtlich erheblichen Vorteil begründet oder bestätigt hat (begünstigender Verwaltungsakt)",
+      "note": "Die Klammerdefinition benennt die Merkmale des begünstigenden Verwaltungsakts."
+    },
+    {
+      "case": "R8-14",
+      "pick": "B",
+      "fundstelle": "§ 45 Abs. 1 SGB X",
+      "fragment": "darf er, auch nachdem er unanfechtbar geworden ist, nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden",
+      "note": "Die Ermächtigung lässt der Behörde Spielraum bei der Entscheidung über das Ob und den Umfang der Rücknahme."
+    },
+    {
+      "case": "R8-15",
+      "pick": "A",
+      "fundstelle": "§ 50 Abs. 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.",
+      "note": "Die Absätze 1 und 2 regeln unmittelbar die Erstattung nach Aufhebung und bei zu Unrecht ohne Verwaltungsakt erbrachten Leistungen."
+    },
+    {
+      "case": "R8-16",
+      "pick": "B",
+      "fundstelle": "§ 45 Abs. 1 SGB X",
+      "fragment": "nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden",
+      "note": "Die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsakts ist eine unmittelbar geregelte Form der Aufhebung im beschriebenen Verfahren."
+    },
+    {
+      "case": "R8-17",
+      "pick": "B",
+      "fundstelle": "§ 48 Abs. 1 SGB X",
+      "fragment": "Der Verwaltungsakt soll mit Wirkung vom Zeitpunkt der Änderung der Verhältnisse aufgehoben werden",
+      "note": "Absatz 1 regelt den Aufhebungsschritt des Verfahrens bei wesentlicher Änderung der Verhältnisse."
+    },
+    {
+      "case": "R8-18",
+      "pick": "B",
+      "fundstelle": "§ 50 Abs. 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.",
+      "note": "Die Vorschrift knüpft die Erstattung bereits erbrachter Leistungen unmittelbar an die Aufhebung."
+    },
+    {
+      "case": "R8-19",
+      "pick": "B",
+      "fundstelle": "§ 42 Abs. 1 SGB I",
+      "fragment": "kann der zuständige Leistungsträger Vorschüsse zahlen, deren Höhe er nach pflichtgemäßem Ermessen bestimmt",
+      "note": "Die Vorschrift betrifft Vorschüsse bei dem Grunde nach bestehendem Geldleistungsanspruch und regelt keine vorläufige Bewilligung von Geld- und Sachleistungen."
+    },
+    {
+      "case": "R8-20",
+      "pick": "A",
+      "fundstelle": "§ 66 Abs. 1 SGB I",
+      "fragment": "kann der Leistungsträger ohne weitere Ermittlungen die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen",
+      "note": "Absatz 1 eröffnet das Versagungsermessen und Absatz 3 verlangt schriftlichen Hinweis und angemessene Frist."
+    },
+    {
+      "case": "R8-21",
+      "pick": "A",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs",
+      "note": "Der ab Juli 2026 gezeigte Satz legt die Minderung auf 30 Prozent fest, während die Definition einen Spielraum bis 30 Prozent beschreibt."
+    },
+    {
+      "case": "R8-22",
+      "pick": "B",
+      "fundstelle": "§ 41 Abs. 3 SGB II",
+      "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden",
+      "note": "Absatz 3 regelt den Entscheidungszeitraum und eine Hinweispflicht im Leistungsbescheid."
+    },
+    {
+      "case": "R8-23",
+      "pick": "A",
+      "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+      "fragment": "teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen",
+      "note": "Satz 2 regelt Anlass und Inhalt der Mitteilung über unangemessene Unterkunftsaufwendungen."
+    },
+    {
+      "case": "R8-24",
+      "pick": "A",
+      "fundstelle": "§ 51a SGB II",
+      "fragment": "Die Kundennummer bleibt der jeweiligen Person auch zugeordnet, wenn sie den Träger wechselt.",
+      "note": "Die Vorschrift regelt die eindeutige persönliche Zuordnung der Kundennummer für Leistungsbeziehende auch bei Trägerwechsel."
+    },
+    {
+      "case": "R8-25",
+      "pick": "A",
+      "fundstelle": "§ 60 Abs. 2 Satz 1 SGB I",
+      "fragment": "Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden",
+      "note": "Die allgemeine Sollvorschrift belegt keine besondere Pflicht Selbstständiger zur Einreichung der Anlage EKS."
+    },
+    {
+      "case": "R8-26",
+      "pick": "A",
+      "fundstelle": "§ 3 Abs. 1 Satz 2 GrusiGV",
+      "fragment": "Betriebseinnahmen sind alle aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft erzielten Einnahmen",
+      "note": "Satz 2 definiert Betriebseinnahmen und regelt weder die Einordnung der Tätigkeit noch die Pflicht zur Anlage EKS."
+    },
+    {
+      "case": "R8-27",
+      "pick": "B",
+      "fundstelle": "§ 3 Abs. 2 Satz 1 GrusiGV",
+      "fragment": "Zur Berechnung des Einkommens sind von den Betriebseinnahmen die im Bewilligungszeitraum tatsächlich geleisteten notwendigen Ausgaben",
+      "note": "Die Rechenregel für den Ausgabenabzug enthält keine Vorgabe zur formularbasierten Einkommenserklärung."
+    },
+    {
+      "case": "R8-28",
+      "pick": "B",
+      "fundstelle": "§ 11 Abs. 2 Satz 1 SGB II",
+      "fragment": "Einnahmen sind für den Monat zu berücksichtigen, in dem sie zufließen.",
+      "note": "Die Vorschrift belegt für eine Bonuszahlung keine alternative Anrechnung im Folgemonat."
+    },
+    {
+      "case": "R8-29",
+      "pick": "B",
+      "fundstelle": "§ 11 Abs. 1 Satz 1 SGB II",
+      "fragment": "Als Einkommen zu berücksichtigen sind Einnahmen in Geld abzüglich der nach § 11b abzusetzenden Beträge",
+      "note": "Die allgemeine Regel zur Einkommensberücksichtigung erfasst auch sonstige Geldeinnahmen vorbehaltlich der genannten Ausnahmen."
+    },
+    {
+      "case": "R8-30",
+      "pick": "A",
+      "fundstelle": "§ 85 Abs. 2 SGG",
+      "fragment": "in Angelegenheiten der Sozialversicherung die von der Vertreterversammlung bestimmte Stelle",
+      "note": "Die Vorschrift lässt offen, ob die bestimmte Stelle ein Widerspruchsausschuss in der beschriebenen Besetzung ist."
+    },
+    {
+      "case": "R8-31",
+      "pick": "A",
+      "fundstelle": "§ 328 Abs. 1 SGB III",
+      "fragment": "Über die Erbringung von Geldleistungen kann vorläufig entschieden werden, wenn 1. die Vereinbarkeit einer Vorschrift dieses Buches, von der die Entscheidung über den Antrag abhängt, mit höherrangigem Recht Gegenstand eines Verfahrens bei dem Bundesverfassungsgericht",
+      "note": "Absatz 1 erlaubt die vorläufige Entscheidung bei bestimmten anhängigen Gerichtsverfahren."
+    },
+    {
+      "case": "R8-32",
+      "pick": "B",
+      "fundstelle": "§ 60 Abs. 1 SGB I",
+      "fragment": "Wer Sozialleistungen beantragt oder erhält, hat 1. alle Tatsachen anzugeben, die für die Leistung erheblich sind",
+      "note": "Die Pflicht zur Angabe aller leistungserheblichen Tatsachen erfasst die für den Unterkunftsbedarf maßgeblichen Wohnkosten."
+    }
+  ]
+}

@@ -195,7 +195,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   assert.ok(flag === "--gii" && folder && [undefined, "--graph", "--assessments", "--cases"].includes(mode),
     "node review.mjs --gii <XML-Ordner> [--graph | --assessments | --cases]");
   const graph = reviewPackage();
-  const laws = loadLaws(folder);
+  const laws = loadLaws(folder, { provisionStarts: false });
   const checked = checkSources(laws);
   console.error(ballot.votes.length, "Stimmen,", round.proposals.length, "Vorschläge,", checked, "Zitatprüfungen.");
   if (mode === "--graph") console.log(JSON.stringify(graph, null, 2));

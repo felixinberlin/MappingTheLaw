@@ -64,6 +64,7 @@ const GERMAN = {
     exact_match: "Derselbe Begriff",
     identifies: "Bezeichnet",
     evidence_for: "Kann belegen",
+    asks_for: "Fragt nach",
     exception_to: "Ausnahme zu",
   },
   unavailable: "Dieser Begriff oder diese Beziehung ist nicht im aktuellen Graph enthalten.",

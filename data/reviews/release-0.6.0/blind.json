@@ -1,0 +1,1243 @@
+{
+  "date": "2026-12-22",
+  "packetSha256": "8eee5be25300a14149d9f82f2e058142db5d81e6072960d5c09b6973b66a2f2c",
+  "policy": {
+    "rule": "five-of-six-across-three-providers",
+    "minAdd": 5,
+    "totalVoters": 6,
+    "note": "Übernahme nur bei mindestens 5 von 6 Stimmen über alle drei Anbieterfamilien hinweg. Für eine Festlegung dieser Schwelle vor den Stimmen wurde kein früherer Beleg gefunden."
+  },
+  "voters": [
+    {
+      "id": "gemini-neon",
+      "reviewer": "Antigravity blind subagent (same model family as proposer)",
+      "provider": "google",
+      "independent": false,
+      "date": "2026-12-22",
+      "answers": [
+        {
+          "case": "R7-01",
+          "pick": "B",
+          "fundstelle": "§ 65a Abs. 1 SGB I",
+          "fragment": "kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten",
+          "note": "§ 65a Abs. 1 SGB I regelt den Aufwendungsersatz für Auslagen und Verdienstausfall bei Mitwirkungen nach §§ 61, 62 SGB I einschließlich der Härtefallgrenze unmittelbar."
+        },
+        {
+          "case": "R7-02",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 1 SGB I",
+          "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+          "note": "§ 46 Abs. 1 SGB I begründet unmittelbar den Verzicht auf Ansprüche auf Sozialleistungen durch schriftliche Erklärung gegenüber dem Leistungsträger."
+        },
+        {
+          "case": "R7-03",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 2 SGB I",
+          "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet oder Rechtsvorschriften umgangen werden.",
+          "note": "§ 46 Abs. 2 SGB I ordnet die Unwirksamkeit des Verzichts bei Belastung anderer Personen oder Leistungsträger sowie bei Umgehung von Rechtsvorschriften direkt an."
+        },
+        {
+          "case": "R7-04",
+          "pick": "B",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 SGB II bestimmt unmittelbar Zusammensetzung und Begriff der Bedarfsgemeinschaft im SGB II."
+        },
+        {
+          "case": "R7-05",
+          "pick": "A",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 SGB II legt abschließend fest, welche Personen Mitglieder einer Bedarfsgemeinschaft sind."
+        },
+        {
+          "case": "R7-06",
+          "pick": "A",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung",
+          "note": "§ 74 Abs. 1 bis 3 SGB II regelt den SGB-II-Leistungsanspruch bei Fiktionsbescheinigung nach § 24 Abs. 1 AufenthG mit erkennungsdienstlicher Behandlung oder AZR-Speicherung direkt."
+        },
+        {
+          "case": "R7-07",
+          "pick": "A",
+          "fundstelle": "§ 18 Abs. 1 AsylbLG",
+          "fragment": "Der Leistungsanspruch endet mit Ablauf des Monats, der dem Monat vorausgeht, für den der zuständige Träger der Grundsicherung für Arbeitsuchende nach § 74 Absatz 5 Satz 3 des Zweiten Buches Sozialgesetzbuch",
+          "note": "§ 74 Abs. 1 bis 3 SGB II betrifft nur SGB-II-Ansprüche mit Fiktionsbescheinigung, während der Übergang aus dem AsylbLG im gezeigten Text an § 18 Abs. 1 AsylbLG und § 74 Abs. 5 Satz 3 SGB II anknüpft."
+        },
+        {
+          "case": "R7-08",
+          "pick": "B",
+          "fundstelle": "§ 19 Abs. 1 Satz 1 SGB II",
+          "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld.",
+          "note": "Der gezeigte Wortlaut von § 19 Abs. 1 Satz 1 SGB II regelt Grundsicherungsgeld statt Arbeitslosengeld II und trägt keine unbefristete Zuordnung ab 2005-01-01."
+        },
+        {
+          "case": "R7-09",
+          "pick": "A",
+          "fundstelle": "§ 19 Abs. 1 Satz 2 SGB II",
+          "fragment": "Nichterwerbsfähige Leistungsberechtigte, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld",
+          "note": "Der gezeigte Wortlaut von § 19 Abs. 1 Satz 2 SGB II nennt Grundsicherungsgeld statt Sozialgeld und stützt keine unbefristete Zuordnung ab 2005-01-01."
+        },
+        {
+          "case": "R7-10",
+          "pick": "A",
+          "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+          "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden (Bewilligungszeitraum).",
+          "note": "§ 41 SGB II regelt Leistungsberechnung und Bewilligungszeitraum, nicht aber eine abschließende Festsetzung oder Vertrauensschutz."
+        },
+        {
+          "case": "R7-11",
+          "pick": "A",
+          "fundstelle": "§ 136 Abs. 1 SGB III",
+          "fragment": "Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Arbeitslosengeld 1. bei Arbeitslosigkeit oder 2. bei beruflicher Weiterbildung.",
+          "note": "§ 136 Abs. 1 SGB III begründet unmittelbar den Anspruch auf Arbeitslosengeld nach dem SGB III bei Arbeitslosigkeit."
+        },
+        {
+          "case": "R7-12",
+          "pick": "B",
+          "fundstelle": "§ 31 Abs. 2 SGB II",
+          "fragment": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat",
+          "note": "Die definierte Pflichtverletzung im SGB II wird durch § 31 Abs. 2 Nr. 3 SGB II begründet, nicht durch § 159 SGB III."
+        },
+        {
+          "case": "R7-13",
+          "pick": "A",
+          "fundstelle": "§ 309 Abs. 1 Satz 1 SGB III",
+          "fragment": "persönlich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wenn die Agentur für Arbeit sie dazu auffordert",
+          "note": "§ 309 Abs. 1 und 2 SGB III regelt unmittelbar die Meldeaufforderung zu persönlichem Erscheinen oder Untersuchungsterminen und gilt nach § 59 SGB II entsprechend."
+        },
+        {
+          "case": "R7-14",
+          "pick": "B",
+          "fundstelle": "§ 404 Abs. 2 SGB III",
+          "fragment": "entgegen § 39 Absatz 4 Satz 2, auch in Verbindung mit Absatz 6 Satz 1, des Aufenthaltsgesetzes eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt.",
+          "note": "§ 404 Abs. 2 Nr. 28 und 29 SGB III begründet die Ordnungswidrigkeit bei falschen, unvollständigen, verspäteten oder unterlassenen Auskünften nach § 39 AufenthG unmittelbar."
+        },
+        {
+          "case": "R7-15",
+          "pick": "B",
+          "fundstelle": "§ 36a Abs. 1 Satz 1 SGB IV",
+          "fragment": "Durch Satzung können 1. der Erlass von Widerspruchsbescheiden und 2. in der Unfallversicherung ferner a) die erstmalige Entscheidung über Renten, Entscheidungen über Rentenerhöhungen, Rentenherabsetzungen und Rentenentziehungen wegen Änderung der gesundheitlichen Verhältnisse, b) Entscheidungen über Abfindungen mit Gesamtvergütungen, Renten als vorläufige Entschädigungen, laufende Beihilfen und Leistungen bei Pflegebedürftigkeit besonderen Ausschüssen übertragen werden.",
+          "note": "§ 36a Abs. 1 und 2 SGB IV regelt die Übertragung des Erlasses von Widerspruchsbescheiden auf besondere Ausschüsse sowie deren Besetzung durch Satzung."
+        },
+        {
+          "case": "R7-16",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 2 SGB VI",
+          "fragment": "Versicherte haben bis zum Erreichen der Regelaltersgrenze Anspruch auf Rente wegen voller Erwerbsminderung",
+          "note": "§ 43 Abs. 2 SGB VI regelt Anspruch und Definition der Rente wegen voller Erwerbsminderung (unter drei Stunden täglich) unmittelbar."
+        },
+        {
+          "case": "R7-17",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "Versicherte haben bis zum Erreichen der Regelaltersgrenze Anspruch auf Rente wegen teilweiser Erwerbsminderung",
+          "note": "§ 43 Abs. 1 SGB VI regelt Anspruch und Definition der Rente wegen teilweiser Erwerbsminderung (unter sechs Stunden täglich) unmittelbar."
+        },
+        {
+          "case": "R7-18",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben und 3. vor Eintritt der Erwerbsminderung die allgemeine Wartezeit erfüllt haben.",
+          "note": "§ 43 Abs. 1 und 2 SGB VI normiert unmittelbar die versicherungsrechtlichen Voraussetzungen von drei Jahren Pflichtbeiträgen in fünf Jahren sowie die allgemeine Wartezeit."
+        },
+        {
+          "case": "R7-19",
+          "pick": "A",
+          "fundstelle": "§ 240 Abs. 1 SGB VI",
+          "fragment": "Anspruch auf Rente wegen teilweiser Erwerbsminderung haben bei Erfüllung der sonstigen Voraussetzungen bis zum Erreichen der Regelaltersgrenze auch Versicherte, die 1. vor dem 2. Januar 1961 geboren und 2. berufsunfähig sind.",
+          "note": "§ 240 Abs. 1 und 2 SGB VI regelt unmittelbar die Rente wegen teilweiser Erwerbsminderung bei Berufsunfähigkeit für vor dem 2. Januar 1961 geborene Versicherte."
+        },
+        {
+          "case": "R7-20",
+          "pick": "A",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "§ 78 Abs. 1 Satz 1 SGG begründet unmittelbar das sozialrechtliche Vorverfahren zur Überprüfung von Rechtmäßigkeit und Zweckmäßigkeit eines Verwaltungsakts."
+        },
+        {
+          "case": "R7-21",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "§ 78 Abs. 1 Satz 1 SGG begründet das Vorverfahren zur Überprüfung von Rechtmäßigkeit und Zweckmäßigkeit auch für Rentenbescheide als Verwaltungsakte."
+        },
+        {
+          "case": "R7-22",
+          "pick": "A",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "§ 78 Abs. 1 Satz 1 SGG begründet das Vorverfahren zur Nachprüfung von Rechtmäßigkeit und Zweckmäßigkeit auch für einen KdU-Kürzungsbescheid."
+        },
+        {
+          "case": "R7-23",
+          "pick": "B",
+          "fundstelle": "§ 34 Abs. 1 Satz 1 SGB X",
+          "fragment": "Eine von der zuständigen Behörde erteilte Zusage, einen bestimmten Verwaltungsakt später zu erlassen oder zu unterlassen (Zusicherung), bedarf zu ihrer Wirksamkeit der schriftlichen Form.",
+          "note": "§ 34 Abs. 1 Satz 1 SGB X regelt Rechtsnatur und Schriftformerfordernis der Zusicherung, auf die § 22 Abs. 4 SGB II beim Umzug aufbaut."
+        },
+        {
+          "case": "R7-24",
+          "pick": "A",
+          "fundstelle": "§ 67a Abs. 1 Satz 1 SGB X",
+          "fragment": "Die Erhebung von Sozialdaten durch die in § 35 des Ersten Buches genannten Stellen ist zulässig, wenn ihre Kenntnis zur Erfüllung einer Aufgabe der erhebenden Stelle nach diesem Gesetzbuch erforderlich ist.",
+          "note": "§ 67a Abs. 1 und 2 SGB X normiert unmittelbar den in der Begriffsdefinition benannten Erforderlichkeitsgrundsatz und die Grenzen der Sozialdatenerhebung bei Dritten."
+        },
+        {
+          "case": "R7-25",
+          "pick": "A",
+          "fundstelle": "§ 183 Satz 1 SGG",
+          "fragment": "Das Verfahren vor den Gerichten der Sozialgerichtsbarkeit ist für Versicherte, Leistungsempfänger einschließlich Hinterbliebenenleistungsempfänger, Menschen mit Behinderungen oder deren Sonderrechtsnachfolger nach § 56 des Ersten Buches Sozialgesetzbuch kostenfrei",
+          "note": "§ 183 SGG regelt nur die Kostenfreiheit des sozialgerichtlichen Verfahrens, nicht aber das erstinstanzliche Klageverfahren zur Überprüfung eines Rentenbescheids selbst."
+        },
+        {
+          "case": "R7-26",
+          "pick": "A",
+          "fundstelle": "§ 631 Abs. 1 BGB",
+          "fragment": "Durch den Werkvertrag wird der Unternehmer zur Herstellung des versprochenen Werkes, der Besteller zur Entrichtung der vereinbarten Vergütung verpflichtet.",
+          "note": "§ 631 BGB regelt nur die allgemeinen werkvertraglichen Hauptpflichten; die Einordnung von Gutachtenaufträgen sowie Mangelfreiheit und Haftung ergeben sich nicht unmittelbar aus diesem Wortlaut."
+        },
+        {
+          "case": "R7-27",
+          "pick": "B",
+          "fundstelle": "§ 102 Abs. 1 SGB X",
+          "fragment": "Hat ein Leistungsträger auf Grund gesetzlicher Vorschriften vorläufig Sozialleistungen erbracht, ist der zur Leistung verpflichtete Leistungsträger erstattungspflichtig.",
+          "note": "§ 102 Abs. 1 SGB X betrifft vorläufig erbrachte Leistungen und begründet weder einen Anspruch gegen einen vorrangigen Träger noch den Ausschluss einer rückwirkenden Bescheidaufhebung."
+        },
+        {
+          "case": "R7-28",
+          "pick": "A",
+          "fundstelle": "§ 104 Abs. 1 Satz 1 SGB X",
+          "fragment": "Hat ein nachrangig verpflichteter Leistungsträger Sozialleistungen erbracht, ohne dass die Voraussetzungen von § 103 Abs. 1 vorliegen, ist der Leistungsträger erstattungspflichtig, gegen den der Berechtigte vorrangig einen Anspruch hat oder hatte",
+          "note": "§ 104 Abs. 1 SGB X regelt nur den Erstattungsanspruch zwischen nachrangigem und vorrangigem Leistungsträger, nicht aber unmittelbar den Ausschluss einer rückwirkenden Bescheidaufhebung gegenüber dem Leistungsberechtigten."
+        }
+      ]
+    },
+    {
+      "id": "gemini-hydrogen",
+      "reviewer": "Gemini Hydrogen (High) blind subagent",
+      "provider": "google",
+      "independent": false,
+      "date": "2026-12-22",
+      "answers": [
+        {
+          "case": "R7-01",
+          "pick": "B",
+          "fundstelle": "§ 65a Abs. 1 SGB I",
+          "fragment": "kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten",
+          "note": "§ 65a Abs. 1 SGB I regelt den antragsabhängigen Ersatz von Auslagen und Verdienstausfall bei Mitwirkungen nach §§ 61, 62 SGB I sowie die Härtefallgrenze bei § 61 SGB I passend zum Geltungszeitraum ab 2023-01-01."
+        },
+        {
+          "case": "R7-02",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 1 SGB I",
+          "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+          "note": "§ 46 Abs. 1 SGB I regelt den Verzicht auf Ansprüche auf Sozialleistungen durch schriftliche Erklärung gegenüber dem Leistungsträger passend zur Gültigkeit ab 2023-01-01."
+        },
+        {
+          "case": "R7-03",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 2 SGB I",
+          "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet oder Rechtsvorschriften umgangen werden.",
+          "note": "§ 46 Abs. 2 SGB I ordnet die Unwirksamkeit des Verzichts bei Belastung Dritter oder anderer Leistungsträger sowie bei Umgehung von Rechtsvorschriften unmittelbar an."
+        },
+        {
+          "case": "R7-04",
+          "pick": "B",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 SGB II bestimmt die Personen, die zur Bedarfsgemeinschaft gehören, passend zur atemporalen Modellierung."
+        },
+        {
+          "case": "R7-05",
+          "pick": "A",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 SGB II legt unmittelbar fest, welche Personen Mitglieder einer Bedarfsgemeinschaft sind."
+        },
+        {
+          "case": "R7-06",
+          "pick": "A",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung",
+          "note": "§ 74 Abs. 1 bis 3 SGB II begründet den SGB-II-Leistungsanspruch bei Fiktionsbescheinigung nach § 24 Abs. 1 AufenthG mit erkennungsdienstlicher Behandlung oder AZR-Speicherung ab 2022-06-01."
+        },
+        {
+          "case": "R7-07",
+          "pick": "A",
+          "fundstelle": "§ 18 Abs. 1 AsylbLG",
+          "fragment": "nach § 74 Absatz 5 Satz 3 des Zweiten Buches Sozialgesetzbuch",
+          "note": "Die gezeigten Absätze 1 bis 3 des § 74 SGB II regeln nicht den Rechtskreiswechsel aus dem AsylbLG; dieser ergibt sich aus § 18 Abs. 1 AsylbLG in Verbindung mit dem hier nicht umfassten § 74 Abs. 5 SGB II."
+        },
+        {
+          "case": "R7-08",
+          "pick": "B",
+          "fundstelle": "§ 19 Abs. 1 Satz 1 SGB II",
+          "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld.",
+          "note": "Das Konzept bezeichnet historisch das Arbeitslosengeld II ab 2005-01-01, während der gezeigte Wortlaut des § 19 SGB II (Stand 2026-12-02) Grundsicherungsgeld regelt und eine unbefristete Verknüpfung ab 2005-01-01 nicht trägt."
+        },
+        {
+          "case": "R7-09",
+          "pick": "A",
+          "fundstelle": "§ 19 Abs. 1 Satz 2 SGB II",
+          "fragment": "Nichterwerbsfähige Leistungsberechtigte, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld",
+          "note": "Das Konzept bezeichnet historisch das Sozialgeld ab 2005-01-01, während der gezeigte Wortlaut des § 19 SGB II (Stand 2026-12-02) Grundsicherungsgeld regelt und nicht offen ab 2005-01-01 passt."
+        },
+        {
+          "case": "R7-10",
+          "pick": "A",
+          "fundstelle": "§ 41 Abs. 3 SGB II",
+          "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden",
+          "note": "§ 41 SGB II regelt nur die tageweise Berechnung und den Bewilligungszeitraum, nicht aber eine abschließende Bewilligung (vgl. § 41a SGB II) oder Vertrauensschutz."
+        },
+        {
+          "case": "R7-11",
+          "pick": "A",
+          "fundstelle": "§ 136 Abs. 1 SGB III",
+          "fragment": "Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Arbeitslosengeld 1. bei Arbeitslosigkeit",
+          "note": "§ 136 Abs. 1 SGB III begründet unmittelbar den Anspruch auf Arbeitslosengeld nach dem SGB III."
+        },
+        {
+          "case": "R7-12",
+          "pick": "B",
+          "fundstelle": "§ 31 Abs. 2 SGB II",
+          "fragment": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat",
+          "note": "Die definierte Pflichtverletzung im SGB II wird durch § 31 Abs. 2 Nr. 3 SGB II begründet und nicht durch § 159 SGB III, der nur das Ruhen im SGB III regelt."
+        },
+        {
+          "case": "R7-13",
+          "pick": "A",
+          "fundstelle": "§ 309 Abs. 1 Satz 1 SGB III",
+          "fragment": "persönlich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wenn die Agentur für Arbeit sie dazu auffordert",
+          "note": "§ 309 Abs. 1 und 2 SGB III regelt in Verbindung mit der ebenfalls gezeigten Verweisung des § 59 SGB II die Meldeaufforderung zum persönlichen Erscheinen oder zu Untersuchungsterminen."
+        },
+        {
+          "case": "R7-14",
+          "pick": "B",
+          "fundstelle": "§ 404 Abs. 2 SGB III",
+          "fragment": "eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt",
+          "note": "§ 404 Abs. 2 SGB III (insbesondere Nr. 28 und 29 zu § 39 Abs. 4 AufenthG) normiert unmittelbar die Ordnungswidrigkeit bei falschen, unvollständigen oder verspäteten Auskünften."
+        },
+        {
+          "case": "R7-15",
+          "pick": "B",
+          "fundstelle": "§ 36a Abs. 1 SGB IV",
+          "fragment": "Durch Satzung können 1. der Erlass von Widerspruchsbescheiden",
+          "note": "§ 36a Abs. 1 und 2 SGB IV regelt die Übertragung des Erlasses von Widerspruchsbescheiden auf besondere Ausschüsse (Widerspruchsausschüsse) sowie Grundzüge ihrer Zusammensetzung."
+        },
+        {
+          "case": "R7-16",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 2 SGB VI",
+          "fragment": "Anspruch auf Rente wegen voller Erwerbsminderung",
+          "note": "§ 43 Abs. 2 SGB VI normiert Anspruch und zeitliches Restleistungsvermögen unter drei Stunden täglich für die Rente wegen voller Erwerbsminderung ab 2001-01-01."
+        },
+        {
+          "case": "R7-17",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "Anspruch auf Rente wegen teilweiser Erwerbsminderung",
+          "note": "§ 43 Abs. 1 SGB VI normiert Anspruch und Restleistungsvermögen unter sechs Stunden täglich für die Rente wegen teilweiser Erwerbsminderung ab 2001-01-01."
+        },
+        {
+          "case": "R7-18",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben",
+          "note": "§ 43 Abs. 1 und 2 SGB VI regelt unmittelbar die versicherungsrechtlichen Voraussetzungen von drei Jahren Pflichtbeiträgen in fünf Jahren und der allgemeinen Wartezeit."
+        },
+        {
+          "case": "R7-19",
+          "pick": "A",
+          "fundstelle": "§ 240 Abs. 1 SGB VI",
+          "fragment": "vor dem 2. Januar 1961 geboren und 2. berufsunfähig sind",
+          "note": "§ 240 Abs. 1 und 2 SGB VI begründet den Anspruch auf Rente wegen teilweiser Erwerbsminderung bei Berufsunfähigkeit für vor dem 2. Januar 1961 Geborene ab 2001-01-01."
+        },
+        {
+          "case": "R7-20",
+          "pick": "A",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+          "note": "§ 78 Abs. 1 SGG begründet das Vorverfahren zur Überprüfung von Rechtmäßigkeit und Zweckmäßigkeit eines Verwaltungsakts vor der Anfechtungsklage."
+        },
+        {
+          "case": "R7-21",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+          "note": "§ 78 Abs. 1 SGG regelt das sozialgerichtliche Vorverfahren zur nochmaligen Prüfung von Verwaltungsakten einschließlich Rentenbescheiden."
+        },
+        {
+          "case": "R7-22",
+          "pick": "offen",
+          "fundstelle": "",
+          "fragment": "",
+          "note": "§ 78 Abs. 1 SGG regelt zwar allgemein das Vorverfahren vor der Anfechtungsklage, trägt aus dem gezeigten Text allein aber weder die KdU-spezifische Kürzung (§ 22 SGB II) noch Form, Frist (§ 84 SGG) oder Bestandskraft (§ 77 SGG)."
+        },
+        {
+          "case": "R7-23",
+          "pick": "A",
+          "fundstelle": "§ 22 Abs. 4 SGB II",
+          "fragment": "Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung",
+          "note": "Die definierte Zusicherung zum Umzug durch den kommunalen Träger wird speziell in § 22 Abs. 4 SGB II geregelt, während § 34 Abs. 1 SGB X nur allgemeine Formregeln für Zusicherungen enthält."
+        },
+        {
+          "case": "R7-24",
+          "pick": "B",
+          "fundstelle": "§ 67a Abs. 1 Satz 1 SGB X",
+          "fragment": "Die Erhebung von Sozialdaten durch die in § 35 des Ersten Buches genannten Stellen ist zulässig",
+          "note": "§ 67a SGB X regelt nur die Sozialdatenerhebung und deren Erforderlichkeit, nicht aber die im Konzeptkern definierte Mitwirkungsobliegenheit zur Zustimmung nach §§ 60, 65 SGB I (im Text nicht enthalten)."
+        },
+        {
+          "case": "R7-25",
+          "pick": "A",
+          "fundstelle": "§ 183 Satz 1 SGG",
+          "fragment": "Das Verfahren vor den Gerichten der Sozialgerichtsbarkeit ist für Versicherte",
+          "note": "§ 183 SGG regelt ausschließlich die Kostenfreiheit des sozialgerichtlichen Verfahrens, nicht aber das erstinstanzliche Klageverfahren zur Überprüfung des Rentenbescheids selbst."
+        },
+        {
+          "case": "R7-26",
+          "pick": "A",
+          "fundstelle": "§ 631 Abs. 1 BGB",
+          "fragment": "Durch den Werkvertrag wird der Unternehmer zur Herstellung des versprochenen Werkes",
+          "note": "§ 631 BGB nennt nur allgemeine Werkvertragspflichten und enthält weder die Einordnung von Gutachtenaufträgen noch Mängelfreiheit oder Haftung (andere Normen bzw. Rechtsprechung erforderlich)."
+        },
+        {
+          "case": "R7-27",
+          "pick": "B",
+          "fundstelle": "§ 102 Abs. 1 SGB X",
+          "fragment": "Hat ein Leistungsträger auf Grund gesetzlicher Vorschriften vorläufig Sozialleistungen erbracht",
+          "note": "§ 102 Abs. 1 SGB X betrifft nur den Erstattungsanspruch bei vorläufiger Leistungserbringung und begründet weder den Vorrang gegenüber einem vorrangigen Träger noch den Aufhebungsausschluss."
+        },
+        {
+          "case": "R7-28",
+          "pick": "A",
+          "fundstelle": "§ 104 Abs. 1 Satz 1 SGB X",
+          "fragment": "Hat ein nachrangig verpflichteter Leistungsträger Sozialleistungen erbracht, ohne dass die Voraussetzungen von § 103 Abs. 1 vorliegen",
+          "note": "§ 104 Abs. 1 SGB X regelt nur das Erstattungsverhältnis zwischen nachrangigem und vorrangigem Träger, nicht den im Konzept definierten Ausschluss der rückwirkenden Bescheidaufhebung (abhängig von § 107 SGB X, Aufhebungsnormen und Rechtsprechung)."
+        }
+      ]
+    },
+    {
+      "id": "codex-gpt-6",
+      "reviewer": "Codex (GPT-6)",
+      "provider": "openai",
+      "independent": true,
+      "date": "2026-12-22",
+      "answers": [
+        {
+          "case": "R7-01",
+          "pick": "B",
+          "fundstelle": "§ 65a Abs. 1 SGB I",
+          "fragment": "Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten.",
+          "note": "Die Vorschrift regelt den Ersatz auf Antrag und sieht für das persönliche Erscheinen eine Härtefallregelung vor."
+        },
+        {
+          "case": "R7-02",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 1 SGB I",
+          "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+          "note": "Der Absatz regelt den schriftlichen Verzicht gegenüber dem Leistungsträger, lässt die Geschäftsfähigkeit aber unerwähnt."
+        },
+        {
+          "case": "R7-03",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 2 SGB I",
+          "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet oder Rechtsvorschriften umgangen werden.",
+          "note": "Der Absatz bestimmt, in welchem Umfang die Belastung Dritter oder die Umgehung von Rechtsvorschriften den Verzicht unwirksam macht."
+        },
+        {
+          "case": "R7-04",
+          "pick": "B",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten, 2. die im Haushalt lebenden Eltern oder der im Haushalt lebende Elternteil eines unverheirateten erwerbsfähigen Kindes, welches das 25. Lebensjahr noch nicht vollendet hat, und die im Haushalt lebende Partnerin oder der im Haushalt lebende Partner dieses Elternteils,",
+          "note": "Die Aufzählung legt den Personenkreis der Bedarfsgemeinschaft fest."
+        },
+        {
+          "case": "R7-05",
+          "pick": "A",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "4. die dem Haushalt angehörenden unverheirateten Kinder der in den Nummern 1 bis 3 genannten Personen, wenn sie das 25. Lebensjahr noch nicht vollendet haben, soweit sie die Leistungen zur Sicherung ihres Lebensunterhalts nicht aus eigenem Einkommen oder Vermögen beschaffen können.",
+          "note": "Der Absatz bestimmt die Mitgliedschaft einschließlich der Voraussetzungen für Kinder, erwähnt aber keine gemeinsame BG-Nummer."
+        },
+        {
+          "case": "R7-06",
+          "pick": "A",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben und denen eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes ausgestellt worden ist.",
+          "note": "Die Vorschrift regelt den Leistungszugang mit Fiktionsbescheinigung und lässt die AZR-Speicherung als Ersatz nur für den begrenzten Ausstellungszeitraum in Absatz 3 zu."
+        },
+        {
+          "case": "R7-07",
+          "pick": "A",
+          "fundstelle": "§ 18 Abs. 1 AsylbLG",
+          "fragment": "Der Leistungsanspruch endet mit Ablauf des Monats, der dem Monat vorausgeht, für den der zuständige Träger der Grundsicherung für Arbeitsuchende nach § 74 Absatz 5 Satz 3 des Zweiten Buches Sozialgesetzbuch",
+          "note": "Die Übergangsregel verweist für das Ende der Asylbewerberleistungen auf § 74 Absatz 5, während die vorgeschlagenen Absätze 1 bis 3 den Zugang zum SGB II regeln."
+        },
+        {
+          "case": "R7-08",
+          "pick": "B",
+          "fundstelle": "§ 19 Abs. 1 Satz 1 SGB II",
+          "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld.",
+          "note": "Die gezeigte Fassung nennt Grundsicherungsgeld und belegt keine seit 2005 fortdauernde Regelung unter der Bezeichnung Arbeitslosengeld II."
+        },
+        {
+          "case": "R7-09",
+          "pick": "A",
+          "fundstelle": "§ 19 Abs. 1 Satz 2 SGB II",
+          "fragment": "Nichterwerbsfähige Leistungsberechtigte, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld",
+          "note": "Der Wortlaut nennt für diese Personengruppe Grundsicherungsgeld und trägt die zeitlich unbeschränkte Zuordnung zum Sozialgeld ab 2005 nicht."
+        },
+        {
+          "case": "R7-10",
+          "pick": "A",
+          "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+          "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden (Bewilligungszeitraum).",
+          "note": "Der Absatz regelt die Dauer der Bewilligung und enthält keine Aussage zur abschließenden Festsetzung oder zum Vertrauensschutz."
+        },
+        {
+          "case": "R7-11",
+          "pick": "A",
+          "fundstelle": "§ 136 Abs. 1 SGB III",
+          "fragment": "Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Arbeitslosengeld 1. bei Arbeitslosigkeit oder 2. bei beruflicher Weiterbildung.",
+          "note": "Der Absatz begründet ausdrücklich den Anspruch auf Arbeitslosengeld bei Arbeitslosigkeit oder beruflicher Weiterbildung."
+        },
+        {
+          "case": "R7-12",
+          "pick": "B",
+          "fundstelle": "§ 31 Abs. 2 SGB II",
+          "fragment": "3. ihr Anspruch auf Arbeitslosengeld ruht oder erloschen ist, weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat",
+          "note": "§ 31 Absatz 2 Nummer 3 SGB II regelt die definierte Pflichtverletzung, während § 159 SGB III das Ruhen des Anspruchs regelt."
+        },
+        {
+          "case": "R7-13",
+          "pick": "A",
+          "fundstelle": "§ 309 Abs. 1 SGB III",
+          "fragment": "persönlich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wenn die Agentur für Arbeit sie dazu auffordert (allgemeine Meldepflicht).",
+          "note": "§ 309 regelt Anlass und Inhalt der Meldeaufforderung und gilt laut § 59 SGB II entsprechend."
+        },
+        {
+          "case": "R7-14",
+          "pick": "B",
+          "fundstelle": "§ 404 Abs. 2 SGB III",
+          "fragment": "29. entgegen § 39 Absatz 4 Satz 2, auch in Verbindung mit Absatz 6 Satz 1, des Aufenthaltsgesetzes eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt.",
+          "note": "Nummer 29 erfasst alle vier Auskunftsverstöße zu § 39 Absatz 4 Satz 2 AufenthG, Nummer 28 zu Satz 1 nur die unrichtige Auskunft."
+        },
+        {
+          "case": "R7-15",
+          "pick": "offen",
+          "fundstelle": "",
+          "fragment": "",
+          "note": "Die Vorschrift erlaubt die Übertragung auf besondere Ausschüsse, deren konkrete Zusammensetzung sich erst aus der hier fehlenden Satzung ergibt."
+        },
+        {
+          "case": "R7-16",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 2 SGB VI",
+          "fragment": "Voll erwerbsgemindert sind Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit außerstande sind, unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens drei Stunden täglich erwerbstätig zu sein.",
+          "note": "Der Absatz regelt den Rentenanspruch und bestimmt die volle Erwerbsminderung anhand der Dreistundengrenze."
+        },
+        {
+          "case": "R7-17",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "Teilweise erwerbsgemindert sind Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit außerstande sind, unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens sechs Stunden täglich erwerbstätig zu sein.",
+          "note": "Der Absatz regelt die Rente wegen teilweiser Erwerbsminderung und nennt die Sechsstundengrenze, lässt die Untergrenze aber offen."
+        },
+        {
+          "case": "R7-18",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 2 SGB VI",
+          "fragment": "2. in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben und 3. vor Eintritt der Erwerbsminderung die allgemeine Wartezeit erfüllt haben.",
+          "note": "Beide Absätze verlangen drei Pflichtbeitragsjahre im Fünfjahreszeitraum und die allgemeine Wartezeit, deren Dauer hier offenbleibt."
+        },
+        {
+          "case": "R7-19",
+          "pick": "A",
+          "fundstelle": "§ 240 Abs. 1 SGB VI",
+          "fragment": "Anspruch auf Rente wegen teilweiser Erwerbsminderung haben bei Erfüllung der sonstigen Voraussetzungen bis zum Erreichen der Regelaltersgrenze auch Versicherte, die 1. vor dem 2. Januar 1961 geboren und 2. berufsunfähig sind.",
+          "note": "Die Sonderregel verbindet den Geburtsstichtag mit der in Absatz 2 näher bestimmten Berufsunfähigkeit."
+        },
+        {
+          "case": "R7-20",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "Der Satz bestimmt den Prüfungsumfang des Vorverfahrens und lässt die Einlegung des Widerspruchs sowie die Monatsfrist ungeregelt."
+        },
+        {
+          "case": "R7-21",
+          "pick": "A",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "Die allgemeine Vorschrift zum Vorverfahren belegt keinen fristgebundenen Widerspruch des Versicherten gegen einen Rentenbescheid."
+        },
+        {
+          "case": "R7-22",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "Der Auszug regelt das Vorverfahren allgemein und nennt weder den Widerspruch gegen eine Kürzung der Unterkunftskosten noch dessen Monatsfrist."
+        },
+        {
+          "case": "R7-23",
+          "pick": "offen",
+          "fundstelle": "",
+          "fragment": "",
+          "note": "Ob die Zusicherung zu Unterkunftskosten nach § 22 Absatz 4 SGB II einen bestimmten späteren Verwaltungsakt im Sinne von § 34 SGB X verspricht, bleibt offen."
+        },
+        {
+          "case": "R7-24",
+          "pick": "B",
+          "fundstelle": "§ 67a Abs. 1 Satz 1 SGB X",
+          "fragment": "Die Erhebung von Sozialdaten durch die in § 35 des Ersten Buches genannten Stellen ist zulässig, wenn ihre Kenntnis zur Erfüllung einer Aufgabe der erhebenden Stelle nach diesem Gesetzbuch erforderlich ist.",
+          "note": "Die Vorschrift begrenzt die Datenerhebung der Behörde und begründet keine Obliegenheit zur Zustimmung zu Drittauskünften."
+        },
+        {
+          "case": "R7-25",
+          "pick": "A",
+          "fundstelle": "§ 183 Satz 1 SGG",
+          "fragment": "kostenfrei, soweit sie in dieser jeweiligen Eigenschaft als Kläger oder Beklagte beteiligt sind.",
+          "note": "Die Vorschrift regelt die Kostenfreiheit bestimmter Beteiligter und enthält keine Voraussetzungen für eine Rentenklage nach erfolglosem Widerspruch."
+        },
+        {
+          "case": "R7-26",
+          "pick": "A",
+          "fundstelle": "§ 631 Abs. 2 BGB",
+          "fragment": "Gegenstand des Werkvertrags kann sowohl die Herstellung oder Veränderung einer Sache als auch ein anderer durch Arbeit oder Dienstleistung herbeizuführender Erfolg sein.",
+          "note": "Die allgemeine Beschreibung des Werkerfolgs lässt die Einordnung eines Gutachtenauftrags und die Haftung für fachliche Mängel offen."
+        },
+        {
+          "case": "R7-27",
+          "pick": "B",
+          "fundstelle": "§ 102 Abs. 1 SGB X",
+          "fragment": "Hat ein Leistungsträger auf Grund gesetzlicher Vorschriften vorläufig Sozialleistungen erbracht, ist der zur Leistung verpflichtete Leistungsträger erstattungspflichtig.",
+          "note": "Aus der Erstattungspflicht bei vorläufiger Leistung und der gezeigten Erfüllungsfiktion folgt kein ausdrücklicher Ausschluss der rückwirkenden Bescheidaufhebung."
+        },
+        {
+          "case": "R7-28",
+          "pick": "A",
+          "fundstelle": "§ 104 Abs. 1 SGB X",
+          "fragment": "ist der Leistungsträger erstattungspflichtig, gegen den der Berechtigte vorrangig einen Anspruch hat oder hatte",
+          "note": "Die Rangfolge der Erstattung zwischen Trägern belegt auch zusammen mit § 107 keinen Ausschluss der rückwirkenden Aufhebung gegenüber dem Berechtigten."
+        }
+      ]
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "reviewer": "gpt-5.6-luna",
+      "provider": "openai",
+      "independent": true,
+      "date": "2026-12-22",
+      "answers": [
+        {
+          "case": "R7-01",
+          "pick": "B",
+          "fundstelle": "§ 65a Abs. 1 SGB I",
+          "fragment": "kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls",
+          "note": "§ 65a SGB I regelt den beantragbaren Ersatz notwendiger Auslagen und Verdienstausfalls bei Mitwirkung."
+        },
+        {
+          "case": "R7-02",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 1 SGB I",
+          "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+          "note": "§ 46 Abs. 1 SGB I ordnet den schriftlichen Verzicht gegenüber dem Leistungsträger unmittelbar an."
+        },
+        {
+          "case": "R7-03",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 2 SGB I",
+          "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet",
+          "note": "§ 46 Abs. 2 SGB I erklärt den Verzicht bei Belastung anderer Personen oder Leistungsträger für unwirksam."
+        },
+        {
+          "case": "R7-04",
+          "pick": "B",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 SGB II zählt die Personen auf, die zur Bedarfsgemeinschaft gehören."
+        },
+        {
+          "case": "R7-05",
+          "pick": "B",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 SGB II bestimmt die Zugehörigkeit, enthält aber keine Aussage zur gemeinsamen BG-Nummer."
+        },
+        {
+          "case": "R7-06",
+          "pick": "A",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "denen eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes ausgestellt worden ist",
+          "note": "§ 74 Abs. 1 SGB II knüpft den Leistungsanspruch unmittelbar an die genannte Fiktionsbescheinigung."
+        },
+        {
+          "case": "R7-07",
+          "pick": "B",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "erhalten Leistungen nach diesem Buch auch Personen, die gemäß § 49 des Aufenthaltsgesetzes erkennungsdienstlich behandelt worden sind",
+          "note": "§ 74 Abs. 1 SGB II eröffnet unter den genannten Voraussetzungen den Leistungsbezug nach dem SGB II."
+        },
+        {
+          "case": "R7-08",
+          "pick": "B",
+          "fundstelle": "§ 19 Abs. 1 Satz 1 SGB II",
+          "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld.",
+          "note": "Der aktuelle § 19 Abs. 1 Satz 1 SGB II verwendet Grundsicherungsgeld und nicht Arbeitslosengeld II."
+        },
+        {
+          "case": "R7-09",
+          "pick": "A",
+          "fundstelle": "§ 19 Abs. 1 Satz 2 SGB II",
+          "fragment": "Nichterwerbsfähige Leistungsberechtigte, die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld",
+          "note": "Der aktuelle § 19 Abs. 1 Satz 2 SGB II verwendet Grundsicherungsgeld und nicht Sozialgeld."
+        },
+        {
+          "case": "R7-10",
+          "pick": "A",
+          "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+          "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden",
+          "note": "§ 41 SGB II regelt Bewilligungszeiträume, aber keine abschließende Bewilligung mit Vertrauensschutz."
+        },
+        {
+          "case": "R7-11",
+          "pick": "A",
+          "fundstelle": "§ 136 Abs. 1 SGB III",
+          "fragment": "Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Arbeitslosengeld 1.",
+          "note": "§ 136 Abs. 1 SGB III begründet den Anspruch auf Arbeitslosengeld bei Arbeitslosigkeit oder Weiterbildung."
+        },
+        {
+          "case": "R7-12",
+          "pick": "A",
+          "fundstelle": "§ 31 Abs. 2 SGB II",
+          "fragment": "ihr Anspruch auf Arbeitslosengeld ruht oder erloschen ist, weil die Agentur für Arbeit das Eintreten einer Sperrzeit",
+          "note": "§ 31 Abs. 2 Nr. 3 SGB II knüpft die Pflichtverletzung an die Feststellung einer Sperrzeit durch die Agentur für Arbeit."
+        },
+        {
+          "case": "R7-13",
+          "pick": "A",
+          "fundstelle": "§ 309 Abs. 1 Satz 1 SGB III",
+          "fragment": "persönlich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wenn die Agentur für Arbeit sie dazu auffordert",
+          "note": "§ 309 Abs. 1 SGB III regelt die persönliche Melde- und Untersuchungsterminaufforderung."
+        },
+        {
+          "case": "R7-14",
+          "pick": "B",
+          "fundstelle": "§ 404 Abs. 2 SGB III",
+          "fragment": "eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt",
+          "note": "§ 404 Abs. 2 SGB III sanktioniert die genannten vorsätzlichen oder fahrlässigen Auskunftsverstöße."
+        },
+        {
+          "case": "R7-15",
+          "pick": "A",
+          "fundstelle": "§ 36a Abs. 1 Satz 1 SGB IV",
+          "fragment": "Durch Satzung können 1. der Erlass von Widerspruchsbescheiden",
+          "note": "§ 36a SGB IV ermöglicht die Übertragung des Erlasses von Widerspruchsbescheiden, beschreibt den definierten Ausschuss aber nicht vollständig."
+        },
+        {
+          "case": "R7-16",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 2 SGB VI",
+          "fragment": "Voll erwerbsgemindert sind Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit außerstande sind, unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens drei Stunden täglich erwerbstätig zu sein.",
+          "note": "§ 43 Abs. 2 SGB VI definiert die volle Erwerbsminderung anhand der Unfähigkeit zu mindestens drei Stunden täglicher Arbeit."
+        },
+        {
+          "case": "R7-17",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "Teilweise erwerbsgemindert sind Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit außerstande sind, unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens sechs Stunden täglich erwerbstätig zu sein.",
+          "note": "§ 43 Abs. 1 SGB VI definiert die teilweise Erwerbsminderung über die Unfähigkeit zu mindestens sechs Stunden täglicher Arbeit."
+        },
+        {
+          "case": "R7-18",
+          "pick": "B",
+          "fundstelle": "§ 43 Abs. 1 Satz 1 SGB VI",
+          "fragment": "in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben",
+          "note": "§ 43 Abs. 1 SGB VI nennt die allgemeine Wartezeit, beziffert sie im Auszug aber nicht mit fünf Jahren."
+        },
+        {
+          "case": "R7-19",
+          "pick": "A",
+          "fundstelle": "§ 240 Abs. 1 SGB VI",
+          "fragment": "vor dem 2. Januar 1961 geboren und 2. berufsunfähig sind",
+          "note": "§ 240 Abs. 1 SGB VI enthält die Geburtsjahrgrenze und die Voraussetzung der Berufsunfähigkeit."
+        },
+        {
+          "case": "R7-20",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "§ 78 SGG regelt das Vorverfahren, enthält im Auszug aber keine einmonatige Widerspruchsfrist."
+        },
+        {
+          "case": "R7-21",
+          "pick": "A",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "§ 78 SGG regelt nur das allgemeine Vorverfahren und keinen rentenspezifischen Widerspruch mit Monatsfrist."
+        },
+        {
+          "case": "R7-22",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+          "note": "§ 78 SGG nennt weder Unterkunftskosten noch die definierte einmonatige Widerspruchsfrist."
+        },
+        {
+          "case": "R7-23",
+          "pick": "B",
+          "fundstelle": "§ 22 Abs. 4 SGB II",
+          "fragment": "Vor Abschluss eines Vertrages über eine neue Unterkunft soll die leistungsberechtigte Person die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers",
+          "note": "§ 22 Abs. 4 SGB II regelt die Zusicherung des kommunalen Trägers vor dem Abschluss des Unterkunftsvertrags."
+        },
+        {
+          "case": "R7-24",
+          "pick": "B",
+          "fundstelle": "§ 67a Abs. 1 Satz 1 SGB X",
+          "fragment": "Die Erhebung von Sozialdaten durch die in § 35 des Ersten Buches genannten Stellen ist zulässig, wenn ihre Kenntnis zur Erfüllung einer Aufgabe der erhebenden Stelle nach diesem Gesetzbuch erforderlich ist",
+          "note": "§ 67a SGB X regelt die Erforderlichkeit der Datenerhebung, ordnet aber keine Zustimmungspflicht nach § 60 SGB I an."
+        },
+        {
+          "case": "R7-25",
+          "pick": "A",
+          "fundstelle": "§ 183 Satz 1 SGG",
+          "fragment": "Das Verfahren vor den Gerichten der Sozialgerichtsbarkeit ist für Versicherte, Leistungsempfänger einschließlich Hinterbliebenenleistungsempfänger, Menschen mit Behinderungen",
+          "note": "§ 183 SGG regelt die Kostenfreiheit, nicht das definierte erstinstanzliche Rentenklageverfahren nach einem Widerspruch."
+        },
+        {
+          "case": "R7-26",
+          "pick": "A",
+          "fundstelle": "§ 631 Abs. 2 BGB",
+          "fragment": "Gegenstand des Werkvertrags kann sowohl die Herstellung oder Veränderung einer Sache als auch ein anderer durch Arbeit oder Dienstleistung herbeizuführender Erfolg sein.",
+          "note": "§ 631 BGB definiert den Werkvertrag allgemein, enthält aber keine besondere Gutachtenhaftung oder fachlichen Standards."
+        },
+        {
+          "case": "R7-27",
+          "pick": "A",
+          "fundstelle": "§ 107 Abs. 1 SGB X",
+          "fragment": "Soweit ein Erstattungsanspruch besteht, gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt.",
+          "note": "§ 102 Abs. 1 begründet die Erstattungspflicht bei vorläufiger Leistung und § 107 Abs. 1 die dazugehörige Erfüllungsfiktion."
+        },
+        {
+          "case": "R7-28",
+          "pick": "B",
+          "fundstelle": "§ 104 Abs. 1 Satz 1 SGB X",
+          "fragment": "ist der Leistungsträger erstattungspflichtig, gegen den der Berechtigte vorrangig einen Anspruch hat oder hatte",
+          "note": "§ 104 Abs. 1 SGB X regelt den Erstattungsanspruch des nachrangig leistenden Trägers gegen den vorrangigen Leistungsträger."
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5-6",
+      "reviewer": "Claude Opus 5.6 (claude-opus-5-6)",
+      "provider": "anthropic",
+      "independent": true,
+      "date": "2026-12-22",
+      "note": "Das Modell kannte vor seiner Stimme die Summen von Codex und dessen offene Fälle R7-15 und R7-23. Ohne diese Stimme bleiben 11 Übernahmen bei 5 von 5 und zwei (R7-05, R7-18) bei 4 von 5.",
+      "answers": [
+        {
+          "case": "R7-01",
+          "pick": "B",
+          "fundstelle": "§ 65a Abs. 1 SGB I",
+          "fragment": "kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten",
+          "note": "§ 65a Abs. 1 SGB I regelt den Aufwendungsersatz auf Antrag samt Härtefallregel für das persönliche Erscheinen, wie in der Definition beschrieben."
+        },
+        {
+          "case": "R7-02",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 1 SGB I",
+          "fragment": "kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+          "note": "§ 46 Abs. 1 SGB I regelt den schriftlichen Verzicht gegenüber dem Leistungsträger unmittelbar; die Geschäftsfähigkeit steht nicht im gezeigten Text."
+        },
+        {
+          "case": "R7-03",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 2 SGB I",
+          "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet oder Rechtsvorschriften umgangen werden",
+          "note": "§ 46 Abs. 2 SGB I ordnet genau die in der Definition beschriebene Unwirksamkeit an."
+        },
+        {
+          "case": "R7-04",
+          "pick": "B",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 SGB II bestimmt, wer zur Bedarfsgemeinschaft gehört."
+        },
+        {
+          "case": "R7-05",
+          "pick": "A",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "die dem Haushalt angehörenden unverheirateten Kinder der in den Nummern 1 bis 3 genannten Personen",
+          "note": "§ 7 Abs. 3 SGB II zählt die Mitglieder der Bedarfsgemeinschaft auf; nur die BG-Nummer steht nicht im gezeigten Text."
+        },
+        {
+          "case": "R7-06",
+          "pick": "A",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes ausgestellt worden ist",
+          "note": "§ 74 SGB II knüpft den Leistungsanspruch an diese Fiktionsbescheinigung; der Zeitraum entspricht dem des Begriffs."
+        },
+        {
+          "case": "R7-07",
+          "pick": "A",
+          "fundstelle": "§ 18 Abs. 1 AsylbLG",
+          "fragment": "Der Leistungsanspruch endet mit Ablauf des Monats, der dem Monat vorausgeht",
+          "note": "Der gezeigte § 74 Abs. 1 bis 3 SGB II regelt den Anspruch mit Fiktionsbescheinigung, nicht den Übergang selbst; das Ende der Asylbewerberleistungen steht in § 18 AsylbLG."
+        },
+        {
+          "case": "R7-08",
+          "pick": "B",
+          "fundstelle": "§ 19 Abs. 1 Satz 1 SGB II",
+          "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld",
+          "note": "Der geltende Wortlaut nennt Grundsicherungsgeld, nicht Arbeitslosengeld II; eine ab 2005 offene Geltung ist damit nicht belegt."
+        },
+        {
+          "case": "R7-09",
+          "pick": "A",
+          "fundstelle": "§ 19 Abs. 1 Satz 2 SGB II",
+          "fragment": "die mit erwerbsfähigen Leistungsberechtigten in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld",
+          "note": "Der geltende Wortlaut nennt für diese Personen Grundsicherungsgeld, nicht Sozialgeld; eine ab 2005 offene Geltung ist damit nicht belegt."
+        },
+        {
+          "case": "R7-10",
+          "pick": "A",
+          "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+          "fragment": "ist in der Regel für ein Jahr zu entscheiden (Bewilligungszeitraum)",
+          "note": "§ 41 SGB II regelt Berechnung und Bewilligungszeitraum; Endgültigkeit der Festsetzung und Vertrauensschutz stehen nicht im gezeigten Text."
+        },
+        {
+          "case": "R7-11",
+          "pick": "A",
+          "fundstelle": "§ 136 Abs. 1 SGB III",
+          "fragment": "Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Arbeitslosengeld",
+          "note": "§ 136 Abs. 1 SGB III begründet den Anspruch auf Arbeitslosengeld bei Arbeitslosigkeit."
+        },
+        {
+          "case": "R7-12",
+          "pick": "B",
+          "fundstelle": "§ 31 Abs. 2 SGB II",
+          "fragment": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat",
+          "note": "Der Begriff ist als Pflichtverletzung im SGB II definiert; diese steht in § 31 Abs. 2 Nr. 3 SGB II, § 159 SGB III regelt nur die Sperrzeit selbst."
+        },
+        {
+          "case": "R7-13",
+          "pick": "A",
+          "fundstelle": "§ 309 Abs. 1 SGB III",
+          "fragment": "persönlich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wenn die Agentur für Arbeit sie dazu auffordert",
+          "note": "§ 309 SGB III regelt Aufforderung, Meldung und Zwecke; § 59 SGB II ordnet die entsprechende Anwendung an. Der Zeitraum entspricht dem des Begriffs."
+        },
+        {
+          "case": "R7-14",
+          "pick": "B",
+          "fundstelle": "§ 404 Abs. 2 SGB III",
+          "fragment": "des Aufenthaltsgesetzes eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt",
+          "note": "§ 404 Abs. 2 Nr. 28 und 29 SGB III erfasst diese Auskunftsverstöße; dass § 39 AufenthG das Zustimmungsverfahren betrifft, steht nicht im gezeigten Text."
+        },
+        {
+          "case": "R7-15",
+          "pick": "B",
+          "fundstelle": "§ 36a Abs. 1 SGB IV",
+          "fragment": "Durch Satzung können 1. der Erlass von Widerspruchsbescheiden",
+          "note": "§ 36a SGB IV erlaubt, den Erlass von Widerspruchsbescheiden besonderen Ausschüssen zu übertragen, und regelt deren Besetzung; die Bezeichnung als Selbstverwaltungsorgan steht nicht im Text."
+        },
+        {
+          "case": "R7-16",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 2 SGB VI",
+          "fragment": "Anspruch auf Rente wegen voller Erwerbsminderung, wenn sie 1. voll erwerbsgemindert sind",
+          "note": "§ 43 Abs. 2 SGB VI regelt Anspruch und Drei-Stunden-Grenze dieser Rente."
+        },
+        {
+          "case": "R7-17",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "Anspruch auf Rente wegen teilweiser Erwerbsminderung, wenn sie 1. teilweise erwerbsgemindert sind",
+          "note": "§ 43 Abs. 1 SGB VI regelt Anspruch und Sechs-Stunden-Grenze dieser Rente."
+        },
+        {
+          "case": "R7-18",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben",
+          "note": "§ 43 Abs. 1 und 2 SGB VI nennt Pflichtbeiträge und allgemeine Wartezeit als Voraussetzungen; deren Dauer von fünf Jahren steht nicht im gezeigten Text."
+        },
+        {
+          "case": "R7-19",
+          "pick": "A",
+          "fundstelle": "§ 240 Abs. 1 SGB VI",
+          "fragment": "vor dem 2. Januar 1961 geboren und 2. berufsunfähig sind",
+          "note": "§ 240 SGB VI regelt genau diese Sonderregelung mit Stichtag und Berufsunfähigkeit."
+        },
+        {
+          "case": "R7-20",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+          "note": "§ 78 SGG verlangt das Vorverfahren vor der Klage; der Widerspruch als Rechtsbehelf und die Monatsfrist stehen nicht im gezeigten Text."
+        },
+        {
+          "case": "R7-21",
+          "pick": "A",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+          "note": "§ 78 SGG regelt die Nachprüfung im Vorverfahren; der fristgebundene Rechtsbehelf selbst steht nicht im gezeigten Text."
+        },
+        {
+          "case": "R7-22",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+          "note": "Widerspruch und einmonatige Frist, die den Begriff ausmachen, stehen nicht im gezeigten § 78 SGG."
+        },
+        {
+          "case": "R7-23",
+          "pick": "A",
+          "fundstelle": "§ 22 Abs. 4 SGB II",
+          "fragment": "die Zusicherung des für die neue Unterkunft örtlich zuständigen kommunalen Trägers zur Berücksichtigung der Aufwendungen für die neue Unterkunft einholen",
+          "note": "Die Zusicherung zum Umzug regelt § 22 Abs. 4 SGB II; § 34 SGB X betrifft Zusicherungen allgemein, und der gezeigte Text verknüpft beide Vorschriften nicht."
+        },
+        {
+          "case": "R7-24",
+          "pick": "B",
+          "fundstelle": "§ 67a Abs. 1 Satz 1 SGB X",
+          "fragment": "wenn ihre Kenntnis zur Erfüllung einer Aufgabe der erhebenden Stelle nach diesem Gesetzbuch erforderlich ist",
+          "note": "§ 67a SGB X begrenzt die Datenerhebung durch die Stelle; die Obliegenheit zur Zustimmung stützt die Definition auf § 60 SGB I."
+        },
+        {
+          "case": "R7-25",
+          "pick": "A",
+          "fundstelle": "§ 183 Satz 1 SGG",
+          "fragment": "kostenfrei, soweit sie in dieser jeweiligen Eigenschaft als Kläger oder Beklagte beteiligt sind",
+          "note": "§ 183 SGG regelt nur die Kostenfreiheit, nicht das Klageverfahren zur Überprüfung des Rentenbescheids."
+        },
+        {
+          "case": "R7-26",
+          "pick": "A",
+          "fundstelle": "§ 631 Abs. 1 BGB",
+          "fragment": "wird der Unternehmer zur Herstellung des versprochenen Werkes",
+          "note": "§ 631 BGB nennt weder Gutachten noch Mangelfreiheit oder Haftung; die Einordnung des Gutachtenauftrags folgt nicht aus dem gezeigten Text."
+        },
+        {
+          "case": "R7-27",
+          "pick": "B",
+          "fundstelle": "§ 102 Abs. 1 SGB X",
+          "fragment": "auf Grund gesetzlicher Vorschriften vorläufig Sozialleistungen erbracht",
+          "note": "§ 102 SGB X betrifft die Erstattung nach vorläufiger Leistung; der Begriff stellt auf vorrangige Träger und die Erfüllungsfiktion des § 107 SGB X ab."
+        },
+        {
+          "case": "R7-28",
+          "pick": "A",
+          "fundstelle": "§ 107 Abs. 1 SGB X",
+          "fragment": "gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt",
+          "note": "Kern des Begriffs ist die Erfüllungsfiktion des § 107 SGB X; § 104 SGB X regelt nur den Erstattungsanspruch als Voraussetzung, nicht den Ausschluss der Aufhebung."
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "reviewer": "Claude Sonnet 5.6 (claude-sonnet-5-6)",
+      "provider": "anthropic",
+      "independent": true,
+      "date": "2026-12-22",
+      "answers": [
+        {
+          "case": "R7-01",
+          "pick": "B",
+          "fundstelle": "§ 65a Abs. 1 SGB I",
+          "fragment": "kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls",
+          "note": "§ 65a Abs. 1 regelt genau den Ersatz auf Antrag samt Härtefallregel, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-02",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 1 SGB I",
+          "fragment": "Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden",
+          "note": "§ 46 Abs. 1 begründet den Verzicht durch schriftliche Erklärung unmittelbar, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-03",
+          "pick": "A",
+          "fundstelle": "§ 46 Abs. 2 SGB I",
+          "fragment": "Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet",
+          "note": "§ 46 Abs. 2 ordnet die beschriebene Unwirksamkeit unmittelbar an, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-04",
+          "pick": "B",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 legt den Personenkreis der Bedarfsgemeinschaft fest, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-05",
+          "pick": "A",
+          "fundstelle": "§ 7 Abs. 3 SGB II",
+          "fragment": "Zur Bedarfsgemeinschaft gehören 1. die erwerbsfähigen Leistungsberechtigten",
+          "note": "§ 7 Abs. 3 bestimmt, wer Mitglied ist; die BG-Nummer ist nur ein Zusatz ohne Normbezug, die Kante ist zu ergänzen."
+        },
+        {
+          "case": "R7-06",
+          "pick": "A",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "denen eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 des Aufenthaltsgesetzes ausgestellt worden ist",
+          "note": "§ 74 knüpft den SGB-II-Anspruch an diese Fiktionsbescheinigung und die erkennungsdienstliche Behandlung, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-07",
+          "pick": "B",
+          "fundstelle": "§ 74 Abs. 1 SGB II",
+          "fragment": "erhalten Leistungen nach diesem Buch auch Personen, die gemäß § 49 des Aufenthaltsgesetzes erkennungsdienstlich behandelt worden sind",
+          "note": "§ 74 eröffnet ab Juni 2022 den SGB-II-Anspruch unter aufenthaltsrechtlichen Voraussetzungen, auch wenn er nur die Fälle nach § 24 AufenthG erfasst; die Kante ist zu ergänzen."
+        },
+        {
+          "case": "R7-08",
+          "pick": "B",
+          "fundstelle": "§ 19 Abs. 1 Satz 1 SGB II",
+          "fragment": "Erwerbsfähige Leistungsberechtigte erhalten Grundsicherungsgeld",
+          "note": "Der heutige Wortlaut regelt das Grundsicherungsgeld und trägt keine Zuordnung des Begriffs Arbeitslosengeld II ab 2005, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-09",
+          "pick": "A",
+          "fundstelle": "§ 19 Abs. 1 Satz 2 SGB II",
+          "fragment": "in einer Bedarfsgemeinschaft leben, erhalten Grundsicherungsgeld",
+          "note": "Der heutige Wortlaut kennt kein Sozialgeld, die Geltung ab 2005 passt nicht dazu, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-10",
+          "pick": "A",
+          "fundstelle": "§ 41 Abs. 3 Satz 1 SGB II",
+          "fragment": "Über den Anspruch auf Leistungen zur Sicherung des Lebensunterhalts ist in der Regel für ein Jahr zu entscheiden",
+          "note": "§ 41 regelt Berechnung und Bewilligungszeitraum, nicht die abschließende Bewilligung, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-11",
+          "pick": "A",
+          "fundstelle": "§ 136 Abs. 1 SGB III",
+          "fragment": "Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Arbeitslosengeld",
+          "note": "§ 136 begründet den Anspruch auf Arbeitslosengeld nach dem SGB III, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-12",
+          "pick": "B",
+          "fundstelle": "§ 31 Abs. 2 SGB II",
+          "fragment": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs",
+          "note": "Die definierte Pflichtverletzung im SGB II steht in § 31 Abs. 2 Nr. 3 SGB II und nicht in § 159 SGB III, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-13",
+          "pick": "A",
+          "fundstelle": "§ 309 Abs. 1 SGB III",
+          "fragment": "persönlich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen",
+          "note": "§ 309 regelt die Aufforderung zur Meldung oder Untersuchung und gilt über § 59 SGB II entsprechend, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-14",
+          "pick": "B",
+          "fundstelle": "§ 404 Abs. 2 SGB III",
+          "fragment": "des Aufenthaltsgesetzes eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt",
+          "note": "§ 404 Abs. 2 Nr. 28 und 29 ahndet falsche Auskünfte nach § 39 Abs. 4 AufenthG vorsätzlich oder fahrlässig, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-15",
+          "pick": "B",
+          "fundstelle": "§ 36a Abs. 1 SGB IV",
+          "fragment": "Durch Satzung können 1. der Erlass von Widerspruchsbescheiden",
+          "note": "§ 36a ist die Grundlage, um Widerspruchsbescheide besonderen Ausschüssen zu übertragen, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-16",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 2 SGB VI",
+          "fragment": "Anspruch auf Rente wegen voller Erwerbsminderung",
+          "note": "§ 43 Abs. 2 regelt die Rente wegen voller Erwerbsminderung mit der Drei-Stunden-Grenze, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-17",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "Anspruch auf Rente wegen teilweiser Erwerbsminderung",
+          "note": "§ 43 Abs. 1 regelt die Rente wegen teilweiser Erwerbsminderung, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-18",
+          "pick": "A",
+          "fundstelle": "§ 43 Abs. 1 SGB VI",
+          "fragment": "in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge",
+          "note": "§ 43 legt die Pflichtbeiträge und die allgemeine Wartezeit als Voraussetzungen fest, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-19",
+          "pick": "A",
+          "fundstelle": "§ 240 Abs. 1 SGB VI",
+          "fragment": "vor dem 2. Januar 1961 geboren und 2. berufsunfähig sind",
+          "note": "§ 240 regelt genau diese Sonderregelung bei Berufsunfähigkeit, deshalb ist die Kante zu ergänzen."
+        },
+        {
+          "case": "R7-20",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+          "note": "§ 78 nennt weder den Widerspruch noch die Monatsfrist der Definition, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-21",
+          "pick": "offen",
+          "fundstelle": "",
+          "fragment": "",
+          "note": "§ 78 verlangt ein Vorverfahren, nennt aber weder Widerspruch noch Frist, sodass keine Option klar aus dem Text folgt."
+        },
+        {
+          "case": "R7-22",
+          "pick": "B",
+          "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+          "fragment": "Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen",
+          "note": "§ 78 regelt weder Monatsfrist noch Bestandskraft oder Kürzung der Unterkunftskosten, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-23",
+          "pick": "A",
+          "fundstelle": "§ 34 Abs. 1 Satz 1 SGB X",
+          "fragment": "einen bestimmten Verwaltungsakt später zu erlassen oder zu unterlassen (Zusicherung)",
+          "note": "Die Zusicherung zum Umzug ist in § 22 Abs. 4 SGB II geregelt, § 34 SGB X gibt nur allgemeine Formregeln, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-24",
+          "pick": "B",
+          "fundstelle": "§ 67a Abs. 1 Satz 1 SGB X",
+          "fragment": "Die Erhebung von Sozialdaten durch die in § 35 des Ersten Buches genannten Stellen ist zulässig",
+          "note": "§ 67a begrenzt die Datenerhebung, begründet aber keine Obliegenheit zur Zustimmung, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-25",
+          "pick": "A",
+          "fundstelle": "§ 183 Satz 1 SGG",
+          "fragment": "Menschen mit Behinderungen oder deren Sonderrechtsnachfolger nach § 56 des Ersten Buches Sozialgesetzbuch kostenfrei",
+          "note": "§ 183 regelt nur die Kostenfreiheit und nicht das Klageverfahren, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-26",
+          "pick": "A",
+          "fundstelle": "§ 631 Abs. 1 BGB",
+          "fragment": "Durch den Werkvertrag wird der Unternehmer zur Herstellung des versprochenen Werkes",
+          "note": "§ 631 regelt weder Gutachten noch Mängelfreiheit oder Haftung, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-27",
+          "pick": "B",
+          "fundstelle": "§ 107 Abs. 1 SGB X",
+          "fragment": "gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt",
+          "note": "Die definierte Erfüllungsfiktion folgt aus § 107, § 102 betrifft nur den vorläufig Leistenden, deshalb bleibt der Graph ohne die Kante."
+        },
+        {
+          "case": "R7-28",
+          "pick": "A",
+          "fundstelle": "§ 107 Abs. 1 SGB X",
+          "fragment": "gilt der Anspruch des Berechtigten gegen den zur Leistung verpflichteten Leistungsträger als erfüllt",
+          "note": "Die definierte Erfüllungsfiktion folgt aus § 107, § 104 betrifft nur den Anspruch des nachrangig Leistenden, deshalb bleibt der Graph ohne die Kante."
+        }
+      ]
+    }
+  ]
+}

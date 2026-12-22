@@ -106,12 +106,18 @@ const ABBREVIATIONS = new Set([
 
 const CITED_NUMBER = /(?:§§?|\b(?:Abs|Absatz|Absätze|Nr|Nrn|Nummer|Nummern|Satz|Sätze|Art|Artikel|Buchst|Buchstabe|Halbsatz)\.?)\s+\d+[a-z]?(?:\s+(?:bis|und|oder)\s+\d+[a-z]?)?$/;
 
+export interface SentenceOptions {
+  /** false: the count used before 22.12.2026, which joined a sentence starting with "§" to the one before it. */
+  readonly provisionStarts?: boolean;
+}
+
 /** Splits an Absatz into sentences; see GiiAbsatz.sentences for the rule and its limits. */
-export function splitSentences(text: string): string[] {
+export function splitSentences(text: string, { provisionStarts = true }: SentenceOptions = {}): string[] {
   const body = text.replace(/^\(\d+[a-z]?\)\s*/, "");
   const sentences: string[] = [];
   let start = 0;
-  const boundary = /\.\s+(?=[A-ZÄÖÜ„"])/g;
+  // A sentence may also start with a provision: "… worden ist. § 7 Absatz 1 … sind nicht anzuwenden."
+  const boundary = provisionStarts ? /\.\s+(?=[A-ZÄÖÜ„"]|§§?\s*\d)/g : /\.\s+(?=[A-ZÄÖÜ„"])/g;
   for (let m = boundary.exec(body); m !== null; m = boundary.exec(body)) {
     const before = body.slice(start, m.index);
     const lastToken = /([A-Za-zÄÖÜäöüß]+|\d+)$/.exec(before)?.[1] ?? "";
@@ -126,7 +132,7 @@ export function splitSentences(text: string): string[] {
   return sentences;
 }
 
-function parseNorm(xml: string): GiiNorm | null {
+function parseNorm(xml: string, options?: SentenceOptions): GiiNorm | null {
   const meta = first(xml, "metadaten") ?? "";
   const designationRaw = first(meta, "enbez");
   if (designationRaw === null) return null;
@@ -149,13 +155,13 @@ function parseNorm(xml: string): GiiNorm | null {
       absaetze.push({ ...last, text: `${last.text} ${paragraph}` });
     }
   }
-  const withSentences = absaetze.map((a) => ({ ...a, sentences: splitSentences(a.text) }));
+  const withSentences = absaetze.map((a) => ({ ...a, sentences: splitSentences(a.text, options) }));
   const repealed = /^\((?:weggefallen|aufgehoben)\)$|^-$/.test(text) || (title !== null && /^\((?:weggefallen|aufgehoben)\)$/.test(title));
   return { designation, number, title, repealed, text, absaetze: withSentences };
 }
 
 /** Parses one gii-norm XML file (one law). */
-export function parseGiiLaw(xml: string): GiiLaw {
+export function parseGiiLaw(xml: string, options?: SentenceOptions): GiiLaw {
   if (typeof xml !== "string" || xml.trim() === "") throw new Error("Empty GII input.");
   if (xml.length > MAX_GII_BYTES) throw new Error("GII input is larger than the limit.");
   for (const declaration of xml.match(DECLARATION) ?? []) {
@@ -180,7 +186,7 @@ export function parseGiiLaw(xml: string): GiiLaw {
     doknr,
     buildDate: build ? `${build[1]}-${build[2]}-${build[3]}` : null,
     status,
-    norms: norms.map(parseNorm).filter((n): n is GiiNorm => n !== null),
+    norms: norms.map((norm) => parseNorm(norm, options)).filter((n): n is GiiNorm => n !== null),
   };
 }
 

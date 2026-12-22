@@ -16,5 +16,6 @@ export const RELATION_LOOK: Record<string, { color: string; arrow: RelationArrow
   exact_match: { color: '--accent', arrow: 'circle' },
   identifies: { color: '--ink', arrow: 'triangle-cross' },
   evidence_for: { color: '--good', arrow: 'triangle-backcurve' },
+  asks_for: { color: '--info', arrow: 'triangle-backcurve' },
   exception_to: { color: '--crit', arrow: 'triangle-tee' },
 };

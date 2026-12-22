@@ -7,6 +7,8 @@ Einlagern und wiederkehrende persönliche Hilfe. Die Aussagen sind fachlich offe
 Release 0.2.0 übernimmt Teile dieses Entwurfs. Im veröffentlichten Explorer lässt
 sich der [Brennstoffbegriff](https://felixinberlin.github.io/MappingTheLaw/explorer/#concept=CONCEPT_SGB2_KD_ONETIME_HEATING) öffnen.
 
+Im lokalen Entwicklungsserver auf `future-main` öffnet **Prüfgraph Brennholz öffnen** ebenfalls den ursprünglichen Entwurf.
+
 Für einen Vergleich mit dem ursprünglichen Prüfgraphen nach `npm run build:packages`
 die Datei erzeugen und im Explorer unter **Eigenen Graphen laden** öffnen.
 

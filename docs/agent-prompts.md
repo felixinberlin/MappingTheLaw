@@ -2,7 +2,7 @@
 
 ## Current graph review prompt
 
-Use the [graph contribution guide](graph-weiterentwickeln.md), [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen), and the [0.5.0 review method](../data/reviews/release-0.5.0/README.md) before choosing a task. The original implementation waves below are retained for context.
+Use the [graph-review skill](../.agents/skills/graph-review/SKILL.md), the [graph contribution guide](graph-weiterentwickeln.md), [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen), and the [0.6.0 review method](../data/reviews/release-0.6.0/README.md) before choosing a task. The original implementation waves below are retained for context.
 
 - For focused topical checks: supply 3–5 cases per task.
 - For batch blind A/B checks (as in rounds 4 and 5): order options A and B from `SHA-256(key)`, include the full enclosing `Absatz` wording (not just single sentences from `unitText`) in `statutes`, isolate the reviewer from `data/releases/*` and `data/reviews/*`, and require an exact verbatim consecutive `fragment` (≥ 4 words, no `...`) from the shown statute text.
@@ -17,6 +17,22 @@ consecutive fragment (at least 4 words, no ellipsis) from the shown statute text
 sentence explaining why. Choose offen if neither option follows from the text.
 This is model review. Leave human votes and public release files to the
 integrating session. Spawn no further agents.
+```
+
+### Informed review (rounds 9 and 10)
+
+Use this when context decides: definitions, periods, coarse next to precise provisions. Give the reviewer the case file, the release, the statute archive with the lookup command, and earlier decisions. Fix `rule.json` with the hash of the case file before the first vote.
+
+```text
+Judge every case in the case file on its own. You may use the release, the statute
+archive and earlier decisions; they are information, not authority, and proposals can
+be wrong. Do not open the vote folder of this round before your own file is saved.
+For a governed_by link ask: does the provision directly govern the concept as defined,
+does the period fit, and does the link add distinct legal information?
+Back every decision except "offen" with fundstelle and an exact verbatim fragment (at
+least 4 words, no ellipsis) and one short German reason. For a definition choose adopt,
+keep, fix (with your full corrected text) or offen. "fix" does not count as adopt.
+This is model review. Change no other file and spawn no further agents.
 ```
 
 ## Historical implementation waves

@@ -47,6 +47,31 @@ export function matchSnapshot(foreign: readonly ForeignRelation[], ours: readonl
   return { statements: [...held].sort(), notHeld };
 }
 
+/** The nodes a snapshot's graph holds: every end of its statements. */
+export function snapshotNodes(statements: readonly HeldStatement[], held: ReadonlySet<string>): Set<string> {
+  const nodes = new Set<string>();
+  for (const st of statements) if (held.has(st.id)) { nodes.add(st.s); nodes.add(st.o); }
+  return nodes;
+}
+
+/**
+ * Our layer on top of a snapshot: statements that touch at least one node the snapshot's graph does not hold. A
+ * statement between two of its nodes is refused, because there the snapshot decides; so is one it already holds and
+ * an id we do not know.
+ */
+export function checkLayer(layer: readonly string[], ours: readonly HeldStatement[], snapshot: ReadonlySet<string>): { statements: string[]; refused: { id: string; reason: 'unknown' | 'in-snapshot' | 'between-snapshot-nodes' }[] } {
+  const byId = new Map(ours.map(st => [st.id, st])), nodes = snapshotNodes(ours, snapshot);
+  const statements: string[] = [], refused: { id: string; reason: 'unknown' | 'in-snapshot' | 'between-snapshot-nodes' }[] = [];
+  for (const id of new Set(layer)) {
+    const st = byId.get(id);
+    if (!st) refused.push({ id, reason: 'unknown' });
+    else if (snapshot.has(id)) refused.push({ id, reason: 'in-snapshot' });
+    else if (nodes.has(st.s) && nodes.has(st.o)) refused.push({ id, reason: 'between-snapshot-nodes' });
+    else statements.push(id);
+  }
+  return { statements: statements.sort(), refused };
+}
+
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
 const isCount = (value: unknown) => typeof value === 'number' && Number.isInteger(value) && value >= 0;
 

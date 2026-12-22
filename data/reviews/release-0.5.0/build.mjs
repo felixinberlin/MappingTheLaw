@@ -23,7 +23,7 @@ const json = x => JSON.stringify(x, null, 2) + "\n";
 const sha = x => createHash("sha256").update(x).digest("hex");
 const by = field => (a, b) => a[field] < b[field] ? -1 : a[field] > b[field] ? 1 : 0;
 const draft = preview(); // verifies the entire base manifest, identifiers, intervals and hierarchy
-const laws = loadLaws(values.gii);
+const laws = loadLaws(values.gii, { provisionStarts: false });
 const checks = checkSources(laws);
 const packet = cases(laws);
 assert.equal(sha(json(packet)), blind.packetSha256);

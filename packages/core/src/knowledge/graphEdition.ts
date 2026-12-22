@@ -37,6 +37,11 @@ export interface EditionSettings {
   symmetric: ReadonlySet<string>;
   /** For a snapshot edition: the ids of the statements it holds (graphSnapshot.ts). */
   snapshot?: ReadonlySet<string>;
+  /**
+   * For a snapshot edition: statements of our own layer on top of it (graphSnapshot.ts `checkLayer`): each touches a
+   * node the snapshot's graph does not hold, so the snapshot still decides between its own nodes.
+   */
+  layer?: ReadonlySet<string>;
 }
 
 export interface EditionRow {
@@ -50,6 +55,8 @@ export interface EditionRow {
   back: boolean;
   /** A candidate the models' weight accepted. */
   promoted: boolean;
+  /** In a snapshot edition: whether the snapshot or our layer holds the statement. */
+  from?: 'release' | 'layer';
   /** For a statement sent back: its consensus state as a candidate. */
   state?: string;
   truth: StatementTruth;
@@ -125,11 +132,11 @@ export function carryOtherPredicate(statements: readonly EditionStatement[], sym
 }
 
 /**
- * A snapshot edition: exactly the listed statements are the graph, the projection's first, then the others in table
- * order. A listed candidate counts as promoted (the snapshot, not a review, took it in); a structure review stays
+ * A snapshot edition: exactly the listed statements, and those of our layer, are the graph, the projection's first,
+ * then the others in table order. Each held row says whether the snapshot or the layer holds it. A listed candidate counts as promoted (the snapshot, not a review, took it in); a structure review stays
  * visible as `kept`. Missing ids fail, so a snapshot is never applied without its list.
  */
-function snapshotEdition(statements: readonly EditionStatement[], { snapshot }: EditionSettings,
+function snapshotEdition(statements: readonly EditionStatement[], { snapshot, layer = new Set<string>() }: EditionSettings,
   value: (st: EditionStatement, stale: boolean, human?: HumanVerdict) => StatementTruth, decides: (refs: readonly string[]) => boolean): Edition {
   if (!snapshot) throw new Error('A snapshot edition needs its statement list');
   const accepted: EditionRow[] = [], taken: EditionRow[] = [], candidates: EditionRow[] = [];
@@ -137,9 +144,11 @@ function snapshotEdition(statements: readonly EditionStatement[], { snapshot }: 
     const reviewed = st.basis === 'reviewed', structure = reviewed && !decides(st.reviewedBy ?? []);
     const human: HumanVerdict | undefined = reviewed && !structure ? 'reviewed'
       : st.decision && decides(st.decision.by) ? st.decision.verdict : undefined;
-    const truth = value(st, isStale(st.state), human), held = snapshot.has(st.id);
+    const released = snapshot.has(st.id), held = released || layer.has(st.id);
+    const truth = value(st, isStale(st.state), human);
     const row: EditionRow = { id: st.id, rank: !held ? 'candidate' : reviewed ? 'reviewed' : 'supported', t: truth.score, back: false,
-      promoted: held && st.basis === 'candidate', truth, ...(held && structure ? { kept: 'structure' as const } : {}),
+      promoted: held && st.basis === 'candidate', truth, ...(held ? { from: released ? 'release' as const : 'layer' as const } : {}),
+      ...(held && structure ? { kept: 'structure' as const } : {}),
       ...(!held && st.basis !== 'candidate' ? { back: true, state: st.state ?? 'PROPOSED' } : {}) };
     (!held ? candidates : st.basis === 'candidate' ? taken : accepted).push(row);
   }

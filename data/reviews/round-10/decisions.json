@@ -1,0 +1,17 @@
+{
+  "decidedBy": "Félix Martínez",
+  "date": "2026-12-22",
+  "note": "Entscheidung zur Datenpflege, keine fachliche Freigabe; kein Abstimmungsergebnis.",
+  "decisions": [
+    {
+      "what": "§ 24 Abs. 1 SGB X und § 24 Abs. 1 Satz 1 SGB X sind dieselbe Vorschrift (Absatz 1 hat nur einen Satz). Es bleibt § 24 Abs. 1 SGB X.",
+      "keepNorm": "sgb10_24",
+      "dropNorm": "sgb10_24_1s1",
+      "removeLinks": [
+        "ANHOERUNG_MELDEVERSAEUMNIS",
+        "CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG"
+      ],
+      "repointLink": "SGB10_P24_ANHOERUNG_ERSTATTUNG"
+    }
+  ]
+}

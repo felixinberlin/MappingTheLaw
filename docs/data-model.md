@@ -71,8 +71,9 @@ Die Bedeutung von p. Jede Art ist genau eine Bedeutung; keine ist transitiv, und
 | `identifies` | kennzeichnet | 2 | z. B. BG-Nummer; sagt nichts über Rechte |
 | `evidence_for` | kann belegen | 2 | sagt nichts darüber, ob der Nachweis genügt |
 | `exact_match` | ist gleichbedeutend mit | 1 | Dublette, symmetrisch |
+| `asks_for` | fragt nach | 0 | Vordruck → verlangter Nachweis; nicht in den Releases, nur für eigene Ebenen über einem Release (seit 12.12.2026) |
 
-Zwei Beobachtungen: `related_to` macht 39 % aller Verbindungen aus. Für Fachleute sind scharfe Arten leichter zu prüfen als „hängt zusammen mit“. Und die 239 `governed_by`-Verbindungen sind die Zuordnung von Begriffen zu Paragraphen; die Demo zeigt sie in der Liste unter „Geregelt in“ und im Diagramm als gestrichelte Linien.
+Zwei Beobachtungen: `related_to` macht 39 % aller Verbindungen aus. Für Fachleute sind scharfe Arten leichter zu prüfen als „hängt zusammen mit“. Und die 239 `governed_by`-Verbindungen sind die Zuordnung von Begriffen zu Paragraphen; die Demo zeigt sie in der Liste unter „Geregelt in“ und im Diagramm als gestrichelte Linien. [Mehr zu `governed_by`](governed-by.md)
 
 ### Geltung (applicability)
 

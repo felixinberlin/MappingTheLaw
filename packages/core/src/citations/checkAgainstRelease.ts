@@ -15,7 +15,7 @@ import {
 
 /**
  * Conservative upper section bounds verified against the official federal statute XMLs
- * referenced by Release 0.5.0 (2026-12-02). Indexed release norms always take precedence.
+ * referenced by Release 0.6.0 (2026-12-02; BEEG and VwVG 2026-12-22). Indexed release norms always take precedence.
  */
 export const DEFAULT_KNOWN_BOOK_MAX_SECTION: Readonly<Record<string, number>> = {
   'SGB I': 72,
@@ -32,6 +32,8 @@ export const DEFAULT_KNOWN_BOOK_MAX_SECTION: Readonly<Record<string, number>> = 
   BGB: 2385,
   EStG: 122,
   VwZG: 10,
+  BEEG: 28,
+  VwVG: 22,
   'Alg II-V': 10,
   GrusiGV: 10,
   AufenthG: 107,

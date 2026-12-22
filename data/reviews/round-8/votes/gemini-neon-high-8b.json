@@ -1,0 +1,182 @@
+{
+  "reviewer": "Gemini Neon (High)",
+  "date": "2026-12-22",
+  "packetSha256": "46324f239df87cf2cc262cae353f084f19b5c9a2ea00efa5e4f903ce6cc83cfa",
+  "answers": [
+    {
+      "case": "R8-33",
+      "pick": "A",
+      "fundstelle": "§ 7 Abs. 4 SGB II",
+      "fragment": "Leistungen nach diesem Buch erhält nicht, wer in einer stationären Einrichtung untergebracht ist, Rente wegen Alters oder Knappschaftsausgleichsleistung oder ähnliche Leistungen öffentlich-rechtlicher Art bezieht.",
+      "note": "§ 7 Abs. 4 Satz 1 SGB II schließt Bezieher einer Altersrente oder ähnlicher öffentlich-rechtlicher Leistungen unmittelbar von SGB-II-Leistungen aus."
+    },
+    {
+      "case": "R8-34",
+      "pick": "B",
+      "fundstelle": "§ 11b Abs. 1 SGB II",
+      "fragment": "Vom Einkommen abzusetzen sind 1. auf das Einkommen entrichtete Steuern, 2. Pflichtbeiträge zur Sozialversicherung einschließlich der Beiträge zur Arbeitsförderung,",
+      "note": "§ 11b Abs. 1 Satz 1 Nr. 1 und 2 SGB II regelt den Abzug von Steuern und Sozialversicherungspflichtbeiträgen vom Einkommen sowie die weiteren Absetzbeträge."
+    },
+    {
+      "case": "R8-35",
+      "pick": "A",
+      "fundstelle": "§ 11b Abs. 1 SGB II",
+      "fragment": "die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben",
+      "note": "§ 11b Abs. 1 SGB II regelt die vom Einkommen absetzbaren Aufwendungen einschließlich notwendiger Erwerbsausgaben, Versicherungsbeiträge und Unterhaltsleistungen."
+    },
+    {
+      "case": "R8-36",
+      "pick": "A",
+      "fundstelle": "§ 22 Abs. 5 SGB II",
+      "fragment": "Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat.",
+      "note": "§ 22 Abs. 5 SGB II regelt unmittelbar das vorherige Zusicherungserfordernis bei Umzügen von Personen unter 25 Jahren aus schwerwiegenden Gründen."
+    },
+    {
+      "case": "R8-37",
+      "pick": "A",
+      "fundstelle": "§ 22 Abs. 5 SGB II",
+      "fragment": "Sofern Personen, die das 25. Lebensjahr noch nicht vollendet haben, umziehen, werden Bedarfe für Unterkunft und Heizung für die Zeit nach einem Umzug bis zur Vollendung des 25. Lebensjahres nur anerkannt, wenn der kommunale Träger dies vor Abschluss des Vertrages über die Unterkunft zugesichert hat.",
+      "note": "§ 22 Abs. 5 SGB II normiert die Sonderregelung, wonach Personen unter 25 Jahren vor dem Umzug eine Zusicherung des kommunalen Trägers benötigen."
+    },
+    {
+      "case": "R8-38",
+      "pick": "A",
+      "fundstelle": "§ 41a Abs. 3 SGB II",
+      "fragment": "setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest, in welcher seine Voraussetzungen ganz oder teilweise nachgewiesen wurden.",
+      "note": "§ 41a Abs. 3 Satz 3 bis 5 SGB II regelt die Folgen fehlender Nachweise und die Präklusion, nicht aber Anrechnung, Saldierung und Erstattung ab 50 Euro."
+    },
+    {
+      "case": "R8-39",
+      "pick": "B",
+      "fundstelle": "§ 41a Abs. 6 SGB II",
+      "fragment": "Die aufgrund der vorläufigen Entscheidung erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen. Soweit im Bewilligungszeitraum in einzelnen Kalendermonaten vorläufig zu hohe Leistungen erbracht wurden, sind die sich daraus ergebenden Überzahlungen auf die abschließend bewilligten Leistungen anzurechnen, die für andere Kalendermonate dieses Bewilligungszeitraums nachzuzahlen wären. Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten, sofern sie insgesamt mindestens 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft betragen.",
+      "note": "§ 41a Abs. 6 SGB II regelt unmittelbar die Anrechnung vorläufiger Leistungen, die monatsübergreifende Saldierung und die Erstattung ab 50 Euro."
+    },
+    {
+      "case": "R8-40",
+      "pick": "B",
+      "fundstelle": "§ 74 Abs. 5 SGB II",
+      "fragment": "In der Zeit vom 1. Juni 2022 bis einschließlich 31. August 2022 gilt der Antrag auf Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch für Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes als gestellt. Die Leistungen nach diesem Buch sind gegenüber den Leistungen nach § 18 des Asylbewerberleistungsgesetzes vorrangig.",
+      "note": "§ 74 Abs. 5 SGB II regelt den Übergang vom AsylbLG ins SGB II für genau den befristeten Zeitraum vom 1. Juni bis 31. August 2022."
+    },
+    {
+      "case": "R8-41",
+      "pick": "A",
+      "fundstelle": "§ 180 Abs. 4 SGB III",
+      "fragment": "es sei denn, die Maßnahme ist auf Arbeitnehmerinnen und Arbeitnehmer ausgerichtet, bei denen aufgrund ihrer Eignung oder ihrer persönlichen Verhältnisse eine erfolgreiche Teilnahme nur bei einer nicht verkürzten Dauer erwartet werden kann.",
+      "note": "§ 180 Abs. 4 Satz 1 SGB III ermöglicht bei entsprechendem Bedarf eine unverkürzte Dauer beruflicher Weiterbildungsmaßnahmen zum Berufsabschluss."
+    },
+    {
+      "case": "R8-42",
+      "pick": "B",
+      "fundstelle": "§ 13 Abs. 1 SGB X",
+      "fragment": "Ein Beteiligter kann sich durch einen Bevollmächtigten vertreten lassen. Die Vollmacht ermächtigt zu allen das Verwaltungsverfahren betreffenden Verfahrenshandlungen, sofern sich aus ihrem Inhalt nicht etwas anderes ergibt. Der Bevollmächtigte hat auf Verlangen seine Vollmacht schriftlich nachzuweisen.",
+      "note": "§ 13 Abs. 1 SGB X regelt unmittelbar die Vertretung durch Bevollmächtigte, deren Handlungsmacht und den schriftlichen Vollmachtsnachweis."
+    },
+    {
+      "case": "R8-43",
+      "pick": "A",
+      "fundstelle": "§ 2 Abs. 1 VwZG",
+      "fragment": "Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments in der in diesem Gesetz bestimmten Form.",
+      "note": "§ 2 Abs. 1 VwZG definiert die Zustellung unmittelbar als förmliche Bekanntgabe eines Dokuments nach dem Verwaltungszustellungsgesetz."
+    },
+    {
+      "case": "R8-44",
+      "pick": "B",
+      "fundstelle": "§ 2 Abs. 1 GrusiGV",
+      "fragment": "Bei der Berechnung des Einkommens aus nichtselbständiger Arbeit (§ 14 des Vierten Buches Sozialgesetzbuch) ist von den Bruttoeinnahmen auszugehen.",
+      "note": "§ 2 Abs. 1 GrusiGV regelt unmittelbar die Berechnung des Einkommens aus nichtselbständiger Arbeit auf Grundlage der Bruttoeinnahmen."
+    },
+    {
+      "case": "R8-45",
+      "pick": "B",
+      "fundstelle": "§ 633 Abs. 1 BGB",
+      "fragment": "Der Unternehmer hat dem Besteller das Werk frei von Sach- und Rechtsmängeln zu verschaffen.",
+      "note": "§ 633 Abs. 1 BGB regelt die werkvertragliche Pflicht zur Herstellung eines mangelfreien Werks als rechtlichen Kern der Anforderung an das Gutachten."
+    },
+    {
+      "case": "R8-46",
+      "pick": "A",
+      "fundstelle": "§ 24 Abs. 1 AufenthG",
+      "fragment": "Einem Ausländer, dem auf Grund eines Beschlusses des Rates der Europäischen Union gemäß der Richtlinie 2001/55/EG vorübergehender Schutz gewährt wird und der seine Bereitschaft erklärt hat, im Bundesgebiet aufgenommen zu werden, wird für die nach den Artikeln 4 und 6 der Richtlinie bemessene Dauer des vorübergehenden Schutzes eine Aufenthaltserlaubnis erteilt.",
+      "note": "§ 24 Abs. 1 AufenthG regelt unmittelbar die Erteilung der Aufenthaltserlaubnis zum vorübergehenden Schutz."
+    },
+    {
+      "case": "R8-47",
+      "pick": "A",
+      "fundstelle": "§ 49 Abs. 4a AufenthG",
+      "fragment": "Die Identität eines Ausländers, der eine Aufenthaltserlaubnis nach § 24 beantragt und der das vierzehnte Lebensjahr vollendet hat, ist vor Erteilung der Aufenthaltserlaubnis durch erkennungsdienstliche Maßnahmen zu sichern.",
+      "note": "§ 49 Abs. 4a AufenthG regelt unmittelbar die Sicherung der Identität durch erkennungsdienstliche Maßnahmen bei Antragstellung auf eine Aufenthaltserlaubnis nach § 24 AufenthG."
+    },
+    {
+      "case": "R8-48",
+      "pick": "B",
+      "fundstelle": "§ 12a Abs. 1 AufenthG",
+      "fragment": "oder dem nach §§ 22, 23, 24 Absatz 1 oder 25 Absatz 3 erstmalig eine Aufenthaltserlaubnis erteilt worden ist, verpflichtet, für den Zeitraum von drei Jahren ab Anerkennung oder Erteilung der Aufenthaltserlaubnis in dem Land seinen gewöhnlichen Aufenthalt (Wohnsitz) zu nehmen, in das er zur Durchführung seines Asylverfahrens oder im Rahmen seines Aufnahmeverfahrens zugewiesen oder gemäß § 24 Absatz 3 verteilt worden ist.",
+      "note": "§ 12a Abs. 1 Satz 1 AufenthG begründet unmittelbar die gesetzliche Wohnsitzverpflichtung unter anderem für Inhaber einer Aufenthaltserlaubnis nach § 24 Abs. 1 AufenthG."
+    },
+    {
+      "case": "R8-49",
+      "pick": "B",
+      "fundstelle": "§ 39 Abs. 1 AufenthG",
+      "fragment": "Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung setzt die Zustimmung der Bundesagentur für Arbeit voraus, es sei denn, die Zustimmung ist kraft Gesetzes, auf Grund der Beschäftigungsverordnung oder Bestimmung in einer zwischenstaatlichen Vereinbarung nicht erforderlich.",
+      "note": "§ 39 Abs. 1 AufenthG regelt unmittelbar das Erfordernis und die Erteilung der Zustimmung der Bundesagentur für Arbeit zur Beschäftigung."
+    },
+    {
+      "case": "R8-50",
+      "pick": "B",
+      "fundstelle": "§ 39 Abs. 1 AufenthG",
+      "fragment": "Die Erteilung eines Aufenthaltstitels zur Ausübung einer Beschäftigung setzt die Zustimmung der Bundesagentur für Arbeit voraus, es sei denn, die Zustimmung ist kraft Gesetzes, auf Grund der Beschäftigungsverordnung oder Bestimmung in einer zwischenstaatlichen Vereinbarung nicht erforderlich.",
+      "note": "§ 39 Abs. 1 AufenthG normiert den rechtlichen Kern des Zustimmungserfordernisses der Bundesagentur für Arbeit, der über § 61 Abs. 1 Satz 8 AsylG entsprechend für Beschäftigungserlaubnisse gilt."
+    },
+    {
+      "case": "R8-51",
+      "pick": "B",
+      "fundstelle": "§ 39 Abs. 3 AufenthG",
+      "fragment": "für die Beschäftigung deutsche Arbeitnehmer sowie Ausländer, die diesen hinsichtlich der Arbeitsaufnahme rechtlich gleichgestellt sind, oder andere Ausländer, die nach dem Recht der Europäischen Union einen Anspruch auf vorrangigen Zugang zum Arbeitsmarkt haben, nicht zur Verfügung stehen (Vorrangprüfung), soweit diese Prüfung durch die Beschäftigungsverordnung oder Gesetz vorgesehen ist.",
+      "note": "§ 39 Abs. 3 Nr. 3 AufenthG definiert und regelt die Vorrangprüfung unmittelbar im Gesetzestext."
+    },
+    {
+      "case": "R8-52",
+      "pick": "B",
+      "fundstelle": "§ 4a Abs. 5 AufenthG",
+      "fragment": "der zuständigen Ausländerbehörde innerhalb von vier Wochen ab Kenntnis mitteilen, dass die Beschäftigung, für die ein Aufenthaltstitel nach Kapitel 2 Abschnitt 4 erteilt wurde, vorzeitig beendet wurde.",
+      "note": "§ 4a Abs. 5 Satz 3 Nr. 3 AufenthG regelt unmittelbar die Mitteilungspflicht des Arbeitgebers bei vorzeitiger Beendigung der Beschäftigung gegenüber der Ausländerbehörde."
+    },
+    {
+      "case": "R8-53",
+      "pick": "B",
+      "fundstelle": "§ 39 Abs. 4 AufenthG",
+      "fragment": "Für die Erteilung der Zustimmung oder der Arbeitserlaubnis hat der Arbeitgeber der Bundesagentur für Arbeit Auskünfte in Bezug auf das Beschäftigungsverhältnis, insbesondere zum Arbeitsentgelt, zu den Arbeitszeiten und zu sonstigen Arbeitsbedingungen, zu der Sozialversicherungspflicht und zum Erfordernis einer Berufsausübungserlaubnis sowie im Fall der Saisonbeschäftigung zu Unterkunft, Mietbedingungen und Miethöhe, zu erteilen.",
+      "note": "§ 39 Abs. 4 AufenthG regelt unmittelbar die Auskunftspflicht des Arbeitgebers gegenüber der Bundesagentur für Arbeit zu den Arbeitsbedingungen."
+    },
+    {
+      "case": "R8-54",
+      "pick": "B",
+      "fundstelle": "§ 18 Abs. 2 AufenthG",
+      "fragment": "der Ausländer und der Arbeitgeber versichern, dass die Beschäftigung tatsächlich ausgeübt werden soll",
+      "note": "§ 18 Abs. 2 Satz 1 Nr. 1 und 4a AufenthG regelt unmittelbar die materiellen Anforderungen an das konkrete Arbeitsplatzangebot und die Arbeitgeberversicherung zur tatsächlichen Beschäftigungsausübung."
+    },
+    {
+      "case": "R8-55",
+      "pick": "A",
+      "fundstelle": "§ 61 Abs. 1 AsylG",
+      "fragment": "Abweichend von Satz 1 ist dem Ausländer drei Monate nach der Registrierung seines Asylantrags die Ausübung einer Beschäftigung zu erlauben",
+      "note": "§ 61 Abs. 1 AsylG regelt unmittelbar die Erlaubnis zur Ausübung einer Beschäftigung nach Ablauf der Wartezeit für Asylbewerber und Geduldete."
+    },
+    {
+      "case": "R8-56",
+      "pick": "A",
+      "fundstelle": "§ 60a Abs. 5b AufenthG",
+      "fragment": "Einem Ausländer, der eine Duldung besitzt, soll die Ausübung einer Erwerbstätigkeit erlaubt werden, wenn die Bundesagentur für Arbeit zugestimmt hat oder durch Rechtsverordnung bestimmt ist, dass die Ausübung der Beschäftigung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist.",
+      "note": "§ 60a Abs. 5b AufenthG regelt unmittelbar die Erlaubnis zur Ausübung einer Erwerbstätigkeit für Personen mit Duldung."
+    },
+    {
+      "case": "R8-57",
+      "pick": "A",
+      "fundstelle": "§ 95 Abs. 2 AufenthG",
+      "fragment": "unrichtige oder unvollständige Angaben macht oder benutzt, um für sich oder einen anderen einen Aufenthaltstitel oder eine Duldung zu beschaffen oder das Erlöschen oder die nachträgliche Beschränkung des Aufenthaltstitels oder der Duldung abzuwenden",
+      "note": "§ 95 Abs. 2 Nr. 2 AufenthG stellt unrichtige oder unvollständige Angaben zur Beschaffung oder Aufrechterhaltung eines Aufenthaltstitels oder einer Duldung unmittelbar unter Strafe."
+    }
+  ]
+}

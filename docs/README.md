@@ -6,6 +6,7 @@
 | [graph-ausprobieren.md](graph-ausprobieren.md) | Explorer, Downloads, lokaler Nachbau und kleine Prüfpakete für Folgesitzungen |
 | [graph-weiterentwickeln.md](graph-weiterentwickeln.md) | Korrektur begründen, lokal testen, Menschen und Modelle einbinden und zum nächsten Release beitragen |
 | [data-model.md](data-model.md) | Glossar: Begriff, Norm, Verbindung, Beziehungsart, Beleg, Modellbewertung, Sichtung, Fachstimme, Fachstatus, Release; warum es kein Feld „Wahrheit“ gibt |
+| [governed-by.md](governed-by.md) | „Ist geregelt in“: was die Verbindung von einem Begriff zu einer Norm sagt, wie viele es geben darf, wie eine neue entsteht und was Programme daran prüfen |
 | [model-method.md](model-method.md) | Wie die Modellbewertungen entstanden sind: Agenten, Konsensrunde, gewichtete Fassung, Schwächen |
 | [Review transfer](notes/review-transfer.md) | Forschungsnotiz und ausführbarer Test zu Übergangsregeln, Fachstimmen und Prüfprioritäten (Englisch) |
 | [Reformtests](../experiments/amendments/README.md) | Sechs externe Projekte, ausführbare Vergleiche zu Freibeträgen, Unterkunft und Fristen (Englisch) |
