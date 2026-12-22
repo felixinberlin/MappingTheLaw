@@ -83,6 +83,10 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
             "Release 0.6.0 has 269 terms, 335 provisions and 821 relations. For 180 provisions it names the version and place in the official RIS text. In the explorer the provisions and their relations can be read as a map or a list.")}
           {" "}<a href={`./${releasePath}/`}>{pick("Daten und Downloads zu Release 0.6.0", "Data and downloads for release 0.6.0")}</a>.
         </p>
+        <p>
+          {pick("Was bedeutet „setzt voraus“, „kann auslösen“ oder „ist Ausnahme zu“, und warum gibt es diese Verbindungen?", "What do “requires”, “can trigger” or “is an exception to” mean, and why do these relations exist?")}{" "}
+          <a href="#beziehungsarten">{pick("Die Beziehungsarten mit Zahlen und Beispielen", "The relation types with numbers and examples")}</a>
+        </p>
         <figure class="start-figure">
           <img
             src={explorerSvgUrl}

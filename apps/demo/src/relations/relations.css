@@ -1,0 +1,156 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* Article about the relation types; loads with the article. */
+
+.relation-story li span span,
+.relation-story strong span,
+.relation-story small span {
+  display: inline;
+}
+
+.relation-story li + li {
+  margin-top: 0.35rem;
+}
+
+.relation-story small {
+  display: block;
+}
+
+.relation-table {
+  margin: var(--space) 0;
+  overflow-x: auto;
+}
+
+.relation-table:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.relation-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.relation-table caption {
+  padding-bottom: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.relation-table th,
+.relation-table td {
+  padding: 0.4rem 0.6rem 0.4rem 0;
+  border-bottom: 1px solid var(--color-border);
+  font-weight: 400;
+  text-align: left;
+}
+
+.relation-table thead th {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.relation-table tfoot th {
+  font-weight: 700;
+}
+
+.relation-table .number {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.relation-bar {
+  width: 45%;
+}
+
+.relation-bar span {
+  display: inline-block;
+  max-width: calc(100% - 2.75rem);
+  min-width: 2px;
+  height: 0.8rem;
+  margin-right: 0.5rem;
+  border-radius: 3px;
+  background: var(--color-accent);
+  vertical-align: middle;
+}
+
+.relation-type {
+  margin-top: 1.25rem;
+  padding: var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.relation-type h3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+  scroll-margin-top: calc(var(--space) * 2);
+}
+
+.relation-type h3:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.relation-type h4 {
+  margin: 1rem 0 0.25rem;
+  font-size: 0.95rem;
+}
+
+.relation-type > p:last-child {
+  margin-bottom: 0;
+}
+
+.relation-count {
+  color: var(--color-accent-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.relation-question {
+  margin: 0.1rem 0 0;
+  color: var(--color-muted);
+  font-size: 1.05rem;
+}
+
+.relation-picture {
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--color-accent);
+}
+
+.relation-examples {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.relation-facts {
+  display: grid;
+  gap: 0.35rem;
+  margin: var(--space) 0;
+  font-size: 0.95rem;
+}
+
+.relation-facts div {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 0 0.75rem;
+}
+
+.relation-facts dt {
+  color: var(--color-muted);
+}
+
+.relation-facts dd {
+  margin: 0;
+}
+
+@media (max-width: 34rem) {
+  .relation-facts div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

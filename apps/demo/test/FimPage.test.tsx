@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { renderToString } from "preact-render-to-string";
 import { describe, expect, it } from "vitest";
 import { App, routeFromHash } from "../src/App.js";
+import { FimPage } from "../src/fim/FimPage.js";
 import { FIM_EXAMPLES, fimService } from "../src/fim/examples.js";
 
 const read = (name: string) => JSON.parse(readFileSync(new URL(`../../../data/releases/0.1.0/${name}`, import.meta.url), "utf8"));
@@ -33,7 +34,7 @@ describe("FIM examples", () => {
 });
 
 describe("FIM page", () => {
-  const html = renderToString(<App initialRoute="fim" />);
+  const html = renderToString(<App initialRoute="fim" />) + renderToString(<FimPage />);
   const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
   it("has its own address and is marked in the navigation", () => {

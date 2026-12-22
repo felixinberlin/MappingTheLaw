@@ -49,6 +49,7 @@ function landingPage(version: string, metadata: string, eliMarkers: boolean): st
 <body>
   <nav class="site-nav" aria-label="Bereiche">
     <a href="../../../#paket">Verbindungen</a>
+    <a href="../../../#beziehungsarten">Beziehungsarten</a>
     <a href="../../../#diagramm">Diagramm</a>
     <a href="../../../explorer/">Graph</a>
     <a href="../../../#fim">FIM</a>

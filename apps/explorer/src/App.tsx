@@ -75,6 +75,7 @@ export function App({ demoUrl, referenceUrl, loadApp }: AppProps) {
         {demoUrl ? (
           <nav class="site-nav" aria-label={pick("Bereiche", "Sections")}>
             <a href={`${demoUrl}#paket`}>{pick("Verbindungen", "Relations")}</a>
+            <a href={`${demoUrl}#beziehungsarten`}>{pick("Beziehungsarten", "Relation types")}</a>
             <a href={`${demoUrl}#diagramm`}>{pick("Diagramm", "Diagram")}</a>
             <a href="#" aria-current="page">Graph</a>
             <a href={`${demoUrl}#fim`}>FIM</a>

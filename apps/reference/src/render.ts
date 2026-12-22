@@ -122,6 +122,7 @@ function header(siteNavigation: boolean) {
     <a class="brand" href="../">Mapping the Law</a>
     <nav class="site-nav" aria-label="Bereiche">
       <a href="../#paket">Verbindungen</a>
+      <a href="../#beziehungsarten">Beziehungsarten</a>
       <a href="../#diagramm">Diagramm</a>
       <a href="../explorer/">Graph</a>
       <a href="../#fim">FIM</a>

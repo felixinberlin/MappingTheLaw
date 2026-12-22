@@ -1,9 +1,10 @@
 import { defineConfig } from "vitest/config";
+import { relationStatsPlugin } from "./apps/demo/src/relations/statsPlugin.ts";
 import { syntheticStandards } from "./fixtures/synthetic-standards/vite-plugin.ts";
 import { syntheticWalkthrough } from "./fixtures/synthetic-walkthrough/vite-plugin.ts";
 
 export default defineConfig({
-  plugins: [syntheticStandards(), syntheticWalkthrough()],
+  plugins: [syntheticStandards(), syntheticWalkthrough(), relationStatsPlugin()],
   oxc: { jsx: { runtime: "automatic", importSource: "preact" } },
   test: {
     include: [

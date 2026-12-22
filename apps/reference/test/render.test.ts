@@ -55,6 +55,7 @@ describe("Statische Referenzanwendung", () => {
     const menu = page.match(/<nav class="site-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? "";
     expect([...menu.matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(([, href, label]) => [href, label])).toEqual([
       ["../#paket", "Verbindungen"],
+      ["../#beziehungsarten", "Beziehungsarten"],
       ["../#diagramm", "Diagramm"],
       ["../explorer/", "Graph"],
       ["../#fim", "FIM"],

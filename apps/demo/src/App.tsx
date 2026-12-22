@@ -1,11 +1,11 @@
 import { graphLinks, listTarget, pageOfHash } from "@mappingthelaw/graph-links";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import type { ComponentType } from "preact";
 import { archivedRelease, release } from "@mappingthelaw/release-data";
 import { exampleSource, GraphLoader, type GraphSource } from "@mappingthelaw/graph-loader";
-import { FimPage } from "./fim/FimPage.js";
+import { LazyPage } from "./LazyPage.js";
 import { DiagramView } from "./diagram/DiagramView.js";
 import { PackageView } from "./package/PackageView.js";
+import { relationTypeFromHash } from "./relations/routes.js";
 import { sample } from "./sample/index.js";
 import { standardsPageFromHash } from "./standards/routes.js";
 import { StartPage } from "./StartPage.js";
@@ -20,38 +20,22 @@ import "@mappingthelaw/vote-form/vote-form.css";
 
 /** The explorer page of the same site. */
 export const EXPLORER_URL = "./explorer/";
-function StandardsRoute({ page }: { page: string }) {
-  const [Page, setPage] = useState<ComponentType<{ page: string }>>();
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    let active = true;
-    import("./StandardsPage.js").then(
-      ({ StandardsPage }) => { if (active) setPage(() => StandardsPage); },
-      () => { if (active) setFailed(true); },
-    );
-    return () => { active = false; };
-  }, []);
-  return Page ? (
-    <>
-      {isEnglish && <p class="note">This page is available in German only.</p>}
-      <div lang={dataLang}><Page page={page} /></div>
-    </>
-  ) : (
-    <>
-      <h1 tabIndex={-1}>{pick("Standards und Anbindungen", "Standards and connections")}</h1>
-      <p role="status">{failed
-        ? pick("Die Standardsseite konnte nicht geladen werden. Bitte laden Sie die Seite neu.", "The standards page could not be loaded. Please reload the page.")
-        : pick("Die Standardsseite wird geladen …", "Loading the standards page …")}</p>
-    </>
-  );
-}
 
-export type Route = "start" | "paket" | "diagramm" | "fim" | "standards";
+const loadRelations = () => import("./relations/RelationsPage.js").then(({ RelationsPage }) => RelationsPage);
+const loadFim = () => import("./fim/FimPage.js").then(({ FimPage }) => FimPage);
+const loadStandards = () => import("./StandardsPage.js").then(({ StandardsPage }) => ({ page }: { page: string }) => (
+  <>
+    {isEnglish && <p class="note">This page is available in German only.</p>}
+    <div lang={dataLang}><StandardsPage page={page} /></div>
+  </>
+));
+
+export type Route = "start" | "paket" | "beziehungsarten" | "diagramm" | "fim" | "standards";
 
 export function routeFromHash(hash: string): Route {
   if (standardsPageFromHash(hash) !== undefined) return "standards";
   const page = pageOfHash(hash);
-  return page === "paket" || page === "diagramm" || page === "fim" ? page : "start";
+  return page === "paket" || page === "beziehungsarten" || page === "diagramm" || page === "fim" ? page : "start";
 }
 
 function useHash(): string {
@@ -69,6 +53,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
   const [source, setSource] = useState<GraphSource>(() => initialSource ?? exampleSource(sample));
   const reset = () => setSource(exampleSource(sample));
   const route = initialRoute ?? routeFromHash(hash);
+  const relationType = relationTypeFromHash(hash);
   const target = useMemo(() => listTarget(hash), [hash]);
   // Only the example and the release are in the graph; a loaded file or edition gets no links.
   const links = useMemo(
@@ -89,7 +74,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
       firstRender.current = false;
       return;
     }
-    if (target || route === "standards") return; // The list moves the focus to what the address names.
+    if (target || relationType || route === "standards") return; // The page moves the focus to what the address names.
     window.scrollTo(0, 0);
     main.current?.querySelector<HTMLElement>("h1")?.focus();
   }, [route]);
@@ -102,6 +87,7 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
         </a>
         <nav class="site-nav" aria-label={pick("Bereiche", "Sections")}>
           <a href="#paket" aria-current={route === "paket" ? "page" : undefined}>{pick("Verbindungen", "Relations")}</a>
+          <a href="#beziehungsarten" aria-current={route === "beziehungsarten" ? "page" : undefined}>{pick("Beziehungsarten", "Relation types")}</a>
           <a href="#diagramm" aria-current={route === "diagramm" ? "page" : undefined}>{pick("Diagramm", "Diagram")}</a>
           <a href={EXPLORER_URL}>Graph</a>
           <a href="#fim" aria-current={route === "fim" ? "page" : undefined}>FIM</a>
@@ -116,8 +102,9 @@ export function App({ initialRoute, initialSource }: { initialRoute?: Route; ini
         {(route === "paket" || route === "diagramm") && <GraphLoader release={release} source={source} onLoad={setSource} onReset={reset} compact />}
         {route === "paket" && <PackageView key={`${describeKey(source)}${hash}`} sample={source.graph} target={target} links={links} explorerUrl={packageExplorerUrl} />}
         {route === "diagramm" && <DiagramView key={describeKey(source)} sample={source.graph} />}
-        {route === "fim" && <FimPage explorerUrl={EXPLORER_URL} />}
-        {route === "standards" && <StandardsRoute page={standardsPageFromHash(hash) ?? ""} />}
+        {route === "beziehungsarten" && <LazyPage load={loadRelations} title={pick("Was die Verbindungen bedeuten", "What the relations mean")} props={{ ...(relationType && { type: relationType }), explorerUrl: EXPLORER_URL }} />}
+        {route === "fim" && <LazyPage load={loadFim} title={pick("Vom Gesetz zur Verwaltungsleistung", "From the law to the administrative service")} props={{ explorerUrl: EXPLORER_URL }} />}
+        {route === "standards" && <LazyPage load={loadStandards} title={pick("Standards und Anbindungen", "Standards and connections")} props={{ page: standardsPageFromHash(hash) ?? "" }} />}
         {route === "start" && (
           <>
             <StartPage explorerUrl={EXPLORER_URL} />

@@ -60,6 +60,7 @@ describe("built site", () => {
     });
     expect(links).toEqual([
       "/MappingTheLaw/#paket",
+      "/MappingTheLaw/#beziehungsarten",
       "/MappingTheLaw/#diagramm",
       "/MappingTheLaw/explorer/",
       "/MappingTheLaw/#fim",
