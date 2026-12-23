@@ -92,6 +92,9 @@ After the build, one outside model reads the finished release against the statut
 - **Expired rules:** the archive holds today's wording only. For a link that ended, quote words found in both versions, or the repealing provision. A matching quote does not prove the wording applied then.
 - **A sentence can start with "§".** Counts before 22.12.2026 missed it. Current data uses the new count; frozen rounds and old builds call `loadLaws(folder, { provisionStarts: false })`.
 - **A period changed by the build itself has no votes:** set the model count to zero, keep the old one in the record.
+- **Exceptions are evidence of their own** (0.7.0): one citation each, its note starting with "Ausnahme:" or "Entsprechende Anwendung:". Text appended to another note changes neither the digest nor the diff, and exports lose it. "Gilt entsprechend" is often a second route, not an exception.
+- **The diff must name every kept relation whose JSON changed.** Let the builder assert it.
+- **A need that enters the calculation of Hilfebedürftigkeit cannot require it.** Read both definitions in the direction of the link.
 - **"The quote moved" means its words are still there,** not only its citation.
 
 ## 5. Status Fields Stay Separate

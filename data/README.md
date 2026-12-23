@@ -4,12 +4,15 @@ Versionierte Releases des Graphen im offenen Austauschformat (`schemas/`). Lizen
 
 | Release | Inhalt | Stand |
 | --- | --- | --- |
-| [0.6.0](releases/0.6.0/) | 269 Begriffe, 335 Normen, 821 Verbindungen, davon 366 Normzuordnungen (`governed_by`). Ergebnis der [Prüfrunden 7 bis 10](reviews/release-0.6.0/README.md): 252 von 269 Begriffen haben eine Norm, 231 von 335 Normen sind verbunden, 180 Normen haben ELI-Marker. | Datenstand 22.12.2026 |
+| [0.7.0](releases/0.7.0/) | 269 Begriffe, 335 Normen, 837 Verbindungen, davon 101 Voraussetzungen (`requires`). Ergebnis der [Prüfrunde 11 und der Korrekturen danach](reviews/release-0.7.0/README.md). Ausnahmen sind eigene, gekennzeichnete Belege. Begriffe und Normen wie in 0.6.0. | Datenstand 23.12.2026 |
+| [0.6.0](releases/0.6.0/) | 269 Begriffe, 335 Normen, 821 Verbindungen, davon 366 Normzuordnungen (`governed_by`). Ergebnis der [Prüfrunden 7 bis 10](reviews/release-0.6.0/README.md): 252 von 269 Begriffen haben eine Norm, 230 von 335 Normen sind verbunden, 180 Normen haben ELI-Marker. | Datenstand 22.12.2026 |
 | [0.5.0](releases/0.5.0/) | 269 Begriffe, 279 Normen, 730 Verbindungen. Fünf genauere und 17 neue Verbindungen nach [blinder Gegenprobe](reviews/release-0.5.0/README.md). 136 bleiben `related_to`. | Datenstand 12.12.2026 |
 | [0.4.0](releases/0.4.0/) | 268 Begriffe, 279 Normen, 713 Verbindungen. „Hängt zusammen mit“ von 221 auf 141, 55 neue Verbindungen (Runden 4 und 5), 31 genauere Normen, eine weitere Modellstimme (graph-studio); jede Änderung blind gegengeprüft ([Prüfrunden](reviews/release-0.4.0/README.md)). | Datenstand 12.12.2026 |
 | [0.3.0](releases/0.3.0/) | Graph von 0.2.0 unverändert, dazu ELI-Marker: für 137 von 244 Normen Fassung und Element in der amtlichen RIS-Datei mit Zitatprüfung ([Bau](reviews/release-0.3.0/README.md)). | Datenstand 11.12.2026 |
 | [0.2.0](releases/0.2.0/) | 268 Begriffe, 244 Normen, 666 Verbindungen. Gesetzeswortlaut, Zitatabgleich und dokumentierte Modellprüfungen. | Datenstand 02.12.2026 |
 | [0.1.0](releases/0.1.0/) | gesamter Graph: 262 Begriffe, 186 Normen, 668 Verbindungen | Datenstand 23.11.2026 |
+
+**Informierte Prüfung für 0.7.0** · [Runde 11](reviews/round-11/README.md) mit allen 89 `requires`-Verbindungen und 41 weiteren Fällen.
 
 **Informierte Prüfungen für 0.6.0** · [Runde 10](reviews/round-10/README.md) mit 148 Fällen zu fehlenden Normen, Zeiträumen und Definitionen; [Runde 9](reviews/round-9/README.md) mit 22 Paaren aus grober und genauer Norm.
 
@@ -28,7 +31,7 @@ Ein Release enthält den Graphen, Modellbewertungen und Belege. Zu den Belegarte
 | `sources.json`, `review.json` (ab 0.2.0) | Gesetzesquellen und Ergebnisse der Modellprüfung |
 | `eli-markers.json` (ab 0.3.0) | je Norm Fassung (ELI), Element und SHA-256 der amtlichen RIS-Datei sowie die Zitatprüfung ([Schema](../schemas/eli-markers.schema.json)) |
 
-Die [Datenseite](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.6.0/) bietet Exporte und ein Explorer-Paket. [Graph ausprobieren](../docs/graph-ausprobieren.md) beschreibt den Einstieg.
+Die [Datenseite](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.7.0/) bietet Exporte und ein Explorer-Paket. [Graph ausprobieren](../docs/graph-ausprobieren.md) beschreibt den Einstieg.
 
 **Verknüpfungen:** [links/fim-beispiele.json](links/fim-beispiele.json) zeigt an drei FIM-Leistungen, wie FIM und Graph über einen gemeinsamen Paragraphen zusammenhängen. Enthalten sind Schlüssel, Name, Freigabestatus, Link und zugeordnete Normen. Die Lizenz der Releases gilt für diese Angaben aus dem FIM-Portal nicht. Alle Links sind nicht enthalten, solange die Rechte ungeklärt sind (E25). Wie man lokal weitere Links erzeugt, steht in der [Anleitung](../docs/integrations/fim.md#auf-dem-eigenen-rechner-arbeiten).
 

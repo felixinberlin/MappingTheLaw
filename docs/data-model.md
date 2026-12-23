@@ -51,19 +51,19 @@ Eine Aussage aus drei Teilen: Begriff **s** steht in **Beziehung p** zu **o**. S
 
 Als Satz: „Versagung / Entziehung“ setzt „Aufforderung zur Mitwirkung“ voraus.
 
-Heute: Release 0.6.0 und Explorer (821 Verbindungen: 455 zwischen Begriffen und 366 `governed_by`-Zuordnungen zu Normen), Demo-Prüfpaket „Mitwirkung“ (25 zwischen Begriffen + 18 Normzuordnungen).
+Heute: Release 0.7.0 und Explorer (837 Verbindungen: 471 zwischen Begriffen und 366 `governed_by`-Zuordnungen zu Normen), Demo-Prüfpaket „Mitwirkung“ (25 zwischen Begriffen + 18 Normzuordnungen).
 
 ### Beziehungsart (predicate)
 
 Die Bedeutung von p. Jede Art ist genau eine Bedeutung; keine ist transitiv, und nichts wird aus ihr abgeleitet. Die deutschen Bezeichnungen stehen gebündelt in `packages/package-text` (`@mappingthelaw/package-text`).
 
-Anzahl in Release 0.6.0. Was jede Art bedeutet und warum es sie gibt, erklärt die Seite „Beziehungsarten“ der Demo (`#beziehungsarten`) mit Beispielen; sie zählt beim Bauen selbst nach (`apps/demo/src/relations`).
+Anzahl in Release 0.7.0. Was jede Art bedeutet und warum es sie gibt, erklärt die Seite „Beziehungsarten“ der Demo (`#beziehungsarten`) mit Beispielen; sie zählt beim Bauen selbst nach (`apps/demo/src/relations`).
 
 | Art | Bezeichnung | Anzahl | Hinweis |
 | --- | --- | ---: | --- |
 | `governed_by` | ist geregelt in | 366 | **verbindet Begriff und Norm**, nicht zwei Begriffe |
-| `related_to` | hängt zusammen mit | 136 | schwach, symmetrisch, ohne rechtliche Folgerung |
-| `requires` | setzt voraus | 89 | |
+| `related_to` | hängt zusammen mit | 140 | schwach, symmetrisch, ohne rechtliche Folgerung |
+| `requires` | setzt voraus | 101 | Ausnahmen stehen als eigener Beleg, dessen Notiz mit „Ausnahme:“ beginnt |
 | `broader_than` | ist Oberbegriff zu | 72 | |
 | `triggers` | kann auslösen | 63 | |
 | `exception_to` | ist Ausnahme zu | 35 | sagt nichts über den Einzelfall |
@@ -75,7 +75,7 @@ Anzahl in Release 0.6.0. Was jede Art bedeutet und warum es sie gibt, erklärt d
 | `exact_match` | ist gleichbedeutend mit | 2 | Dublette, symmetrisch |
 | `asks_for` | fragt nach | 0 | Vordruck → verlangter Nachweis; nicht in den Releases, nur für eigene Ebenen über einem Release (seit 12.12.2026) |
 
-Zwei Beobachtungen: `related_to` machte in Release 0.1.0 39 % aller Verbindungen aus (261), heute sind es 17 % (136): 130 der losen Verbindungen haben inzwischen eine genauere Art. Für Fachleute sind scharfe Arten leichter zu prüfen als „hängt zusammen mit“. Und die 366 `governed_by`-Verbindungen sind die Zuordnung von Begriffen zu Paragraphen; die Demo zeigt sie in der Liste unter „Geregelt in“ und im Diagramm als gestrichelte Linien. [Mehr zu `governed_by`](governed-by.md)
+Zwei Beobachtungen: `related_to` machte in Release 0.1.0 39 % aller Verbindungen aus (261), heute sind es 17 % (140): 123 der losen Verbindungen haben inzwischen eine genauere Art. Für Fachleute sind scharfe Arten leichter zu prüfen als „hängt zusammen mit“. Und die 366 `governed_by`-Verbindungen sind die Zuordnung von Begriffen zu Paragraphen; die Demo zeigt sie in der Liste unter „Geregelt in“ und im Diagramm als gestrichelte Linien. [Mehr zu `governed_by`](governed-by.md)
 
 ### Geltung (applicability)
 

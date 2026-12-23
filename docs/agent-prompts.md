@@ -2,7 +2,7 @@
 
 ## Current graph review prompt
 
-Use the [graph-review skill](../.agents/skills/graph-review/SKILL.md), the [graph contribution guide](graph-weiterentwickeln.md), [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen), and the [0.6.0 review method](../data/reviews/release-0.6.0/README.md) before choosing a task. The original implementation waves below are retained for context.
+Use the [graph-review skill](../.agents/skills/graph-review/SKILL.md), the [graph contribution guide](graph-weiterentwickeln.md), [graph handoff](graph-ausprobieren.md#eine-kleine-modellprüfung-fortsetzen), and the [0.7.0 review method](../data/reviews/release-0.7.0/README.md) before choosing a task. The original implementation waves below are retained for context.
 
 - For focused topical checks: supply 3–5 cases per task.
 - For batch blind A/B checks (as in rounds 4 and 5): order options A and B from `SHA-256(key)`, include the full enclosing `Absatz` wording (not just single sentences from `unitText`) in `statutes`, isolate the reviewer from `data/releases/*` and `data/reviews/*`, and require an exact verbatim consecutive `fragment` (≥ 4 words, no `...`) from the shown statute text.
