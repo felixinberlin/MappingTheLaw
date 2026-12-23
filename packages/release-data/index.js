@@ -14,12 +14,12 @@ function releaseOption(version, loadFiles) {
   };
 }
 
-export const release = releaseOption("0.6.0", () => Promise.all([
-  import("../../data/releases/0.6.0/manifest.json"),
-  import("../../data/releases/0.6.0/concepts.json"),
-  import("../../data/releases/0.6.0/norms.json"),
-  import("../../data/releases/0.6.0/relations.json"),
-  import("../../data/releases/0.6.0/model-assessments.json"),
+export const release = releaseOption("0.7.0", () => Promise.all([
+  import("../../data/releases/0.7.0/manifest.json"),
+  import("../../data/releases/0.7.0/concepts.json"),
+  import("../../data/releases/0.7.0/norms.json"),
+  import("../../data/releases/0.7.0/relations.json"),
+  import("../../data/releases/0.7.0/model-assessments.json"),
 ]));
 
 export const archivedRelease = releaseOption("0.1.0", () => Promise.all([
