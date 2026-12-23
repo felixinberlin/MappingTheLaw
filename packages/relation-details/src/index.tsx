@@ -141,10 +141,15 @@ export function NormWording({ norm }: { norm: PackageNorm }) {
   );
 }
 
+/** A note that starts with one of these words cites a rule that limits or extends the relation instead of supporting it. */
+const LIMITING_NOTE = /^(Ausnahme|Entsprechende Anwendung|Verlängerung): /;
+
 /** Citations for the relation, with how far each can be trusted. */
 export function RelationEvidence({ rel }: { rel: Pick<PackageRelation, "evidence" | "evidenceStatus"> }) {
   const cited = (rel.evidence ?? []).filter((e) => e.kind === "model_cited");
-  const authored = (rel.evidence ?? []).filter((e) => e.kind === "authored");
+  const own = (rel.evidence ?? []).filter((e) => e.kind === "authored");
+  const authored = own.filter((e) => !LIMITING_NOTE.test(e.note ?? ""));
+  const limiting = own.filter((e) => LIMITING_NOTE.test(e.note ?? ""));
   const status = rel.evidenceStatus === "geprueft"
     ? t("checkedEvidence")
     : t("uncheckedEvidence");
@@ -158,6 +163,14 @@ export function RelationEvidence({ rel }: { rel: Pick<PackageRelation, "evidence
           <EvidenceList items={authored} />
         </>
       )}
+      {limiting.length > 0 && (
+        <>
+          <p class="sublabel">
+            {t("limiting")} <span class="muted">{t("limitingNoSupport")}</span>
+          </p>
+          <EvidenceList items={limiting} />
+        </>
+      )}
       {cited.length > 0 ? (
         <>
           <p class="sublabel">
@@ -166,7 +179,7 @@ export function RelationEvidence({ rel }: { rel: Pick<PackageRelation, "evidence
           <EvidenceList items={cited} />
         </>
       ) : (
-        authored.length === 0 && <p class="muted">{t("noCitation")}</p>
+        own.length === 0 && <p class="muted">{t("noCitation")}</p>
       )}
       <span class="muted">{status}</span>
     </>

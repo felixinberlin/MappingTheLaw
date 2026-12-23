@@ -116,6 +116,8 @@ export const RELATION_DETAILS_TEXT_EN: RelationDetailsText = {
   authored: "Evidence compiled by the project",
   statusSeparate: "(expert status separate)",
   cited: "Named by models for this relation",
+  limiting: "Exceptions and special rules",
+  limitingNoSupport: "(do not support the relation)",
   noCitation: "No citation is given for this relation; see the provisions for the terms.",
   seeInGraph: "See in the graph",
 };

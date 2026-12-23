@@ -45,6 +45,21 @@ describe("a citation found in the statute text", () => {
   });
 });
 
+describe("a citation that limits the relation", () => {
+  const cite = (fundstelle: string, note: string) => ({ kind: "authored" as const, fundstelle, url: null, quellenstand: "2026-12-02", note });
+  const textFor = (evidence: PackageRelation["evidence"]) => renderToString(<RelationFacts graph={graph} relation={{ ...relation, evidence }} />)
+    .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  it("stands under its own heading, after the supporting quotes", () => {
+    const text = textFor([cite("§ 24 Abs. 2 SGB X", "Ausnahme: „Von der Anhörung kann abgesehen werden“"), cite("§ 24 Abs. 1 SGB X", "„ist diesem Gelegenheit zu geben“")]);
+    const order = ["Vom Projekt zusammengestellte Belege", "§ 24 Abs. 1 SGB X", "Ausnahmen und Sonderregeln", "(belegen die Verbindung nicht)", "§ 24 Abs. 2 SGB X"].map((part) => text.indexOf(part));
+    expect(order.every((place) => place >= 0)).toBe(true);
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+  });
+  it("adds no heading without such a citation, also when a quote only mentions an exception", () => {
+    expect(textFor([cite("§ 1 SGB X", "„Ausnahme: gilt nicht“")])).not.toContain("Ausnahmen und Sonderregeln");
+  });
+});
+
 describe("language of the data", () => {
   const checked: PackageRelation = {
     ...relation,

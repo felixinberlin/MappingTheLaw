@@ -33,6 +33,9 @@ describe("numbers of the relations article", () => {
     expect(total).toBe(stats.types.find((entry) => entry.type === "related_to")!.first);
     expect(kept + sharpened + dropped).toBe(total);
   });
+  it("count a relation as disputed when a later round doubted it", () => {
+    expect(stats.types.find((entry) => entry.type === "requires")!.disputed).toBe(11);
+  });
   it("uses no example the models disagree on", () => {
     const assessments = new Map(readRelease(releaseVersion).modelAssessments.map((entry) => [entry.relationId, entry]));
     for (const [key, { id }] of Object.entries(stats.examples)) expect(modelsDisagree(assessments.get(id)!), key).toBe(false);
@@ -55,6 +58,10 @@ describe("relations article", () => {
       expect(html, type).toContain(`href="${relationTypeHash(type).replace("&", "&amp;")}"`);
       expect(EXAMPLES.some(([, example]) => example === type), type).toBe(count > 0);
     }
+  });
+  it("says that a requirement is needed but not always enough, and where its exceptions stand", () => {
+    const section = textOf(html.slice(html.indexOf('id="art-requires"'), html.indexOf('id="art-triggers"')));
+    for (const part of ["Es reicht aber nicht immer allein", "braucht es alle", "„Ausnahmen und Sonderregeln“"]) expect(section).toContain(part);
   });
   it("tells the story with one sentence per relation", () => {
     expect(STORY_TEXTS).toHaveLength(STORY.length);

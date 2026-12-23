@@ -26,6 +26,26 @@ describe("explorer", () => {
     for (const part of ["(keine Fachprüfung)", "noch keine Stimmen von Fachleuten", "noch kein Formular"]) expect(link).toContain(part);
     expect(link).not.toContain("Diese Verbindung einschätzen");
   });
+  it("shows where a later round did not fully support a relation", () => {
+    const doubted = graph.relations.filter((r) => r.modelAssessment.later);
+    expect(doubted).toHaveLength(10);
+    for (const { id, modelAssessment: { later } } of doubted) expect(at(`#relation=${encodeURIComponent(id)}`)).toContain(`Runde 11: ${later!.agree} von 2 Prüfern für diese Verbindung`);
+    expect(at(`#relation=${encodeURIComponent(graph.relations.find((r) => !r.modelAssessment.later)!.id)}`)).not.toContain("Prüfern für diese Verbindung");
+  });
+  it("separates exceptions from support on every relation that has them", () => {
+    const limited = graph.relations.filter((r) => r.evidence?.some((e) => e.kind === "authored" && /^[^„]+: „/.test(e.note ?? "")));
+    expect(limited).toHaveLength(21);
+    for (const { id, evidence } of limited) {
+      const text = at(`#relation=${encodeURIComponent(id)}`);
+      const [support, limits] = [text.slice(0, text.indexOf("Ausnahmen und Sonderregeln")), text.slice(text.indexOf("Ausnahmen und Sonderregeln"))];
+      expect(text, id).toContain("Ausnahmen und Sonderregeln");
+      for (const e of evidence!.filter((x) => /^[^„]+: „/.test(x.note ?? ""))) {
+        const note = e.note!.replace(/\s+/g, " ");
+        expect(limits, id).toContain(note);
+        expect(support, id).not.toContain(note);
+      }
+    }
+  });
   it("opens a concept and a norm from their links", () => {
     expect(at(`#concept=${encodeURIComponent(graph.concepts[0]!.id)}`)).toContain("direkte Verbindungen");
     expect(at(`#norm=${encodeURIComponent(graph.norms.find((n) => n.url)!.paragraph)}`)).toContain("Amtlicher Text");

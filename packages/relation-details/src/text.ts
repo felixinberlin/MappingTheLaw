@@ -28,6 +28,8 @@ const GERMAN = {
   authored: "Vom Projekt zusammengestellte Belege",
   statusSeparate: "(Fachstatus separat)",
   cited: "Von Modellen für diese Verbindung genannt",
+  limiting: "Ausnahmen und Sonderregeln",
+  limitingNoSupport: "(belegen die Verbindung nicht)",
   noCitation: "Für diese Verbindung ist keine Fundstelle genannt; siehe die Normen zu den Begriffen.",
   seeInGraph: "Im Graph ansehen",
 } as const;

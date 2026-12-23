@@ -59,13 +59,17 @@ export const TYPE_TEXTS: Record<KnownPredicate, TypeText> = {
     picture: pick("Wie das Register eines Buches: links das Stichwort, rechts die Seite.", "Like the index of a book: the keyword on the left, the page on the right."),
   },
   requires: {
-    question: pick("Was muss vorher da sein?", "What has to be there first?"),
+    question: pick("Was ist nötig?", "What is needed?"),
     why: [
       pick("Viele Schritte im Sozialrecht bauen aufeinander auf. Diese Verbindung zeigt, was man zuerst nachsehen sollte: Gab es überhaupt eine Aufforderung? Lag schon ein Bescheid vor?",
         "Many steps in social law build on one another. This relation shows what to look up first: was there a request at all? Was there already a decision?"),
-      pick("Was im Einzelfall geschieht, wenn die Voraussetzung fehlt, sagt sie nicht.", "It does not say what happens in an individual case when the requirement is missing."),
+      pick("Ohne das eine gibt es das andere nicht. Es reicht aber nicht immer allein. Hat ein Begriff mehrere Voraussetzungen, braucht es alle. Genügt eine von mehreren, steht das nicht als „setzt voraus“ im Graphen.",
+        "Without the one there is no other. But it is not always enough on its own. If a term has several requirements, all of them are needed. If one of several is enough, the graph does not record it as “requires”."),
+      pick("Manche Regeln haben Ausnahmen. Im Explorer stehen sie mit eigenem Zitat unter „Ausnahmen und Sonderregeln“. Sie zeigen, wann die Voraussetzung entfällt oder anders gilt.",
+        "Some rules have exceptions. The explorer lists them with their own quotation under “Exceptions and special rules”. They show when the requirement falls away or applies differently."),
+      pick("Was im Einzelfall geschieht, wenn die Voraussetzung fehlt, sagt die Verbindung nicht.", "The relation does not say what happens in an individual case when the requirement is missing."),
     ],
-    picture: pick("Wie beim Pfannkuchen: Ohne Teig kommt nichts in die Pfanne.", "Like a pancake: without batter, nothing goes into the pan."),
+    picture: pick("Wie beim Pfannkuchen: Ohne Teig gibt es keinen, aber Teig allein ist noch kein Pfannkuchen.", "Like a pancake: without batter there is none, but batter alone is not yet a pancake."),
   },
   triggers: {
     question: pick("Was kann danach kommen?", "What can come next?"),
