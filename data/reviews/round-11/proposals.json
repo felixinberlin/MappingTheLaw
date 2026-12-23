@@ -1,0 +1,412 @@
+{
+ "note": "Vorgeschlagene requires-Verbindungen für Teil B. Übernommen sind nur Kennungen, Zeitraum und Fundstelle; das Zitat ist Gesetzestext und wird beim Bau der Fälle geprüft. Die Reihenfolge folgt einer Prüfsumme.",
+ "source": {
+  "repository": "graph-studio (AI Studio, experimentell)",
+  "commit": "5e45c8f",
+  "file": "data/reviewed-new-requires.json",
+  "date": "2026-12-23",
+  "release": "0.6.0"
+ },
+ "proposals": [
+  {
+   "s": "concept:CONCEPT_WEITERBILDUNGSGELD_2023",
+   "o": "concept:CONCEPT_WEITERBILDUNG_87A_ABS1",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 87a Abs. 2 Satz 1 SGB III",
+   "quote": "Arbeitslose Arbeitnehmerinnen und Arbeitnehmer erhalten bei Teilnahme an einer Weiterbildung nach Absatz 1 zusätzlich einen monatlichen Zuschuss in Höhe von 150 Euro (Weiterbildungsgeld)."
+  },
+  {
+   "s": "concept:PRECLUSION_EVIDENCE_SGB2_41A",
+   "o": "concept:REQUEST_INFORMATION_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 41a Abs. 3 Satz 2 SGB II",
+   "quote": "die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+   "o": "concept:CONCEPT_SGB2_ANTRAG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2016-08-01"
+   },
+   "citation": "§ 37 Abs. 1 Satz 1 SGB II",
+   "quote": "Leistungen nach diesem Buch werden auf Antrag erbracht."
+  },
+  {
+   "s": "concept:SONDERREGELUNG_330_SGB_III",
+   "o": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 330 Abs. 2 SGB III",
+   "quote": "Liegen die in § 45 Abs. 2 Satz 3 des Zehnten Buches genannten Voraussetzungen für die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes vor, ist dieser auch mit Wirkung für die Vergangenheit zurückzunehmen."
+  },
+  {
+   "s": "concept:DEC_SANCTION_BREACH_SGBII_31",
+   "o": "concept:PFLICHTVERLETZUNG_SGB2",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 31a Abs. 1 Satz 1 SGB II",
+   "quote": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs."
+  },
+  {
+   "s": "concept:CONCEPT_FREIBETRAEGE_VOM_ERWERBSEINKOMMEN",
+   "o": "concept:CONCEPT_ERWERBSEINKOMMEN",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 11b Abs. 3 SGB II",
+   "quote": "Bei erwerbsfähigen Leistungsberechtigten, die erwerbstätig sind, ist von dem monatlichen Einkommen aus Erwerbstätigkeit ein weiterer Betrag abzusetzen."
+  },
+  {
+   "s": "concept:BEWG_001",
+   "o": "concept:HILFEBEDUERFTIGKEIT",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 19 SGB II",
+   "quote": "Die Leistungen zur Sicherung des Lebensunterhalts werden in Höhe der Bedarfe nach den Absätzen 1 und 2 erbracht, soweit diese nicht durch das zu berücksichtigende Einkommen und Vermögen gedeckt sind."
+  },
+  {
+   "s": "concept:CONCEPT_BETRIEBSKOSTEN_GUTHABEN",
+   "o": "concept:KDU_001",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2021-01-01"
+   },
+   "citation": "§ 22 Abs. 3 SGB II",
+   "quote": "Rückzahlungen und Guthaben, die dem Bedarf für Unterkunft und Heizung zuzuordnen sind, mindern die Aufwendungen für Unterkunft und Heizung nach dem Monat der Rückzahlung oder der Gutschrift"
+  },
+  {
+   "s": "concept:PRECLUSION_EVIDENCE_SGB2_41A",
+   "o": "concept:WARNING_PRECLUSION_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 41a Abs. 3 Satz 3–5 SGB II",
+   "quote": "Kommen die leistungsberechtigte Person oder die mit ihr in Bedarfsgemeinschaft lebenden Personen ihrer Nachweis- oder Auskunftspflicht bis zur abschließenden Entscheidung nicht, nicht vollständig oder trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach"
+  },
+  {
+   "s": "concept:DEC_SANCTION_BREACH_SGBII_31",
+   "o": "concept:ANHOERUNG_MINDERUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 24 Abs. 1 SGB X",
+   "quote": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern."
+  },
+  {
+   "s": "concept:CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN",
+   "o": "concept:CONCEPT_EINKOMMEN",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 11b Abs. 1 SGB II",
+   "quote": "Vom Einkommen abzusetzen sind"
+  },
+  {
+   "s": "concept:BEWG_001",
+   "o": "concept:CONCEPT_SGB2_ANTRAG",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 37 Abs. 1 Satz 1 SGB II",
+   "quote": "Leistungen nach diesem Buch werden auf Antrag erbracht."
+  },
+  {
+   "s": "concept:VERTRAUENSSCHUTZ_ABWAEGUNG",
+   "o": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 45 SGB X",
+   "quote": "Ein rechtswidriger begünstigender Verwaltungsakt darf nicht zurückgenommen werden, soweit der Begünstigte auf den Bestand des Verwaltungsaktes vertraut hat und sein Vertrauen unter Abwägung mit dem öffentlichen Interesse an einer Rücknahme schutzwürdig ist."
+  },
+  {
+   "s": "concept:CONCEPT_EKS_VORLAEUFIGE_ANGABEN",
+   "o": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 3 Abs. 1 Satz 2 GrusiGV",
+   "quote": "Betriebseinnahmen sind alle aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft erzielten Einnahmen"
+  },
+  {
+   "s": "concept:KLAGE_SGB2",
+   "o": "concept:DEC_OBJECTION_RES_SGG_85",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2012-11-01"
+   },
+   "citation": "§ 78 SGG",
+   "quote": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen."
+  },
+  {
+   "s": "concept:REQUEST_INFORMATION_SGB2_41A",
+   "o": "concept:DECISION_TEMPORARY_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 41a Abs. 3 Satz 2 SGB II",
+   "quote": "die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen"
+  },
+  {
+   "s": "concept:KDU_UEBERPRUEFUNGSANTRAG",
+   "o": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 44 Abs. 1 SGB X",
+   "quote": "Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist"
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_EIGENBEMUEHUNGEN__ROW_119",
+   "o": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 31 Abs. 1 Satz 1 SGB II",
+   "quote": "die von der Agentur für Arbeit geforderten Eigenbemühungen nicht nachweisen"
+  },
+  {
+   "s": "concept:AUSSCHLUSSFRIST_MINDERUNG__ROW_136",
+   "o": "concept:PFLICHTVERLETZUNG_SGB2",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 31b Abs. 1 Satz 3 SGB II",
+   "quote": "Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig."
+  },
+  {
+   "s": "concept:CONCEPT_WEITERBILDUNGSKOSTEN_COVERAGE",
+   "o": "concept:CONCEPT_WEITERBILDUNG_NOTWENDIGKEIT",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 81 Abs. 1 Satz 1 SGB III",
+   "quote": "die Weiterbildung notwendig ist, um sie bei Arbeitslosigkeit beruflich einzugliedern"
+  },
+  {
+   "s": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+   "o": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 50 Abs. 1 SGB X",
+   "quote": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten."
+  },
+  {
+   "s": "concept:MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+   "o": "concept:MELDEVERSAEMNIS_WIEDERHOLT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+   "quote": "einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent"
+  },
+  {
+   "s": "concept:RUECKNAHMEFRIST_DAUERWIRKUNG",
+   "o": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 45 Abs. 3 Satz 1 SGB X",
+   "quote": "Ein rechtswidriger begünstigender Verwaltungsakt mit Dauerwirkung kann nach Absatz 2 nur bis zum Ablauf von zwei Jahren nach seiner Bekanntgabe zurückgenommen werden."
+  },
+  {
+   "s": "concept:MELDEVERSAEMNIS_WIEDERHOLT",
+   "o": "concept:MELDEVERSAEMNIS_ERSTES",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+   "quote": "einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach"
+  },
+  {
+   "s": "concept:ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT",
+   "o": "concept:CONCEPT_PRIORITY_CHECK",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2024-02-01"
+   },
+   "citation": "§ 39 Abs. 3 AufenthG",
+   "quote": "soweit diese Prüfung durch die Beschäftigungsverordnung oder Gesetz vorgesehen ist"
+  },
+  {
+   "s": "concept:LEISTUNGSMINDERUNG_30_PROZENT",
+   "o": "concept:PFLICHTVERLETZUNG_SGB2",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 31a Abs. 1 Satz 1 SGB II",
+   "quote": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_KD_COST_REDUCTION",
+   "o": "concept:CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 22 Abs. 1 SGB II",
+   "quote": "Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_MEHRBEDARF_HAERTEFALL",
+   "o": "concept:HILFEBEDUERFTIGKEIT",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 21 Abs. 6 SGB II",
+   "quote": "Bei Leistungsberechtigten wird ein Mehrbedarf anerkannt, soweit im Einzelfall ein unabweisbarer, besonderer Bedarf besteht"
+  },
+  {
+   "s": "concept:CONCEPT_BETRIEBSAUSGABEN_EKS",
+   "o": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 3 Abs. 2 Satz 1 GrusiGV",
+   "quote": "Zur Berechnung des Einkommens sind von den Betriebseinnahmen die im Bewilligungszeitraum tatsächlich geleisteten notwendigen Ausgaben"
+  },
+  {
+   "s": "concept:ERMESSENSENTSCHEIDUNG_RUECKNAHME",
+   "o": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 45 Abs. 1 Satz 1 SGB X",
+   "quote": "Soweit ein Verwaltungsakt, der ein Recht oder einen rechtlich erheblichen Vorteil begründet oder bestätigt hat (begünstigender Verwaltungsakt), rechtswidrig ist, darf er, auch nachdem er unanfechtbar geworden ist, nur unter den Einschränkungen der Absätze 2 bis 4 ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden."
+  },
+  {
+   "s": "concept:housing.kdu.mischeigentum_kredit__ROW_275",
+   "o": "concept:KDU_001",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   },
+   "citation": "§ 22 Abs. 8 SGB II",
+   "quote": "Sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird, können auch Schulden übernommen werden"
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_SPERRZEIT_SGB_III",
+   "o": "concept:SPERRZEIT_SGB3_FESTGESTELLT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2017-01-01"
+   },
+   "citation": "§ 31 Abs. 2 Nr. 3 SGB II",
+   "quote": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs nach den Vorschriften des Dritten Buches festgestellt hat"
+  },
+  {
+   "s": "concept:MEHRB_001",
+   "o": "concept:HILFEBEDUERFTIGKEIT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   },
+   "citation": "§ 19 SGB II",
+   "quote": "Die Leistungen umfassen den Regelbedarf, Mehrbedarfe und den Bedarf für Unterkunft und Heizung."
+  },
+  {
+   "s": "concept:MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+   "o": "concept:ANHOERUNG_MELDEVERSAEUMNIS",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 24 Abs. 1 SGB X",
+   "quote": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern."
+  },
+  {
+   "s": "concept:MELDEVERSAEMNIS_WIEDERHOLT",
+   "o": "concept:MELDEAUFFORDERUNG__ROW_210",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+   "quote": "einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_KD_COST_REDUCTION",
+   "o": "concept:KDU_001",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 22 Abs. 1 SGB II",
+   "quote": "Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen"
+  },
+  {
+   "s": "concept:MELDEVERSAEMNIS",
+   "o": "concept:RECHTSFOLGENBELEHRUNG_MELDEVERSAEUMNIS",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+   "quote": "trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers"
+  },
+  {
+   "s": "concept:CONCEPT_EKS_ABSCHLIESSENDE_ANGABEN",
+   "o": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 3 Abs. 1 Satz 2 GrusiGV",
+   "quote": "Betriebseinnahmen sind alle aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft erzielten Einnahmen"
+  },
+  {
+   "s": "concept:UNTAETIGKEITSKLAGE",
+   "o": "concept:CONCEPT_SGB2_ANTRAG",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 88 Abs. 1 SGG",
+   "quote": "so ist die Klage nicht vor Ablauf von sechs Monaten seit dem Antrag auf Vornahme des Verwaltungsakts zulässig"
+  },
+  {
+   "s": "concept:LEISTUNGSENTZUG_ARBEITSVERWEIGERUNG",
+   "o": "concept:PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120",
+   "applicability": {
+    "mode": "bounded",
+    "from": "2024-03-28",
+    "until": "2026-03-27"
+   },
+   "citation": "§ 31a Abs. 7 Satz 1 SGB II",
+   "quote": "Abweichend von Absatz 4 Satz 1 entfällt der Leistungsanspruch in Höhe des Regelbedarfes, wenn erwerbsfähige Leistungsberechtigte eine zumutbare Arbeit nicht aufnehmen."
+  },
+  {
+   "s": "concept:KLAGE_SGB2",
+   "o": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2012-11-01"
+   },
+   "citation": "§ 78 SGG",
+   "quote": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen."
+  }
+ ]
+}

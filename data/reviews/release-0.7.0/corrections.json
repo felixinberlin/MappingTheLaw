@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "note": "Korrekturen vor der Veröffentlichung. codex-gpt-6 (OpenAI) hat den fertigen Entwurf gelesen und die Fehler benannt, claude-opus-5-6 (Anthropic) hat die übernommenen Punkte am Gesetzestext geprüft und eingetragen. codex-gpt-6 hatte in Runde 11 selbst mitgestimmt. Das ist Datenpflege, keine Abstimmung und keine fachliche Freigabe. Die Stimmen der Runde bleiben unverändert.",
+  "review": { "reviewer": "codex-gpt-6", "provider": "openai", "commit": "37731de", "verdict": "ready after fixes" },
+  "checkedBy": { "reviewer": "claude-opus-5-6", "provider": "anthropic" },
+  "approvedBy": "Félix Martínez",
+  "withheld": [
+    { "case": "R11-B16", "reason": "§ 41a Abs. 7 SGB II erlaubt vorläufige Entscheidungen auch wegen offener Rechtsfragen und übernimmt das Nachweisverfahren. Die Definition des zweiten Begriffs nennt nur Absatz 1. Die Verbindung wartet auf die Definition." },
+    { "case": "R11-B19", "reason": "§ 32 Abs. 2 Satz 1 SGB II überträgt die Frist auf Meldeversäumnisse. Das ist ein gleichwertiger zweiter Weg ohne Pflichtverletzung und keine Ausnahme; nach Regel 1 der Runde entsteht dann keine Verbindung." },
+    { "case": "R11-B28", "reason": "Der Mehrbedarf geht in die Rechnung ein, aus der sich die Hilfebedürftigkeit erst ergibt (§ 19 Abs. 3 SGB II). Er kann sie deshalb nicht voraussetzen." },
+    { "case": "R11-B32", "reason": "Die Definitionen beider Begriffe wirken vertauscht. Nach ihrem Wortlaut zeigt die Verbindung in die falsche Richtung. Ein Tausch der Texte bräche die Einordnung unter Pflichtverletzung." },
+    { "case": "R11-B33", "reason": "Wie R11-B28. Die Verbindung kann nur für die ausgezahlte Leistung gelten, der Begriff trennt sie nicht vom Bedarf." }
+  ],
+  "exceptions": [
+    { "fundstelle": "§ 22 Abs. 5 Satz 3 SGB II", "role": "Ausnahme", "quote": "Unter den Voraussetzungen des Satzes 2 kann vom Erfordernis der Zusicherung abgesehen werden, wenn es der oder dem Betroffenen aus wichtigem Grund nicht zumutbar war, die Zusicherung einzuholen." },
+    { "fundstelle": "§ 24 Abs. 2 SGB X", "role": "Ausnahme", "quote": "Von der Anhörung kann abgesehen werden, wenn" },
+    { "fundstelle": "§ 24 Abs. 3 Satz 3 SGB II", "role": "Ausnahme", "quote": "wenn Leistungsberechtigte keine Leistungen zur Sicherung des Lebensunterhalts einschließlich der angemessenen Kosten für Unterkunft und Heizung benötigen, den Bedarf nach Satz 1 jedoch aus eigenen Kräften und Mitteln nicht voll decken können", "comment": "Es fehlt nur der Bedarf für laufende Leistungen. Den einmaligen Bedarf muss die Person weiter nicht selbst decken können." },
+    { "fundstelle": "§ 43 Abs. 5 SGB VI", "role": "Ausnahme", "quote": "Eine Pflichtbeitragszeit von drei Jahren für eine versicherte Beschäftigung oder Tätigkeit ist nicht erforderlich, wenn die Erwerbsminderung aufgrund eines Tatbestandes eingetreten ist, durch den die allgemeine Wartezeit vorzeitig erfüllt ist." },
+    { "fundstelle": "§ 43 Abs. 6 SGB VI", "role": "Ausnahme", "quote": "haben Anspruch auf Rente wegen voller Erwerbsminderung, wenn sie die Wartezeit von 20 Jahren erfüllt haben" },
+    { "fundstelle": "§ 48 Abs. 4 Satz 1 SGB X", "role": "Entsprechende Anwendung", "quote": "§ 44 Abs. 3 und 4, § 45 Abs. 3 Satz 3 bis 5 und Abs. 4 Satz 2 gelten entsprechend.", "comment": "Die Zweijahresfrist aus § 45 Abs. 3 Satz 1 ist nicht genannt." },
+    { "fundstelle": "§ 50 Abs. 2 Satz 2 SGB X", "role": "Entsprechende Anwendung", "quote": "§§ 45 und 48 gelten entsprechend.", "comment": "Betrifft Leistungen, die ohne Verwaltungsakt zu Unrecht erbracht wurden, nicht die Rücknahme eines Verwaltungsaktes." },
+    { "fundstelle": "§ 66 Abs. 1 Satz 2 SGB I", "role": "Ausnahme", "quote": "Dies gilt entsprechend, wenn der Antragsteller oder Leistungsberechtigte in anderer Weise absichtlich die Aufklärung des Sachverhalts erheblich erschwert." },
+    { "fundstelle": "§ 78 Abs. 1 Satz 2 SGG", "role": "Ausnahme", "quote": "Eines Vorverfahrens bedarf es nicht, wenn", "comment": "Betrifft Klagen ohne Vorverfahren." }
+  ],
+  "evidence": [
+    { "cases": ["R11-B22"], "reason": "Das eigene Zitat nennt kein Meldeversäumnis.", "add": [
+      { "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II", "quote": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld" },
+      { "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II", "quote": "§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend.", "comment": "Dieser Satz überträgt § 31b Abs. 1 auf Meldeversäumnisse." }
+    ] },
+    { "cases": ["R11-A52"], "reason": "Das Zitat aus § 31b SGB II gilt nur über § 32 Abs. 2 SGB II für Meldeversäumnisse.", "add": [
+      { "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II", "quote": "§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend.", "comment": "Heutige Fassung. Die bis 30. Juni 2026 geltende Fassung ist nicht geprüft." }
+    ] },
+    { "cases": ["R11-A51", "R11-A52"], "reason": "Der Zeitraum meint den Tag des Versäumnisses. Der Bescheid kann später ergehen.", "comments": [
+      { "fundstelle": "§ 65a Abs. 2 Satz 1 SGB II", "comment": "Der Zeitraum dieser Verbindung meint den Tag des Meldeversäumnisses, nicht den Tag des Bescheids." }
+    ] },
+    { "cases": ["R11-A77"], "reason": "Die Verbindung endet 2022, die Zitate stammen aus der heutigen Fassung.", "comments": [
+      { "fundstelle": "§ 19 Abs. 1 Satz 2 SGB II", "comment": "Heutige Fassung zum Vergleich. Die von 2005 bis 2022 geltende Fassung ist nicht geprüft." },
+      { "fundstelle": "§ 71 Abs. 2 Satz 4 SGB II", "comment": "Sonderregel zur Zahlung. Sie belegt die allgemeine Voraussetzung nicht." }
+    ] },
+    { "cases": ["R11-B31"], "reason": "Die Verbindung beginnt 2023, das Wort „Grundsicherungsgeld“ ist jünger.", "replace": ["§ 22 Abs. 8 Satz 1 SGB II"], "add": [
+      { "fundstelle": "§ 22 Abs. 8 Satz 1 SGB II", "quote": "für den Bedarf für Unterkunft und Heizung erbracht wird, können auch Schulden übernommen werden", "comment": "Voraussetzung ist, dass die Leistung für Unterkunft und Heizung tatsächlich erbracht wird. Heutige Fassung; das Beginndatum ist damit nicht belegt." }
+    ] },
+    { "cases": ["R11-B29"], "reason": "Das Zitat nannte die selbständige Arbeit nicht.", "add": [
+      { "fundstelle": "§ 3 Abs. 1 Satz 1 GrusiGV", "quote": "Bei der Berechnung des Einkommens aus selbständiger Arbeit, Gewerbebetrieb oder Land- und Forstwirtschaft ist von den Betriebseinnahmen auszugehen." }
+    ] },
+    { "cases": ["R11-B15"], "reason": "§ 95 SGG beginnt mit einer Bedingung; § 85 SGG nennt den Widerspruchsbescheid selbst.", "add": [
+      { "fundstelle": "§ 85 Abs. 2 Satz 1 SGG", "quote": "Wird dem Widerspruch nicht abgeholfen, so erläßt den Widerspruchsbescheid" }
+    ], "comments": [
+      { "fundstelle": "§ 95 SGG", "comment": "Gemeint sind nur Klagen nach einem abgeschlossenen Widerspruchsverfahren." }
+    ] },
+    { "cases": ["R11-B23"], "reason": "Das Zitat brach vor der Frist ab.", "replace": ["§ 45 Abs. 3 Satz 1 SGB X"], "add": [
+      { "fundstelle": "§ 45 Abs. 3 Satz 1 SGB X", "quote": "Ein rechtswidriger begünstigender Verwaltungsakt mit Dauerwirkung kann nach Absatz 2 nur bis zum Ablauf von zwei Jahren nach seiner Bekanntgabe zurückgenommen werden." }
+    ] },
+    { "cases": ["R11-A58", "R11-A59", "R11-A60"], "reason": "Der Zeitraum von fünf Jahren ist nicht starr. Diese Stellen kommen aus der Prüfung, nicht aus der Abstimmung.", "add": [
+      { "fundstelle": "§ 43 Abs. 4 SGB VI", "role": "Verlängerung", "quote": "Der Zeitraum von fünf Jahren vor Eintritt der Erwerbsminderung verlängert sich um folgende Zeiten" },
+      { "fundstelle": "§ 241 Abs. 1 SGB VI", "role": "Verlängerung", "quote": "verlängert sich auch um Ersatzzeiten" },
+      { "fundstelle": "§ 241 Abs. 2 Satz 1 SGB VI", "role": "Ausnahme", "quote": "sind für Versicherte nicht erforderlich, die vor dem 1. Januar 1984 die allgemeine Wartezeit erfüllt haben, wenn", "comment": "Nicht abgestimmt." }
+    ] },
+    { "cases": ["R11-A82"], "reason": "Die Verbindung klingt, als wären die Kosten angemessen.", "comments": [
+      { "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II", "comment": "Vorausgesetzt ist die Prüfung der Angemessenheit, nicht ein angemessener Betrag: Die Kosten liegen über der abstrakten Grenze." }
+    ] },
+    { "cases": ["R11-B27"], "reason": "Wie R11-A82, hier mit der Grenze des Einzelfalls.", "comments": [
+      { "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II", "comment": "Vorausgesetzt ist die Prüfung der Angemessenheit, nicht ein angemessener Betrag: Die Kosten liegen über der Grenze des Einzelfalls." }
+    ] }
+  ],
+  "supersededChecks": [
+    { "case": "R11-A82", "note": "Überholt: § 22 Abs. 1a Satz 2 SGB II nennt die Mitteilung ausdrücklich (Quellenstand 2026-12-02)." }
+  ],
+  "open": [
+    { "cases": ["R11-B05", "R11-B26"], "note": "Die Definition von „Pflichtverletzung“ verlangt immer Belehrung oder Kenntnis. § 31 Abs. 2 Nr. 1, 3 und 4 SGB II tun das nicht, und § 31a Abs. 5 SGB II bezieht nicht erwerbsfähige Personen ein. Eine neue Definition braucht eine eigene Zustimmung." },
+    { "cases": ["R11-B16", "R11-B32", "R11-B33", "R11-B28", "R11-B19"], "note": "Zurückgestellte Verbindungen. Erst die Definitionen klären, dann neu vorlegen." },
+    { "cases": ["R11-A31", "R11-A32", "R11-A34", "R11-A37", "R11-A59", "R11-A60", "R11-A69", "R11-A73", "R11-A81"], "note": "Aus 0.6.0 übernommen: Die Verbindung hat keinen Zeitraum, mindestens ein Begriff aber ein Beginndatum. Eine Änderung braucht eine eigene Bewertung." },
+    { "cases": ["R11-B07"], "note": "§ 26 Abs. 2 und 4 SGB II geben Zuschüsse, um Hilfebedürftigkeit zu vermeiden. Zu klären ist, ob „Bewilligungsbescheid“ sie umfasst." },
+    { "cases": ["R11-A03", "R11-A86"], "note": "Beide gezählten Prüfer lehnen die Verbindung ab, nennen aber verschiedene Ergebnisse. Bei R11-A86 kommt § 81 Abs. 2 SGB III als möglicher zweiter Weg dazu." },
+    { "cases": ["R11-B15"], "note": "Die Definition der Klage nennt nur die Monatsfrist. § 87 Abs. 1 SGG kennt drei Monate bei Bekanntgabe im Ausland und ein Jahr bei öffentlicher Bekanntgabe." }
+  ]
+}

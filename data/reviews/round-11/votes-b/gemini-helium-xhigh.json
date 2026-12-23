@@ -1,0 +1,488 @@
+{
+  "reviewer": "gemini-helium-xhigh",
+  "provider": "google",
+  "date": "2026-12-23",
+  "part": "b",
+  "casesSha256": "bef5a0c5a8d8759d14d51cf2fabec332e7cb3fa67d7d6fc57bf181e647788fb9",
+  "answers": [
+    {
+      "case": "R11-B01",
+      "decision": "keep",
+      "reason": "Gleichwertiger zweiter Weg ohne das Objekt: § 87a Abs. 3 SGB III gewährt das Weiterbildungsgeld (ausdrücklich in der Begriffsdefinition enthalten) auch bei einer nach § 82 SGB III geförderten Weiterbildung, während der Zielbegriff nur Förderungen nach § 81 SGB III erfasst (§ 87a Abs. 1). Die vorhandene triggers-Kante reicht.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B02",
+      "decision": "keep",
+      "reason": "Der zitierte § 41a Abs. 3 Satz 2 SGB II betrifft nur die Nachweispflicht für geforderte Tatsachen, nicht den Ausschluss nach Satz 5. Satz 5 knüpft die Präklusion zeitlich an den Abschluss des Verwaltungsverfahrens (spätestens Tag nach Bekanntgabe des Widerspruchsbescheides), ohne im Wortlaut eine vorherige Aufforderung mit Fristsetzung und Rechtsfolgenbelehrung vorauszusetzen; zudem trennt Satz 3 „nicht, nicht vollständig“ mit „oder“ von der fristgebundenen Belehrungsalternative.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B03",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2016-08-01"
+      },
+      "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+      "fragment": "Leistungen nach diesem Buch werden auf Antrag erbracht.",
+      "reason": "Auch die vorläufige Bewilligung nach § 41a SGB II ist eine Leistungsgewährung nach dem SGB II und setzt nach § 37 Abs. 1 Satz 1 SGB II einen Antrag voraus (§ 41a Abs. 7 Satz 1 spricht zudem von der Entscheidung über den Antrag); einen zweiten Weg ohne Antrag gibt es nicht.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B04",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "fundstelle": "§ 330 Abs. 2 SGB III",
+      "fragment": "Voraussetzungen für die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes",
+      "reason": "Bezeichnung und einzige Norm des Begriffs betreffen allein § 330 Abs. 2 SGB III (gebundene Rücknahme nach § 45 Abs. 2 Satz 3 SGB X), die ausdrücklich einen rechtswidrigen begünstigenden Verwaltungsakt voraussetzt. Hinweis: Die Begriffsdefinition zieht zusätzlich § 330 Abs. 3 Satz 1 SGB III (§ 48 Abs. 1 Satz 2 SGB X) heran; das sollte bereinigt oder getrennt werden.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R11-B05",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt",
+      "reason": "Der Minderungsbescheid bei Pflichtverletzung setzt zwingend eine Pflichtverletzung nach § 31 SGB II voraus (auch § 31a Abs. 7 SGB II erfasst eine Pflichtverletzung nach § 31 Abs. 1 Satz 1 Nr. 2). Das eigene Zitat aus § 31b Abs. 1 Satz 1 SGB II trägt die requires-Richtung neben der bestehenden triggers-Kante aus § 31a Abs. 1 Satz 1 SGB II (Regel 5).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B06",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "fundstelle": "§ 11b Abs. 3 SGB II",
+      "fragment": "ist von dem monatlichen Einkommen aus Erwerbstätigkeit ein weiterer Betrag abzusetzen",
+      "reason": "Sowohl der Grundfreibetrag (§ 11b Abs. 2 Satz 1 SGB II) als auch der Erwerbstätigenfreibetrag (§ 11b Abs. 3 Satz 1 SGB II) lassen sich ohne Einkommen aus Erwerbstätigkeit nicht bilden (Regel 2). Der Sonderabsetzbetrag nach § 11b Abs. 2b Satz 4 SGB II betrifft Ausbildungsleistungen statt Freibeträgen vom Erwerbseinkommen.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B07",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "fundstelle": "§ 19 Abs. 3 Satz 1 SGB II",
+      "fragment": "soweit diese nicht durch das zu berücksichtigende Einkommen und Vermögen gedeckt sind",
+      "reason": "Ein Bewilligungsbescheid für laufende Leistungen zur Sicherung des Lebensunterhalts setzt nach § 19 Abs. 3 Satz 1 SGB II (i.V.m. § 7 Abs. 1 Satz 1 Nr. 3, § 9 Abs. 1 SGB II) ungedeckte Bedarfe, also Hilfebedürftigkeit, voraus. Für § 24 Abs. 3 Satz 3 SGB II gilt eine Sonderregel ohne laufende Hilfebedürftigkeit (bedarfsspezifische Nichtdeckung bleibt nötig).",
+      "exceptions": [
+        "§ 24 Abs. 3 Satz 3 SGB II"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B08",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2021-01-01"
+      },
+      "fundstelle": "§ 22 Abs. 3 SGB II",
+      "fragment": "die dem Bedarf für Unterkunft und Heizung zuzuordnen sind, mindern die Aufwendungen",
+      "reason": "Der Begriff meint laut Definition die bedarfsmindernde Direktanrechnung im Folgemonat nach § 22 Abs. 3 SGB II, nicht bloß die zivilrechtliche Rückzahlung; ohne anerkannte Bedarfe/Aufwendungen für Unterkunft und Heizung greift sie nicht (Rückzahlungen für nicht anerkannte Aufwendungen bleiben außer Betracht). Künftig wäre eine Relation „reduces“ noch genauer.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R11-B09",
+      "decision": "keep",
+      "reason": "§ 41a Abs. 3 Satz 5 SGB II schließt verspätete Nachweise nach Abschluss des Verwaltungsverfahrens (spätestens Tag nach Bekanntgabe des Widerspruchsbescheides) ohne Voraussetzung einer vorherigen Präklusionswarnung aus. Satz 3 erwähnt eine schriftliche Rechtsfolgenbelehrung nur in der dritten „oder“-Alternative für nicht fristgemäße Nachreichung vor der abschließenden Entscheidung und nennt keine Warnung zur Präklusion nach Widerspruchsbescheid; related_to soll bleiben.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B10",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 24 Abs. 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift",
+      "reason": "Der Minderungsbescheid greift in Rechte ein und verlangt nach § 24 Abs. 1 SGB X i.V.m. § 31a Abs. 2 SGB II (und § 42 Satz 2 SGB X) zuvor eine Anhörung. Ausnahmen für besondere Fälle regelt § 24 Abs. 2 SGB X (die Heilung nach § 41 Abs. 1 Nr. 3 SGB X setzt eine nachgeholte Anhörung weiterhin voraus).",
+      "exceptions": [
+        "§ 24 Abs. 2 SGB X"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B11",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "fundstelle": "§ 11b Abs. 1 Satz 1 SGB II",
+      "fragment": "Vom Einkommen abzusetzen sind",
+      "reason": "Absetzungen nach § 11b Abs. 1 Satz 1 SGB II setzen logisch und nach dem Wortlaut Einkommen voraus, von dem sie abgezogen werden (Regel 2). Hinweis: Die Begriffsdefinition von CONCEPT_EINKOMMEN beschreibt das bereits bereinigte Einkommen statt der Bruttoeinnahmen vor Abzug nach § 11b SGB II, und die Definition des Subjekts (R10-D49) ist auf Erwerbstätigkeit verengt.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B12",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "fundstelle": "§ 37 Abs. 1 Satz 1 SGB II",
+      "fragment": "Leistungen nach diesem Buch werden auf Antrag erbracht.",
+      "reason": "Leistungen zur Sicherung des Lebensunterhalts nach dem SGB II werden nach § 37 Abs. 1 Satz 1 SGB II nur auf Antrag erbracht; auch gesonderte Anträge (§ 37 Abs. 1 Satz 2) und Weiterbewilligungsanträge fallen unter den Oberbegriff Antragstellung.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B13",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "fundstelle": "§ 45 Abs. 2 Satz 1 SGB X",
+      "fragment": "Ein rechtswidriger begünstigender Verwaltungsakt darf nicht zurückgenommen werden",
+      "reason": "Der Vertrauensschutz mit Interessenabwägung nach § 45 Abs. 2 Satz 1 SGB X (und ebenso beim Widerruf nach § 47 Abs. 2 Satz 2 SGB X) setzt einen begünstigenden Verwaltungsakt voraus. Für Leistungen ohne Verwaltungsakt gilt § 45 SGB X nur über die Sonderverweisung in § 50 Abs. 2 Satz 2 SGB X entsprechend.",
+      "exceptions": [
+        "§ 50 Abs. 2 Satz 2 SGB X"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B14",
+      "decision": "offen",
+      "reason": "Kein Gesetzestext im Archiv verknüpft „Vorläufige Angaben (Anlage EKS)“ direkt mit selbständiger Tätigkeit: § 3 Abs. 1 Satz 2 GrusiGV definiert lediglich Betriebseinnahmen, und § 41a Abs. 2 Satz 3 SGB II gilt für alle vorläufigen Entscheidungen (auch bei schwankendem Arbeitslohn). Der Vordruck Anlage EKS wird gesetzlich nicht genannt.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R11-B15",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2012-11-01"
+      },
+      "fundstelle": "§ 78 Abs. 1 Satz 1 SGG",
+      "fragment": "Vor Erhebung der Anfechtungsklage sind Rechtmäßigkeit und Zweckmäßigkeit des Verwaltungsakts in einem Vorverfahren nachzuprüfen.",
+      "reason": "Die hier definierte Klage (SGB II) nach nicht oder nur teilweise abgeholfenem Widerspruch setzt nach § 78 Abs. 1 Satz 1 SGG (bzw. Abs. 3) das Vorverfahren mit abschließendem Widerspruchsbescheid (§ 85 Abs. 2 SGG) voraus; die bestehende triggers-Kante stützt sich auf § 87 Abs. 2 Satz 1 und § 85 Abs. 3 Satz 4 SGG (Regel 5). Ausnahmen gelten nach § 78 Abs. 1 Satz 2 SGG sowie bei Untätigkeitsklage nach § 88 Abs. 2 SGG.",
+      "exceptions": [
+        "§ 78 Abs. 1 Satz 2 SGG",
+        "§ 88 Abs. 2 SGG"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B16",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 41a Abs. 3 Satz 2 SGB II",
+      "fragment": "zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen",
+      "reason": "Die Aufforderung nach § 41a Abs. 3 Satz 2 SGB II dient dem Erlass einer abschließenden Entscheidung und knüpft damit nach § 41a Abs. 3 Satz 1 SGB II (und Abs. 7 Satz 2) zwingend an eine vorläufige Entscheidung an. Die bestehende triggers-Kante kann daneben stehen bleiben (Regel 5).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B17",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "fundstelle": "§ 44 Abs. 1 SGB X",
+      "fragment": "dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt",
+      "reason": "Der Überprüfungsantrag nach § 44 SGB X richtet sich zwingend gegen einen bereits erlassenen Verwaltungsakt (§ 44 Abs. 1 und 2 SGB X); ohne Verwaltungsakt gibt es kein Überprüfungsverfahren nach § 44 SGB X.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B18",
+      "decision": "keep",
+      "reason": "§ 31 Abs. 1 Satz 1 Nr. 1 SGB II verlangt lediglich „die von der Agentur für Arbeit geforderten Eigenbemühungen“ und verweist nicht auf einen Verwaltungsakt nach § 15a SGB II (§ 15a Abs. 1 erfasst nur den Fall eines unentschuldigt versäumten Einladungstermins, Abs. 2 und 3 sprechen von Mitwirkungshandlungen). Zudem gilt nach § 65a Abs. 3 SGB II bei Belehrungen vor dem 1. Juli 2026 die frühere Fassung (§ 15 Abs. 5 oder 6 SGB II) fort; related_to soll bleiben.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B19",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "fundstelle": "§ 31b Abs. 1 Satz 3 SGB II",
+      "fragment": "innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung",
+      "reason": "Die sechsmonatige Ausschlussfrist des § 31b Abs. 1 Satz 3 SGB II beginnt ausdrücklich ab dem Zeitpunkt der Pflichtverletzung und existiert ohne diese nicht. Für Meldeversäumnisse gilt die Frist über die Verweisung in § 32 Abs. 2 Satz 1 SGB II entsprechend.",
+      "exceptions": [
+        "§ 32 Abs. 2 Satz 1 SGB II"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B20",
+      "decision": "keep",
+      "reason": "Gleichwertige zweite Wege ohne Notwendigkeitsprüfung nach § 81 Abs. 1 Satz 1 Nr. 1 SGB III: § 81 Abs. 2 SGB III (nachträglicher Berufsabschluss) erklärt in Satz 4 ausdrücklich nur Abs. 1 Satz 1 Nr. 2 und 3 für entsprechend anwendbar, nicht Nr. 1; zudem eröffnet § 82 Abs. 1 SGB III die Weiterbildungskostenübernahme im bestehenden Arbeitsverhältnis ohne Notwendigkeitsprüfung nach § 81 Abs. 1 Nr. 1.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B21",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "fundstelle": "§ 50 Abs. 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.",
+      "reason": "Die Erstattung nach § 50 Abs. 1 SGB X setzt ausdrücklich einen (aufgehobenen) Verwaltungsakt voraus; Erstattungen ohne Verwaltungsakt sind ein eigener Begriff nach § 50 Abs. 2 SGB X.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B22",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent",
+      "reason": "Ab 1. Juli 2026 (§ 65a Abs. 2 SGB II) führt nach § 32 Abs. 1 Satz 1 SGB II nur ein wiederholtes Meldeversäumnis zu einer Minderung (die SGB-III-Sperrzeitfolge aus § 31a Abs. 1 Satz 3 i.V.m. § 31 Abs. 2 Nr. 3 SGB II ist kein Bescheid nach § 32 Abs. 1 wegen wiederholtem Meldeversäumnis). Neben der bestehenden triggers-Kante zulässig (Regel 5).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B23",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "fundstelle": "§ 45 Abs. 3 Satz 1 SGB X",
+      "fragment": "Ein rechtswidriger begünstigender Verwaltungsakt mit Dauerwirkung kann nach Absatz 2 nur",
+      "reason": "Sowohl die Zwei- als auch die Zehnjahresfrist des § 45 Abs. 3 SGB X (Sätze 1 und 3) gelten ausdrücklich nur für rechtswidrige begünstigende Verwaltungsakte mit Dauerwirkung. Die Sätze 3 bis 5 finden über § 48 Abs. 4 Satz 1 SGB X bei wesentlichen Änderungen entsprechend Anwendung.",
+      "exceptions": [
+        "§ 48 Abs. 4 Satz 1 SGB X"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B24",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach",
+      "reason": "Ohne ein vorausgehendes erstes Meldeversäumnis gibt es kein wiederholtes Meldeversäumnis im Sinne von § 32 Abs. 1 Satz 1 SGB II; § 32 Abs. 4 Satz 1 SGB II spricht entsprechend ausdrücklich vom „ersten Meldeversäumnis nach Absatz 1“.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B25",
+      "decision": "keep",
+      "reason": "Die Vorrangprüfung ist nicht allgemein Voraussetzung der BA-Zustimmung: § 39 Abs. 2 Satz 2 AufenthG schreibt für Fachkräfte grundsätzlich die Zustimmung ohne Vorrangprüfung vor, Abs. 3a kennt keine, und selbst § 39 Abs. 3 Nr. 3 AufenthG verlangt sie nur, „soweit diese Prüfung durch die Beschäftigungsverordnung oder Gesetz vorgesehen ist“.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B26",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+      "reason": "Der Begriff ist laut Definition und Normen (§ 31a Abs. 1 Satz 1, § 31b Abs. 1 SGB II) die dreimonatige Rechtsfolge einer Pflichtverletzung nach § 31 SGB II und setzt diese zwingend voraus (die gesonderte einmonatige 30-%-Minderung bei Meldeversäumnis nach § 32 Abs. 1 Satz 1 SGB II ist ein eigener Tatbestand). Neben der bestehenden Anhörungs-Kante gilt Regel 6.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B27",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+      "fragment": "den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen",
+      "reason": "Das Kostensenkungsverfahren nach § 22 Abs. 1 Satz 9 SGB II (und § 22 Abs. 1a Satz 2 SGB II) setzt den hier als Angemessenheitsmaßstab bzw. -prüfung definierten Zielbegriff voraus, da erst das Überschreiten des angemessenen Umfangs das Verfahren auslöst (Hinweis: Das Label ist insoweit missverständlich, da tatsächlich Unangemessenheit vorliegen muss; Ausnahmen zur Senkungsforderung selbst wie Satz 12 greifen erst danach).",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R11-B28",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "fundstelle": "§ 19 Abs. 3 Satz 1 SGB II",
+      "fragment": "soweit diese nicht durch das zu berücksichtigende Einkommen und Vermögen gedeckt sind",
+      "reason": "Auch der Härtefall-Mehrbedarf nach § 21 Abs. 6 SGB II steht nur Leistungsberechtigten zu (§ 7 Abs. 1 Satz 1 Nr. 3, § 9 Abs. 1 SGB II) und wird nach § 19 Abs. 1 Satz 3, Abs. 3 Satz 1 SGB II (bzw. bei Auszubildenden nach § 27 Abs. 2 SGB II) nur bei ungedecktem Bedarf, also Hilfebedürftigkeit, erbracht.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B29",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "atemporal"
+      },
+      "fundstelle": "§ 3 Abs. 2 Satz 1 GrusiGV",
+      "fragment": "von den Betriebseinnahmen die im Bewilligungszeitraum tatsächlich geleisteten notwendigen Ausgaben",
+      "reason": "Betriebsausgaben im Sinne von § 3 Abs. 2 Satz 1 GrusiGV werden ausschließlich von den Betriebseinnahmen nach § 3 Abs. 1 Satz 1 GrusiGV abgezogen und setzen daher eine selbständige Arbeit, einen Gewerbebetrieb oder Land- und Forstwirtschaft voraus (Hinweis: Die Definition des Zielbegriffs sollte Gewerbebetrieb ausdrücklich nennen).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B30",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "fundstelle": "§ 45 Abs. 1 SGB X",
+      "fragment": "Verwaltungsakt, der ein Recht oder einen rechtlich erheblichen Vorteil begründet oder bestätigt hat",
+      "reason": "Der Begriff ist allein § 45 SGB X zugeordnet (Ausnahme § 330 Abs. 2 SGB III), wo die Ermessensentscheidung über die Rücknahme ausdrücklich einen rechtswidrigen begünstigenden Verwaltungsakt voraussetzt. Für die Rücknahme nicht begünstigender Verwaltungsakte für die Vergangenheit besteht nach § 44 Abs. 2 Satz 2 SGB X ein gesonderter Ermessensfall.",
+      "exceptions": [
+        "§ 44 Abs. 2 Satz 2 SGB X"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B31",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-07-01"
+      },
+      "fundstelle": "§ 22 Abs. 8 Satz 1 SGB II",
+      "fragment": "Sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird",
+      "reason": "Die Schuldenübernahme als Darlehen nach § 22 Abs. 8 SGB II (i.V.m. § 42a SGB II) ist nach dem Gesetzeswortlaut nur zulässig, sofern Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung erbracht wird.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B32",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2017-01-01"
+      },
+      "fundstelle": "§ 31 Abs. 2 Nr. 3 SGB II",
+      "fragment": "weil die Agentur für Arbeit das Eintreten einer Sperrzeit oder das Erlöschen des Anspruchs",
+      "reason": "Die diesem Begriff zugeordneten Normen (§ 31 Abs. 2 Nr. 3, § 31a Abs. 1 Satz 1 und 3 SGB II) setzen ausdrücklich eine von der Agentur für Arbeit festgestellte Sperrzeit oder ein festgestelltes Erlöschen nach dem SGB III voraus (§ 31 Abs. 2 Nr. 4 SGB II ist ein eigener Tatbestand). Die ungenaue Definition (R10-D72) ist im allgemeinen Teil vermerkt.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R11-B33",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2005-01-01"
+      },
+      "fundstelle": "§ 19 Abs. 3 Satz 1 SGB II",
+      "fragment": "soweit diese nicht durch das zu berücksichtigende Einkommen und Vermögen gedeckt sind",
+      "reason": "Der vom Vorschlag zitierte § 19 Abs. 1 Satz 3 SGB II nennt Mehrbedarfe nur als Leistungsbestandteil; die Voraussetzung der Hilfebedürftigkeit trägt erst § 19 Abs. 3 Satz 1 SGB II (i.V.m. § 7 Abs. 1 Satz 1 Nr. 3, § 9 Abs. 1 SGB II sowie bei Auszubildenden § 27 Abs. 2 SGB II). Ohne ungedeckten Bedarf gibt es keine Mehrbedarfsleistung.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B34",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 24 Abs. 1 SGB X",
+      "fragment": "Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift",
+      "reason": "Der Minderungsbescheid wegen wiederholtem Meldeversäumnis greift in Rechte ein und setzt nach § 24 Abs. 1 SGB X i.V.m. § 32 Abs. 2 Satz 1, § 31a Abs. 2 SGB II (und § 42 Satz 2 SGB X) zuvor eine Anhörung voraus. Ausnahmen für besondere Fälle nennt § 24 Abs. 2 SGB X.",
+      "exceptions": [
+        "§ 24 Abs. 2 SGB X"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B35",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden",
+      "reason": "Ein wiederholtes Meldeversäumnis setzt nach § 32 Abs. 1 Satz 1 SGB II zwingend eine Melde- oder Untersuchungsaufforderung des zuständigen Trägers voraus (§ 59 SGB II i.V.m. § 309 SGB III). Neben der Voraussetzung des ersten Meldeversäumnisses (R11-B24) sind beide nötig (Regel 6).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B36",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2023-01-01"
+      },
+      "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+      "fragment": "Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft",
+      "reason": "Ein Kostensenkungsverfahren bezieht sich nach § 22 Abs. 1 Satz 9 SGB II (und Abs. 1a Satz 2) zwingend auf bestehende Bedarfe/Aufwendungen für Unterkunft und Heizung; ohne KdU gibt es nichts zu senken. Die bisherige related_to-Verbindung wird sinnvoll durch requires ersetzt (neben R11-B27 nach Regel 6).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B37",
+      "decision": "keep",
+      "reason": "Ausdrückliche Alternative im Wortlaut von § 32 Abs. 1 Satz 1 SGB II: „trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis“. Da Kenntnis über die Rechtsfolgen ein gleichwertiger zweiter Weg ohne Rechtsfolgenbelehrung ist, darf hier kein requires stehen (Regel 1 und Regel 6); related_to bleibt.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B38",
+      "decision": "offen",
+      "reason": "Kein Gesetzestext im Archiv verknüpft „Abschließende Angaben (Anlage EKS)“ direkt mit selbständiger Tätigkeit: § 3 Abs. 1 Satz 2 GrusiGV definiert lediglich Betriebseinnahmen, und § 41a Abs. 3 Satz 2 SGB II gilt für alle vorläufigen Entscheidungen. Der Vordruck Anlage EKS wird gesetzlich nicht genannt.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R11-B39",
+      "decision": "keep",
+      "reason": "Gleichwertiger zweiter Weg ohne Antrag auf Leistungen: § 88 Abs. 2 SGG eröffnet die Untätigkeitsklage auch dann, wenn über einen Widerspruch nicht innerhalb von drei Monaten entschieden wurde (auch gegen Bescheide ohne vorherigen Leistungsantrag). Zudem erfasst § 88 Abs. 1 SGG jeden Antrag auf Vornahme eines Verwaltungsakts, nicht nur den SGB-II-Leistungsantrag.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B40",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "bounded",
+        "from": "2024-03-28",
+        "until": "2026-03-27"
+      },
+      "fundstelle": "§ 31a Abs. 7 Satz 1 SGB II",
+      "fragment": "wenn erwerbsfähige Leistungsberechtigte eine zumutbare Arbeit nicht aufnehmen.",
+      "reason": "Sowohl nach der historischen Fassung vom 28.03.2024 bis 27.03.2026 (§ 86 SGB II) als auch nach der im Gesetzesarchiv enthaltenen Neufassung setzt der Entzug in Höhe des Regelbedarfs zwingend die willentliche Weigerung zur Aufnahme einer zumutbaren Arbeit voraus (erfasst vom weiter gefassten Zielbegriff nach § 31 Abs. 1 Satz 1 Nr. 2 SGB II).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R11-B41",
+      "decision": "keep",
+      "reason": "Redundante Abkürzung, falls R11-B15 übernommen wird: Im Graphen besteht bereits Widerspruchsbescheid requires Widerspruch gegen einen Verwaltungsakt, sodass KLAGE_SGB2 → Widerspruchsbescheid → Widerspruch die Kette trägt. Zudem nennt § 78 Abs. 1 Satz 1 SGG nur das Vorverfahren, nicht den Widerspruch unmittelbar (Regel 4; Ausnahmen stünden in § 78 Abs. 1 Satz 2 SGG).",
+      "exceptions": [],
+      "confidence": "high"
+    }
+  ],
+  "general": "Fast gleiche bzw. überlappende Begriffspaare (hier kein Streichungsgrund, separate Entscheidung nötig): (1) CONCEPT_SGB2_VORLAUFIGE_LEISTUNG / DECISION_TEMPORARY_SGB2_41A (close_match, R11-B03/B16); (2) ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT / CONCEPT_BA_APPROVAL (exact_match, R11-B25); (3) ANHOERUNG_MINDERUNG / CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG (R11-B10); (4) DEC_SANCTION_BREACH_SGBII_31 / decision.sanktion.pflichtverletzung__ROW_269 (R11-B05/B10); (5) KDU_UEBERPRUEFUNGSANTRAG / CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10 (R11-B17); (6) CONCEPT_SGB2_ANTRAG / CONCEPT_SGB2_ANTRAGSTELLUNG_LAUFEND (R11-B03/B12/B39); (7) CONCEPT_SGB2_LEISTUNGSMINDERUNG / LEISTUNGSMINDERUNG_SGB_II (close_match); (8) CONCEPT_KOSTENSENKUNG_AUFFORDERUNG / CONCEPT_SGB2_KD_COST_REDUCTION (part_of-Überlappung, R11-B27/B36); zeitlich getrennt bleiben sollten LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS (bis 30.06.2026) und MINDERUNGSBESCHEID_MELDEVERSAEMNIS (ab 01.07.2026). Zwischen CONCEPT_SGB2_MEHRBEDARF_HAERTEFALL und MEHRB_001 fehlt bislang eine hierarchische Verbindung. Weitere Definitions- und Strukturhinweise: SONDERREGELUNG_330_SGB_III (R11-B04) mischt § 330 Abs. 3 Satz 1 SGB III / § 48 Abs. 1 Satz 2 SGB X in einen allein auf Abs. 2 zielenden Begriff; PFLICHTVERLETZUNG_SPERRZEIT_SGB_III (R11-B32, R10-D72) beschreibt SGB-III-Ruhen statt der SGB-II-Minderung; CONCEPT_ERWERBSEINKOMMEN (R11-B06) nennt nur § 2 Abs. 1 GrusiGV ohne selbständige Tätigkeit; CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT (R11-B29) erwähnt Gewerbebetrieb nicht ausdrücklich; CONCEPT_WERBUNGSKOSTEN_ABSETZUNGEN (R11-B11, R10-D49) und CONCEPT_EINKOMMEN (R11-B11) sind unscharf abgegrenzt; CONCEPT_SGB2_KDU_ANGEMESSENHEIT (R11-B27) ist irreführend benannt (gemeint ist die Angemessenheitsprüfung); WARNING_PRECLUSION_SGB2_41A (R11-B09, R10-D80) geht über den Wortlaut von § 41a Abs. 3 Satz 3–5 SGB II hinaus; housing.kdu.mischeigentum_kredit__ROW_275 (R11-B31) trägt eine irreführende ID. Für R11-B08 wäre künftig ein Relationstyp reduces präziser. Bei R11-B40 liegt im Gesetzesarchiv nur die neuere Fassung von § 31a Abs. 7 SGB II vor, nicht die historische Fassung 28.03.2024–27.03.2026. Dies ist eine Modellprüfung, keine Rechtsberatung und kein Fachvotum."
+}

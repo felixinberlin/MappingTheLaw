@@ -1,0 +1,33 @@
+{
+  "format": "mapping-the-law-release-v1",
+  "release": "0.7.0",
+  "domain": "sgb2-grundsicherung",
+  "knownAt": "2026-12-23",
+  "license": "CC-BY-4.0",
+  "counts": {
+    "concepts": 269,
+    "norms": 335,
+    "relations": 837,
+    "expertVotes": 0
+  },
+  "files": {
+    "CHANGELOG.md": "sha256:4b1299f83a4c4163f6223d8ff2d082f7725c9dc381f5b4a12416b81d15e25a08",
+    "RIGHTS.md": "sha256:d57e7f2402ff63559b50f83b47fb5ff8487c798575241be5bd57325b69c33678",
+    "concepts.json": "sha256:cd9ce817c52b5617ed5988c989ea33b8092fe0a2b16e367298be6e4b0a2d219d",
+    "diff-from-0.6.0.json": "sha256:43cf83f7d674a39ccff90b5930a1f221dd82aa3cdae551b2de90ae12ed4988a7",
+    "eli-markers.json": "sha256:6de0fb022df29b6b72c7d7d79d46b256ca98be05a9342a0c9c8f4909d2500c22",
+    "expert-status.json": "sha256:cdce066f61820d07aa7c1cda74d36224ca790b26b32008d3d42409345af5155e",
+    "expert-votes.json": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "experts.json": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "model-assessments.json": "sha256:0bdbe784aa48c250d298b49259fd999fb173ea67a23d40fcd6785f1e6d186fe1",
+    "norms.json": "sha256:66d2ac62a45150b3700aa081f4bd34d1d32b130171fd86f50d0742c24665521c",
+    "relations.json": "sha256:6e124255f6b311571a80244b1a9531af6d35f892a66d8111b2752eb7ec9ec7c7",
+    "review.json": "sha256:6f1c1c90d4c5ffbbfb31e46fd7b4db16ee75b896816b701384e6fcf80f019734",
+    "sources.json": "sha256:2644a11c28532b5bb3b4ac943195d2d15abf55bb9958eee1e5116201509262da"
+  },
+  "derived": [
+    "expert-status.json"
+  ],
+  "changes": "CHANGELOG.md",
+  "diff": "diff-from-0.6.0.json"
+}

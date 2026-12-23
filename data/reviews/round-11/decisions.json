@@ -1,0 +1,58 @@
+{
+ "round": "pruefrunde-11",
+ "date": "2026-12-23",
+ "note": "Entscheidungen zum Aufbau des Graphen nach der Zählung. Keine Abstimmungsergebnisse und keine fachliche Freigabe. Noch in kein Release übernommen.",
+ "decisions": [
+  {
+   "cases": [
+    "R11-A82"
+   ],
+   "decidedBy": "Félix Martínez",
+   "kind": "data maintenance",
+   "relationId": "rel:sha256:cc29eb053c01285504e2f6015794098c13184a85c0fef64c3b29b9c9140c4b69",
+   "before": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "reason": "Die Verbindung beginnt vor ihrem ersten Begriff, der erst seit dem 2026-07-01 gilt. Alle drei Prüfer nennen dieses Datum; Google wählt aber einen anderen Typ, deshalb ändert die Zählregel nichts."
+  },
+  {
+   "cases": [
+    "R11-A50",
+    "R11-B16",
+    "R11-B22"
+   ],
+   "decidedBy": "Félix Martínez",
+   "kind": "modelling",
+   "reason": "Neben triggers genügt ein eigenes Zitat für requires, auch wenn ein anderer Prüfer das Zitat der Gegenrichtung noch einmal nennt. Alle drei Verbindungen gelten. Beim Übernehmen kommt das eigene Zitat als Beleg an die Verbindung."
+  }
+ ],
+ "followUp": [
+  {
+   "cases": [
+    "R11-A03",
+    "R11-A86"
+   ],
+   "reason": "Google und OpenAI lehnen die Verbindung ab, nennen aber verschiedene Ergebnisse. Sie bleibt vorerst."
+  },
+  {
+   "cases": [
+    "R11-A01",
+    "R11-A20",
+    "R11-A61"
+   ],
+   "reason": "Google sieht nur eine Pflicht im Hintergrund, OpenAI eine Bedingung. Regel 3 sagt noch nicht, wo die Grenze liegt."
+  },
+  {
+   "cases": [
+    "R11-B40"
+   ],
+   "reason": "Die bis 2026-03-27 geltende Fassung fehlt im Gesetzesarchiv."
+  }
+ ],
+ "limits": "Das Gesetzesarchiv enthält nur die geltende Fassung. Beginndaten aus früheren Fassungen, auch bei neuen Verbindungen, sind damit nicht vollständig belegt."
+}

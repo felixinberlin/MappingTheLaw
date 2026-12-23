@@ -1,0 +1,3068 @@
+{
+ "rows": [
+  {
+   "case": "R11-A01",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_AUFWENDUNGSERSETZUNG|related_to|concept:CONCEPT_MITWIRKUNGSPFLICHT"
+    }
+   ]
+  },
+  {
+   "case": "R11-A02",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A03",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_NACHHOLUNG_MITWIRKUNG|related_to|concept:decision.versagung__ROW_270"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ],
+   "followUp": "rejected without a shared result"
+  },
+  {
+   "case": "R11-A04",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A05",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R11-A06",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R11-A07",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A08",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A09",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R11-A10",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A11",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A12",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A13",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A14",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A15",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 66 Abs. 1 Satz 2 SGB I"
+   ]
+  },
+  {
+   "case": "R11-A16",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A17",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A18",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A19",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A20",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:procedure.mitwirkung.request__ROW_263|related_to|concept:CONCEPT_MITWIRKUNGSPFLICHT"
+    }
+   ]
+  },
+  {
+   "case": "R11-A21",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A22",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A23",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A24",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A25",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A26",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A27",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A28",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A29",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A30",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A31",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID|related_to|concept:ANHOERUNG_PARAGRAPH_24"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A32",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A33",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A34",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A35",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A36",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A37",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A38",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A39",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A40",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A41",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A42",
+   "kind": "check_link",
+   "result": "concept:CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN|related_to|concept:CONCEPT_ERMESSEN",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "concept:CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN|related_to|concept:CONCEPT_ERMESSEN"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN|related_to|concept:CONCEPT_ERMESSEN"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN|related_to|concept:CONCEPT_ERMESSEN"
+    }
+   ],
+   "applicability": {
+    "mode": "unspecified"
+   }
+  },
+  {
+   "case": "R11-A43",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A44",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A45",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A46",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A47",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A48",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A49",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A50",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A51",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "applicability": {
+    "mode": "bounded",
+    "from": "2023-01-01",
+    "until": "2026-06-30"
+   },
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A52",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "applicability": {
+    "mode": "bounded",
+    "from": "2023-01-01",
+    "until": "2026-06-30"
+   }
+  },
+  {
+   "case": "R11-A53",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A54",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A55",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A56",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS|requires|concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A57",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A58",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 43 Abs. 5 SGB VI"
+   ]
+  },
+  {
+   "case": "R11-A59",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 43 Abs. 5 SGB VI"
+   ]
+  },
+  {
+   "case": "R11-A60",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 43 Abs. 5 SGB VI",
+    "§ 43 Abs. 6 SGB VI"
+   ]
+  },
+  {
+   "case": "R11-A61",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_LOSS_OF_BENEFIT_CLAIM|related_to|concept:CONCEPT_LOCAL_PRESENCE_REQUIREMENT"
+    }
+   ]
+  },
+  {
+   "case": "R11-A62",
+   "kind": "check_link",
+   "result": "concept:CONCEPT_REQUEST_NON_AVAILABILITY|related_to|concept:CONCEPT_LOCAL_PRESENCE_REQUIREMENT",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "concept:CONCEPT_REQUEST_NON_AVAILABILITY|related_to|concept:CONCEPT_LOCAL_PRESENCE_REQUIREMENT"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_REQUEST_NON_AVAILABILITY|related_to|concept:CONCEPT_LOCAL_PRESENCE_REQUIREMENT"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_REQUEST_NON_AVAILABILITY|related_to|concept:CONCEPT_LOCAL_PRESENCE_REQUIREMENT"
+    }
+   ],
+   "applicability": {
+    "mode": "unspecified"
+   }
+  },
+  {
+   "case": "R11-A63",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A64",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A65",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A66",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A67",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "offen"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_SGB2_IDENTITAETSPRUEFUNG|related_to|concept:CONCEPT_SGB2_ANTRAG"
+    }
+   ]
+  },
+  {
+   "case": "R11-A68",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_SGB2_RUECKNAHME_ANTRAG|related_to|concept:CONCEPT_SGB2_ANTRAG"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A69",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 22 Abs. 5 Satz 3 SGB II"
+   ]
+  },
+  {
+   "case": "R11-A70",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:KDU_UMZUGSKOSTEN|related_to|concept:CONCEPT_SGB2_KD_ASSURANCE_MOVE"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A71",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 78 Abs. 1 Satz 2 SGG"
+   ]
+  },
+  {
+   "case": "R11-A72",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A73",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-A74",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A75",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A76",
+   "kind": "check_link",
+   "result": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE|related_to|concept:CONCEPT_BA_APPROVAL",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE|related_to|concept:CONCEPT_BA_APPROVAL"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE|related_to|concept:CONCEPT_BA_APPROVAL"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:ERLAUBNIS_ZUR_BESCHAEFTIGUNG_AUSLAENDERBEHOERDE|related_to|concept:CONCEPT_BA_APPROVAL"
+    }
+   ],
+   "applicability": {
+    "mode": "unspecified"
+   }
+  },
+  {
+   "case": "R11-A77",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "applicability": {
+    "mode": "bounded",
+    "from": "2005-01-01",
+    "until": "2022-12-31"
+   }
+  },
+  {
+   "case": "R11-A78",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A79",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A80",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A81",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "exceptions": [
+    "§ 78 Abs. 1 Satz 2 SGG"
+   ]
+  },
+  {
+   "case": "R11-A82",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_SGB2_KDU_ANGEMESSENHEIT|triggers|concept:CONCEPT_SGB2_KD_INFO_LETTER"
+    }
+   ]
+  },
+  {
+   "case": "R11-A83",
+   "kind": "check_link",
+   "result": "concept:CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC|related_to|concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "concept:CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC|related_to|concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC|related_to|concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC|related_to|concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC"
+    }
+   ],
+   "applicability": {
+    "mode": "unspecified"
+   }
+  },
+  {
+   "case": "R11-A84",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A85",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A86",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "concept:CONCEPT_BILDUNGSGUTSCHEIN_ISSUANCE|related_to|concept:CONCEPT_WEITERBILDUNG_NOTWENDIGKEIT"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_BILDUNGSGUTSCHEIN_ISSUANCE|evidence_for|concept:CONCEPT_WEITERBILDUNG_NOTWENDIGKEIT"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "concept:CONCEPT_BILDUNGSGUTSCHEIN_ISSUANCE|related_to|concept:CONCEPT_WEITERBILDUNG_NOTWENDIGKEIT"
+    }
+   ],
+   "followUp": "rejected without a shared result"
+  },
+  {
+   "case": "R11-A87",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A88",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-A89",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "Gemini Hydrogen (XHigh)",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B01",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B02",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B03",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2016-08-01"
+   }
+  },
+  {
+   "case": "R11-B04",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ]
+  },
+  {
+   "case": "R11-B05",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   }
+  },
+  {
+   "case": "R11-B06",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   }
+  },
+  {
+   "case": "R11-B07",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "exceptions": [
+    "§ 24 Abs. 3 Satz 3 SGB II"
+   ]
+  },
+  {
+   "case": "R11-B08",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2021-01-01"
+   }
+  },
+  {
+   "case": "R11-B09",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B10",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-B11",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ]
+  },
+  {
+   "case": "R11-B12",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   }
+  },
+  {
+   "case": "R11-B13",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "exceptions": [
+    "§ 50 Abs. 2 Satz 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-B14",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "offen"
+    }
+   ]
+  },
+  {
+   "case": "R11-B15",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2012-11-01"
+   },
+   "exceptions": [
+    "§ 78 Abs. 1 Satz 2 SGG"
+   ]
+  },
+  {
+   "case": "R11-B16",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   }
+  },
+  {
+   "case": "R11-B17",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   }
+  },
+  {
+   "case": "R11-B18",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B19",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "exceptions": [
+    "§ 32 Abs. 2 Satz 1 SGB II"
+   ]
+  },
+  {
+   "case": "R11-B20",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B21",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   }
+  },
+  {
+   "case": "R11-B22",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   }
+  },
+  {
+   "case": "R11-B23",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "exceptions": [
+    "§ 48 Abs. 4 Satz 1 SGB X"
+   ]
+  },
+  {
+   "case": "R11-B24",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ]
+  },
+  {
+   "case": "R11-B25",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B26",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   }
+  },
+  {
+   "case": "R11-B27",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   }
+  },
+  {
+   "case": "R11-B28",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   }
+  },
+  {
+   "case": "R11-B29",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   }
+  },
+  {
+   "case": "R11-B30",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ]
+  },
+  {
+   "case": "R11-B31",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   }
+  },
+  {
+   "case": "R11-B32",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2017-01-01"
+   }
+  },
+  {
+   "case": "R11-B33",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   }
+  },
+  {
+   "case": "R11-B34",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R11-B35",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   }
+  },
+  {
+   "case": "R11-B36",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ]
+  },
+  {
+   "case": "R11-B37",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B38",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "offen"
+    }
+   ]
+  },
+  {
+   "case": "R11-B39",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R11-B40",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "adopt"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "offen"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt"
+    }
+   ]
+  },
+  {
+   "case": "R11-B41",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "Claude Opus 5.6",
+     "provider": "anthropic",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "codex-gpt-6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  }
+ ],
+ "reviewers": [
+  {
+   "reviewer": "Claude Opus 5.6",
+   "controlsAccepted": 0
+  },
+  {
+   "reviewer": "codex-gpt-6",
+   "controlsAccepted": 0
+  },
+  {
+   "reviewer": "Gemini Hydrogen (XHigh)",
+   "controlsAccepted": 0
+  },
+  {
+   "reviewer": "gemini-helium-xhigh",
+   "controlsAccepted": 0
+  }
+ ]
+}

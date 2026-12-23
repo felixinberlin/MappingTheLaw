@@ -1,0 +1,55 @@
+{
+ "note": "Vorschläge, die vor der Runde ausgeschieden sind. Keine Abstimmung.",
+ "declined": [
+  {
+   "s": "concept:ESG_001",
+   "o": "concept:CONCEPT_ERMESSEN",
+   "rule": 3,
+   "reason": "Ermessen oder eine Befugnis im Hintergrund ist nach Regel 3 keine Voraussetzung."
+  },
+  {
+   "s": "concept:AGH_001",
+   "o": "concept:CONCEPT_ERMESSEN",
+   "rule": 3,
+   "reason": "Ermessen oder eine Befugnis im Hintergrund ist nach Regel 3 keine Voraussetzung."
+  },
+  {
+   "s": "concept:VERMITTLUNGSBUDGET",
+   "o": "concept:CONCEPT_ERMESSEN",
+   "rule": 3,
+   "reason": "Ermessen oder eine Befugnis im Hintergrund ist nach Regel 3 keine Voraussetzung."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10",
+   "o": "concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+   "rule": 3,
+   "reason": "Ermessen oder eine Befugnis im Hintergrund ist nach Regel 3 keine Voraussetzung."
+  },
+  {
+   "s": "concept:CONCEPT_LEISTUNGEN_ZUR_AKTIVIERUNG_UND_BERUFLICHEN_EINGLIEDERUNG",
+   "o": "concept:CONCEPT_ERMESSEN",
+   "rule": 3,
+   "reason": "Ermessen oder eine Befugnis im Hintergrund ist nach Regel 3 keine Voraussetzung."
+  },
+  {
+   "s": "concept:CONCEPT_U25_SONDERREGELUNG",
+   "o": "concept:CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+   "reason": "Dieselbe Verbindung an einem fast gleichen Begriff. Erst klären, ob beide Begriffe bleiben."
+  },
+  {
+   "s": "concept:DECISION_UEBERPRUEFUNGSABLEHNUNG",
+   "o": "concept:KDU_UEBERPRUEFUNGSANTRAG",
+   "reason": "Dieselbe Verbindung an einem fast gleichen Begriff. Erst klären, ob beide Begriffe bleiben."
+  },
+  {
+   "s": "concept:DECISION_TEMPORARY_SGB2_41A",
+   "o": "concept:CONCEPT_SGB2_ANTRAG",
+   "reason": "Dieselbe Verbindung an einem fast gleichen Begriff. Erst klären, ob beide Begriffe bleiben."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_MITWIRKUNGSPFLICHT_VERSAGUNG",
+   "o": "concept:CONCEPT_RECHTSFOLGENBELEHRUNG",
+   "reason": "Dieselbe Verbindung an einem fast gleichen Begriff. Erst klären, ob beide Begriffe bleiben."
+  }
+ ]
+}

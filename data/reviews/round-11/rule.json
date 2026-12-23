@@ -1,0 +1,50 @@
+{
+  "round": "pruefrunde-11",
+  "status": "fixed: cases and rule no longer change",
+  "fixedAt": "2026-12-23",
+  "fixedBefore": "erste Stimme der Runde 11",
+  "type": "informed review (not blind)",
+  "base": "0.6.0",
+  "casesSha256": {
+    "a": "3b835379b9afa199286520c01e73ab94416379fa7376ef9180f199799842ba45",
+    "b": "bef5a0c5a8d8759d14d51cf2fabec332e7cb3fa67d7d6fc57bf181e647788fb9"
+  },
+  "controlsSha256": "9f4dfb7b2c760fbf6cd6b73da36ba677a672c7c186f3d018f71f47d4c8559779",
+  "countedProviders": [
+    "google",
+    "openai"
+  ],
+  "meaning": "A requires B: without B there is no A, and a quoted statute text shows it. It does not say that B is enough, that A follows from B, or what happens in a single case.",
+  "questions": [
+    "Does the quoted text carry the condition? It states it, or A acts on B (as an objection acts on a decision). A text that only describes A or only defines B is not enough.",
+    "Is B really the condition, for exactly this A? Look for an 'oder' or a second route without B, and for the case that B belongs to a neighbour of A.",
+    "Does the link add something, or does a longer requires path already say it?"
+  ],
+  "modelling": {
+    "decidedBy": "Félix Martínez",
+    "date": "2026-12-23",
+    "note": "How the graph works, not what the law says. No legal approval.",
+    "rules": [
+      "Exceptions for special cases do not break the link; name their provisions in 'exceptions'. An equal second route without B breaks it.",
+      "A calculation input counts if the result cannot be calculated without it, not if it only raises or lowers the result.",
+      "A duty, a power or discretion in the background is not required: use related_to. This differs from round 6 (r6:ermessen).",
+      "A shortcut next to a longer requires path stays only if a quote ties both ends directly.",
+      "'B triggers A' may stand next to 'A requires B' if each direction has its own quote.",
+      "Several requires on one concept mean that all are needed. 'One of them' cannot be said and stays out."
+    ]
+  },
+  "rule": "A change is made only if at least one Google and one OpenAI reviewer choose the same change, and at most one counted reviewer chooses anything else. Otherwise the graph stays as it is.",
+  "details": {
+    "check_link": "Same change = the same new relation (subject, type, object), or both 'remove'. If all counted reviewers reject the link but name different results, it stays and goes to a follow-up list.",
+    "add_link": "Same change = adopt. A new link that is only a shortcut, or closes a circle, after the count stays out and goes to the follow-up list.",
+    "period": "For a link that stays: changed if one Google and one OpenAI reviewer name the same other period and at most one counted reviewer differs. For a new or changed link without a shared period: 'unspecified'.",
+    "exceptions": "Recorded if one Google and one OpenAI reviewer name the same provision.",
+    "nearIdentical": "A near-identical concept is no reason to remove a link in this round. Name the pair in 'general'; merging concepts is a separate decision.",
+    "replaces": "An adopted link replaces the related_to between the same two concepts.",
+    "quotes": "Every 'keep' in part A, 'change' and 'adopt' needs a verbatim fragment of at least four words at the named provision."
+  },
+  "controls": "A few cases in part B are known to be wrong. They are never adopted. Accepted controls are listed per reviewer; votes are not removed afterwards. The list is published after the last vote; controlsSha256 fixes it now.",
+  "proposals": "Other ideas are collected for later. They are never adopted directly.",
+  "anthropic": "Votes from Claude models are listed, not counted: Claude built the cases and had read the links before.",
+  "expert": "Model votes are no legal approval. evidenceStatus stays 'ausstehend'."
+}

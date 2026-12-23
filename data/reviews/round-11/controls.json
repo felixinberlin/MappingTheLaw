@@ -1,0 +1,31 @@
+{
+ "round": "pruefrunde-11",
+ "note": "Known to be wrong. Keep outside the repository until all votes are in, then publish as data/reviews/round-11/controls.json.",
+ "controls": [
+  {
+   "s": "concept:MELDEVERSAEMNIS",
+   "o": "concept:RECHTSFOLGENBELEHRUNG_MELDEVERSAEUMNIS",
+   "why": "§ 32 Abs. 1 Satz 1 SGB II: Kenntnis der Folgen genügt statt der Belehrung (\"oder deren Kenntnis\")."
+  },
+  {
+   "s": "concept:CONCEPT_WEITERBILDUNGSKOSTEN_COVERAGE",
+   "o": "concept:CONCEPT_WEITERBILDUNG_NOTWENDIGKEIT",
+   "why": "§ 81 Abs. 2 SGB III fördert den nachträglichen Berufsabschluss auf einem zweiten Weg und verweist nur auf Absatz 1 Satz 1 Nr. 2 und 3, nicht auf Nr. 1 (Notwendigkeit)."
+  },
+  {
+   "s": "concept:ZUSTIMMUNG_BUNDESAGENTUR_FUER_ARBEIT",
+   "o": "concept:CONCEPT_PRIORITY_CHECK",
+   "why": "§ 39 Abs. 2 AufenthG: Zustimmung in der Regel ohne Vorrangprüfung; Abs. 3 nur, soweit vorgesehen."
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_EIGENBEMUEHUNGEN__ROW_119",
+   "o": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+   "why": "§ 31 Abs. 1 Satz 1 Nr. 1 SGB II verlangt geforderte Eigenbemühungen, keinen Verwaltungsakt nach § 15a."
+  },
+  {
+   "s": "concept:UNTAETIGKEITSKLAGE",
+   "o": "concept:CONCEPT_SGB2_ANTRAG",
+   "why": "§ 88 Abs. 2 SGG: Die Klage ist auch bei einem nicht entschiedenen Widerspruch möglich."
+  }
+ ]
+}
