@@ -32,7 +32,7 @@ console.log(releaseToCypher(release));
 
 | Function | Format | What it keeps |
 | --- | --- | --- |
-| `releaseToJsonLd` | JSON-LD | Qualified `rdf:Statement` entries with citations (`mtl:evidence`), validity, `mtl:expertStatus`, and separate `mtl:modelResult` |
+| `releaseToJsonLd` | JSON-LD | Qualified `rdf:Statement` entries with citations and their notes (`mtl:evidence`, `rdfs:comment`; a note starting with "Ausnahme:" marks an exception, not support), validity, `mtl:expertStatus`, and separate `mtl:modelResult` |
 | `releaseToCsv` | RFC 4180 CSV | `begriffe.csv`, `normen.csv`, `verbindungen.csv` with formula-injection protection and `fachstatus` |
 | `releaseToCypher` | Neo4j Cypher | `Concept` and `Norm` uniqueness constraints, idempotent `MERGE` statements, `expertStatus`, `evidenceStatus`, `curatedByProject`, validity, and optional `modelScore` |
 | `dcatCatalog` | DCAT-AP.de 3.0 JSON-LD | Catalogue, dataset and distribution metadata with CC BY 4.0 licence, byte sizes and SHA-256 checksums (`dcatde:contributorID` intentionally omitted) |

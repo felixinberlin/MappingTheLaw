@@ -62,7 +62,7 @@ export function releaseToJsonLd(release: ExportRelease): object {
         ...(r.applicability.from ? { "mtl:validFrom": date(r.applicability.from) } : {}),
         ...(r.applicability.until ? { "mtl:validUntil": date(r.applicability.until) } : {}),
         ...(r.evidence.length > 0
-          ? { "mtl:evidence": r.evidence.map((e) => ({ "mtl:kind": e.kind ?? "authored", "rdfs:label": e.fundstelle, ...(e.url ? { "rdfs:seeAlso": { "@id": e.url } } : {}), ...(e.quellenstand ? { "mtl:sourceCheckedOn": date(e.quellenstand) } : {}) })) }
+          ? { "mtl:evidence": r.evidence.map((e) => ({ "mtl:kind": e.kind ?? "authored", "rdfs:label": e.fundstelle, ...(e.url ? { "rdfs:seeAlso": { "@id": e.url } } : {}), ...(e.quellenstand ? { "mtl:sourceCheckedOn": date(e.quellenstand) } : {}), ...(e.note ? { "rdfs:comment": { "@language": "de", "@value": e.note } } : {}) })) }
           : {}),
         ...(models
           ? { "mtl:modelResult": {

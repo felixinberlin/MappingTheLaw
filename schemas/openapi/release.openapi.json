@@ -374,6 +374,22 @@
                           "type": "string",
                           "minLength": 1
                         },
+                        "rdfs:comment": {
+                          "type": "object",
+                          "properties": {
+                            "@language": {
+                              "type": "string"
+                            },
+                            "@value": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "@language",
+                            "@value"
+                          ]
+                        },
                         "rdfs:seeAlso": {
                           "type": "object",
                           "properties": {
