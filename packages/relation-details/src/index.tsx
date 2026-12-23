@@ -5,7 +5,7 @@
 // curation into an expert status.
 import type { GraphPackage, PackageNorm, PackageRelation } from "@mappingthelaw/core";
 import { t } from "./text.js";
-import { formatDate, modelBreakdown, modelSummary, normsFor, statement, validityText } from "@mappingthelaw/package-text";
+import { formatDate, modelBreakdown, modelLater, modelSummary, normsFor, statement, validityText } from "@mappingthelaw/package-text";
 
 /** Addresses for "Im Graph ansehen"; left out where there is no graph to open. */
 export interface GraphHrefs {
@@ -67,6 +67,7 @@ export function RelationFacts({ graph: sample, relation: rel, hrefs }: { graph: 
             {modelSummary(rel.modelAssessment)} <span class="muted">{t("noExpertReview")}</span>
             <br />
             <span class="muted">{modelBreakdown(rel.modelAssessment)}</span>
+            {modelLater(rel.modelAssessment) && <><br /><strong>{modelLater(rel.modelAssessment)}</strong></>}
           </dd>
         </div>
         <div>

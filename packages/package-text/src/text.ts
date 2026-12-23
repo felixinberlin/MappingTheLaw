@@ -22,6 +22,8 @@ const GERMAN = {
   counterOne: "{n} Gegenvorschlag",
   counterMany: "{n} Gegenvorschläge",
   silent: "{n} ohne Antwort",
+  laterRound: "Runde {n}: {agree} von {asked} Prüfern für diese Verbindung",
+  later: "Spätere Prüfung: {agree} von {asked} Prüfern für diese Verbindung",
   /** Sentence for a relation type without its own wording. */
   unknownSentence: "{s} – {p} – {o}.",
 } as const;

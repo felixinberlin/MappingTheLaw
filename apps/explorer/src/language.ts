@@ -85,6 +85,8 @@ export const PACKAGE_TEXT_EN: PackageText = {
   counterOne: "{n} counter-proposal",
   counterMany: "{n} counter-proposals",
   silent: "{n} without an answer",
+  laterRound: "Round {n}: {agree} of {asked} reviewers for this relation",
+  later: "Later review: {agree} of {asked} reviewers for this relation",
   unknownSentence: "{s} – {p} – {o}.",
 };
 

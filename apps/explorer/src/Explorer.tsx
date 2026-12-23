@@ -7,7 +7,7 @@ import {
   useGraphView, type GraphText,
 } from "@mappingthelaw/graph-viewer";
 import "@mappingthelaw/graph-viewer/viewer.css";
-import { modelBreakdown, modelSummary, validityText } from "@mappingthelaw/package-text";
+import { modelBreakdown, modelLater, modelSummary, validityText } from "@mappingthelaw/package-text";
 import { appliesAt, packageView, unknownAt, type PackageEdge } from "@mappingthelaw/package-view";
 import { NormWording, RelationEvidence, RelationFacts } from "@mappingthelaw/relation-details";
 import "@mappingthelaw/relation-details/relation-details.css";
@@ -95,6 +95,7 @@ function EdgeDetails({ graph, edge, app }: { graph: GraphPackage; edge: PackageE
             {modelSummary(link.modelAssessment)} <span class="muted">{NO_REVIEW()}</span>
             <br />
             <span class="muted">{modelBreakdown(link.modelAssessment)}</span>
+            {modelLater(link.modelAssessment) && <><br /><strong>{modelLater(link.modelAssessment)}</strong></>}
           </dd>
         </div>
         <div>

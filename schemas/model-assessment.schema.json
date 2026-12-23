@@ -72,6 +72,31 @@
       "minimum": 0,
       "maximum": 1
     },
+    "later": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "A later review round that kept the relation although not every counted reviewer supported it. The other counts stay those of the earlier rounds.",
+      "required": [
+        "round",
+        "asked",
+        "agree"
+      ],
+      "properties": {
+        "round": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "asked": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "agree": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
     "proposedBy": {
       "type": "string",
       "minLength": 1,

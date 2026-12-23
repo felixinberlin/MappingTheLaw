@@ -28,6 +28,8 @@ export interface ModelAssessment {
   score?: number | null;
   /** Band of the value, named as in schemas/model-assessment.schema.json. Never an expert status. */
   band?: "model_high" | "model_supported" | "model_uncertain" | "model_rejected" | "model_none" | null;
+  /** A later review round that kept the relation although not every counted reviewer supported it. The counts above stay as they were. */
+  later?: { round: string; asked: number; agree: number };
 }
 
 /** A citation for a relation and how far it can be trusted. */
@@ -126,6 +128,12 @@ function checkCounts(m: ModelAssessment | undefined, where: string, problems: st
   if (!m || !counts.every((n) => Number.isInteger(n) && (n as number) >= 0)) {
     problems.push(`${where}: model counts missing or not whole numbers`);
     return;
+  }
+  if (m.later) {
+    const { round, asked, agree } = m.later;
+    if (typeof round !== "string" || !round || ![asked, agree].every((n) => Number.isInteger(n) && n >= 0) || agree > asked) {
+      problems.push(`${where}: the later review round is not readable`);
+    }
   }
   if (m.agree + m.carried + m.reject + m.counterProposal !== m.answered || m.answered > m.asked) {
     problems.push(`${where}: model counts do not add up`);

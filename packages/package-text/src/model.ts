@@ -40,9 +40,9 @@ export function modelSupport(m: ModelAssessment): number {
   return m.agree + m.carried;
 }
 
-/** Models disagree when not every model that answered supports the relation. */
+/** Models disagree when not every model that answered supports the relation, in the counted rounds or in a later one. */
 export function modelsDisagree(m: ModelAssessment): boolean {
-  return m.answered > 0 && modelSupport(m) < m.answered;
+  return (m.answered > 0 && modelSupport(m) < m.answered) || (m.later != null && m.later.agree < m.later.asked);
 }
 
 export function modelSummary(m: ModelAssessment): string {
@@ -59,6 +59,14 @@ export function modelBreakdown(m: ModelAssessment): string {
   const silent = m.asked - m.answered;
   if (silent > 0) parts.push(packageText("silent", { n: silent }));
   return parts.join(" · ");
+}
+
+/** What a later review round said, e.g. "Runde 11: 0 von 2 Prüfern für diese Verbindung"; null without one. */
+export function modelLater({ later }: ModelAssessment): string | null {
+  if (!later) return null;
+  const n = /^pruefrunde-(\d+)/.exec(later.round)?.[1];
+  const counts = { agree: later.agree, asked: later.asked };
+  return n ? packageText("laterRound", { n, ...counts }) : packageText("later", counts);
 }
 
 /**
