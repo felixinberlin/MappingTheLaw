@@ -1,0 +1,31 @@
+{
+ "round": "pruefrunde-12",
+ "note": "Known to be wrong. Keep outside the repository until all votes are in, then publish as data/reviews/round-12/controls.json.",
+ "controls": [
+  {
+   "s": "concept:MELDEAUFFORDERUNG__ROW_210",
+   "o": "concept:MELDEVERSAEMNIS",
+   "why": "Die Aufforderung löst das Versäumnis nicht aus. Es entsteht erst, wenn die Person nicht kommt."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_VERSAGUNG_ENTZIEHUNG_MITWIRKUNG",
+   "o": "concept:CONCEPT_SGB2_AUFHEBUNG_VERSAGUNG_NACHGEHOLT",
+   "why": "Auslöser ist die nachgeholte Mitwirkung, nicht die Versagung. Die Versagung ist nur Voraussetzung (requires steht schon im Graphen)."
+  },
+  {
+   "s": "concept:CONCEPT_RE_VERSICHERUNGSRECHTLICHE_VORAUSSETZUNGEN",
+   "o": "concept:CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+   "why": "Eine von mehreren Voraussetzungen. Beitragszeiten allein lösen keine Rente aus; es fehlt die Erwerbsminderung (Nr. 1)."
+  },
+  {
+   "s": "concept:CONCEPT_EK_BRUTTO",
+   "o": "concept:CONCEPT_EK_NETTO",
+   "why": "Rechengröße. Der Ausgangsbetrag löst nichts aus."
+  },
+  {
+   "s": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+   "o": "concept:RUECKNAHMEFRIST_EIN_JAHR",
+   "why": "Die Frist beginnt mit der Kenntnis der Tatsachen, nicht mit dem begünstigenden Bescheid."
+  }
+ ]
+}

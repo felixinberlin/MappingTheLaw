@@ -1,0 +1,235 @@
+{
+  "reviewer": "gemini-neon-medium",
+  "provider": "google",
+  "date": "2026-12-24",
+  "casesSha256": "32a393909ebea5f993e2e1014daf8218518a6d5c8421a41b543fbbaf610a8dab",
+  "answers": [
+    {
+      "case": "R12-A01",
+      "decision": "remove",
+      "reason": "Nach § 50 Abs. 1 Satz 1 SGB X löst die Aufhebung eines Verwaltungsaktes die Erstattungspflicht aus, nicht das übergeordnete Aufhebungs- und Erstattungsverfahren, das die Erstattung selbst bereits umfasst.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A02",
+      "decision": "remove",
+      "reason": "Nach § 50 Abs. 1 Satz 1 SGB X knüpft die Erstattungspflicht an die Aufhebung des Verwaltungsaktes an, nicht an das übergeordnete Aufhebungs- und Erstattungsverfahren, das die Erstattung bereits mitumfasst.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A03",
+      "decision": "keep",
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Im SGB II verpflichtet § 330 Abs. 2 SGB III (über § 40 Abs. 2 Nr. 3 SGB II) bei Vorliegen der Voraussetzungen des § 45 Abs. 2 Satz 3 SGB X zur Rücknahme des rechtswidrigen begünstigenden Verwaltungsaktes auch für die Vergangenheit.",
+      "fundstelle": "§ 330 Abs. 2 SGB III",
+      "fragment": "Liegen die in § 45 Abs. 2 Satz 3 des Zehnten Buches genannten Voraussetzungen für die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes vor, ist dieser auch mit Wirkung für die Vergangenheit zurückzunehmen",
+      "exceptions": [
+        "§ 40 Abs. 1 Satz 3 SGB II",
+        "§ 45 Abs. 3 SGB X",
+        "§ 45 Abs. 4 Satz 2 SGB X"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-A08",
+      "decision": "remove",
+      "reason": "Widerspruch und Überprüfungsantrag hängen am allgemeinen Verwaltungsakt; § 41a Abs. 3 Satz 5 SGB II regelt nur die Präklusion verspäteter Nachweise bis nach dem Widerspruchsbescheid, keinen eigenständigen Rechtsbehelf.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-A13",
+      "decision": "remove",
+      "reason": "Nicht die vorläufige Bewilligung selbst löst die Erstattungspflicht aus, sondern erst eine spätere abschließende Entscheidung mit verbleibender Überzahlung nach Anrechnung (§ 41a Abs. 6 SGB II).",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A17",
+      "decision": "remove",
+      "reason": "Eine wesentliche Änderung der Verhältnisse löst zunächst nur die Aufhebung nach § 48 Abs. 1 SGB X aus; erst eine rückwirkende Aufhebung führt zur Erstattung nach § 50 Abs. 1 SGB X.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A18",
+      "decision": "remove",
+      "reason": "Widerspruch und Überprüfungsantrag hängen am allgemeinen Verwaltungsakt; § 41a Abs. 3 Satz 5 SGB II regelt nur die Präklusion verspäteter Nachweise bis nach dem Widerspruchsbescheid, keinen eigenständigen Rechtsbehelf.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-A30",
+      "decision": "remove",
+      "reason": "§ 32 Abs. 1 SGB II knüpft an ein wiederholtes Nichtnachkommen gegenüber allgemeinen Meldeaufforderungen an, nicht an die engere Einladung zum Erst- oder Folgegespräch; auch § 39 SGB II begründet keinen solchen Auslöser.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-A32",
+      "decision": "remove",
+      "reason": "Nicht die Fortschreibung des Kooperationsplans selbst, sondern nur deren Scheitern führte früher zum Schlichtungsverfahren; zudem fehlt die aufgehobene Fassung von § 15a SGB II im Gesetzesarchiv, sodass kein wörtlicher Beleg existiert.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A34",
+      "decision": "keep",
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Ein (wiederholtes) Meldeversäumnis führt nach § 32 Abs. 2 Satz 1 i. V. m. § 31b Abs. 1 Satz 1 SGB II zu dem Verwaltungsakt, der die Pflichtverletzung und den Umfang der Minderung feststellt.",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt",
+      "exceptions": [
+        "§ 32 Abs. 1 Satz 2 SGB II",
+        "§ 32 Abs. 3 SGB II",
+        "§ 31b Abs. 1 Satz 3 SGB II"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-A50",
+      "decision": "keep",
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Stellt das Jobcenter nach § 5 Abs. 3 Satz 1 SGB II einen Überprüfungsantrag nach § 44 SGB X, muss die zuständige Behörde über die Rücknahme entscheiden und rechtswidrige Bescheide zurücknehmen.",
+      "fundstelle": "§ 44 Abs. 4 Satz 3 SGB X",
+      "fragment": "Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag",
+      "exceptions": [
+        "§ 44 Abs. 1 Satz 2 SGB X",
+        "§ 40 Abs. 1 Satz 2 SGB II"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-A51",
+      "decision": "keep",
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Auf einen Überprüfungsantrag nach § 44 SGB X muss die zuständige Behörde über die Rücknahme entscheiden (§ 44 Abs. 3 Satz 1 SGB X), was bei fehlender Rechtswidrigkeit zum Ablehnungsbescheid führt.",
+      "fundstelle": "§ 44 Abs. 3 Satz 1 SGB X",
+      "fragment": "Über die Rücknahme entscheidet nach Unanfechtbarkeit des Verwaltungsaktes die zuständige Behörde",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-A53",
+      "decision": "keep",
+      "effect": "authority_may",
+      "start": "occurs",
+      "reason": "Wer einem Verlangen zum persönlichen Erscheinen nach § 61 SGB I nachkommt, kann nach § 65a Abs. 1 Satz 1 SGB I auf Antrag Aufwendungsersatz erhalten (bei § 61 SGB I begrenzt auf Härtefälle).",
+      "fundstelle": "§ 65a Abs. 1 Satz 1 SGB I",
+      "fragment": "Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten",
+      "exceptions": [
+        "§ 65a Abs. 1 Satz 2 SGB I"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A57",
+      "decision": "remove",
+      "reason": "Nicht die Angemessenheit (oder deren bloße Prüfung) löst die Kostensenkungsaufforderung aus, sondern erst das Übersteigen des abstrakt angemessenen Umfangs; der Bezug zum Maßstab ist über requires abgebildet.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A58",
+      "decision": "remove",
+      "reason": "Weder § 43 Abs. 2 SGB VI noch § 12a SGB II verknüpfen die Rente wegen voller Erwerbsminderung direkt mit einer Aufforderung zur Beantragung vorrangiger Leistungen.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-A59",
+      "decision": "remove",
+      "reason": "Das Kostensenkungsverfahren löst keine Zusicherung zum Umzug nach § 22 Abs. 4 SGB II aus; diese setzt einen konkreten geplanten Wohnungswechsel voraus, und § 22 Abs. 6 SGB II betrifft Umzugskosten.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B10",
+      "decision": "keep",
+      "reason": "Das Zielkonzept betrifft die Mitwirkungspflicht nach § 62 SGB I zur Leistungsentscheidung, nicht den Untersuchungstermin nach § 32 Abs. 4 SGB II; zudem sind Anhaltspunkte für eine psychische Erkrankung der eigentliche Auslöser.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B21",
+      "decision": "keep",
+      "reason": "Nicht die Angemessenheit (oder deren bloße Prüfung) löst die Mitteilung nach § 22 Abs. 1a Satz 2 SGB II aus, sondern erst das Übersteigen des angemessenen Umfangs; der Bezug ist bereits über requires erfasst.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B25",
+      "decision": "keep",
+      "reason": "Nicht die Fortschreibung des Kooperationsplans löst die Verpflichtung per Verwaltungsakt nach § 15a Abs. 3 SGB II aus, sondern deren Scheitern („nicht fortgeschrieben werden kann“); die Fortschreibung ist keine Aufforderung oder Einladung.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B27",
+      "decision": "keep",
+      "reason": "Die vorläufige Entscheidung ist bloße Voraussetzung (requires); eine abschließende Entscheidung ergeht nach § 41a Abs. 3 Satz 1 und Abs. 5 SGB II nur bei Abweichung oder auf Antrag, sonst tritt Endgültigkeitsfiktion ein.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B29",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "effect": "law",
+      "start": "time_passes",
+      "reason": "Nach § 50 Abs. 4 Satz 1 SGB X verjährt der Erstattungsanspruch kraft Gesetzes vier Jahre nach Ablauf des Kalenderjahres, in dem der Bescheid nach Absatz 3 unanfechtbar geworden ist.",
+      "fundstelle": "§ 50 Abs. 4 Satz 1 SGB X",
+      "fragment": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist",
+      "exceptions": [
+        "§ 50 Abs. 4 Satz 2 SGB X",
+        "§ 52 Abs. 2 Satz 1 SGB X"
+      ],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B35",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2012-11-01"
+      },
+      "effect": "person_may",
+      "start": "occurs",
+      "reason": "Bei eingelegtem Widerspruch eröffnet § 86b Abs. 1 Satz 1 SGG die Möglichkeit, beim Gericht der Hauptsache einstweiligen Rechtsschutz zur aufschiebenden Wirkung oder sofortigen Vollziehung zu beantragen.",
+      "fundstelle": "§ 86b Abs. 1 Satz 1 SGG",
+      "fragment": "Das Gericht der Hauptsache kann auf Antrag 1. in den Fällen, in denen Widerspruch oder Anfechtungsklage aufschiebende Wirkung haben, die sofortige Vollziehung ganz oder teilweise anordnen, 2. in den Fällen, in denen Widerspruch oder Anfechtungsklage keine aufschiebende Wirkung haben, die aufschiebende Wirkung ganz oder teilweise anordnen",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B42",
+      "decision": "keep",
+      "reason": "Die selbständige Tätigkeit ist nach § 16c Abs. 1 und 3 SGB II nur eine von mehreren Fördervoraussetzungen (bereits über requires abgebildet) und löst keine Eingliederungsleistungen aus.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-C01",
+      "decision": "adopt",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "reason": "Nach § 41a Abs. 2 Satz 3 SGB II sind der vorläufigen Entscheidung die prognostizierten Verhältnisse zugrunde zu legen; die vorläufigen Angaben (Anlage EKS) dienen dafür spiegelbildlich zur abschließenden EKS als Beleg.",
+      "fundstelle": "§ 41a Abs. 2 Satz 3 SGB II",
+      "fragment": "Hierbei sind die im Zeitpunkt der Entscheidung bekannten und prognostizierten Verhältnisse zugrunde zu legen",
+      "exceptions": [],
+      "confidence": "high"
+    }
+  ],
+  "general": "Nahezu identische bzw. stark überlappende Konzeptpaare, die gesondert auf Zusammenführung geprüft werden sollten: (1) Abschließende Festsetzung nach vorläufiger Bewilligung (CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG) und Abschließende Entscheidung (DECISION_FINAL_SGB2_41A); (2) Vorläufige Bewilligung von Leistungen (CONCEPT_SGB2_VORLAUFIGE_LEISTUNG) und Vorläufige Entscheidung (DECISION_TEMPORARY_SGB2_41A); (3) Feststellungsbescheid über Meldeversäumnis (CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG) und Minderungsbescheid wegen Meldeversäumnis; (4) Kostensenkungsaufforderung (CONCEPT_KOSTENSENKUNG_AUFFORDERUNG) und Mitteilung über unangemessene Unterkunfts- und Heizaufwendungen (CONCEPT_SGB2_KD_INFO_LETTER)."
+}

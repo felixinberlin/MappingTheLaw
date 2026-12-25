@@ -1,0 +1,638 @@
+{
+ "note": "Vorgeschlagene triggers-Verbindungen für Teil B. 'from' nennt, wer sie zuerst auf die Liste gebracht hat, 'alsoFrom', wer sie auch vorschlug: 'reading' = Claude Opus 5.6 beim Lesen von Release und Gesetzestext, 'graph-studio' = nur Kennungen, Fundstelle und Zeitraum übernommen, sonst ein Modell der Suchrunde. Jedes Zitat wird beim Bau der Fälle geprüft. Ein Vorschlag ist keine Stimme.",
+ "source": {
+  "repository": "graph-studio (AI Studio, experimentell)",
+  "files": [
+   {
+    "commit": "5e45c8f",
+    "file": "data/related-to-triage.json"
+   },
+   {
+    "commit": "a2f522a",
+    "file": "data/reviewed-new-triggers.json"
+   }
+  ]
+ },
+ "release": "0.7.0",
+ "proposals": [
+  {
+   "s": "concept:BEGUENSTIGENDER_VERWALTUNGSAKT",
+   "o": "concept:RUECKNAHMEFRIST_EIN_JAHR",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 45 Abs. 4 Satz 2 SGB X",
+   "quote": "innerhalb eines Jahres seit Kenntnis der Tatsachen tun, welche die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes für die Vergangenheit rechtfertigen",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS",
+   "o": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 84 Abs. 1 Satz 1 SGG",
+   "quote": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_EINLADUNG_PRASENZ",
+   "o": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 15a Abs. 1 Satz 1 SGB II",
+   "quote": "Wird eine Einladung zu einem Gespräch durch die erwerbsfähige leistungsberechtigte Person ohne wichtigen Grund nicht wahrgenommen, kann die Agentur für Arbeit diese Person durch schriftlichen Verwaltungsakt",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:CONCEPT_EK_BRUTTO",
+   "o": "concept:CONCEPT_EK_NETTO",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 2 Abs. 1 GrusiGV",
+   "quote": "ist von den Bruttoeinnahmen auszugehen",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_FIKTIONSBESCHEINIGUNG_SGB2",
+   "o": "concept:CONCEPT_BEWILLIGUNGSZEITRAUM_GEKUERZT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2022-06-01"
+   },
+   "citation": "§ 74 Abs. 1 Satz 3 SGB II",
+   "quote": "Der Bewilligungszeitraum ist abweichend von § 41 Absatz 3 Satz 1 auf längstens sechs Monate zu verkürzen.",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_FIKTIONSBESCHEINIGUNG_SGB2",
+   "o": "concept:CONCEPT_RECHTSKREISWECHSEL",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2022-06-01"
+   },
+   "citation": "§ 1 Abs. 3a Satz 1 AsylbLG",
+   "quote": "eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes ausgestellt worden ist",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_FORTSCHREIBUNG_DES_KOOPERATIONSPLANS",
+   "o": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 15a Abs. 3 SGB II",
+   "quote": "Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, verpflichtet die Agentur für Arbeit",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_KOOPERATIONSPLAN",
+   "o": "concept:CONCEPT_FORTSCHREIBUNG_DES_KOOPERATIONSPLANS",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   },
+   "citation": "§ 15 Abs. 3 Satz 2 SGB II",
+   "quote": "Der Kooperationsplan soll spätestens nach Ablauf von jeweils sechs Monaten gemeinsam aktualisiert und fortgeschrieben werden.",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:CONCEPT_KOOPERATIONSPLAN",
+   "o": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 15a Abs. 2 SGB II",
+   "quote": "Erbringt die erwerbsfähige leistungsberechtigte Person die aus dem Kooperationsplan folgenden Schritte zur Eingliederung in Arbeit nicht, verpflichtet die Agentur für Arbeit sie durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen.",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:CONCEPT_POTENZIALANALYSE",
+   "o": "concept:CONCEPT_KOOPERATIONSPLAN",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   },
+   "citation": "§ 15 Abs. 2 Satz 1 SGB II",
+   "quote": "unverzüglich nach der Potenzialanalyse mit jeder erwerbsfähigen leistungsberechtigten Person",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium",
+    "graph-studio"
+   ]
+  },
+  {
+   "s": "concept:CONCEPT_RE_VERSICHERUNGSRECHTLICHE_VORAUSSETZUNGEN",
+   "o": "concept:CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2001-01-01"
+   },
+   "citation": "§ 43 Abs. 2 Satz 1 SGB VI",
+   "quote": "in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+   "o": "concept:CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 16c Abs. 1 Satz 1 SGB II",
+   "quote": "Erwerbsfähige Leistungsberechtigte, die eine selbständige, hauptberufliche Tätigkeit aufnehmen oder ausüben, können Darlehen und Zuschüsse für die Beschaffung von Sachgütern erhalten",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_ANTRAG",
+   "o": "concept:BEWG_001",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 37 Abs. 1 Satz 1 SGB II",
+   "quote": "Leistungen nach diesem Buch werden auf Antrag erbracht.",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_ANTRAG",
+   "o": "concept:UNTAETIGKEITSKLAGE",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 88 Abs. 1 Satz 1 SGG",
+   "quote": "so ist die Klage nicht vor Ablauf von sechs Monaten seit dem Antrag auf Vornahme des Verwaltungsakts zulässig",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+   "o": "concept:CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   },
+   "citation": "§ 5 Abs. 3 Satz 1 SGB II",
+   "quote": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen.",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+   "o": "concept:CONCEPT_SGB2_ERSATZW_ANTRAGSTELLUNG_JC",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   },
+   "citation": "§ 5 Abs. 3 Satz 1 SGB II",
+   "quote": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium",
+    "graph-studio"
+   ]
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+   "o": "concept:CONCEPT_SGB2_VERSAGUNG_ENTZIEHUNG_MITWIRKUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   },
+   "citation": "§ 5 Abs. 3 Satz 1 SGB II",
+   "quote": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+   "o": "concept:CONCEPT_ZAHLUNGSAUFFORDERUNG_ODER_MAHNUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 50 Abs. 3 Satz 1 SGB X",
+   "quote": "Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen.",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+   "o": "concept:SGB10_P50_ABS4_VERJAEHRUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 50 Abs. 4 Satz 1 SGB X",
+   "quote": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+   "o": "concept:CONCEPT_SGB2_KD_INFO_LETTER",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 22 Abs. 1a Satz 2 SGB II",
+   "quote": "Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+   "o": "concept:KDU_UMZUGSKOSTEN",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 22 Abs. 6 Satz 1 SGB II",
+   "quote": "Wohnungsbeschaffungskosten und Umzugskosten können bei vorheriger Zusicherung durch den bis zum Umzug örtlich zuständigen kommunalen Träger als Bedarf anerkannt werden",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_KD_RENT_DEBTS",
+   "o": "concept:CONCEPT_SGB2_KD_DIRECT_PAYMENT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 22 Abs. 7 Satz 2 SGB II",
+   "quote": "Es soll an den Vermieter oder andere Empfangsberechtigte gezahlt werden, wenn die zweckentsprechende Verwendung durch die leistungsberechtigte Person nicht sichergestellt ist.",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_KD_UTILITY_DEFICIT",
+   "o": "concept:CONCEPT_SGB2_ANTRAG_EINMONATIG_HEIZKOSTEN",
+   "applicability": {
+    "mode": "bounded",
+    "from": "2023-01-01",
+    "until": "2023-12-31"
+   },
+   "citation": "§ 37 Abs. 2 Satz 3 SGB II",
+   "quote": "in dem aus Jahresabrechnungen von Heizenergiekosten oder aus der angemessenen Bevorratung mit Heizmitteln resultierende Aufwendungen für die Heizung fällig sind, wirkt dieser Antrag",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_VERSAGUNG_ENTZIEHUNG_MITWIRKUNG",
+   "o": "concept:CONCEPT_SGB2_AUFHEBUNG_VERSAGUNG_NACHGEHOLT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   },
+   "citation": "§ 5 Abs. 3 Satz 5 SGB II",
+   "quote": "Wird die Mitwirkung gegenüber dem anderen Träger nachgeholt, ist die Versagung oder Entziehung rückwirkend aufzuheben",
+   "from": "reading"
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "o": "concept:EINSTWEILIGER_RECHTSSCHUTZ_SGB2",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2012-11-01"
+   },
+   "citation": "§ 86b Abs. 1 Satz 1 SGG",
+   "quote": "Das Gericht der Hauptsache kann auf Antrag 1. in den Fällen, in denen Widerspruch oder Anfechtungsklage aufschiebende Wirkung haben, die sofortige Vollziehung ganz oder teilweise anordnen, 2. in den Fällen, in denen Widerspruch oder Anfechtungsklage keine aufschiebende Wirkung haben, die aufschiebende Wirkung ganz oder teilweise anordnen",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:CONCEPT_UNTERSUCHUNGEN",
+   "o": "concept:AUSSACHLICHES_ATTATT_KOSTEN",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 65a Abs. 1 Satz 1 SGB I",
+   "quote": "kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:CONCEPT_VERSAGUNG_ENTZIEHUNG",
+   "o": "concept:CONCEPT_SGB2_VERSAGUNG_ENTZIEHUNG_MITWIRKUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 5 Abs. 3 Satz 3 SGB II",
+   "quote": "Wird eine Leistung aufgrund eines Antrages nach Satz 1 von einem anderen Träger nach § 66 des Ersten Buches bestandskräftig entzogen oder versagt",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+   "o": "concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 37 Abs. 1 Satz 1 SGB X",
+   "quote": "Ein Verwaltungsakt ist demjenigen Beteiligten bekannt zu geben, für den er bestimmt ist oder der von ihm betroffen wird.",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+   "o": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "citation": "§ 84 Abs. 1 Satz 1 SGG",
+   "quote": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:CONCEPT_WEITERBILDUNG_87A_ABS1",
+   "o": "concept:CONCEPT_WEITERBILDUNGSPRAEMIE",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   },
+   "citation": "§ 87a Abs. 1 Satz 1 SGB III",
+   "quote": "erhalten folgende Prämien, wenn sie an einer nach § 81 geförderten beruflichen Weiterbildung teilnehmen",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium",
+    "graph-studio"
+   ]
+  },
+  {
+   "s": "concept:DECISION_FICTION_SGB2_41A",
+   "o": "concept:RECOVERY_SETTLEMENT_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 41a Abs. 6 Satz 1 SGB II",
+   "quote": "Die aufgrund der vorläufigen Entscheidung erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen.",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:DECISION_TEMPORARY_SGB2_41A",
+   "o": "concept:DECISION_FINAL_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 41a Abs. 3 Satz 1 SGB II",
+   "quote": "Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt.",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:DEC_OBJECTION_RES_SGG_85",
+   "o": "concept:PRECLUSION_EVIDENCE_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 41a Abs. 3 Satz 5 SGB II",
+   "quote": "spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:DEC_SANCTION_BREACH_SGBII_31",
+   "o": "concept:MINDERUNGSZEITRAUM_DAUER",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 31b Abs. 1 Satz 1 SGB II",
+   "quote": "Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt",
+   "from": "reading"
+  },
+  {
+   "s": "concept:DIREKTUEBERWEISUNG_VERMIETER",
+   "o": "concept:CONCEPT_SGB2_KD_DIRECT_PAYMENT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-10-01"
+   },
+   "citation": "§ 22 Abs. 7 Satz 1 SGB II",
+   "quote": "Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen.",
+   "from": "codex-gpt6",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:MELDEAUFFORDERUNG__ROW_210",
+   "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+   "quote": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs.",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:MELDEAUFFORDERUNG__ROW_210",
+   "o": "concept:MELDEVERSAEMNIS",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+   "quote": "einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach",
+   "from": "reading"
+  },
+  {
+   "s": "concept:MELDEVERSAEMNIS_ERSTES",
+   "o": "concept:CONCEPT_UNTERSUCHUNGEN",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 4 Satz 1 SGB II",
+   "quote": "Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten.",
+   "from": "gemini-helium"
+  },
+  {
+   "s": "concept:MELDEVERSAEMNIS_WIEDERHOLT",
+   "o": "concept:ANHOERUNG_PERSOENLICH__ROW_150",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 31a Abs. 2 Satz 3 SGB II",
+   "quote": "Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird.",
+   "from": "reading"
+  },
+  {
+   "s": "concept:MELDEVERSAEMNIS_WIEDERHOLT",
+   "o": "concept:CONCEPT_LOSS_OF_BENEFIT_CLAIM",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 7b Abs. 4 Satz 1 SGB II",
+   "quote": "drei aufeinanderfolgenden Meldeaufforderungen des Jobcenters ohne Darlegung und Nachweis eines wichtigen Grundes nicht nachkommen",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:MELDEVERSAEMNIS_WIEDERHOLT",
+   "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 32 Abs. 1 Satz 1 SGB II",
+   "quote": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent",
+   "from": "reading"
+  },
+  {
+   "s": "concept:NACHTRAEGLICHE_MITWIRKUNG__ROW_153",
+   "o": "concept:NACHTRAEGLICHE_MITWIRKUNG__ROW_132",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 31a Abs. 1 Satz 2 SGB II",
+   "quote": "Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium",
+    "graph-studio"
+   ]
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_ARBEITSWEIGERUNG__ROW_120",
+   "o": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 31a Abs. 1 Satz 1 SGB II",
+   "quote": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_EIGENBEMUEHUNGEN__ROW_119",
+   "o": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 31a Abs. 1 Satz 1 SGB II",
+   "quote": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_MAASSNAHME",
+   "o": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 31a Abs. 1 Satz 1 SGB II",
+   "quote": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+   "from": "graph-studio"
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_SGB2",
+   "o": "concept:ANHOERUNG_MINDERUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 31a Abs. 2 Satz 1 SGB II",
+   "quote": "Vor der Feststellung der Minderung nach Absatz 1 soll auf Verlangen der erwerbsfähigen Leistungsberechtigten die Anhörung nach § 24 des Zehnten Buches persönlich erfolgen.",
+   "from": "reading"
+  },
+  {
+   "s": "concept:PFLICHTVERLETZUNG_SGB2",
+   "o": "concept:LEISTUNGSMINDERUNG_30_PROZENT",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 31a Abs. 1 Satz 1 SGB II",
+   "quote": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent",
+   "from": "reading",
+   "alsoFrom": [
+    "graph-studio"
+   ]
+  },
+  {
+   "s": "concept:REQUEST_INFORMATION_SGB2_41A",
+   "o": "concept:DECISION_FINAL_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "citation": "§ 41a Abs. 3 Satz 3 SGB II",
+   "quote": "setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest",
+   "from": "graph-studio",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA",
+   "o": "concept:SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 50 Abs. 1 Satz 1 SGB X",
+   "quote": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.",
+   "from": "reading",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+   "o": "concept:SGB10_P50_ABS4_VERJAEHRUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "citation": "§ 50 Abs. 4 Satz 1 SGB X",
+   "quote": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+   "from": "reading",
+   "alsoFrom": [
+    "codex-gpt6",
+    "gemini-helium"
+   ]
+  },
+  {
+   "s": "concept:SPERRZEIT_SGB3_FESTGESTELLT",
+   "o": "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2017-01-01"
+   },
+   "citation": "§ 31b Abs. 1 Satz 2 SGB II",
+   "quote": "tritt die Minderung mit Beginn der Sperrzeit oder mit dem Erlöschen des Anspruchs nach dem Dritten Buch ein",
+   "from": "reading"
+  },
+  {
+   "s": "concept:procedure.mitwirkung.request__ROW_263",
+   "o": "concept:CONCEPT_VERSAGUNG_ENTZIEHUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "citation": "§ 66 Abs. 3 Satz 1 SGB I",
+   "quote": "nachdem der Leistungsberechtigte auf diese Folge schriftlich hingewiesen worden ist und seiner Mitwirkungspflicht nicht innerhalb einer ihm gesetzten angemessenen Frist nachgekommen ist",
+   "from": "graph-studio",
+   "alsoFrom": [
+    "gemini-helium"
+   ]
+  }
+ ]
+}

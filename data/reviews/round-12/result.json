@@ -1,0 +1,2648 @@
+{
+ "rows": [
+  {
+   "case": "R12-A01",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A02",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A03",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A04",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A05",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A06",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_may",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A07",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A08",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "person_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A09",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A10",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A11",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A12",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A13",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A14",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "time_passes"
+    }
+   ],
+   "effect": "authority_may",
+   "start": "time_passes"
+  },
+  {
+   "case": "R12-A15",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 40 Abs. 1 Satz 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A16",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A17",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_should",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A18",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "person_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A19",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A20",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "time_passes"
+    }
+   ],
+   "effect": "law",
+   "start": "time_passes",
+   "exceptions": [
+    "§ 41a Abs. 5 Satz 2 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A21",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "time_passes"
+    }
+   ],
+   "effect": "authority_may",
+   "start": "time_passes"
+  },
+  {
+   "case": "R12-A22",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A23",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A24",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A25",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_should",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_should",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_should",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A26",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A27",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A28",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A29",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A30",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "not_followed"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A31",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A32",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "offen"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A33",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R12-A34",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A35",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "bounded",
+    "from": "2023-01-01",
+    "until": "2026-06-30"
+   },
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A36",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_should",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_should",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "authority_should",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A37",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 32 Abs. 1 Satz 2 SGB II",
+    "§ 32 Abs. 3 SGB II",
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A38",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": null,
+   "exceptions": [
+    "§ 32 Abs. 3 SGB II",
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A39",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": null,
+   "exceptions": [
+    "§ 32 Abs. 3 SGB II",
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A40",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": "occurs",
+   "exceptions": [
+    "§ 31 Abs. 1 Satz 2 SGB II",
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A41",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A42",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": "occurs",
+   "exceptions": [
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A43",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A44",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": "occurs",
+   "exceptions": [
+    "§ 86a Abs. 2 SGG",
+    "§ 39 SGB II"
+   ]
+  },
+  {
+   "case": "R12-A45",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 85 Abs. 1 SGG"
+   ]
+  },
+  {
+   "case": "R12-A46",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "person_may",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "person_may",
+     "start": "time_passes"
+    }
+   ],
+   "effect": "person_may",
+   "start": "time_passes",
+   "exceptions": [
+    "§ 88 Abs. 1 Satz 2 SGG"
+   ]
+  },
+  {
+   "case": "R12-A47",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "person_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "person_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": "person_may",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A48",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "court_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "court_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": "court_may",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A49",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A50",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A51",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A52",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 44 Abs. 1 Satz 2 SGB X"
+   ]
+  },
+  {
+   "case": "R12-A53",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A54",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_may",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A55",
+   "kind": "check_link",
+   "result": "remove",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "remove"
+    }
+   ]
+  },
+  {
+   "case": "R12-A56",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 24 Abs. 2 SGB X"
+   ]
+  },
+  {
+   "case": "R12-A57",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A58",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A59",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "remove"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_should",
+     "start": "occurs"
+    }
+   ],
+   "effect": null,
+   "start": null
+  },
+  {
+   "case": "R12-A60",
+   "kind": "check_link",
+   "result": "concept:CONCEPT_SGB2_ERSATZW_ANTRAGSTELLUNG_JC|requires|concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "concept:CONCEPT_SGB2_ERSATZW_ANTRAGSTELLUNG_JC|requires|concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "concept:CONCEPT_SGB2_ERSATZW_ANTRAGSTELLUNG_JC|requires|concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC"
+    }
+   ],
+   "applicability": {
+    "mode": "unspecified"
+   }
+  },
+  {
+   "case": "R12-A61",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-A62",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "effect": "law",
+   "start": "occurs",
+   "exceptions": [
+    "§ 12a Abs. 1 Satz 2 AufenthG",
+    "§ 12a Abs. 5 AufenthG"
+   ]
+  },
+  {
+   "case": "R12-A63",
+   "kind": "check_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6-teil-a",
+     "provider": "openai",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep",
+     "effect": "authority_may",
+     "start": "occurs"
+    }
+   ],
+   "effect": "authority_may",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B01",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2017-01-01"
+   },
+   "effect": "law",
+   "start": "occurs",
+   "exceptions": [
+    "§ 31a Abs. 1 Satz 3 SGB II",
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-B02",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B03",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_should",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_should",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   },
+   "effect": "authority_should",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B04",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "control": true
+  },
+  {
+   "case": "R12-B05",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "effect": "authority_may",
+   "start": "not_followed",
+   "exceptions": [
+    "§ 65 SGB I"
+   ]
+  },
+  {
+   "case": "R12-B06",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "law",
+   "start": "time_passes"
+  },
+  {
+   "case": "R12-B07",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   },
+   "effect": "authority_may",
+   "start": "not_followed"
+  },
+  {
+   "case": "R12-B08",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B09",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2022-06-01"
+   },
+   "effect": "law",
+   "start": "time_passes",
+   "exceptions": [
+    "§ 1 Abs. 1 Nr. 8 AsylbLG"
+   ]
+  },
+  {
+   "case": "R12-B10",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "authority_may",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B11",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "effect": "law",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B12",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B13",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-10-01"
+   },
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B14",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "control": true
+  },
+  {
+   "case": "R12-B15",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "not_followed"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "not_followed"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "authority_must",
+   "start": "not_followed"
+  },
+  {
+   "case": "R12-B16",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B17",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B18",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "not_followed"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "not_followed"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "law",
+   "start": "not_followed",
+   "exceptions": [
+    "§ 32 Abs. 1 Satz 2 SGB II",
+    "§ 31a Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-B19",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_should",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_should",
+     "start": "time_passes"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   },
+   "effect": "authority_should",
+   "start": "time_passes"
+  },
+  {
+   "case": "R12-B20",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2005-01-01"
+   },
+   "effect": "authority_may",
+   "start": "not_followed"
+  },
+  {
+   "case": "R12-B21",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ]
+  },
+  {
+   "case": "R12-B22",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "law",
+   "start": "time_passes",
+   "exceptions": [
+    "§ 31b Abs. 1 Satz 2 SGB II",
+    "§ 31b Abs. 3 SGB II"
+   ]
+  },
+  {
+   "case": "R12-B23",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2022-06-01"
+   },
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B24",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B25",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "not_followed"
+    }
+   ]
+  },
+  {
+   "case": "R12-B26",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "bounded",
+    "from": "2023-01-01",
+    "until": "2023-12-31"
+   },
+   "effect": "person_may",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B27",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ]
+  },
+  {
+   "case": "R12-B28",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "law",
+   "start": "occurs",
+   "exceptions": [
+    "§ 32 Abs. 1 Satz 2 SGB II",
+    "§ 31a Abs. 3 SGB II"
+   ],
+   "longerPath": [
+    "concept:MELDEVERSAEMNIS_WIEDERHOLT",
+    "concept:MINDERUNGSBESCHEID_MELDEVERSAEMNIS",
+    "concept:CONCEPT_SGB2_LEISTUNGSMINDERUNG"
+   ]
+  },
+  {
+   "case": "R12-B29",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    }
+   ]
+  },
+  {
+   "case": "R12-B30",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "time_passes"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "effect": "person_may",
+   "start": "time_passes"
+  },
+  {
+   "case": "R12-B31",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B32",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B33",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "time_passes"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "effect": "law",
+   "start": "time_passes",
+   "exceptions": [
+    "§ 50 Abs. 4 Satz 2 SGB X"
+   ]
+  },
+  {
+   "case": "R12-B34",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "law",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "law",
+   "start": "occurs",
+   "exceptions": [
+    "§ 31a Abs. 1 Satz 3 SGB II",
+    "§ 31a Abs. 3 SGB II",
+    "§ 31a Abs. 7 SGB II"
+   ]
+  },
+  {
+   "case": "R12-B35",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "court_may",
+     "start": "occurs"
+    }
+   ]
+  },
+  {
+   "case": "R12-B36",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B37",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B38",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B39",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B40",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "not_followed"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "not_followed"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "authority_must",
+   "start": "not_followed"
+  },
+  {
+   "case": "R12-B41",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B42",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "occurs"
+    }
+   ]
+  },
+  {
+   "case": "R12-B43",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "control": true
+  },
+  {
+   "case": "R12-B44",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_should",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_should",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "authority_should",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B45",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "control": true
+  },
+  {
+   "case": "R12-B46",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ]
+  },
+  {
+   "case": "R12-B47",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "effect": "authority_must",
+   "start": "occurs"
+  },
+  {
+   "case": "R12-B48",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "effect": "person_may",
+   "start": "occurs",
+   "exceptions": [
+    "§ 78 Abs. 1 Satz 2 SGG"
+   ],
+   "longerPath": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID",
+    "concept:CONCEPT_BEKANNTGABE_EINES_VERWALTUNGSAKTS",
+    "concept:CONCEPT_SGB2_WIDERSPRUCH"
+   ]
+  },
+  {
+   "case": "R12-B49",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_must",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "effect": "authority_must",
+   "start": "occurs",
+   "exceptions": [
+    "§ 31b Abs. 2 Satz 2 SGB II"
+   ]
+  },
+  {
+   "case": "R12-B50",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "occurs"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "person_may",
+     "start": "occurs"
+    }
+   ],
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "effect": "person_may",
+   "start": "occurs",
+   "exceptions": [
+    "§ 78 Abs. 1 Satz 2 SGG"
+   ]
+  },
+  {
+   "case": "R12-B51",
+   "kind": "add_link",
+   "result": "adopt",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "adopt",
+     "effect": "authority_may",
+     "start": "not_followed"
+    }
+   ],
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "effect": "authority_may",
+   "start": "not_followed"
+  },
+  {
+   "case": "R12-B52",
+   "kind": "add_link",
+   "result": "keep",
+   "votes": [
+    {
+     "reviewer": "codex-gpt6",
+     "provider": "openai",
+     "decision": "keep"
+    },
+    {
+     "reviewer": "gemini-helium-xhigh",
+     "provider": "google",
+     "decision": "keep"
+    }
+   ],
+   "control": true
+  }
+ ],
+ "reviewers": [
+  {
+   "reviewer": "codex-gpt6-teil-a",
+   "controlsAccepted": 0
+  },
+  {
+   "reviewer": "gemini-helium-xhigh",
+   "controlsAccepted": 0
+  },
+  {
+   "reviewer": "codex-gpt6",
+   "controlsAccepted": 0
+  }
+ ]
+}

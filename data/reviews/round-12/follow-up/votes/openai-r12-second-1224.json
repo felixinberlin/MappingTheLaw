@@ -1,0 +1,211 @@
+{
+  "reviewer": "openai-r12-second-1224",
+  "provider": "openai",
+  "date": "2026-12-24",
+  "casesSha256": "32a393909ebea5f993e2e1014daf8218518a6d5c8421a41b543fbbaf610a8dab",
+  "answers": [
+    {
+      "case": "R12-A01",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "Erst die wirksame Aufhebung begründet nach § 50 Abs. 1 die Rückzahlung, das Verfahren kann ohne Aufhebung enden."
+    },
+    {
+      "case": "R12-A02",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "Auch für den engeren Erstattungstatbestand verlangt § 50 die erfolgte Aufhebung als eigenen Schritt."
+    },
+    {
+      "case": "R12-A03",
+      "decision": "keep",
+      "exceptions": [
+        "§ 40 Abs. 1 Satz 3 SGB II",
+        "§ 45 Abs. 3 SGB X",
+        "§ 45 Abs. 4 Satz 2 SGB X",
+        "§ 41a Abs. 2 Satz 5 SGB II"
+      ],
+      "confidence": "high",
+      "reason": "Über § 40 Abs. 2 Nr. 3 SGB II verpflichtet § 330 Abs. 2 bei den genannten Ausschlussgründen zur rückwirkenden Rücknahme.",
+      "effect": "authority_must",
+      "start": "occurs",
+      "fundstelle": "§ 330 Abs. 2 SGB III",
+      "fragment": "Liegen die in § 45 Abs. 2 Satz 3 des Zehnten Buches genannten Voraussetzungen für die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes vor, ist dieser auch mit Wirkung für die Vergangenheit zurückzunehmen"
+    },
+    {
+      "case": "R12-A08",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "Die Beweisgrenze beim Widerspruchsbescheid eröffnet keinen besonderen Rechtsbehelf gegen die Festsetzung."
+    },
+    {
+      "case": "R12-A13",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "Erst die nach monatsübergreifender Anrechnung verbleibende Überzahlung ab 50 Euro je Bedarfsgemeinschaft löst die Erstattung aus."
+    },
+    {
+      "case": "R12-A17",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "Die Änderung führt nach § 48 zur Aufhebung, erst deren rückwirkender Umfang bestimmt die Erstattung nach § 50."
+    },
+    {
+      "case": "R12-A18",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "§ 41a Abs. 3 Satz 5 begrenzt spätere Nachweise und setzt das Widerspruchsverfahren bereits voraus."
+    },
+    {
+      "case": "R12-A30",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Auch bei Nichtbefolgung nennt § 32 die Minderung bei Wiederholung und keinen gesonderten Bescheid über das Fernbleiben."
+    },
+    {
+      "case": "R12-A32",
+      "decision": "offen",
+      "exceptions": [],
+      "confidence": "low",
+      "reason": "Die verfügbare Fassung regelt den Verpflichtungsbescheid. Für die Schlichtung bis Juni 2026 fehlt hier der damalige Wortlaut."
+    },
+    {
+      "case": "R12-A34",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "§ 31b betrifft die gemeinsame Feststellung von Verstoß und Minderungsumfang, ein eigener Bescheid allein über das Versäumnis bleibt unbelegt."
+    },
+    {
+      "case": "R12-A50",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "§ 5 erlaubt dem Jobcenter Verfahrenshandlungen. Erst der festgestellte Fehler nach § 44 begründet die Rücknahme."
+    },
+    {
+      "case": "R12-A51",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "§ 44 regelt Zuständigkeit und Rückrechnung ab Antrag, nennt aber keine Ablehnung als Antragsfolge."
+    },
+    {
+      "case": "R12-A53",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Das Ausgangskonzept bezeichnet die Aufforderung. Erst das tatsächliche Erscheinen eröffnet auf Antrag den Kostenersatz."
+    },
+    {
+      "case": "R12-A57",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Die Überschreitung löst eine Unterrichtung aus. Eine schriftliche Aufforderung zur Kostensenkung schreibt Absatz 1a dabei nicht vor."
+    },
+    {
+      "case": "R12-A58",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "§ 12a bindet die Antragspflicht an die Verringerung der Hilfebedürftigkeit und ordnet keine rentenspezifische Aufforderung an."
+    },
+    {
+      "case": "R12-A59",
+      "decision": "remove",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "Absatz 6 betrifft Umzugskosten, die Zusicherung für die neue Miete nach Absatz 4 knüpft an die neue Unterkunft an."
+    },
+    {
+      "case": "R12-B10",
+      "decision": "keep",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "§ 32 erlaubt bei konkreten psychischen Anhaltspunkten die Terminverpflichtung. Die Untersuchungspflicht nach § 62 setzt ein leistungsrelevantes Untersuchungsverlangen voraus."
+    },
+    {
+      "case": "R12-B21",
+      "decision": "adopt",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Ergibt die Angemessenheitsprüfung eine abstrakte Überschreitung, muss der Träger darüber und über die weitere Anerkennung informieren.",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+      "fragment": "Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit",
+      "effect": "authority_must",
+      "start": "occurs"
+    },
+    {
+      "case": "R12-B25",
+      "decision": "keep",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Die Norm knüpft an die Unmöglichkeit der Fortschreibung an. Die Fortschreibung selbst ist weder ein gescheiterter Versuch noch eine missachtete Aufforderung."
+    },
+    {
+      "case": "R12-B27",
+      "decision": "keep",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Abweichung oder Antrag lösen die Entscheidung aus. Der bloße Zeitablauf bewirkt gegebenenfalls eine Fiktion ohne Entscheidung."
+    },
+    {
+      "case": "R12-B29",
+      "decision": "adopt",
+      "exceptions": [
+        "§ 50 Abs. 4 Satz 2 SGB X",
+        "§ 52 SGB X"
+      ],
+      "confidence": "high",
+      "reason": "Die Vierjahresfrist läuft ab Ende des Jahres der Unanfechtbarkeit des im Bescheid enthaltenen Erstattungsteils.",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2018-12-20"
+      },
+      "fundstelle": "§ 50 Abs. 4 Satz 1 SGB X",
+      "fragment": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+      "effect": "law",
+      "start": "time_passes"
+    },
+    {
+      "case": "R12-B35",
+      "decision": "keep",
+      "exceptions": [],
+      "confidence": "high",
+      "reason": "Der Eilantrag eröffnet das Verfahren. Die aufschiebende Wirkung des Widerspruchs bestimmt die mögliche gerichtliche Maßnahme."
+    },
+    {
+      "case": "R12-B42",
+      "decision": "keep",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Hauptberufliche Selbständigkeit grenzt den Förderkreis ab. Hinzukommen müssen insbesondere Tragfähigkeit und erwartete Verringerung der Hilfebedürftigkeit."
+    },
+    {
+      "case": "R12-C01",
+      "decision": "adopt",
+      "exceptions": [],
+      "confidence": "medium",
+      "reason": "Die Einkommensprognose der Anlage EKS kann die bei der vorläufigen Bemessung zugrunde zu legenden prognostizierten Verhältnisse belegen.",
+      "applicability": {
+        "mode": "open_ended",
+        "from": "2026-07-01"
+      },
+      "fundstelle": "§ 41a Abs. 2 Satz 3 SGB II",
+      "fragment": "Hierbei sind die im Zeitpunkt der Entscheidung bekannten und prognostizierten Verhältnisse zugrunde zu legen"
+    }
+  ],
+  "general": "Vorab auf Nutzerwunsch ausschließlich PROMPT-follow-up.md aus mappingthelaw-notes gelesen. Nahe Begriffe sind die abschließende Festsetzung und die abschließende Entscheidung (A08/A18), die vorläufige Bewilligung und die vorläufige Entscheidung (A13/B27) sowie Kostensenkungsaufforderung und Mitteilung (A57/B21) mit unterschiedlichem Form- und Warngehalt. Modellprüfung ohne Expertenstatus."
+}

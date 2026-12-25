@@ -1,0 +1,55 @@
+{
+ "note": "Vorschläge, die vor der Runde ausgeschieden sind. Keine Abstimmung.",
+ "declined": [
+  {
+   "s": "concept:CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+   "o": "concept:DECISION_FICTION_SGB2_41A",
+   "reason": "Dieselbe Verbindung steht schon an einem fast gleichen Begriff (Vorläufige Entscheidung). Erst klären, ob beide Begriffe bleiben."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG",
+   "o": "concept:RECOVERY_SETTLEMENT_SGB2_41A",
+   "reason": "Dieselbe Verbindung steht schon am gleichbedeutenden Begriff (Abschließende Entscheidung)."
+  },
+  {
+   "s": "concept:CONCEPT_ERSTATTUNGSPFLICHT",
+   "o": "concept:SGB10_P50_ABS3_FESTSETZUNG_VA",
+   "reason": "Steht schon genauer an den beiden Fällen der Erstattung (§ 50 Abs. 1 und Abs. 2 SGB X)."
+  },
+  {
+   "s": "concept:CONCEPT_AENDERUNGSBESCHEID",
+   "o": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "reason": "Regel general_remedy: Der Widerspruch hängt am Verwaltungsakt allgemein. Die genannte Vorschrift sagt für diesen Bescheid nichts Eigenes darüber, was ihn auslöst."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+   "o": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "reason": "Regel general_remedy: Der Widerspruch hängt am Verwaltungsakt allgemein. Die genannte Vorschrift sagt für diesen Bescheid nichts Eigenes darüber, was ihn auslöst."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+   "o": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "reason": "Regel general_remedy: Der Widerspruch hängt am Verwaltungsakt allgemein. Die genannte Vorschrift sagt für diesen Bescheid nichts Eigenes darüber, was ihn auslöst."
+  },
+  {
+   "s": "concept:KDU_BESCHEID_KUERZUNG",
+   "o": "concept:KDU_WIDERSPRUCH",
+   "reason": "Regel general_remedy: Der Widerspruch hängt am Verwaltungsakt allgemein. Die genannte Vorschrift sagt für diesen Bescheid nichts Eigenes darüber, was ihn auslöst."
+  },
+  {
+   "s": "concept:CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG",
+   "o": "concept:MINDERUNGSZEITRAUM_DAUER",
+   "reason": "Steht schon an einem fast gleichen Begriff in Teil B (Minderung Pflichtverletzung)."
+  },
+  {
+   "s": "concept:CONCEPT_KOSTENSENKUNG_AUFFORDERUNG",
+   "o": "concept:CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+   "reason": "Dieselbe Verbindung steht schon an einem fast gleichen Begriff und wird in Teil A geprüft."
+  },
+  {
+   "s": "concept:CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG",
+   "o": "concept:LEISTUNGSMINDERUNG_MELDEVERSAEUMNIS",
+   "reason": "Der Minderungsbescheid gilt nur bis 2026-06-30, das Zitat erst ab 2026-07-01."
+  }
+ ]
+}

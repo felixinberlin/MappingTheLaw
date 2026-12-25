@@ -1,0 +1,52 @@
+{
+ "round": "pruefrunde-12",
+ "date": "2026-12-24",
+ "note": "Entscheidungen zum Aufbau des Graphen nach der Zählung. Keine Abstimmungsergebnisse und keine fachliche Freigabe. Übernommen im Entwurf 0.8.0, noch nicht veröffentlicht. result.json bleibt, wie es gezählt wurde.",
+ "decisions": [
+  {
+   "cases": ["R12-A60"],
+   "decidedBy": "Félix Martínez",
+   "kind": "modelling",
+   "relation": { "s": "concept:CONCEPT_SGB2_ERSATZW_ANTRAGSTELLUNG_JC", "p": "related_to", "o": "concept:CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC" },
+   "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+   "quote": "können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen",
+   "reason": "Beide Prüfer wählten requires. Eine Befugnis im Hintergrund ist nach der Regel aus Runde 11 aber keine Voraussetzung, sondern related_to; dort schied eine requires-Verbindung zu derselben Befugnis deshalb vor der Abstimmung aus. Die Regel stand nicht in der rule.json dieser Runde."
+  },
+  {
+   "cases": ["R12-A55"],
+   "decidedBy": "Félix Martínez",
+   "kind": "modelling",
+   "relation": { "s": "concept:CONCEPT_ZUWEISUNG_IN_EINE_MASSNAHME", "p": "related_to", "o": "concept:AGH_001" },
+   "fundstelle": "§ 16d Abs. 1 Satz 1 SGB II",
+   "quote": "in Arbeitsgelegenheiten zugewiesen werden",
+   "reason": "triggers entfällt wie gezählt. Das Gesetz nennt beide zusammen; ohne related_to hätte Arbeitsgelegenheit keine Verbindung zu einem anderen Begriff."
+  },
+  {
+   "cases": ["R12-A04"],
+   "decidedBy": "Félix Martínez",
+   "kind": "modelling",
+   "reason": "triggers entfällt wie gezählt. Ob stattdessen evidence_for dazukommt, entscheidet die Nachabstimmung (follow-up, Fall R12-C01)."
+  },
+  {
+   "cases": ["R12-B06"],
+   "decidedBy": "Félix Martínez",
+   "kind": "modelling",
+   "withheld": true,
+   "reason": "Zurückgestellt nach der zweiten Lesung, obwohl beide Prüfer die Verbindung annahmen. § 41a Abs. 3 Satz 5 SGB II gilt nur für die abschließende Entscheidung nach vorläufiger Bewilligung. Der Begriff Widerspruchsbescheid umfasst jeden Widerspruchsbescheid. Die Verbindung wäre für die meisten falsch."
+  },
+  {
+   "cases": ["R12-B37"],
+   "decidedBy": "Félix Martínez",
+   "kind": "modelling",
+   "withheld": true,
+   "reason": "Zurückgestellt nach der zweiten Lesung, obwohl beide Prüfer die Verbindung annahmen. Verwaltungsakt requires Bekanntgabe steht schon in derselben Richtung im Graphen: erst Bekanntgabe, dann wirksamer Verwaltungsakt. triggers würde zugleich sagen: erst Verwaltungsakt, dann Bekanntgabe. Die Regel both_ways erlaubt nur entgegengesetzte Richtungen. Erst klären, ob requires hier den erlassenen oder den wirksamen Verwaltungsakt meint."
+  },
+  {
+   "cases": ["R12-B03", "R12-B19", "R12-B20", "R12-B34"],
+   "decidedBy": "Félix Martínez",
+   "kind": "modelling",
+   "sharedQuoteAllowed": true,
+   "reason": "Alle vier Verbindungen wurden von beiden gezählten Prüfern einstimmig angenommen; beide sahen die Gegenverbindung requires samt Zitat. Ein einzelner Satz, der Voraussetzung und Folge ausdrücklich nennt, darf beide Richtungen tragen."
+  }
+ ]
+}

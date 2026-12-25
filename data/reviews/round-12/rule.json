@@ -1,0 +1,93 @@
+{
+  "round": "pruefrunde-12",
+  "status": "fixed: cases and rule no longer change",
+  "fixedAt": "2026-12-24",
+  "fixedBefore": "erste Stimme der Runde 12",
+  "type": "informed review (not blind)",
+  "base": "0.7.0",
+  "casesSha256": {
+    "a": "cc3632b6530884f99832adee567e28862ce4daed87b2a9ee9e721ab391d06014",
+    "b": "ca2cf777aa8a8372180cbfe070cc24c4d0035d264c610eb6a549dca603df08f0"
+  },
+  "controlsSha256": "9cd52aababc88b3e0fc0b9e6419dab92de1c9f278920aa29c596c271fd733a77",
+  "countedProviders": [
+    "google",
+    "openai"
+  ],
+  "meaning": "A triggers B: once A is there, a quoted statute text names B as what comes next. B follows by law, or someone must, should or may now do B. It does not say that B always happens, that A is the only way to B, or what happens in a single case.",
+  "questions": [
+    "Does the quoted text lead from A to B? It names A (or that A was not followed, or that time passed after A) and then B. A text that only describes A or only defines B is not enough.",
+    "Is it A that starts B, and not something else? If A is only one of several conditions, or only has to be there in the background, the link is requires from B to A, or nothing.",
+    "Does the link add something, or does a longer triggers path or a wider concept already say it?"
+  ],
+  "effect": {
+    "law": "B follows by law, nobody has to decide (gilt als, mindert sich, sind zu erstatten)",
+    "authority_must": "the authority has to do B (ist aufzuheben, ist festzusetzen, entscheidet)",
+    "authority_should": "the authority normally has to do B (soll)",
+    "authority_may": "the authority may do B (kann)",
+    "court_may": "a court may order B",
+    "person_may": "the person may now do B or ask for it (objection, court action, application)"
+  },
+  "start": {
+    "occurs": "A itself starts B",
+    "not_followed": "B starts because A was not followed (request, invitation)",
+    "time_passes": "B starts when a period after A has passed"
+  },
+  "modelling": {
+    "note": "How the graph works, not what the law says. No legal approval. A rule without decidedAt is a proposal; build-cases.mjs --fix refuses to start the round while one is open.",
+    "rules": [
+      {
+        "id": "one_type",
+        "decidedBy": "Félix Martínez",
+        "decidedAt": "2026-12-24",
+        "text": "All six effects stay one type, triggers. The reviewers name effect and start for each link; both are recorded next to the link and change no type."
+      },
+      {
+        "id": "not_followed",
+        "decidedBy": "Félix Martínez",
+        "decidedAt": "2026-12-24",
+        "text": "A request or invitation may trigger what the law names for the case that it is not followed. The breach itself is not triggered by the request."
+      },
+      {
+        "id": "general_remedy",
+        "decidedBy": "Félix Martínez",
+        "decidedAt": "2026-12-24",
+        "text": "The objection hangs on the general decision (Verwaltungsakt). A single kind of decision gets its own link only if a provision says something of its own for it."
+      },
+      {
+        "id": "both_ways",
+        "decidedBy": "Félix Martínez",
+        "decidedAt": "2026-12-23",
+        "text": "'A triggers B' may stand next to 'B requires A' if each direction has its own quote. One own quote is enough (round 11, decisions.json)."
+      },
+      {
+        "id": "shortcut",
+        "decidedBy": "Félix Martínez",
+        "decidedAt": "2026-12-24",
+        "text": "A shortcut next to a longer path stays only if a quote ties both ends directly (same as for requires in round 11)."
+      },
+      {
+        "id": "exceptions",
+        "decidedBy": "Félix Martínez",
+        "decidedAt": "2026-12-24",
+        "text": "Exceptions for special cases do not break the link; name their provisions in 'exceptions' (same as for requires in round 11)."
+      }
+    ]
+  },
+  "rule": "A change is made only if at least one Google and one OpenAI reviewer choose the same change, and at most one counted reviewer chooses anything else. Otherwise the graph stays as it is.",
+  "details": {
+    "check_link": "Same change = the same new relation (subject, type, object), or both 'remove'. If all counted reviewers reject the link but name different results, it stays and goes to a follow-up list.",
+    "add_link": "Same change = adopt. A new link whose exact way back is a triggers link after the count stays out. A longer path or a circle over other concepts is only noted: procedures can return to an earlier step.",
+    "effect": "effect and start are recorded if one Google and one OpenAI reviewer name the same value and at most one counted reviewer differs; otherwise null. They never decide about the link.",
+    "period": "For a link that stays: changed if one Google and one OpenAI reviewer name the same other period and at most one counted reviewer differs. For a new or changed link without a shared period: 'unspecified'.",
+    "exceptions": "Recorded if one Google and one OpenAI reviewer name the same provision.",
+    "nearIdentical": "A near-identical concept is no reason to remove a link in this round. Name the pair in 'general'; merging concepts is a separate decision.",
+    "replaces": "An adopted link replaces the related_to between the same two concepts.",
+    "quotes": "Every 'keep' in part A, 'change' and 'adopt' needs a verbatim fragment of at least four words at the named provision.",
+    "widerLink": "If a link is removed and the same link of a wider concept is on the list, the removal holds only if that wider link is adopted. Otherwise it stays and goes to a follow-up list."
+  },
+  "discovery": "Before the rule is fixed, one Google and one OpenAI model search release and statutes for missing links (discovery.json). discover.mjs checks ids, quotes, dates and duplicates; it judges nothing. What passes becomes a case in part B. Nobody's proposal counts as a vote.",
+  "controls": "A few cases in part B are known to be wrong. They are never adopted. Accepted controls are listed per reviewer; votes are not removed afterwards. The list is published after the last vote; controlsSha256 fixes it when the round starts.",
+  "anthropic": "Votes from Claude models are listed, not counted: Claude built the cases and had read the links before.",
+  "expert": "Model votes are no legal approval. evidenceStatus stays 'ausstehend'."
+}

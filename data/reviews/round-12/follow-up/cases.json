@@ -1,0 +1,2291 @@
+[
+ {
+  "case": "R12-A01",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Aufhebungs- und Erstattungsverfahren triggers Erstattungspflicht zu Unrecht erhaltener Leistungen",
+  "link": {
+   "relationId": "rel:sha256:4cfe45f8c931670519e2760cb7fd33a6b4d1b0d28dd59ec94193a6c149d01a0a",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 50 Abs. 1 Satz 1 SGB X",
+     "note": "„Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.“"
+    },
+    {
+     "fundstelle": "§ 50 Abs. 3 Satz 2 SGB X",
+     "note": "„Die Festsetzung soll, sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden.“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 10,
+   "answered": 4,
+   "agree": 4,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Wird ein Bescheid aufgehoben, sind erhaltene Leistungen zu erstatten; Aufhebung und Festsetzung sollen verbunden werden. Das Verfahren löst so die Erstattungspflicht aus.",
+  "hints": {
+   "longerPath": "Aufhebungs- und Erstattungsverfahren → Erstattung aufgrund aufgehobenen Verwaltungsaktes → Aufhebungs- und Erstattungsbescheid → Erstattungspflicht zu Unrecht erhaltener Leistungen",
+   "subjectAlsoTriggers": [
+    "Erstattung aufgrund aufgehobenen Verwaltungsaktes"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "AUFHEBUNG_UND_ERSTATTUNG",
+   "label": "Aufhebungs- und Erstattungsverfahren",
+   "definition": "Verfahren betreffend die Aufhebung von Verwaltungsakten und die Erstattung zu viel gezahlter Leistungen nach den §§ 45-50 SGB X.",
+   "validity": null,
+   "norms": [
+    "§ 45 SGB X",
+    "§ 48 SGB X",
+    "§ 50 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← exception_to Vorrang von Erstattungsansprüchen zwischen Leistungsträgern (§§ 102 ff.)",
+    "← part_of Aufhebungs- und Erstattungsbescheid",
+    "← part_of Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes",
+    "→ triggers Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+    "→ triggers Erstattungspflicht zu Unrecht erhaltener Leistungen"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_ERSTATTUNGSPFLICHT",
+   "label": "Erstattungspflicht zu Unrecht erhaltener Leistungen",
+   "definition": "Verpflichtung zur Rückzahlung von Geldleistungen und Erstattung von Sozialversicherungsbeiträgen, wenn Leistungen ohne rechtlichen Grund, rückwirkend aufgehoben oder durch grob fahrlässige/vorsätzliche Falschangaben erlangt wurden.",
+   "validity": null,
+   "norms": [
+    "§ 50 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← requires Festsetzung des Erstattungsanspruchs durch Verwaltungsakt",
+    "← requires Verjährung des Erstattungsanspruchs",
+    "← triggers Aufhebungs- und Erstattungsbescheid",
+    "← triggers Aufhebungs- und Erstattungsverfahren",
+    "← triggers Vorläufige Bewilligung von Leistungen",
+    "← triggers Vorschuss nach § 42 SGB I",
+    "→ broader_than Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+    "→ broader_than Erstattung zu Unrecht erbrachter Leistungen ohne Verwaltungsakt"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 50 Abs. 1 SGB X",
+    "text": "(1) Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten. Sach- und Dienstleistungen sind in Geld zu erstatten."
+   },
+   {
+    "fundstelle": "§ 50 Abs. 3 SGB X",
+    "text": "(3) Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen. Die Festsetzung soll, sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden."
+   }
+  ],
+  "readTogether": [
+   "R12-A02"
+  ]
+ },
+ {
+  "case": "R12-A02",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Aufhebungs- und Erstattungsverfahren triggers Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+  "link": {
+   "relationId": "rel:sha256:b2c48a7ba74ee236d34790e24804c4b0db613f99179723a784ade9d906635094",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 50 Abs. 1 Satz 1 SGB X",
+     "note": "„Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.“"
+    },
+    {
+     "fundstelle": "§ 50 Abs. 3 Satz 2 SGB X",
+     "note": "„Die Festsetzung soll, sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden.“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 3,
+   "answered": 3,
+   "agree": 3,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Die Aufhebung eines Bescheids löst nach § 50 Abs. 1 SGB X die Pflicht aus, erhaltene Leistungen zu erstatten; Aufhebung und Erstattung werden meist in einem Bescheid verbunden. Den Beginn 20.12.2018 belegt der Gesetzestext nicht.",
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Erstattungspflicht zu Unrecht erhaltener Leistungen"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "AUFHEBUNG_UND_ERSTATTUNG",
+   "label": "Aufhebungs- und Erstattungsverfahren",
+   "definition": "Verfahren betreffend die Aufhebung von Verwaltungsakten und die Erstattung zu viel gezahlter Leistungen nach den §§ 45-50 SGB X.",
+   "validity": null,
+   "norms": [
+    "§ 45 SGB X",
+    "§ 48 SGB X",
+    "§ 50 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← exception_to Vorrang von Erstattungsansprüchen zwischen Leistungsträgern (§§ 102 ff.)",
+    "← part_of Aufhebungs- und Erstattungsbescheid",
+    "← part_of Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes",
+    "→ triggers Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+    "→ triggers Erstattungspflicht zu Unrecht erhaltener Leistungen"
+   ]
+  },
+  "object": {
+   "id": "SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+   "label": "Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+   "definition": "Verpflichtung zur Erstattung bereits erbrachter Sozialleistungen, soweit ein zugrundeliegender Verwaltungsakt wirksam aufgehoben wurde.",
+   "validity": {
+    "from": "2018-12-20",
+    "until": null
+   },
+   "norms": [
+    "§ 50 Abs. 1 SGB X"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_ERSTATTUNGSPFLICHT"
+   ],
+   "neighbours": [
+    "← broader_than Erstattungspflicht zu Unrecht erhaltener Leistungen",
+    "← triggers Aufhebungs- und Erstattungsverfahren",
+    "← triggers Wesentliche Änderung der Verhältnisse",
+    "→ related_to Erstattung zu Unrecht erbrachter Leistungen ohne Verwaltungsakt",
+    "→ requires Verwaltungsakt (Bescheid)",
+    "→ triggers Aufhebungs- und Erstattungsbescheid",
+    "→ triggers Festsetzung des Erstattungsanspruchs durch Verwaltungsakt"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 50 Abs. 1 SGB X",
+    "text": "(1) Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten. Sach- und Dienstleistungen sind in Geld zu erstatten."
+   },
+   {
+    "fundstelle": "§ 50 Abs. 3 SGB X",
+    "text": "(3) Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen. Die Festsetzung soll, sofern die Leistung auf Grund eines Verwaltungsakts erbracht worden ist, mit der Aufhebung des Verwaltungsaktes verbunden werden."
+   }
+  ],
+  "readTogether": [
+   "R12-A01"
+  ]
+ },
+ {
+  "case": "R12-A03",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Ausschluss des Vertrauensschutzes (Bösgläubigkeit) triggers Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes",
+  "link": {
+   "relationId": "rel:sha256:52d1b451b23d322f33c32acd231b22279e94dbcf1761db57bbdf9c21fd388835",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 45 Abs. 4 Satz 1 SGB X",
+     "note": "„Nur in den Fällen von Absatz 2 Satz 3 und Absatz 3 Satz 2 wird der Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen.“"
+    },
+    {
+     "fundstelle": "§ 45 Abs. 2 Satz 3 SGB X",
+     "note": "„Auf Vertrauen kann sich der Begünstigte nicht berufen, soweit 1. er den Verwaltungsakt durch arglistige Täuschung, Drohung oder Bestechung erwirkt hat“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Der Ausschluss des Vertrauensschutzes nach § 45 Abs. 2 Satz 3 SGB X ermöglicht und löst die rückwirkende Rücknahme des Verwaltungsakts aus.",
+  "hints": {},
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "BOESGLAEUBIGKEIT_AUSSCSHLUSS_VERTRAUENSSCHUTZ",
+   "label": "Ausschluss des Vertrauensschutzes (Bösgläubigkeit)",
+   "definition": "Gesetzlicher Ausschluss von Vertrauensschutz bei Erwirkung durch arglistige Täuschung/Drohung/Bestechung, vorsätzlich oder grob fahrlässig unrichtigen/unvollständigen Angaben oder Kenntnis/grob fahrlässiger Unkenntnis der Rechtswidrigkeit.",
+   "validity": {
+    "from": "2018-12-20",
+    "until": null
+   },
+   "norms": [
+    "§ 45 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "→ exception_to Vertrauensschutz und Interessenabwägung",
+    "→ related_to Abschließende Bewilligung",
+    "→ related_to Fristen bei Verwaltungsakten mit Dauerwirkung (2- und 10-Jahres-Frist)",
+    "→ triggers Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes"
+   ]
+  },
+  "object": {
+   "id": "RUECKNAHME_RECHTSWIDRIG_BEGUENSTIGEND_VA",
+   "label": "Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes",
+   "definition": "Aufhebung eines von Anfang an rechtswidrigen Verwaltungsaktes, der ein Recht oder einen rechtlich erheblichen Vorteil begründet oder bestätigt hat, ganz oder teilweise mit Wirkung für die Zukunft oder die Vergangenheit.",
+   "validity": {
+    "from": "2018-12-20",
+    "until": null
+   },
+   "norms": [
+    "§ 45 Abs. 1 Satz 1 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← exception_to Sonderregelung zur gebundenen Rücknahme (§ 330 Abs. 2 SGB III)",
+    "← exception_to Vertrauensschutz und Interessenabwägung",
+    "← part_of Ein-Jahres-Frist für Rücknahme für die Vergangenheit",
+    "← triggers Ausschluss des Vertrauensschutzes (Bösgläubigkeit)",
+    "→ part_of Aufhebungs- und Erstattungsverfahren",
+    "→ requires Anhörung Beteiligter gemäß § 24 SGB X",
+    "→ requires Begünstigender Verwaltungsakt",
+    "→ triggers Festsetzung des Erstattungsanspruchs durch Verwaltungsakt"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 45 Abs. 4 SGB X",
+    "text": "(4) Nur in den Fällen von Absatz 2 Satz 3 und Absatz 3 Satz 2 wird der Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen. Die Behörde muss dies innerhalb eines Jahres seit Kenntnis der Tatsachen tun, welche die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes für die Vergangenheit rechtfertigen."
+   },
+   {
+    "fundstelle": "§ 45 Abs. 2 SGB X",
+    "text": "(2) Ein rechtswidriger begünstigender Verwaltungsakt darf nicht zurückgenommen werden, soweit der Begünstigte auf den Bestand des Verwaltungsaktes vertraut hat und sein Vertrauen unter Abwägung mit dem öffentlichen Interesse an einer Rücknahme schutzwürdig ist. Das Vertrauen ist in der Regel schutzwürdig, wenn der Begünstigte erbrachte Leistungen verbraucht oder eine Vermögensdisposition getroffen hat, die er nicht mehr oder nur unter unzumutbaren Nachteilen rückgängig machen kann. Auf Vertrauen kann sich der Begünstigte nicht berufen, soweit 1. er den Verwaltungsakt durch arglistige Täuschung, Drohung oder Bestechung erwirkt hat, 2. der Verwaltungsakt auf Angaben beruht, die der Begünstigte vorsätzlich oder grob fahrlässig in wesentlicher Beziehung unrichtig oder unvollständig gemacht hat, oder 3. er die Rechtswidrigkeit des Verwaltungsaktes kannte oder infolge grober Fahrlässigkeit nicht kannte; grobe Fahrlässigkeit liegt vor, wenn der Begünstigte die erforderliche Sorgfalt in besonders schwerem Maße verletzt hat."
+   }
+  ],
+  "alsoRead": [
+   {
+    "fundstelle": "§ 40 Abs. 2 SGB II",
+    "text": "(2) Entsprechend anwendbar sind die Vorschriften des Dritten Buches über 1. (weggefallen) 2. (weggefallen) 3. die Aufhebung von Verwaltungsakten (§ 330 Absatz 2, 3 Satz 1 und 4); 4. die vorläufige Zahlungseinstellung nach § 331 mit der Maßgabe, dass die Träger auch zur teilweisen Zahlungseinstellung berechtigt sind, wenn sie von Tatsachen Kenntnis erhalten, die zu einem geringeren Leistungsanspruch führen; 5. die Erstattung von Beiträgen zur Kranken-, Renten- und Pflegeversicherung (§ 335 Absatz 1, 2 und 5); § 335 Absatz 1 Satz 1 und Absatz 5 in Verbindung mit Absatz 1 Satz 1 ist nicht anwendbar, wenn in einem Kalendermonat für mindestens einen Tag rechtmäßig Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 gewährt wurde; in den Fällen des § 335 Absatz 1 Satz 2 und Absatz 5 in Verbindung mit Absatz 1 Satz 2 besteht kein Beitragserstattungsanspruch."
+   },
+   {
+    "fundstelle": "§ 330 Abs. 2 SGB III",
+    "text": "(2) Liegen die in § 45 Abs. 2 Satz 3 des Zehnten Buches genannten Voraussetzungen für die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes vor, ist dieser auch mit Wirkung für die Vergangenheit zurückzunehmen."
+   }
+  ]
+ },
+ {
+  "case": "R12-A08",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Abschließende Festsetzung nach vorläufiger Bewilligung triggers Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+  "link": {
+   "relationId": "rel:sha256:f97ab7842b87a060c8f7ff331948c3463ae74a48cfec1fc91e2c430fa00ecf3b",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 44 Abs. 1 SGB X",
+     "note": "„Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist“"
+    },
+    {
+     "fundstelle": "§ 41a Abs. 3 Satz 5 SGB II",
+     "note": "„spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen“"
+    },
+    {
+     "fundstelle": "§ 41a Abs. 3 Satz 5 SGB II",
+     "note": "„Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen.“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Eine abschließende Festsetzung nach vorläufiger Bewilligung kann Widerspruch oder einen Überprüfungsantrag auslösen.",
+  "hints": {
+   "nearIdenticalLinks": [
+    "Abschließende Entscheidung → Widerspruch und Überprüfungsantrag bei § 41a SGB II"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG",
+   "label": "Abschließende Festsetzung nach vorläufiger Bewilligung",
+   "definition": "Endgültige Entscheidung über den Leistungsanspruch für einen vergangenen Bewilligungszeitraum nach vorangegangener vorläufiger Bewilligung.",
+   "validity": {
+    "from": "2016-08-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 3 Satz 1 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← exception_to Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+    "← requires Anrechnung, Saldierung und Erstattung",
+    "← triggers Antrag auf abschließende Entscheidung",
+    "→ exact_match Abschließende Entscheidung",
+    "→ related_to Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+    "→ requires Vorläufige Bewilligung von Leistungen",
+    "→ requires Vorläufige Entscheidung",
+    "→ triggers Widerspruch und Überprüfungsantrag bei § 41a SGB II"
+   ]
+  },
+  "object": {
+   "id": "APPEAL_REVIEWDOC_SGB2_41A",
+   "label": "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+   "definition": "Rechtsbehelf des Widerspruchs gegen vorläufige oder abschließende Entscheidungen bzw. Erstattungsbescheide sowie Überprüfungsantrag nach § 44 SGB X zur Kontrolle bestandskräftiger Bescheide oder Nullfestsetzungen.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 3 Satz 3–5 SGB II",
+    "§ 44 Abs. 1 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← triggers Abschließende Entscheidung",
+    "← triggers Abschließende Festsetzung nach vorläufiger Bewilligung",
+    "← triggers Vorläufige Bewilligung von Leistungen",
+    "→ related_to Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+    "→ related_to Antrag auf abschließende Entscheidung",
+    "→ related_to Präklusion von Nachweisen",
+    "→ related_to Rechtsfolgenbelehrung und Präklusionswarnung",
+    "→ related_to Überprüfungsantrag gem. § 44 SGB X"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 44 Abs. 1 SGB X",
+    "text": "(1) Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist, und soweit deshalb Sozialleistungen zu Unrecht nicht erbracht oder Beiträge zu Unrecht erhoben worden sind, ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen. Dies gilt nicht, wenn der Verwaltungsakt auf Angaben beruht, die der Betroffene vorsätzlich in wesentlicher Beziehung unrichtig oder unvollständig gemacht hat."
+   },
+   {
+    "fundstelle": "§ 41a Abs. 3 SGB II",
+    "text": "(3) Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt. Die leistungsberechtigte Person und die mit ihr in Bedarfsgemeinschaft lebenden Personen sind nach Ablauf des Bewilligungszeitraums verpflichtet, die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen; die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend. Kommen die leistungsberechtigte Person oder die mit ihr in Bedarfsgemeinschaft lebenden Personen ihrer Nachweis- oder Auskunftspflicht bis zur abschließenden Entscheidung nicht, nicht vollständig oder trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach, setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest, in welcher seine Voraussetzungen ganz oder teilweise nachgewiesen wurden. Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand. Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen."
+   }
+  ],
+  "readTogether": [
+   "R12-A18"
+  ]
+ },
+ {
+  "case": "R12-A13",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Vorläufige Bewilligung von Leistungen triggers Erstattungspflicht zu Unrecht erhaltener Leistungen",
+  "link": {
+   "relationId": "rel:sha256:ae716d8cf897fd9f4e64a2aa107d1c18469d9b0ffda4192fa4b3ec225cdc6e62",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 41a Abs. 6 Satz 3 SGB II",
+     "note": "„Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten, sofern sie insgesamt mindestens 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft betragen.“"
+    },
+    {
+     "fundstelle": "§ 41a Abs. 6 Satz 3 SGB II",
+     "note": "„Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten“"
+    }
+   ],
+   "citationsWithoutQuote": [
+    "§ 41a Abs. 3, 5 SGB II (Vorläufige Entscheidung (Anlage EKS))"
+   ]
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Eine vorläufige Bewilligung kann bei Überzahlungen nach abschließender Festsetzung eine Erstattungspflicht auslösen.",
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+    "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_SGB2_VORLAUFIGE_LEISTUNG",
+   "label": "Vorläufige Bewilligung von Leistungen",
+   "definition": "Leistungsbewilligung in Fällen, in denen zur Feststellung des Anspruchs voraussichtlich längere Zeit erforderlich ist oder das Einkommen schwankt.",
+   "validity": {
+    "from": "2016-08-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 1 Satz 1 SGB II"
+   ],
+   "widerConcepts": [
+    "concept:BEWG_001",
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Bewilligungsbescheid",
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← related_to Einkommen (SGB II)",
+    "← related_to Monatliches Bruttoeinkommen aus Erwerbstätigkeit",
+    "← related_to Weiterbewilligungsantrag",
+    "← requires Abschließende Entscheidung",
+    "← requires Abschließende Festsetzung nach vorläufiger Bewilligung",
+    "← requires Anrechnung, Saldierung und Erstattung",
+    "← requires Antrag auf abschließende Entscheidung",
+    "← requires Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+    "← triggers Selbständige oder freiberufliche Tätigkeit",
+    "→ close_match Vorläufige Entscheidung",
+    "→ related_to Vorläufigkeitserklärung / Zusicherung",
+    "→ requires Antragstellung auf Leistungen zur Sicherung des Lebensunterhalts",
+    "→ triggers Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+    "→ triggers Erstattungspflicht zu Unrecht erhaltener Leistungen",
+    "→ triggers Widerspruch und Überprüfungsantrag bei § 41a SGB II"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_ERSTATTUNGSPFLICHT",
+   "label": "Erstattungspflicht zu Unrecht erhaltener Leistungen",
+   "definition": "Verpflichtung zur Rückzahlung von Geldleistungen und Erstattung von Sozialversicherungsbeiträgen, wenn Leistungen ohne rechtlichen Grund, rückwirkend aufgehoben oder durch grob fahrlässige/vorsätzliche Falschangaben erlangt wurden.",
+   "validity": null,
+   "norms": [
+    "§ 50 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← requires Festsetzung des Erstattungsanspruchs durch Verwaltungsakt",
+    "← requires Verjährung des Erstattungsanspruchs",
+    "← triggers Aufhebungs- und Erstattungsbescheid",
+    "← triggers Aufhebungs- und Erstattungsverfahren",
+    "← triggers Vorläufige Bewilligung von Leistungen",
+    "← triggers Vorschuss nach § 42 SGB I",
+    "→ broader_than Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+    "→ broader_than Erstattung zu Unrecht erbrachter Leistungen ohne Verwaltungsakt"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 41a Abs. 6 SGB II",
+    "text": "(6) Die aufgrund der vorläufigen Entscheidung erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen. Soweit im Bewilligungszeitraum in einzelnen Kalendermonaten vorläufig zu hohe Leistungen erbracht wurden, sind die sich daraus ergebenden Überzahlungen auf die abschließend bewilligten Leistungen anzurechnen, die für andere Kalendermonate dieses Bewilligungszeitraums nachzuzahlen wären. Überzahlungen, die nach der Anrechnung fortbestehen, sind zu erstatten, sofern sie insgesamt mindestens 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft betragen. Das gilt auch im Fall des Absatzes 3 Satz 3 und 4."
+   }
+  ],
+  "readTogether": [
+   "R12-A17"
+  ]
+ },
+ {
+  "case": "R12-A17",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Wesentliche Änderung der Verhältnisse triggers Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+  "link": {
+   "relationId": "rel:sha256:ee2797108fe663341d7a1d0a4e58470c420075e6ad8054a48d08af2c67cc29aa",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 40 Abs. 1 Satz 3 SGB II",
+     "note": "„gelten die §§ 45, 47 und 48 des Zehnten Buches mit der Maßgabe, dass ein Verwaltungsakt mit Wirkung für die Vergangenheit nicht aufzuheben ist, wenn sich ausschließlich Erstattungsforderungen nach § 50 Absatz 1 des Zehnten Buches“"
+    },
+    {
+     "fundstelle": "§ 48 Abs. 1 Satz 2 SGB X",
+     "note": "„Der Verwaltungsakt soll mit Wirkung vom Zeitpunkt der Änderung der Verhältnisse aufgehoben werden“"
+    },
+    {
+     "fundstelle": "§ 40 Abs. 1 Satz 3 SGB II",
+     "note": "„Abweichend von Satz 1 gelten die §§ 45, 47 und 48 des Zehnten Buches mit der Maßgabe, dass ein Verwaltungsakt mit Wirkung für die Vergangenheit nicht aufzuheben ist, wenn sich ausschließlich Erstattungsforderungen nach § 50 Absatz 1 des Zehnten Buches“"
+    },
+    {
+     "fundstelle": "§ 48 Abs. 1 Satz 1 SGB X",
+     "note": "„Soweit in den tatsächlichen oder rechtlichen Verhältnissen, die beim Erlass eines Verwaltungsaktes mit Dauerwirkung vorgelegen haben, eine wesentliche Änderung eintritt, ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben.“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Eine wesentliche Änderung der Verhältnisse kann die Aufhebung mit Wirkung für die Vergangenheit und damit die Erstattung nach § 50 Abs. 1 SGB X auslösen.",
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Aufhebungs- und Erstattungsbescheid",
+    "Änderungsbescheid"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_WESENTLICHE_AENDERUNG_DER_VERHAELTNISSE",
+   "label": "Wesentliche Änderung der Verhältnisse",
+   "definition": "Änderung der tatsächlichen oder rechtlichen Verhältnisse nach einem Bescheid mit Dauerwirkung, etwa neues Einkommen oder ein Umzug; der Bescheid wird dann für die Zukunft und unter Voraussetzungen auch rückwirkend aufgehoben (§ 48 SGB X).",
+   "validity": null,
+   "norms": [
+    "§ 48 Abs. 1 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← triggers Verzicht auf Ansprüche auf Sozialleistungen",
+    "→ related_to Sonderregelung zur gebundenen Rücknahme (§ 330 Abs. 2 SGB III)",
+    "→ triggers Aufhebungs- und Erstattungsbescheid",
+    "→ triggers Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+    "→ triggers Änderungsbescheid"
+   ]
+  },
+  "object": {
+   "id": "SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA",
+   "label": "Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+   "definition": "Verpflichtung zur Erstattung bereits erbrachter Sozialleistungen, soweit ein zugrundeliegender Verwaltungsakt wirksam aufgehoben wurde.",
+   "validity": {
+    "from": "2018-12-20",
+    "until": null
+   },
+   "norms": [
+    "§ 50 Abs. 1 SGB X"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_ERSTATTUNGSPFLICHT"
+   ],
+   "neighbours": [
+    "← broader_than Erstattungspflicht zu Unrecht erhaltener Leistungen",
+    "← triggers Aufhebungs- und Erstattungsverfahren",
+    "← triggers Wesentliche Änderung der Verhältnisse",
+    "→ related_to Erstattung zu Unrecht erbrachter Leistungen ohne Verwaltungsakt",
+    "→ requires Verwaltungsakt (Bescheid)",
+    "→ triggers Aufhebungs- und Erstattungsbescheid",
+    "→ triggers Festsetzung des Erstattungsanspruchs durch Verwaltungsakt"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 40 Abs. 1 SGB II",
+    "text": "(1) Für das Verfahren nach diesem Buch gilt das Zehnte Buch. Abweichend von Satz 1 gilt § 44 des Zehnten Buches mit der Maßgabe, dass 1. rechtswidrige nicht begünstigende Verwaltungsakte nach den Absätzen 1 und 2 nicht später als vier Jahre nach Ablauf des Jahres, in dem der Verwaltungsakt bekanntgegeben wurde, zurückzunehmen sind; ausreichend ist, wenn die Rücknahme innerhalb dieses Zeitraums beantragt wird, 2. anstelle des Zeitraums von vier Jahren nach Absatz 4 Satz 1 ein Zeitraum von einem Jahr tritt. Abweichend von Satz 1 gelten die §§ 45, 47 und 48 des Zehnten Buches mit der Maßgabe, dass ein Verwaltungsakt mit Wirkung für die Vergangenheit nicht aufzuheben ist, wenn sich ausschließlich Erstattungsforderungen nach § 50 Absatz 1 des Zehnten Buches von insgesamt weniger als 50 Euro für die Gesamtheit der Mitglieder der Bedarfsgemeinschaft ergäben. Bei der Prüfung der Aufhebung nach Satz 3 sind Umstände, die bereits Gegenstand einer vorherigen Prüfung nach Satz 3 waren, nicht zu berücksichtigen. Die Sätze 3 und 4 gelten in den Fällen des § 50 Absatz 2 des Zehnten Buches entsprechend."
+   },
+   {
+    "fundstelle": "§ 48 Abs. 1 SGB X",
+    "text": "(1) Soweit in den tatsächlichen oder rechtlichen Verhältnissen, die beim Erlass eines Verwaltungsaktes mit Dauerwirkung vorgelegen haben, eine wesentliche Änderung eintritt, ist der Verwaltungsakt mit Wirkung für die Zukunft aufzuheben. Der Verwaltungsakt soll mit Wirkung vom Zeitpunkt der Änderung der Verhältnisse aufgehoben werden, soweit 1. die Änderung zugunsten des Betroffenen erfolgt, 2. der Betroffene einer durch Rechtsvorschrift vorgeschriebenen Pflicht zur Mitteilung wesentlicher für ihn nachteiliger Änderungen der Verhältnisse vorsätzlich oder grob fahrlässig nicht nachgekommen ist, 3. nach Antragstellung oder Erlass des Verwaltungsaktes Einkommen oder Vermögen erzielt worden ist, das zum Wegfall oder zur Minderung des Anspruchs geführt haben würde, oder 4. der Betroffene wusste oder nicht wusste, weil er die erforderliche Sorgfalt in besonders schwerem Maße verletzt hat, dass der sich aus dem Verwaltungsakt ergebende Anspruch kraft Gesetzes zum Ruhen gekommen oder ganz oder teilweise weggefallen ist. Als Zeitpunkt der Änderung der Verhältnisse gilt in Fällen, in denen Einkommen oder Vermögen auf einen zurückliegenden Zeitraum auf Grund der besonderen Teile dieses Gesetzbuches anzurechnen ist, der Beginn des Anrechnungszeitraumes."
+   }
+  ],
+  "readTogether": [
+   "R12-A13"
+  ]
+ },
+ {
+  "case": "R12-A18",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Abschließende Entscheidung triggers Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+  "link": {
+   "relationId": "rel:sha256:20615853d5961b50e9585527e293d482ec91df1f9d4ea19cf2981638902c914f",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 44 Abs. 1 SGB X",
+     "note": "„Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist“"
+    },
+    {
+     "fundstelle": "§ 41a Abs. 3 Satz 5 SGB II",
+     "note": "„spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen“"
+    },
+    {
+     "fundstelle": "§ 41a Abs. 3 Satz 5 SGB II",
+     "note": "„Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen.“"
+    },
+    {
+     "fundstelle": "§ 44 Abs. 1 Satz 1 SGB X",
+     "note": "„ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Gegen die abschließende Entscheidung können Widerspruch oder Überprüfungsantrag eingelegt werden.",
+  "hints": {
+   "nearIdenticalLinks": [
+    "Abschließende Festsetzung nach vorläufiger Bewilligung → Widerspruch und Überprüfungsantrag bei § 41a SGB II"
+   ],
+   "subjectAlsoTriggers": [
+    "Anrechnung, Saldierung und Erstattung"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "DECISION_FINAL_SGB2_41A",
+   "label": "Abschließende Entscheidung",
+   "definition": "Endgültige Entscheidung der Träger der Grundsicherung über den monatlichen Leistungsanspruch nach Ablauf des Bewilligungszeitraums, wenn die vorläufig bewilligte Leistung von der festzustellenden abweicht oder ein entsprechender Antrag gestellt wurde.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 3 Satz 1 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← evidence_for Abschließende Angaben (Anlage EKS)",
+    "← exact_match Abschließende Festsetzung nach vorläufiger Bewilligung",
+    "← exception_to Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+    "← triggers Antrag auf abschließende Entscheidung",
+    "→ related_to Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+    "→ requires Vorläufige Bewilligung von Leistungen",
+    "→ requires Vorläufige Entscheidung",
+    "→ triggers Anrechnung, Saldierung und Erstattung",
+    "→ triggers Widerspruch und Überprüfungsantrag bei § 41a SGB II"
+   ]
+  },
+  "object": {
+   "id": "APPEAL_REVIEWDOC_SGB2_41A",
+   "label": "Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+   "definition": "Rechtsbehelf des Widerspruchs gegen vorläufige oder abschließende Entscheidungen bzw. Erstattungsbescheide sowie Überprüfungsantrag nach § 44 SGB X zur Kontrolle bestandskräftiger Bescheide oder Nullfestsetzungen.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 3 Satz 3–5 SGB II",
+    "§ 44 Abs. 1 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← triggers Abschließende Entscheidung",
+    "← triggers Abschließende Festsetzung nach vorläufiger Bewilligung",
+    "← triggers Vorläufige Bewilligung von Leistungen",
+    "→ related_to Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+    "→ related_to Antrag auf abschließende Entscheidung",
+    "→ related_to Präklusion von Nachweisen",
+    "→ related_to Rechtsfolgenbelehrung und Präklusionswarnung",
+    "→ related_to Überprüfungsantrag gem. § 44 SGB X"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 44 Abs. 1 SGB X",
+    "text": "(1) Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist, und soweit deshalb Sozialleistungen zu Unrecht nicht erbracht oder Beiträge zu Unrecht erhoben worden sind, ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen. Dies gilt nicht, wenn der Verwaltungsakt auf Angaben beruht, die der Betroffene vorsätzlich in wesentlicher Beziehung unrichtig oder unvollständig gemacht hat."
+   },
+   {
+    "fundstelle": "§ 41a Abs. 3 SGB II",
+    "text": "(3) Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt. Die leistungsberechtigte Person und die mit ihr in Bedarfsgemeinschaft lebenden Personen sind nach Ablauf des Bewilligungszeitraums verpflichtet, die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen; die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend. Kommen die leistungsberechtigte Person oder die mit ihr in Bedarfsgemeinschaft lebenden Personen ihrer Nachweis- oder Auskunftspflicht bis zur abschließenden Entscheidung nicht, nicht vollständig oder trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach, setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest, in welcher seine Voraussetzungen ganz oder teilweise nachgewiesen wurden. Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand. Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen."
+   }
+  ],
+  "readTogether": [
+   "R12-A08"
+  ]
+ },
+ {
+  "case": "R12-A30",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Einladung zum Erst- oder Folgegespräch triggers Feststellungsbescheid über Meldeversäumnis",
+  "link": {
+   "relationId": "rel:sha256:9688ff6de2acf1455579b814ba7f4ea7c80fca97874e4735925f7ed8fe15ce6b",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-07-01"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+     "note": "„Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden“"
+    },
+    {
+     "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+     "note": "„Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach“"
+    },
+    {
+     "fundstelle": "§ 39 Satz 1 SGB II",
+     "note": "„die Pflichtverletzung und die Minderung des Auszahlungsanspruchs feststellt“"
+    },
+    {
+     "fundstelle": "§ 39 Satz 1 SGB II",
+     "note": "„mit dem nach § 59 in Verbindung mit § 309 des Dritten Buches zur persönlichen Meldung bei der Agentur für Arbeit aufgefordert wird“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Das Nichterscheinen auf eine Einladung zum Gespräch kann die Feststellung eines Meldeversäumnisses auslösen.",
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Fortschreibung des Kooperationsplans",
+    "Kooperationsplan",
+    "Potenzialanalyse"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_EINLADUNG_PRASENZ",
+   "label": "Einladung zum Erst- oder Folgegespräch",
+   "definition": "Aufforderung an Leistungsberechtigte zur persönlichen Vorsprache im Jobcenter zwecks Durchführung der Potenzialanalyse und Erstellung bzw. Fortschreibung des Kooperationsplans, versehen mit Rechtsfolgenbelehrung ab der ersten Einladung.",
+   "validity": {
+    "from": "2023-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 59 SGB II"
+   ],
+   "widerConcepts": [
+    "concept:MELDEAUFFORDERUNG__ROW_210"
+   ],
+   "neighbours": [
+    "← broader_than Meldeaufforderung",
+    "→ triggers Feststellungsbescheid über Meldeversäumnis",
+    "→ triggers Fortschreibung des Kooperationsplans",
+    "→ triggers Kooperationsplan",
+    "→ triggers Potenzialanalyse"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG",
+   "label": "Feststellungsbescheid über Meldeversäumnis",
+   "definition": "Verwaltungsakt zur Feststellung des Nichterscheinens zu einem Meletermin (Erst- oder Folgegespräch) ohne bekannten wichtigen Grund.",
+   "validity": {
+    "from": "2023-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 32 SGB II"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← triggers Einladung zum Erst- oder Folgegespräch",
+    "← triggers Meldeversäumnis",
+    "→ related_to Minderungsbescheid wegen Meldeversäumnis",
+    "→ requires Meldeversäumnis"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 32 Abs. 1 SGB II",
+    "text": "(1) Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs. Dies gilt nicht, wenn Leistungsberechtigte einen wichtigen Grund für ihr Verhalten darlegen und nachweisen."
+   },
+   {
+    "fundstelle": "§ 39 SGB II",
+    "text": "Keine aufschiebende Wirkung haben Widerspruch und Anfechtungsklage gegen einen Verwaltungsakt, 1. der Leistungen der Grundsicherung für Arbeitsuchende aufhebt, zurücknimmt, widerruft, entzieht, die Pflichtverletzung und die Minderung des Auszahlungsanspruchs feststellt oder Leistungen zur Eingliederung in Arbeit oder Pflichten erwerbsfähiger Leistungsberechtigter bei der Eingliederung in Arbeit regelt, 2. mit dem zur Beantragung einer vorrangigen Leistung aufgefordert wird oder 3. mit dem nach § 59 in Verbindung mit § 309 des Dritten Buches zur persönlichen Meldung bei der Agentur für Arbeit aufgefordert wird."
+   }
+  ]
+ },
+ {
+  "case": "R12-A32",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Fortschreibung des Kooperationsplans triggers Schlichtungsverfahren",
+  "link": {
+   "relationId": "rel:sha256:35969fc13f8635e925bfd5f949c957f2d082ae1af72f25366eebaf73e6c6253c",
+   "applicability": {
+    "mode": "bounded",
+    "from": "2023-07-01",
+    "until": "2026-06-30"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 15a Abs. 3 Satz 1 SGB II",
+     "note": "„Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, verpflichtet die Agentur für Arbeit die erwerbsfähige leistungsberechtigte Person durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen.“"
+    },
+    {
+     "fundstelle": "§ 65a Abs. 2 Satz 1 SGB II",
+     "note": "„Bei Pflichtverletzungen nach § 31 und Meldeversäumnissen nach § 32, die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung.“"
+    }
+   ],
+   "citationsWithoutQuote": [
+    "§ 15 SGB II (Kooperationsplan)",
+    "§ 15a SGB II (Verpflichtung durch Verwaltungsakt)"
+   ]
+  },
+  "earlierVotes": {
+   "asked": 10,
+   "answered": 4,
+   "agree": 4,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Das Schlichtungsverfahren gibt es seit dem 1. Juli 2026 nicht mehr: Kommt der Plan nicht zustande oder kann er nicht fortgeschrieben werden, verpflichtet das Jobcenter nun per Verwaltungsakt. Die Aussage kann höchstens für die Zeit bis 30. Juni 2026 gelten; die alte Fassung von § 15a liegt offline nicht vor.",
+  "hints": {},
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_FORTSCHREIBUNG_DES_KOOPERATIONSPLANS",
+   "label": "Fortschreibung des Kooperationsplans",
+   "definition": "Überprüfung und Anpassung des Kooperationsplans im Gespräch mit dem Jobcenter: was erreicht wurde, was sich geändert hat und welche Schritte als Nächstes vorgesehen sind. Das Jobcenter lädt dazu ein.",
+   "validity": null,
+   "norms": [
+    "§ 15 Abs. 3 Satz 2 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← triggers Einladung zum Erst- oder Folgegespräch",
+    "→ requires Kooperationsplan",
+    "→ triggers Schlichtungsverfahren"
+   ]
+  },
+  "object": {
+   "id": "SCHLICHTUNGSVERFAHREN_SGB2",
+   "label": "Schlichtungsverfahren",
+   "definition": "Verfahren nach § 15a SGB II bei Unstimmigkeiten bezüglich des Kooperationsplans. Während des Schlichtungsverfahrens führen Pflichtverletzungen nicht zu Leistungsminderungen.",
+   "validity": {
+    "from": "2023-07-01",
+    "until": "2026-06-30"
+   },
+   "norms": [],
+   "widerConcepts": [],
+   "neighbours": [
+    "← triggers Fortschreibung des Kooperationsplans",
+    "→ exception_to Leistungsminderung / Sanktion"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 15a Abs. 3 SGB II",
+    "text": "(3) Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, verpflichtet die Agentur für Arbeit die erwerbsfähige leistungsberechtigte Person durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen."
+   },
+   {
+    "fundstelle": "§ 65a Abs. 2 SGB II",
+    "text": "(2) Bei Pflichtverletzungen nach § 31 und Meldeversäumnissen nach § 32, die vor dem 1. Juli 2026 stattgefunden haben, gelten die Rechtsfolgen der §§ 31a, 31b sowie 32 in der bis einschließlich 30. Juni 2026 geltenden Fassung."
+   }
+  ],
+  "readTogether": [
+   "R12-B25"
+  ]
+ },
+ {
+  "case": "R12-A34",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Meldeversäumnis triggers Feststellungsbescheid über Meldeversäumnis",
+  "link": {
+   "relationId": "rel:sha256:f66a828a5af501ff1aebc8dc86f7aa5a6cb8b4a07ed461d053d5744fa196caa4",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 32 Abs. 2 Satz 1 SGB II",
+     "note": "„§ 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend.“"
+    },
+    {
+     "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+     "note": "„der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt“"
+    },
+    {
+     "fundstelle": "§ 39 Satz 1 SGB II",
+     "note": "„die Pflichtverletzung und die Minderung des Auszahlungsanspruchs feststellt“"
+    }
+   ],
+   "citationsWithoutQuote": [
+    "§ 32 SGB II (Meldeversäumnis)",
+    "§ 59 SGB II (Meldepflicht)"
+   ]
+  },
+  "earlierVotes": {
+   "asked": 10,
+   "answered": 4,
+   "agree": 4,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Ein Meldeversäumnis kann zu einem Bescheid führen, der die Minderung feststellt; § 32 Abs. 2 SGB II verweist dafür auf § 31b Abs. 1 SGB II.",
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Anhörung zum Meldeversäumnis",
+    "Minderungsbescheid wegen Meldeversäumnis"
+   ]
+  },
+  "otherLinksBetweenThem": [
+   {
+    "statement": "Feststellungsbescheid über Meldeversäumnis requires Meldeversäumnis",
+    "relationId": "rel:sha256:19a02ce65aa6365118e9bd7477933a8534edbc5e58fbc28f566b76ca8b85a4fe",
+    "applicability": {
+     "mode": "atemporal"
+    },
+    "evidence": [
+     {
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "note": "„Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach“"
+     },
+     {
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "note": "„Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt.“"
+     }
+    ],
+    "citationsWithoutQuote": [
+     "§ 32 SGB II (Meldeversäumnis)",
+     "§ 59 SGB II (Meldepflicht)"
+    ]
+   }
+  ],
+  "subject": {
+   "id": "MELDEVERSAEMNIS",
+   "label": "Meldeversäumnis",
+   "definition": "Nichterscheinen trotz schriftlicher Belehrung über die Rechtsfolgen (oder deren Kenntnis) auf eine Aufforderung des Jobcenters, sich zu melden oder zu einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen; bei wiederholtem Versäumnis ohne dargelegten und nachgewiesenen wichtigen Grund mindert sich das Grundsicherungsgeld (§ 32 Abs. 1 SGB II).",
+   "validity": null,
+   "norms": [
+    "§ 32 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← exception_to Wichtiger Grund für Meldeversäumnis",
+    "← related_to Kenntnis über die Rechtsfolgen",
+    "← related_to Ärztliche Arbeitsunfähigkeitsbescheinigung",
+    "← related_to Übergangsregelung für Meldeversäumnisse",
+    "← requires Feststellungsbescheid über Meldeversäumnis",
+    "← requires Minderungsbescheid wegen Meldeversäumnis",
+    "→ broader_than Erstes Meldeversäumnis",
+    "→ broader_than Wiederholtes Meldeversäumnis",
+    "→ related_to Rechtsfolgenbelehrung bei Meldeversäumnis",
+    "→ requires Meldeaufforderung",
+    "→ triggers Anhörung zum Meldeversäumnis",
+    "→ triggers Feststellungsbescheid über Meldeversäumnis",
+    "→ triggers Minderungsbescheid wegen Meldeversäumnis"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_MELDEVERSAUMNIS_FESTSTELLUNG",
+   "label": "Feststellungsbescheid über Meldeversäumnis",
+   "definition": "Verwaltungsakt zur Feststellung des Nichterscheinens zu einem Meletermin (Erst- oder Folgegespräch) ohne bekannten wichtigen Grund.",
+   "validity": {
+    "from": "2023-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 32 SGB II"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← triggers Einladung zum Erst- oder Folgegespräch",
+    "← triggers Meldeversäumnis",
+    "→ related_to Minderungsbescheid wegen Meldeversäumnis",
+    "→ requires Meldeversäumnis"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 32 Abs. 2 SGB II",
+    "text": "(2) § 31a Absatz 2 bis 5 und § 31b Absatz 1 und 4 gelten entsprechend. Der Minderungszeitraum beträgt einen Monat."
+   },
+   {
+    "fundstelle": "§ 31b Abs. 1 SGB II",
+    "text": "(1) Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt. In den Fällen des § 31 Absatz 2 Nummer 3 tritt die Minderung mit Beginn der Sperrzeit oder mit dem Erlöschen des Anspruchs nach dem Dritten Buch ein. Die Feststellung der Minderung ist nur innerhalb von sechs Monaten ab dem Zeitpunkt der Pflichtverletzung zulässig."
+   },
+   {
+    "fundstelle": "§ 39 SGB II",
+    "text": "Keine aufschiebende Wirkung haben Widerspruch und Anfechtungsklage gegen einen Verwaltungsakt, 1. der Leistungen der Grundsicherung für Arbeitsuchende aufhebt, zurücknimmt, widerruft, entzieht, die Pflichtverletzung und die Minderung des Auszahlungsanspruchs feststellt oder Leistungen zur Eingliederung in Arbeit oder Pflichten erwerbsfähiger Leistungsberechtigter bei der Eingliederung in Arbeit regelt, 2. mit dem zur Beantragung einer vorrangigen Leistung aufgefordert wird oder 3. mit dem nach § 59 in Verbindung mit § 309 des Dritten Buches zur persönlichen Meldung bei der Agentur für Arbeit aufgefordert wird."
+   }
+  ]
+ },
+ {
+  "case": "R12-A50",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Antrag auf Überprüfung nach § 44 SGB X durch das Jobcenter triggers Rücknahme- / Zugunstenbescheid nach § 44 SGB X",
+  "link": {
+   "relationId": "rel:sha256:e88b29229b81b74a6865a2fdf76346fe4ec6eafd0ef4aadadc8d58e3b6acf688",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+     "note": "„können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": null,
+  "hints": {},
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_SGB2_UEBERPRUEFUNGSANTRAG_SGB10",
+   "label": "Antrag auf Überprüfung nach § 44 SGB X durch das Jobcenter",
+   "definition": "Antrag des Jobcenters beim vorrangigen Leistungsträger auf Überprüfung eines unanfechtbaren Verwaltungsaktes (§ 44 SGB X i. V. m. § 5 Abs. 3 Satz 1 und 2 SGB II); Fristen, die ohne Verschulden des SGB II-Trägers verstrichen sind, wirken dabei nicht gegen diesen.",
+   "validity": {
+    "from": "2005-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 44 SGB X",
+    "§ 5 Abs. 3 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← related_to Einlegung von Rechtsbehelfen und Rechtsmitteln durch das Jobcenter",
+    "← related_to Ersatzweise Antragstellung durch die Grundsicherungsstelle",
+    "→ triggers Rücknahme- / Zugunstenbescheid nach § 44 SGB X"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_RUECKNAHME_BESCHEID_ZUGUNSTEN_SGB_X_44",
+   "label": "Rücknahme- / Zugunstenbescheid nach § 44 SGB X",
+   "definition": "Verwaltungsakt, mit dem ein rechtswidriger nicht begünstigender Verwaltungsakt ganz oder teilweise mit Wirkung für die Vergangenheit oder Zukunft zurückgenommen und neu in der Sache entschieden wird.",
+   "validity": {
+    "from": "2018-12-20",
+    "until": null
+   },
+   "norms": [
+    "§ 44 Abs. 1 SGB X"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← triggers Antrag auf Überprüfung nach § 44 SGB X durch das Jobcenter",
+    "← triggers Überprüfungsantrag gem. § 44 SGB X"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 5 Abs. 3 SGB II",
+    "text": "(3) Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen. Der Ablauf von Fristen, die ohne Verschulden der Leistungsträger nach diesem Buch verstrichen sind, wirkt nicht gegen die Leistungsträger nach diesem Buch; dies gilt nicht für Verfahrensfristen, soweit die Leistungsträger nach diesem Buch das Verfahren selbst betreiben. Wird eine Leistung aufgrund eines Antrages nach Satz 1 von einem anderen Träger nach § 66 des Ersten Buches bestandskräftig entzogen oder versagt, sind die Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch ganz oder teilweise so lange zu entziehen oder zu versagen, bis die leistungsberechtigte Person ihrer Verpflichtung nach den §§ 60 bis 64 des Ersten Buches gegenüber dem anderen Träger nachgekommen ist. Eine Entziehung oder Versagung nach Satz 3 ist nur möglich, wenn die leistungsberechtigte Person vom zuständigen Leistungsträger nach diesem Buch zuvor schriftlich auf diese Folgen hingewiesen wurde. Wird die Mitwirkung gegenüber dem anderen Träger nachgeholt, ist die Versagung oder Entziehung rückwirkend aufzuheben."
+   }
+  ],
+  "alsoRead": [
+   {
+    "fundstelle": "§ 44 Abs. 1 SGB X",
+    "text": "(1) Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist, und soweit deshalb Sozialleistungen zu Unrecht nicht erbracht oder Beiträge zu Unrecht erhoben worden sind, ist der Verwaltungsakt, auch nachdem er unanfechtbar geworden ist, mit Wirkung für die Vergangenheit zurückzunehmen. Dies gilt nicht, wenn der Verwaltungsakt auf Angaben beruht, die der Betroffene vorsätzlich in wesentlicher Beziehung unrichtig oder unvollständig gemacht hat."
+   },
+   {
+    "fundstelle": "§ 44 Abs. 3 SGB X",
+    "text": "(3) Über die Rücknahme entscheidet nach Unanfechtbarkeit des Verwaltungsaktes die zuständige Behörde; dies gilt auch dann, wenn der zurückzunehmende Verwaltungsakt von einer anderen Behörde erlassen worden ist."
+   },
+   {
+    "fundstelle": "§ 44 Abs. 4 SGB X",
+    "text": "(4) Ist ein Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen worden, werden Sozialleistungen nach den Vorschriften der besonderen Teile dieses Gesetzbuches längstens für einen Zeitraum bis zu vier Jahren vor der Rücknahme erbracht. Dabei wird der Zeitpunkt der Rücknahme von Beginn des Jahres an gerechnet, in dem der Verwaltungsakt zurückgenommen wird. Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag."
+   }
+  ]
+ },
+ {
+  "case": "R12-A51",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Überprüfungsantrag gem. § 44 SGB X triggers Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+  "link": {
+   "relationId": "rel:sha256:15919c05fdd15cc5f40e07967a76757a6b606566d69027d28eed70991c5a0462",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 44 Abs. 4 Satz 3 SGB X",
+     "note": "„Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag.“"
+    },
+    {
+     "fundstelle": "§ 44 Abs. 3 Satz 1 SGB X",
+     "note": "„Über die Rücknahme entscheidet nach Unanfechtbarkeit des Verwaltungsaktes die zuständige Behörde“"
+    }
+   ],
+   "citationsWithoutQuote": [
+    "§ 44 SGB X (Überprüfungsantrag)",
+    "§ 44 Abs. 4 SGB X (Wie weit nachgezahlt wird)"
+   ]
+  },
+  "earlierVotes": {
+   "asked": 10,
+   "answered": 4,
+   "agree": 4,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Ein Überprüfungsantrag setzt das Verfahren nach § 44 SGB X in Gang; ergibt die Prüfung keinen Fehler, endet es mit einer Ablehnung. Das Gesetz nennt die Ablehnung nicht ausdrücklich.",
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Rücknahme- / Zugunstenbescheid nach § 44 SGB X"
+   ]
+  },
+  "otherLinksBetweenThem": [
+   {
+    "statement": "Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X requires Überprüfungsantrag gem. § 44 SGB X",
+    "relationId": "rel:sha256:e7bf0ea589e64dacad2348c1e2d4ab74c0c84a58b485d6d2f7e863dd686ae92e",
+    "applicability": {
+     "mode": "atemporal"
+    },
+    "evidence": [
+     {
+      "fundstelle": "§ 44 Abs. 4 Satz 3 SGB X",
+      "note": "„Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag.“"
+     },
+     {
+      "fundstelle": "§ 40 Abs. 1 Satz 2 SGB II",
+      "note": "„ausreichend ist, wenn die Rücknahme innerhalb dieses Zeitraums beantragt wird“"
+     }
+    ],
+    "citationsWithoutQuote": [
+     "§ 44 SGB X (Überprüfungsantrag)",
+     "§ 44 Abs. 4 SGB X (Wie weit nachgezahlt wird)"
+    ]
+   }
+  ],
+  "subject": {
+   "id": "KDU_UEBERPRUEFUNGSANTRAG",
+   "label": "Überprüfungsantrag gem. § 44 SGB X",
+   "definition": "Antrag auf Überprüfung bereits bestandskräftiger Bescheide (§ 44 SGB X), um vorenthaltene Leistungen für die Vergangenheit rückwirkend erstattet zu bekommen (im SGB II rückwirkend für längstens ein Jahr ab Jahresbeginn der Antragstellung, § 40 Abs. 1 Satz 2 Nr. 2 SGB II).",
+   "validity": null,
+   "norms": [
+    "§ 40 Abs. 1 Satz 2 SGB II",
+    "§ 44 Abs. 4 SGB X",
+    "§ 44 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← related_to Widerspruch gegen einen Verwaltungsakt",
+    "← related_to Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+    "← requires Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+    "→ requires Verwaltungsakt (Bescheid)",
+    "→ triggers Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+    "→ triggers Rücknahme- / Zugunstenbescheid nach § 44 SGB X"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_RUECKNAHME_ABLEHNUNG_SGB_X_44",
+   "label": "Ablehnungsbescheid nach Überprüfungsantrag § 44 SGB X",
+   "definition": "Bescheid, mit dem die Rücknahme eines Verwaltungsaktes abgelehnt wird, weil die Überprüfung ergibt, dass das Recht beim Ursprungsbescheid richtig angewandt wurde oder keine neuen Tatsachen vorliegen.",
+   "validity": {
+    "from": "2018-12-20",
+    "until": null
+   },
+   "norms": [
+    "§ 40 Abs. 1 Satz 2 SGB II",
+    "§ 44 SGB X"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← close_match Ablehnung des Überprüfungsantrages",
+    "← related_to Widerspruch und Überprüfungsantrag bei § 41a SGB II",
+    "← triggers Überprüfungsantrag gem. § 44 SGB X",
+    "→ requires Überprüfungsantrag gem. § 44 SGB X"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 44 Abs. 4 SGB X",
+    "text": "(4) Ist ein Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen worden, werden Sozialleistungen nach den Vorschriften der besonderen Teile dieses Gesetzbuches längstens für einen Zeitraum bis zu vier Jahren vor der Rücknahme erbracht. Dabei wird der Zeitpunkt der Rücknahme von Beginn des Jahres an gerechnet, in dem der Verwaltungsakt zurückgenommen wird. Erfolgt die Rücknahme auf Antrag, tritt bei der Berechnung des Zeitraumes, für den rückwirkend Leistungen zu erbringen sind, anstelle der Rücknahme der Antrag."
+   },
+   {
+    "fundstelle": "§ 44 Abs. 3 SGB X",
+    "text": "(3) Über die Rücknahme entscheidet nach Unanfechtbarkeit des Verwaltungsaktes die zuständige Behörde; dies gilt auch dann, wenn der zurückzunehmende Verwaltungsakt von einer anderen Behörde erlassen worden ist."
+   }
+  ]
+ },
+ {
+  "case": "R12-A53",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Persönliches Erscheinen triggers Aufwendungsersatz für Mitwirkungshandlungen",
+  "link": {
+   "relationId": "rel:sha256:35876347a8a2e5a16353a9e3e7a3fa312442b8b266a3b46c9184b31e23fd3f32",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2023-01-01"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 65a Abs. 1 Satz 1 SGB I",
+     "note": "„Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten.“ — Nach tatsächlicher Mitwirkung ist auf Antrag Ersatz notwendiger Auslagen und von Verdienstausfall möglich, auch bei nachträglicher Anerkennung nach Absatz 2. Beim Erscheinen soll Ersatz auf Härtefälle begrenzt bleiben."
+    },
+    {
+     "fundstelle": "§ 61 Satz 1 SGB I",
+     "note": "„für die Entscheidung über die Leistung notwendiger Maßnahmen persönlich erscheinen“"
+    },
+    {
+     "fundstelle": "§ 65a Abs. 1 Satz 2 SGB I",
+     "note": "„Bei einem Verlangen des zuständigen Leistungsträgers nach § 61 sollen Aufwendungen nur in Härtefällen ersetzt werden.“"
+    },
+    {
+     "fundstelle": "§ 65a Abs. 2 Satz 1 SGB I",
+     "note": "„wenn der zuständige Leistungsträger ein persönliches Erscheinen oder eine Untersuchung nachträglich als notwendig anerkennt.“"
+    },
+    {
+     "fundstelle": "§ 65a Abs. 1 Satz 2 SGB I",
+     "note": "„Bei einem Verlangen des zuständigen Leistungsträgers nach § 61 sollen Aufwendungen nur in Härtefällen ersetzt werden“"
+    }
+   ],
+   "citationsWithoutQuote": []
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Nach tatsächlicher Mitwirkung ist auf Antrag Ersatz notwendiger Auslagen und von Verdienstausfall möglich, auch bei nachträglicher Anerkennung nach Absatz 2. Beim Erscheinen soll Ersatz auf Härtefälle begrenzt bleiben.",
+  "hints": {},
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_PERSOENLICHES_ERSCHEINEN",
+   "label": "Persönliches Erscheinen",
+   "definition": "Aufforderung zur mündlichen Erörterung oder Vornahme anderer notwendiger Maßnahmen im Jobcenter zwecks Sachverhaltsaufklärung oder Identitätsprüfung.",
+   "validity": {
+    "from": "2023-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 61 Satz 1 SGB I"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "→ part_of Mitwirkungspflichten",
+    "→ triggers Aufwendungsersatz für Mitwirkungshandlungen"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_AUFWENDUNGSERSETZUNG",
+   "label": "Aufwendungsersatz für Mitwirkungshandlungen",
+   "definition": "Möglichkeit auf Antrag Ersatz notwendiger Auslagen und Verdienstausfalls für Mitwirkungen nach §§ 61, 62 SGB I zu erhalten. Bei persönlichem Erscheinen nur in Härtefällen.",
+   "validity": {
+    "from": "2023-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 65a SGB I"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← triggers Persönliches Erscheinen",
+    "← triggers Ärztliche und psychologische Untersuchungen",
+    "→ requires Mitwirkungspflichten"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 65a Abs. 1 SGB I",
+    "text": "(1) Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ 61 oder 62 nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten. Bei einem Verlangen des zuständigen Leistungsträgers nach § 61 sollen Aufwendungen nur in Härtefällen ersetzt werden."
+   },
+   {
+    "fundstelle": "§ 61 SGB I",
+    "text": "Wer Sozialleistungen beantragt oder erhält, soll auf Verlangen des zuständigen Leistungsträgers zur mündlichen Erörterung des Antrags oder zur Vornahme anderer für die Entscheidung über die Leistung notwendiger Maßnahmen persönlich erscheinen."
+   },
+   {
+    "fundstelle": "§ 65a Abs. 2 SGB I",
+    "text": "(2) Absatz 1 gilt auch, wenn der zuständige Leistungsträger ein persönliches Erscheinen oder eine Untersuchung nachträglich als notwendig anerkennt."
+   }
+  ]
+ },
+ {
+  "case": "R12-A57",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Angemessenheit der Bedarfe für Unterkunft und Heizung triggers Kostensenkungsaufforderung",
+  "link": {
+   "relationId": "rel:sha256:2952bc2f87446e99315fcc17d9f8be6d3ae02adb1337b246d34ee6d0d33ec2a9",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+     "note": "„Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen.“"
+    },
+    {
+     "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+     "note": "„in der Regel jedoch längstens für sechs Monate“"
+    }
+   ],
+   "citationsWithoutQuote": [
+    "§ 22 Abs. 1 SGB II (Miete: Karenzzeit und Deckel)",
+    "§ 22 Abs. 1 Satz 1 SGB II (Unterkunft und Heizung: tatsächliche Aufwendungen)",
+    "§ 22 Abs. 3 SGB II (Guthaben und Rückzahlungen)",
+    "§ 22 Abs. 4 SGB II (Zusicherung vor dem Umzug)",
+    "§ 22 Abs. 6 SGB II (Umzugskosten und Mietkaution)",
+    "§ 22 Abs. 7 SGB II (Direktzahlung an Vermieter oder Versorger)",
+    "§ 22 Abs. 8 SGB II (Übernahme von Schulden)"
+   ]
+  },
+  "earlierVotes": {
+   "asked": 10,
+   "answered": 4,
+   "agree": 4,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Sind die Kosten höher als angemessen, muss der kommunale Träger das mitteilen; daraus folgt die Aufforderung, die Kosten zu senken. Das Wort „Kostensenkungsaufforderung“ selbst steht nicht im Gesetz.",
+  "hints": {},
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+   "label": "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+   "definition": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Die Angemessenheit wird für den Bewilligungszeitraum geprüft. Übersteigen die Aufwendungen den abstrakt angemessenen Umfang, informiert der kommunale Träger darüber. In der Karenzzeit gelten für die Unterkunft, nicht aber für die Heizung, Sonderregeln.",
+   "validity": null,
+   "norms": [
+    "§ 22 Abs. 1 SGB II",
+    "§ 22 Abs. 1 Satz 1 SGB II",
+    "§ 22 Abs. 1a Satz 1 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← evidence_for Schlüssiges Konzept",
+    "← exception_to Karenzzeit für Unterkunftskosten",
+    "← requires Kostensenkungsverfahren und Kostensenkungsaufforderung",
+    "← requires Mitteilung über unangemessene Unterkunfts- und Heizaufwendungen",
+    "→ related_to Kosten der Unterkunft und Heizung",
+    "→ triggers Kostensenkungsaufforderung"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_KOSTENSENKUNG_AUFFORDERUNG",
+   "label": "Kostensenkungsaufforderung",
+   "definition": "Schriftliche Mitteilung mit Warn- und Aufklärungsfunktion bezüglich der beabsichtigten Begrenzung der Unterkunfts- und Heizkosten auf ein angemessenes Maß.",
+   "validity": {
+    "from": "2021-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 22 Abs. 1 Satz 9 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← related_to Mitteilung über unangemessene Unterkunfts- und Heizaufwendungen",
+    "← requires Einrede gegen Kostensenkungsaufforderung",
+    "← triggers Angemessenheit der Bedarfe für Unterkunft und Heizung",
+    "→ part_of Kostensenkungsverfahren und Kostensenkungsaufforderung"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 22 Abs. 1a SGB II",
+    "text": "(1a) Die Angemessenheit der Aufwendungen für Unterkunft und Heizung wird für den Bewilligungszeitraum geprüft. Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen."
+   },
+   {
+    "fundstelle": "§ 22 Abs. 1 SGB II",
+    "text": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre."
+   }
+  ],
+  "readTogether": [
+   "R12-B21"
+  ]
+ },
+ {
+  "case": "R12-A58",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Rente wegen voller Erwerbsminderung triggers Aufforderung zur Beantragung vorrangiger Leistungen",
+  "link": {
+   "relationId": "rel:sha256:94888d7f6ff62107f979a7c552073f75960bfa036af301a8f43a9db57fa9d11d",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 12a SGB II",
+     "note": "„Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Anspruch zu nehmen und die dafür erforderlichen Anträge zu stellen, sofern dies zur Vermeidung, Beseitigung, Verkürzung oder Verminderung der Hilfebedürftigkeit erforderlich ist.“"
+    },
+    {
+     "fundstelle": "§ 12a Satz 1 SGB II",
+     "note": "„Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Anspruch zu nehmen und die dafür erforderlichen Anträge zu stellen“"
+    },
+    {
+     "fundstelle": "§ 43 Abs. 2 Satz 2 SGB VI",
+     "note": "„Voll erwerbsgemindert sind Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit außerstande sind, unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens drei Stunden täglich erwerbstätig zu sein.“"
+    }
+   ],
+   "citationsWithoutQuote": [
+    "§ 12a SGB II (Vorrangige Leistungen)",
+    "§ 5 Abs. 3 SGB II (Antrag auf vorrangige Leistungen durch das Jobcenter)"
+   ]
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Ein möglicher Anspruch auf volle Erwerbsminderungsrente kann als vorrangige Leistung die Aufforderung zur Antragstellung durch das Jobcenter auslösen.",
+  "hints": {},
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_RE_ERWERBSMINDERUNGSRENTE_VOLL",
+   "label": "Rente wegen voller Erwerbsminderung",
+   "definition": "Rente für Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes weniger als 3 Stunden täglich erwerbstätig sein können.",
+   "validity": {
+    "from": "2001-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 43 SGB VI"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← evidence_for Prüfärztliche Stellungnahme",
+    "← related_to Rente wegen teilweiser Erwerbsminderung",
+    "→ requires Versicherungsrechtliche Voraussetzungen für EM-Rente",
+    "→ triggers Aufforderung zur Beantragung vorrangiger Leistungen"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_SGB2_AUFFORDERUNG_ANTRAG_VORRANGIG",
+   "label": "Aufforderung zur Beantragung vorrangiger Leistungen",
+   "definition": "Aufforderung des Jobcenters an eine leistungsberechtigte Person, einen erforderlichen Antrag auf eine vorrangige Sozialleistung eines anderen Trägers zu stellen. Stellt sie den Antrag trotz der Aufforderung nicht, kann das Jobcenter ihn selbst stellen.",
+   "validity": {
+    "from": "2005-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 12a SGB II",
+    "§ 5 Abs. 3 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← exception_to Aussetzung des Vorrangs der vorgezogenen Altersrente (2023–2026)",
+    "← exception_to Übergangsregelung zum Wohngeld (Wohngeld-Moratorium)",
+    "← requires Ersatzweise Antragstellung durch die Grundsicherungsstelle",
+    "← triggers Rente wegen voller Erwerbsminderung",
+    "→ broader_than Aufforderung zur Beantragung einer vorzeitigen Altersrente",
+    "→ related_to Schriftlicher Hinweis auf Rechtsfolgen bei fehlender Mitwirkung",
+    "→ requires Vorrangige Leistungen"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 12a SGB II",
+    "text": "Leistungsberechtigte sind verpflichtet, Sozialleistungen anderer Träger in Anspruch zu nehmen und die dafür erforderlichen Anträge zu stellen, sofern dies zur Vermeidung, Beseitigung, Verkürzung oder Verminderung der Hilfebedürftigkeit erforderlich ist. Abweichend von Satz 1 sind Leistungsberechtigte nicht verpflichtet, 1. bis zur Vollendung des 63. Lebensjahres eine Rente wegen Alters vorzeitig in Anspruch zu nehmen oder 2. Wohngeld nach dem Wohngeldgesetz oder Kinderzuschlag nach dem Bundeskindergeldgesetz in Anspruch zu nehmen, wenn dadurch nicht die Hilfebedürftigkeit aller Mitglieder der Bedarfsgemeinschaft für einen zusammenhängenden Zeitraum von mindestens drei Monaten beseitigt würde. Für die Zeit vom 1. Januar 2023 bis zum Ablauf des 31. Dezember 2026 findet Satz 2 Nummer 1 mit der Maßgabe Anwendung, dass Leistungsberechtigte nicht verpflichtet sind, eine Rente wegen Alters vorzeitig in Anspruch zu nehmen."
+   },
+   {
+    "fundstelle": "§ 43 Abs. 2 SGB VI",
+    "text": "(2) Versicherte haben bis zum Erreichen der Regelaltersgrenze Anspruch auf Rente wegen voller Erwerbsminderung, wenn sie 1. voll erwerbsgemindert sind, 2. in den letzten fünf Jahren vor Eintritt der Erwerbsminderung drei Jahre Pflichtbeiträge für eine versicherte Beschäftigung oder Tätigkeit haben und 3. vor Eintritt der Erwerbsminderung die allgemeine Wartezeit erfüllt haben. Voll erwerbsgemindert sind Versicherte, die wegen Krankheit oder Behinderung auf nicht absehbare Zeit außerstande sind, unter den üblichen Bedingungen des allgemeinen Arbeitsmarktes mindestens drei Stunden täglich erwerbstätig zu sein. Voll erwerbsgemindert sind auch 1. Versicherte nach § 1 Satz 1 Nr. 2, die wegen Art oder Schwere der Behinderung nicht auf dem allgemeinen Arbeitsmarkt tätig sein können, und 2. Versicherte, die bereits vor Erfüllung der allgemeinen Wartezeit voll erwerbsgemindert waren, in der Zeit einer nicht erfolgreichen Eingliederung in den allgemeinen Arbeitsmarkt."
+   }
+  ]
+ },
+ {
+  "case": "R12-A59",
+  "kind": "check_link",
+  "question": "Does this triggers link hold as it is?",
+  "statement": "Kostensenkungsverfahren und Kostensenkungsaufforderung triggers Zusicherung zum Umzug",
+  "link": {
+   "relationId": "rel:sha256:610df0b64b1c1ff141770647a93e98edd7eba9a3d98c17c3d453563067b24cf3",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "evidence": [
+    {
+     "fundstelle": "§ 22 Abs. 6 SGB II",
+     "note": "„Die Zusicherung soll erteilt werden, wenn der Umzug durch den kommunalen Träger veranlasst oder aus anderen Gründen notwendig ist“"
+    },
+    {
+     "fundstelle": "§ 22 Abs. 6 Satz 2 SGB II",
+     "note": "„Die Zusicherung soll erteilt werden, wenn der Umzug durch den kommunalen Träger veranlasst oder aus anderen Gründen notwendig ist“"
+    },
+    {
+     "fundstelle": "§ 22 Abs. 1 Satz 9 SGB II",
+     "note": "„durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken“"
+    }
+   ],
+   "citationsWithoutQuote": [
+    "§ 22 Abs. 1 SGB II (Miete: Karenzzeit und Deckel)",
+    "§ 22 Abs. 3 SGB II (Guthaben und Rückzahlungen)",
+    "§ 22 Abs. 4 SGB II (Zusicherung vor dem Umzug)",
+    "§ 22 Abs. 6 SGB II (Umzugskosten und Mietkaution)",
+    "§ 22 Abs. 7 SGB II (Direktzahlung an Vermieter oder Versorger)",
+    "§ 22 Abs. 8 SGB II (Übernahme von Schulden)"
+   ]
+  },
+  "earlierVotes": {
+   "asked": 2,
+   "answered": 2,
+   "agree": 2,
+   "carried": 0,
+   "reject": 0,
+   "counterProposal": 0
+  },
+  "earlierNote": "Ein Kostensenkungsverfahren kann einen vom Träger veranlassten Umzug und damit die Erteilung einer Umzugszusicherung auslösen.",
+  "hints": {},
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_SGB2_KD_COST_REDUCTION",
+   "label": "Kostensenkungsverfahren und Kostensenkungsaufforderung",
+   "definition": "Verfahren, wenn Unterkunfts- oder Heizkosten über dem angemessenen Umfang liegen: Der kommunale Träger teilt das mit und erklärt Dauer und Voraussetzungen der weiteren Anerkennung. Die unangemessenen Kosten werden weiter anerkannt, solange eine Senkung nicht möglich oder nicht zumutbar ist, in der Regel jedoch längstens sechs Monate. Für die Unterkunft beginnt diese Frist erst nach der Karenzzeit. Eine Senkung muss nicht verlangt werden, wenn ein Umzug unwirtschaftlich wäre.",
+   "validity": {
+    "from": "2023-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 22 Abs. 1 Satz 10 SGB II",
+    "§ 22 Abs. 1 Satz 11 SGB II",
+    "§ 22 Abs. 1 Satz 12 SGB II",
+    "§ 22 Abs. 1 Satz 9 SGB II",
+    "§ 22 Abs. 1a Satz 2 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← exception_to Karenzzeit für Unterkunftskosten",
+    "← part_of Kostensenkungsaufforderung",
+    "→ related_to Bedarfsgemeinschaft",
+    "→ related_to Kosten der Unterkunft und Heizung",
+    "→ requires Angemessenheit der Bedarfe für Unterkunft und Heizung",
+    "→ triggers Zusicherung zum Umzug"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_SGB2_KD_ASSURANCE_MOVE",
+   "label": "Zusicherung zum Umzug",
+   "definition": "Verwaltungsakt, mit dem der kommunale Träger vor Abschluss eines Vertrages über eine neue Unterkunft die Übernahme der künftigen Ausgaben zusichert.",
+   "validity": {
+    "from": "2023-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 22 Abs. 4 SGB II",
+    "§ 22 Abs. 4 Satz 1 SGB II",
+    "§ 22 Abs. 4 Satz 3 SGB II"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← requires Kosten des Wohnungswechsels / Umzugskosten",
+    "← requires Umzug von Personen unter 25 Jahren",
+    "← triggers Kostensenkungsverfahren und Kostensenkungsaufforderung"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 22 Abs. 6 SGB II",
+    "text": "(6) Wohnungsbeschaffungskosten und Umzugskosten können bei vorheriger Zusicherung durch den bis zum Umzug örtlich zuständigen kommunalen Träger als Bedarf anerkannt werden; Aufwendungen für eine Mietkaution und für den Erwerb von Genossenschaftsanteilen können bei vorheriger Zusicherung durch den am Ort der neuen Unterkunft zuständigen kommunalen Träger als Bedarf anerkannt werden. Die Zusicherung soll erteilt werden, wenn der Umzug durch den kommunalen Träger veranlasst oder aus anderen Gründen notwendig ist und wenn ohne die Zusicherung eine Unterkunft in einem angemessenen Zeitraum nicht gefunden werden kann. Aufwendungen für eine Mietkaution und für Genossenschaftsanteile sollen als Darlehen erbracht werden."
+   },
+   {
+    "fundstelle": "§ 22 Abs. 1 SGB II",
+    "text": "(1) Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Für die Anerkennung der Bedarfe für Unterkunft gilt eine Karenzzeit von einem Jahr ab Beginn des Monats, für den erstmals Leistungen nach diesem Buch bezogen werden. Innerhalb dieser Karenzzeit werden die Bedarfe für Unterkunft in Höhe der tatsächlichen Aufwendungen anerkannt. Wird der Leistungsbezug in der Karenzzeit für mindestens einen Monat unterbrochen, verlängert sich die Karenzzeit um volle Monate ohne Leistungsbezug. Eine neue Karenzzeit beginnt, wenn zuvor mindestens drei Jahre keine Leistungen nach diesem oder dem Zwölften Buch bezogen worden sind. Abweichend von den Sätzen 1 bis 3 werden tatsächliche Aufwendungen für die Unterkunft nicht als Bedarf anerkannt, soweit sie mehr als eineinhalbmal so hoch sind wie die abstrakt als angemessen geltenden Aufwendungen; nach einer Verminderung der Anzahl der Mitglieder der Bedarfsgemeinschaft ist Satz 9 anzuwenden. In der Karenzzeit können im Einzelfall höhere Aufwendungen für die Unterkunft anerkannt werden, wenn sie unabweisbar sind oder in Bedarfsgemeinschaften mit Kindern anfallen. Tatsächliche Aufwendungen für die Unterkunft gelten als unangemessen und die Sätze 2 und 3 gelten nicht, soweit 1. in dem für die Angemessenheitsprüfung maßgeblichen Gebiet eine Obergrenze für tatsächliche Aufwendungen bezogen auf einen Quadratmeter Wohnfläche bestimmt ist und die tatsächlichen Aufwendungen darüber liegen oder 2. die vereinbarte Miete die nach den §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zulässige Miethöhe übersteigt; in diesem Fall ist die Mieterin oder der Mieter durch den zuständigen kommunalen Träger aufzufordern, den angenommenen Verstoß gegen die §§ 556d bis 556g des Bürgerlichen Gesetzbuchs zu rügen. Soweit die Aufwendungen für Heizung und, nach Ablauf der Karenzzeit, die Aufwendungen der Unterkunft den der Besonderheit des Einzelfalles angemessenen Umfang übersteigen, sind sie als Bedarf so lange anzuerkennen, wie es der oder dem alleinstehenden Leistungsberechtigten oder der Bedarfsgemeinschaft nicht möglich oder nicht zuzumuten ist, durch einen Wohnungswechsel, durch Vermieten oder auf andere Weise die Aufwendungen zu senken, in der Regel jedoch längstens für sechs Monate. Nach Ablauf der Karenzzeit ist Satz 9 mit der Maßgabe anzuwenden, dass der Zeitraum der Karenzzeit nicht auf die in Satz 9 genannte Frist anzurechnen ist. Verstirbt ein Mitglied der Bedarfs- oder Haushaltsgemeinschaft und waren die Aufwendungen für die Unterkunft und Heizung davor angemessen, ist die Senkung der Aufwendungen für die weiterhin bewohnte Unterkunft für die Dauer von mindestens zwölf Monaten nach dem Sterbemonat nicht zumutbar; Satz 6 ist nicht anzuwenden. Eine Absenkung der nach Satz 1 oder 8 unangemessenen Aufwendungen muss nicht gefordert werden, wenn diese unter Berücksichtigung der bei einem Wohnungswechsel zu erbringenden Leistungen unwirtschaftlich wäre."
+   }
+  ]
+ },
+ {
+  "case": "R12-B10",
+  "kind": "add_link",
+  "question": "Should this triggers link be added?",
+  "statement": "Erstes Meldeversäumnis triggers Ärztliche und psychologische Untersuchungen",
+  "proposal": {
+   "relationId": "rel:sha256:e5f9328ad3025efe6d95b1a253d33d539dd23979ccd883f14cd9181e2c16acf1",
+   "s": "concept:MELDEVERSAEMNIS_ERSTES",
+   "p": "triggers",
+   "o": "concept:CONCEPT_UNTERSUCHUNGEN",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "fundstelle": "§ 32 Abs. 4 Satz 1 SGB II",
+   "quote": "Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten."
+  },
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Meldeaufforderung"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "MELDEVERSAEMNIS_ERSTES",
+   "label": "Erstes Meldeversäumnis",
+   "definition": "Erstmaliges unbegründetes Nichterscheinen trotz Rechtsfolgenbelehrung; führt zu Zählwirkung, aber keiner direkten Geldminderung.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 32 SGB II"
+   ],
+   "widerConcepts": [
+    "concept:MELDEVERSAEMNIS"
+   ],
+   "neighbours": [
+    "← broader_than Meldeversäumnis",
+    "→ triggers Meldeaufforderung"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_UNTERSUCHUNGEN",
+   "label": "Ärztliche und psychologische Untersuchungen",
+   "definition": "Pflicht, sich auf Verlangen des Leistungsträgers ärztlichen oder psychologischen Untersuchungsmaßnahmen zu unterziehen, soweit dies zur Entscheidung über den Leistungsanspruch (z. B. Erwerbsfähigkeit) erforderlich ist.",
+   "validity": {
+    "from": "2023-01-01",
+    "until": null
+   },
+   "norms": [
+    "§ 62 SGB I"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_MITWIRKUNGSPFLICHT"
+   ],
+   "neighbours": [
+    "← broader_than Mitwirkungspflichten",
+    "← exception_to Grenzen der Mitwirkung und Zumutbarkeit",
+    "← related_to Zustimmung zur Erteilung von Auskünften durch Dritte",
+    "→ triggers Aufwendungsersatz für Mitwirkungshandlungen"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 32 Abs. 4 SGB II",
+    "text": "(4) Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten. § 59 und § 309 des Dritten Buches bleiben unberührt."
+   }
+  ],
+  "alsoRead": [
+   {
+    "fundstelle": "§ 62 SGB I",
+    "text": "Wer Sozialleistungen beantragt oder erhält, soll sich auf Verlangen des zuständigen Leistungsträgers ärztlichen und psychologischen Untersuchungsmaßnahmen unterziehen, soweit diese für die Entscheidung über die Leistung erforderlich sind."
+   }
+  ]
+ },
+ {
+  "case": "R12-B21",
+  "kind": "add_link",
+  "question": "Should this triggers link be added?",
+  "statement": "Angemessenheit der Bedarfe für Unterkunft und Heizung triggers Mitteilung über unangemessene Unterkunfts- und Heizaufwendungen",
+  "proposal": {
+   "relationId": "rel:sha256:db292ddb63a51a5765806c3ff3d2135bc4dc48b835ef357e9fa4d8bc743d56cb",
+   "s": "concept:CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+   "p": "triggers",
+   "o": "concept:CONCEPT_SGB2_KD_INFO_LETTER",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+   "quote": "Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit"
+  },
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Kostensenkungsaufforderung"
+   ]
+  },
+  "otherLinksBetweenThem": [
+   {
+    "statement": "Mitteilung über unangemessene Unterkunfts- und Heizaufwendungen requires Angemessenheit der Bedarfe für Unterkunft und Heizung",
+    "relationId": "rel:sha256:cc29eb053c01285504e2f6015794098c13184a85c0fef64c3b29b9c9140c4b69",
+    "applicability": {
+     "mode": "open_ended",
+     "from": "2026-07-01"
+    },
+    "evidence": [
+     {
+      "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+      "note": "„Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit“ — Vorausgesetzt ist die Prüfung der Angemessenheit, nicht ein angemessener Betrag: Die Kosten liegen über der abstrakten Grenze."
+     }
+    ],
+    "citationsWithoutQuote": [
+     "§ 22 Abs. 1 SGB II (Miete: Karenzzeit und Deckel)",
+     "§ 22 Abs. 1 Satz 1 SGB II (Unterkunft und Heizung: tatsächliche Aufwendungen)",
+     "§ 22 Abs. 3 SGB II (Guthaben und Rückzahlungen)",
+     "§ 22 Abs. 4 SGB II (Zusicherung vor dem Umzug)",
+     "§ 22 Abs. 6 SGB II (Umzugskosten und Mietkaution)",
+     "§ 22 Abs. 7 SGB II (Direktzahlung an Vermieter oder Versorger)",
+     "§ 22 Abs. 8 SGB II (Übernahme von Schulden)"
+    ]
+   }
+  ],
+  "subject": {
+   "id": "CONCEPT_SGB2_KDU_ANGEMESSENHEIT",
+   "label": "Angemessenheit der Bedarfe für Unterkunft und Heizung",
+   "definition": "Bedarfe für Unterkunft und Heizung werden in Höhe der tatsächlichen Aufwendungen anerkannt, soweit diese angemessen sind. Die Angemessenheit wird für den Bewilligungszeitraum geprüft. Übersteigen die Aufwendungen den abstrakt angemessenen Umfang, informiert der kommunale Träger darüber. In der Karenzzeit gelten für die Unterkunft, nicht aber für die Heizung, Sonderregeln.",
+   "validity": null,
+   "norms": [
+    "§ 22 Abs. 1 SGB II",
+    "§ 22 Abs. 1 Satz 1 SGB II",
+    "§ 22 Abs. 1a Satz 1 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← evidence_for Schlüssiges Konzept",
+    "← exception_to Karenzzeit für Unterkunftskosten",
+    "← requires Kostensenkungsverfahren und Kostensenkungsaufforderung",
+    "← requires Mitteilung über unangemessene Unterkunfts- und Heizaufwendungen",
+    "→ related_to Kosten der Unterkunft und Heizung",
+    "→ triggers Kostensenkungsaufforderung"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_SGB2_KD_INFO_LETTER",
+   "label": "Mitteilung über unangemessene Unterkunfts- und Heizaufwendungen",
+   "definition": "Mitteilung des kommunalen Trägers, dass die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang übersteigen, mit Unterrichtung über Dauer und Voraussetzungen für die Anerkennung unangemessener Aufwendungen; die Angemessenheit wird für den Bewilligungszeitraum geprüft.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 22 Abs. 1a Satz 2 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "→ related_to Kostensenkungsaufforderung",
+    "→ requires Angemessenheit der Bedarfe für Unterkunft und Heizung"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 22 Abs. 1a SGB II",
+    "text": "(1a) Die Angemessenheit der Aufwendungen für Unterkunft und Heizung wird für den Bewilligungszeitraum geprüft. Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen."
+   }
+  ],
+  "readTogether": [
+   "R12-A57"
+  ]
+ },
+ {
+  "case": "R12-B25",
+  "kind": "add_link",
+  "question": "Should this triggers link be added?",
+  "statement": "Fortschreibung des Kooperationsplans triggers Verpflichtung per Verwaltungsakt (§ 15a SGB II)",
+  "proposal": {
+   "relationId": "rel:sha256:351eaa11087cc01e6ceec4345d5cbd02ce12f366f53729705f0092e476dc4a5a",
+   "s": "concept:CONCEPT_FORTSCHREIBUNG_DES_KOOPERATIONSPLANS",
+   "p": "triggers",
+   "o": "concept:VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "fundstelle": "§ 15a Abs. 3 SGB II",
+   "quote": "Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, verpflichtet die Agentur für Arbeit"
+  },
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Schlichtungsverfahren"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_FORTSCHREIBUNG_DES_KOOPERATIONSPLANS",
+   "label": "Fortschreibung des Kooperationsplans",
+   "definition": "Überprüfung und Anpassung des Kooperationsplans im Gespräch mit dem Jobcenter: was erreicht wurde, was sich geändert hat und welche Schritte als Nächstes vorgesehen sind. Das Jobcenter lädt dazu ein.",
+   "validity": null,
+   "norms": [
+    "§ 15 Abs. 3 Satz 2 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← triggers Einladung zum Erst- oder Folgegespräch",
+    "→ requires Kooperationsplan",
+    "→ triggers Schlichtungsverfahren"
+   ]
+  },
+  "object": {
+   "id": "VERPFLICHTUNG_VERWALTUNGSAKT_15A",
+   "label": "Verpflichtung per Verwaltungsakt (§ 15a SGB II)",
+   "definition": "Ersatzweise rechtliche Festlegung von Eigenbemühungen, Maßnahmeteilnahmen oder Mitwirkungshandlungen per schriftlichem Verwaltungsakt, wenn ein Kooperationsplan nicht zustande kommt, nicht eingehalten oder nicht fortgeschrieben wird.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 15a SGB II"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← related_to Fehlender Nachweis von Eigenbemühungen"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 15a Abs. 3 SGB II",
+    "text": "(3) Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, verpflichtet die Agentur für Arbeit die erwerbsfähige leistungsberechtigte Person durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen."
+   }
+  ],
+  "readTogether": [
+   "R12-A32"
+  ]
+ },
+ {
+  "case": "R12-B27",
+  "kind": "add_link",
+  "question": "Should this triggers link be added?",
+  "statement": "Vorläufige Entscheidung triggers Abschließende Entscheidung",
+  "proposal": {
+   "relationId": "rel:sha256:62523909fb0e9609b70a0647c83b0b9af935d19b34e937057561d0f3b84cbcbb",
+   "s": "concept:DECISION_TEMPORARY_SGB2_41A",
+   "p": "triggers",
+   "o": "concept:DECISION_FINAL_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+   "quote": "Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt."
+  },
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+    "Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums"
+   ]
+  },
+  "otherLinksBetweenThem": [
+   {
+    "statement": "Abschließende Entscheidung requires Vorläufige Entscheidung",
+    "relationId": "rel:sha256:4d8c740e626812428a7ccb86f26cf9a7b9f343fb70b52028281dedb46eb5e53a",
+    "applicability": {
+     "mode": "atemporal"
+    },
+    "evidence": [
+     {
+      "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+      "note": "„Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht“"
+     },
+     {
+      "fundstelle": "§ 41a Abs. 6 Satz 1 SGB II",
+      "note": "„Die aufgrund der vorläufigen Entscheidung erbrachten Leistungen sind auf die abschließend festgestellten Leistungen anzurechnen.“"
+     }
+    ],
+    "citationsWithoutQuote": [
+     "§ 2 Abs. 2 SGB I (Soziale Rechte verwirklichen)",
+     "§ 42 Abs. 1 SGB I (Vorschüsse)",
+     "§ 31 Abs. 1 SGB II (Pflichtverletzungen)",
+     "§ 41a Abs. 3, 5 SGB II (Vorläufige Entscheidung (Anlage EKS))"
+    ]
+   }
+  ],
+  "subject": {
+   "id": "DECISION_TEMPORARY_SGB2_41A",
+   "label": "Vorläufige Entscheidung",
+   "definition": "Vorläufige Verwaltungsakt-Entscheidung über die Erbringung von Geld- und Sachleistungen zur existenziellen Sicherung des Lebensunterhalts, wenn die Feststellung der Anspruchsvoraussetzungen oder der Leistungshöhe voraussichtlich längere Zeit erfordert.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 1 Satz 1 SGB II",
+    "§ 41a Abs. 2 Satz 1 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← close_match Vorläufige Bewilligung von Leistungen",
+    "← related_to Vorläufigkeitserklärung / Zusicherung",
+    "← requires Abschließende Angaben (Anlage EKS)",
+    "← requires Abschließende Entscheidung",
+    "← requires Abschließende Festsetzung nach vorläufiger Bewilligung",
+    "← requires Antrag auf abschließende Entscheidung",
+    "← triggers Vorläufige Angaben (Anlage EKS)",
+    "→ triggers Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+    "→ triggers Endgültigkeitsfiktion (Fiktion nach einem Jahr)"
+   ]
+  },
+  "object": {
+   "id": "DECISION_FINAL_SGB2_41A",
+   "label": "Abschließende Entscheidung",
+   "definition": "Endgültige Entscheidung der Träger der Grundsicherung über den monatlichen Leistungsanspruch nach Ablauf des Bewilligungszeitraums, wenn die vorläufig bewilligte Leistung von der festzustellenden abweicht oder ein entsprechender Antrag gestellt wurde.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 3 Satz 1 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← evidence_for Abschließende Angaben (Anlage EKS)",
+    "← exact_match Abschließende Festsetzung nach vorläufiger Bewilligung",
+    "← exception_to Endgültigkeitsfiktion (Fiktion nach einem Jahr)",
+    "← triggers Antrag auf abschließende Entscheidung",
+    "→ related_to Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+    "→ requires Vorläufige Bewilligung von Leistungen",
+    "→ requires Vorläufige Entscheidung",
+    "→ triggers Anrechnung, Saldierung und Erstattung",
+    "→ triggers Widerspruch und Überprüfungsantrag bei § 41a SGB II"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 41a Abs. 3 SGB II",
+    "text": "(3) Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt. Die leistungsberechtigte Person und die mit ihr in Bedarfsgemeinschaft lebenden Personen sind nach Ablauf des Bewilligungszeitraums verpflichtet, die von den Trägern der Grundsicherung für Arbeitsuchende zum Erlass einer abschließenden Entscheidung geforderten leistungserheblichen Tatsachen nachzuweisen; die §§ 60, 61, 65 und 65a des Ersten Buches gelten entsprechend. Kommen die leistungsberechtigte Person oder die mit ihr in Bedarfsgemeinschaft lebenden Personen ihrer Nachweis- oder Auskunftspflicht bis zur abschließenden Entscheidung nicht, nicht vollständig oder trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach, setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest, in welcher seine Voraussetzungen ganz oder teilweise nachgewiesen wurden. Für die übrigen Kalendermonate wird festgestellt, dass ein Leistungsanspruch nicht bestand. Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen."
+   }
+  ],
+  "alsoRead": [
+   {
+    "fundstelle": "§ 41a Abs. 4 SGB II",
+    "text": "(4) Die abschließende Entscheidung nach Absatz 3 soll nach Ablauf des Bewilligungszeitraums erfolgen."
+   },
+   {
+    "fundstelle": "§ 41a Abs. 5 SGB II",
+    "text": "(5) Ergeht innerhalb eines Jahres nach Ablauf des Bewilligungszeitraums keine abschließende Entscheidung nach Absatz 3, gelten die vorläufig bewilligten Leistungen als abschließend festgesetzt. Dies gilt nicht, wenn 1. die leistungsberechtigte Person innerhalb der Frist nach Satz 1 eine abschließende Entscheidung beantragt oder 2. der Leistungsanspruch aus einem anderen als dem nach Absatz 2 Satz 1 anzugebenden Grund nicht oder nur in geringerer Höhe als die vorläufigen Leistungen besteht und der Träger der Grundsicherung für Arbeitsuchende über den Leistungsanspruch innerhalb eines Jahres seit Kenntnis von diesen Tatsachen, spätestens aber nach Ablauf von zehn Jahren nach der Bekanntgabe der vorläufigen Entscheidung, abschließend entscheidet."
+   }
+  ]
+ },
+ {
+  "case": "R12-B29",
+  "kind": "add_link",
+  "question": "Should this triggers link be added?",
+  "statement": "Aufhebungs- und Erstattungsbescheid triggers Verjährung des Erstattungsanspruchs",
+  "proposal": {
+   "relationId": "rel:sha256:9b0323436050e94d90956025e332cdfdfe8bf33d475cfc8e9ac540d464abfb4c",
+   "s": "concept:CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+   "p": "triggers",
+   "o": "concept:SGB10_P50_ABS4_VERJAEHRUNG",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2018-12-20"
+   },
+   "fundstelle": "§ 50 Abs. 4 Satz 1 SGB X",
+   "quote": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+   "replaces": [
+    "rel:sha256:8f160cc462ee1a84e988a67498f414a6032bd4e3e729330ce572718c05f83683"
+   ]
+  },
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Erstattungspflicht zu Unrecht erhaltener Leistungen"
+   ]
+  },
+  "otherLinksBetweenThem": [
+   {
+    "statement": "Aufhebungs- und Erstattungsbescheid related_to Verjährung des Erstattungsanspruchs",
+    "relationId": "rel:sha256:8f160cc462ee1a84e988a67498f414a6032bd4e3e729330ce572718c05f83683",
+    "applicability": {
+     "mode": "open_ended",
+     "from": "2018-12-20"
+    },
+    "evidence": [
+     {
+      "fundstelle": "§ 50 Abs. 4 Satz 1 SGB X",
+      "note": "„Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.“"
+     },
+     {
+      "fundstelle": "§ 52 Abs. 2 Satz 1 SGB X",
+      "note": "„Ist ein Verwaltungsakt im Sinne des Absatzes 1 unanfechtbar geworden, beträgt die Verjährungsfrist 30 Jahre.“"
+     }
+    ],
+    "citationsWithoutQuote": []
+   }
+  ],
+  "subject": {
+   "id": "CONCEPT_SGB2_ERSTATTUNGSBESCHEID",
+   "label": "Aufhebungs- und Erstattungsbescheid",
+   "definition": "Bescheid, mit dem zu Unrecht gezahlte Leistungen zurückgefordert und die vorherige Leistungsbewilligung aufgehoben wird.",
+   "validity": null,
+   "norms": [
+    "§ 50 Abs. 3 SGB X"
+   ],
+   "widerConcepts": [
+    "concept:CONCEPT_VERWALTUNGSAKT_BESCHEID"
+   ],
+   "neighbours": [
+    "← broader_than Verwaltungsakt (Bescheid)",
+    "← exception_to Vorrang von Erstattungsansprüchen zwischen Leistungsträgern (§§ 102 ff.)",
+    "← part_of Festsetzung des Erstattungsanspruchs durch Verwaltungsakt",
+    "← related_to Zahlungsaufforderung oder Mahnung",
+    "← triggers Erstattung aufgrund aufgehobenen Verwaltungsaktes",
+    "← triggers Wesentliche Änderung der Verhältnisse",
+    "→ part_of Aufhebungs- und Erstattungsverfahren",
+    "→ related_to Erstattung zu Unrecht erbrachter Leistungen ohne Verwaltungsakt",
+    "→ related_to Verjährung des Erstattungsanspruchs",
+    "→ requires Anhörung Beteiligter gemäß § 24 SGB X",
+    "→ requires Anhörung vor Erlass eines Erstattungsbescheides",
+    "→ triggers Erstattungspflicht zu Unrecht erhaltener Leistungen"
+   ]
+  },
+  "object": {
+   "id": "SGB10_P50_ABS4_VERJAEHRUNG",
+   "label": "Verjährung des Erstattungsanspruchs",
+   "definition": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Bescheid über die Erstattung (§ 50 Abs. 3 SGB X) unanfechtbar geworden ist. Die Frist von 30 Jahren nach § 52 Abs. 2 SGB X gilt erst, wenn die Behörde während der laufenden Verjährung einen weiteren Verwaltungsakt zur Feststellung oder Durchsetzung des Anspruchs erlässt und dieser unanfechtbar wird.",
+   "validity": {
+    "from": "2018-12-20",
+    "until": null
+   },
+   "norms": [
+    "§ 50 Abs. 4 SGB X",
+    "§ 52 Abs. 2 Satz 1 SGB X"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← related_to Aufhebungs- und Erstattungsbescheid",
+    "← related_to Zahlungsaufforderung oder Mahnung",
+    "→ requires Erstattungspflicht zu Unrecht erhaltener Leistungen",
+    "→ requires Festsetzung des Erstattungsanspruchs durch Verwaltungsakt"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 50 Abs. 4 SGB X",
+    "text": "(4) Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist. Für die Hemmung, die Ablaufhemmung, den Neubeginn und die Wirkung der Verjährung gelten die Vorschriften des Bürgerlichen Gesetzbuchs sinngemäß. § 52 bleibt unberührt."
+   }
+  ]
+ },
+ {
+  "case": "R12-B35",
+  "kind": "add_link",
+  "question": "Should this triggers link be added?",
+  "statement": "Widerspruch gegen einen Verwaltungsakt triggers Verfahren des einstweiligen Rechtsschutzes",
+  "proposal": {
+   "relationId": "rel:sha256:4f2ede5121070f577a8906ffa94d327201af86f02a2b8ea24effe77b082226ef",
+   "s": "concept:CONCEPT_SGB2_WIDERSPRUCH",
+   "p": "triggers",
+   "o": "concept:EINSTWEILIGER_RECHTSSCHUTZ_SGB2",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2012-11-01"
+   },
+   "fundstelle": "§ 86b Abs. 1 Satz 1 SGG",
+   "quote": "Das Gericht der Hauptsache kann auf Antrag 1. in den Fällen, in denen Widerspruch oder Anfechtungsklage aufschiebende Wirkung haben, die sofortige Vollziehung ganz oder teilweise anordnen, 2. in den Fällen, in denen Widerspruch oder Anfechtungsklage keine aufschiebende Wirkung haben, die aufschiebende Wirkung ganz oder teilweise anordnen"
+  },
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Widerspruchsbescheid",
+    "Aufschiebende Wirkung",
+    "Untätigkeitsklage"
+   ]
+  },
+  "otherLinksBetweenThem": [],
+  "subject": {
+   "id": "CONCEPT_SGB2_WIDERSPRUCH",
+   "label": "Widerspruch gegen einen Verwaltungsakt",
+   "definition": "Fristgebundener Rechtsbehelf, mit dem eine betroffene Person innerhalb eines Monats nach Bekanntgabe eines Bescheides eine Überprüfung der Entscheidung verlangen kann.",
+   "validity": null,
+   "norms": [
+    "§ 66 SGG",
+    "§ 84 Abs. 1 SGG"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← related_to Bevollmächtigte Person",
+    "← related_to Formfreier / Elektronischer Widerspruch (Verzicht auf Schriftformerfordernis)",
+    "← related_to Widerspruchsausschuss",
+    "← requires Widerspruchsbescheid",
+    "← triggers Ablehnungsbescheid",
+    "← triggers Versagungsbescheid wegen fehlender Mitwirkung",
+    "→ broader_than Widerspruch gegen KdU-Kürzung",
+    "→ broader_than Widerspruch gegen Rentenbescheid",
+    "→ related_to Überprüfungsantrag gem. § 44 SGB X",
+    "→ requires Bekanntgabe eines Verwaltungsakts",
+    "→ requires Verwaltungsakt (Bescheid)",
+    "→ triggers Aufschiebende Wirkung",
+    "→ triggers Untätigkeitsklage",
+    "→ triggers Widerspruchsbescheid"
+   ]
+  },
+  "object": {
+   "id": "EINSTWEILIGER_RECHTSSCHUTZ_SGB2",
+   "label": "Verfahren des einstweiligen Rechtsschutzes",
+   "definition": "Gerichtliches Eilverfahren vor dem Sozialgericht zur vorläufigen Sicherung eines Rechts oder zur Abwendung wesentlicher Nachteile (§ 86b SGG), entweder als Antrag auf Anordnung oder Wiederherstellung der aufschiebenden Wirkung (§ 86b Abs. 1 SGG) oder als Antrag auf Erlass einer einstweiligen Anordnung (§ 86b Abs. 2 SGG; auch schon vor Klageerhebung zulässig, § 86b Abs. 3 SGG).",
+   "validity": {
+    "from": "2012-11-01",
+    "until": null
+   },
+   "norms": [
+    "§ 86b Abs. 2 SGG"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← related_to Klage (SGB II)",
+    "← related_to Untätigkeitsklage",
+    "→ broader_than Eilklage / Einstweilige Anordnung",
+    "→ triggers Aufschiebende Wirkung"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 86b Abs. 1 SGG",
+    "text": "(1) Das Gericht der Hauptsache kann auf Antrag 1. in den Fällen, in denen Widerspruch oder Anfechtungsklage aufschiebende Wirkung haben, die sofortige Vollziehung ganz oder teilweise anordnen, 2. in den Fällen, in denen Widerspruch oder Anfechtungsklage keine aufschiebende Wirkung haben, die aufschiebende Wirkung ganz oder teilweise anordnen, 3. in den Fällen des § 86a Abs. 3 die sofortige Vollziehung ganz oder teilweise wiederherstellen. Ist der Verwaltungsakt im Zeitpunkt der Entscheidung schon vollzogen oder befolgt worden, kann das Gericht die Aufhebung der Vollziehung anordnen. Die Wiederherstellung der aufschiebenden Wirkung oder die Anordnung der sofortigen Vollziehung kann mit Auflagen versehen oder befristet werden. Das Gericht der Hauptsache kann auf Antrag die Maßnahmen jederzeit ändern oder aufheben."
+   }
+  ]
+ },
+ {
+  "case": "R12-B42",
+  "kind": "add_link",
+  "question": "Should this triggers link be added?",
+  "statement": "Selbständige oder freiberufliche Tätigkeit triggers Leistungen zur Eingliederung von Selbständigen",
+  "proposal": {
+   "relationId": "rel:sha256:ad247530aeac5498d86b56b12ff5a293be69ae45e90c9cc358329853eebe9c0c",
+   "s": "concept:CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+   "p": "triggers",
+   "o": "concept:CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN",
+   "applicability": {
+    "mode": "atemporal"
+   },
+   "fundstelle": "§ 16c Abs. 1 Satz 1 SGB II",
+   "quote": "Erwerbsfähige Leistungsberechtigte, die eine selbständige, hauptberufliche Tätigkeit aufnehmen oder ausüben, können Darlehen und Zuschüsse für die Beschaffung von Sachgütern erhalten"
+  },
+  "hints": {
+   "subjectAlsoTriggers": [
+    "Einstiegsgeld",
+    "Vorläufige Bewilligung von Leistungen"
+   ]
+  },
+  "otherLinksBetweenThem": [
+   {
+    "statement": "Leistungen zur Eingliederung von Selbständigen requires Selbständige oder freiberufliche Tätigkeit",
+    "relationId": "rel:sha256:66e9cf2426a424105f8a5efc45e5f12deccb4bffe3d1454b3696f4f07d728dc8",
+    "applicability": {
+     "mode": "atemporal"
+    },
+    "evidence": [
+     {
+      "fundstelle": "§ 16c Abs. 1 Satz 1 SGB II",
+      "note": "„Erwerbsfähige Leistungsberechtigte, die eine selbständige, hauptberufliche Tätigkeit aufnehmen oder ausüben, können Darlehen und Zuschüsse für die Beschaffung von Sachgütern erhalten“"
+     },
+     {
+      "fundstelle": "§ 16c Abs. 3 Satz 1 SGB II",
+      "note": "„Leistungen zur Eingliederung von erwerbsfähigen Leistungsberechtigten, die eine selbständige, hauptberufliche Tätigkeit aufnehmen oder ausüben, können nur gewährt werden“"
+     }
+    ],
+    "citationsWithoutQuote": []
+   }
+  ],
+  "subject": {
+   "id": "CONCEPT_SELBSTSTAENDIGE_TAETIGKEIT",
+   "label": "Selbständige oder freiberufliche Tätigkeit",
+   "definition": "Ausübung einer selbständigen oder freiberuflichen Tätigkeit, auch in der Land- und Forstwirtschaft. Für Angaben zum Einkommen daraus gibt es im SGB II den Vordruck „Anlage EKS“.",
+   "validity": null,
+   "norms": [],
+   "widerConcepts": [],
+   "neighbours": [
+    "← related_to Leistungen zur Aktivierung und beruflichen Eingliederung",
+    "← requires Betriebsausgaben",
+    "← requires Betriebseinnahmen (Anlage EKS)",
+    "← requires Leistungen zur Eingliederung von Selbständigen",
+    "→ triggers Einstiegsgeld",
+    "→ triggers Vorläufige Bewilligung von Leistungen"
+   ]
+  },
+  "object": {
+   "id": "CONCEPT_LEISTUNGEN_ZUR_EINGLIEDERUNG_VON_SELBSTAENDIGEN",
+   "label": "Leistungen zur Eingliederung von Selbständigen",
+   "definition": "Förderung des Jobcenters für eine selbständige Tätigkeit nach § 16c SGB II: Darlehen und Zuschüsse für Sachgüter, die für die Tätigkeit notwendig und angemessen sind (Abs. 1), sowie Beratung oder Vermittlung von Kenntnissen und Fertigkeiten durch geeignete Dritte (Abs. 2). Sie wird nur gewährt, wenn zu erwarten ist, dass die Tätigkeit wirtschaftlich tragfähig ist (Abs. 3). Das Gesetz sagt „können“: Das Jobcenter entscheidet nach Ermessen.",
+   "validity": null,
+   "norms": [
+    "§ 16c Abs. 1 SGB II",
+    "§ 16c Abs. 2 SGB II",
+    "§ 16c Abs. 3 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "→ related_to Einstiegsgeld",
+    "→ related_to Ermessen",
+    "→ requires Selbständige oder freiberufliche Tätigkeit",
+    "→ requires Wirtschaftliche Tragfähigkeit der selbständigen Tätigkeit"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 16c Abs. 1 SGB II",
+    "text": "(1) Erwerbsfähige Leistungsberechtigte, die eine selbständige, hauptberufliche Tätigkeit aufnehmen oder ausüben, können Darlehen und Zuschüsse für die Beschaffung von Sachgütern erhalten, die für die Ausübung der selbständigen Tätigkeit notwendig und angemessen sind. Zuschüsse dürfen einen Betrag von 5 000 Euro nicht übersteigen."
+   }
+  ],
+  "alsoRead": [
+   {
+    "fundstelle": "§ 16c Abs. 3 SGB II",
+    "text": "(3) Leistungen zur Eingliederung von erwerbsfähigen Leistungsberechtigten, die eine selbständige, hauptberufliche Tätigkeit aufnehmen oder ausüben, können nur gewährt werden, wenn zu erwarten ist, dass die selbständige Tätigkeit wirtschaftlich tragfähig ist und die Hilfebedürftigkeit durch die selbständige Tätigkeit innerhalb eines angemessenen Zeitraums dauerhaft überwunden oder verringert wird. Zur Beurteilung der Tragfähigkeit der selbständigen Tätigkeit soll die Agentur für Arbeit die Stellungnahme einer fachkundigen Stelle verlangen."
+   }
+  ]
+ },
+ {
+  "case": "R12-C01",
+  "kind": "add_link",
+  "question": "Should this evidence_for link be added?",
+  "statement": "Vorläufige Angaben (Anlage EKS) evidence_for Vorläufige Entscheidung",
+  "proposal": {
+   "relationId": "rel:sha256:56d33fb245e32350c6b1086ff2cca386f9b9f85a86e3fd8a7fd79e5b4c0097fb",
+   "s": "concept:CONCEPT_EKS_VORLAEUFIGE_ANGABEN",
+   "p": "evidence_for",
+   "o": "concept:DECISION_TEMPORARY_SGB2_41A",
+   "applicability": {
+    "mode": "open_ended",
+    "from": "2026-07-01"
+   },
+   "fundstelle": "§ 41a Abs. 2 Satz 3 SGB II",
+   "quote": "Hierbei sind die im Zeitpunkt der Entscheidung bekannten und prognostizierten Verhältnisse zugrunde zu legen"
+  },
+  "subject": {
+   "id": "CONCEPT_EKS_VORLAEUFIGE_ANGABEN",
+   "label": "Vorläufige Angaben (Anlage EKS)",
+   "definition": "Prognostische Angaben zum Einkommen aus selbstständiger Tätigkeit für den kommenden Bewilligungszeitraum bei Erst- oder Weiterbewilligung.",
+   "validity": null,
+   "norms": [
+    "§ 41a Abs. 2 Satz 3 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": []
+  },
+  "object": {
+   "id": "DECISION_TEMPORARY_SGB2_41A",
+   "label": "Vorläufige Entscheidung",
+   "definition": "Vorläufige Verwaltungsakt-Entscheidung über die Erbringung von Geld- und Sachleistungen zur existenziellen Sicherung des Lebensunterhalts, wenn die Feststellung der Anspruchsvoraussetzungen oder der Leistungshöhe voraussichtlich längere Zeit erfordert.",
+   "validity": {
+    "from": "2026-07-01",
+    "until": null
+   },
+   "norms": [
+    "§ 41a Abs. 1 Satz 1 SGB II",
+    "§ 41a Abs. 2 Satz 1 SGB II"
+   ],
+   "widerConcepts": [],
+   "neighbours": [
+    "← close_match Vorläufige Bewilligung von Leistungen",
+    "← related_to Vorläufigkeitserklärung / Zusicherung",
+    "← requires Abschließende Angaben (Anlage EKS)",
+    "← requires Abschließende Entscheidung",
+    "← requires Abschließende Festsetzung nach vorläufiger Bewilligung",
+    "← requires Antrag auf abschließende Entscheidung",
+    "→ triggers Aufforderung zur Mitwirkung nach Ablauf des Bewilligungszeitraums",
+    "→ triggers Endgültigkeitsfiktion (Fiktion nach einem Jahr)"
+   ]
+  },
+  "statutes": [
+   {
+    "fundstelle": "§ 41a Abs. 1 SGB II",
+    "text": "(1) Über die Erbringung von Geld- und Sachleistungen ist vorläufig zu entscheiden, wenn 1. zur Feststellung der Voraussetzungen des Anspruchs auf Geld- und Sachleistungen voraussichtlich längere Zeit erforderlich ist und die Voraussetzungen für den Anspruch mit hinreichender Wahrscheinlichkeit vorliegen oder 2. ein Anspruch auf Geld- und Sachleistungen dem Grunde nach besteht und zur Feststellung seiner Höhe voraussichtlich längere Zeit erforderlich ist. Besteht eine Bedarfsgemeinschaft aus mehreren Personen, ist unter den Voraussetzungen des Satzes 1 über den Leistungsanspruch aller Mitglieder der Bedarfsgemeinschaft vorläufig zu entscheiden. Eine vorläufige Entscheidung ergeht nicht, wenn Leistungsberechtigte die Umstände, die einer sofortigen abschließenden Entscheidung entgegenstehen, zu vertreten haben."
+   },
+   {
+    "fundstelle": "§ 41a Abs. 2 SGB II",
+    "text": "(2) Der Grund der Vorläufigkeit ist anzugeben. Die vorläufige Leistung ist so zu bemessen, dass der monatliche Bedarf der Leistungsberechtigten zur Sicherung des Lebensunterhalts gedeckt ist; davon ist auszugehen, wenn das vorläufig berücksichtigte Einkommen voraussichtlich höchstens in Höhe des Absetzbetrages nach § 11b Absatz 1 Satz 1 Nummer 6 von dem nach Satz 3 zugrunde zu legenden Einkommen abweicht. Hierbei sind die im Zeitpunkt der Entscheidung bekannten und prognostizierten Verhältnisse zugrunde zu legen. Soweit die vorläufige Entscheidung nach Absatz 1 rechtswidrig ist, ist sie für die Zukunft zurückzunehmen. § 45 Absatz 2 des Zehnten Buches findet keine Anwendung."
+   }
+  ]
+ }
+]

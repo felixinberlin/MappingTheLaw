@@ -1,0 +1,101 @@
+{
+  "round": "pruefrunde-12, second vote",
+  "status": "fixed: cases and rule no longer change",
+  "fixedAt": "2026-12-24",
+  "fixedBefore": "erste Stimme der Nachabstimmung",
+  "base": "0.7.0",
+  "casesSha256": "32a393909ebea5f993e2e1014daf8218518a6d5c8421a41b543fbbaf610a8dab",
+  "meaning": "The meaning, the three questions, effect, start and the modelling rules of ../rule.json apply unchanged.",
+  "cases": [
+    "R12-A01",
+    "R12-A02",
+    "R12-A03",
+    "R12-A08",
+    "R12-A13",
+    "R12-A17",
+    "R12-A18",
+    "R12-A30",
+    "R12-A32",
+    "R12-A34",
+    "R12-A50",
+    "R12-A51",
+    "R12-A53",
+    "R12-A57",
+    "R12-A58",
+    "R12-A59",
+    "R12-B10",
+    "R12-B21",
+    "R12-B25",
+    "R12-B27",
+    "R12-B29",
+    "R12-B35",
+    "R12-B42"
+  ],
+  "newCase": {
+    "case": "R12-C01",
+    "s": "concept:CONCEPT_EKS_VORLAEUFIGE_ANGABEN",
+    "p": "evidence_for",
+    "o": "concept:DECISION_TEMPORARY_SGB2_41A",
+    "applicability": {
+      "mode": "open_ended",
+      "from": "2026-07-01"
+    },
+    "citation": "§ 41a Abs. 2 Satz 3 SGB II",
+    "quote": "Hierbei sind die im Zeitpunkt der Entscheidung bekannten und prognostizierten Verhältnisse zugrunde zu legen"
+  },
+  "evidence_for": "R12-C01 asks about another type. A evidence_for B: A can serve as proof for B; it says nothing about whether the proof is enough. The 18 links of this type in release 0.7.0 mostly lead from a form or document to the fact it proves; one leads to a decision (Abschließende Angaben (Anlage EKS) evidence_for Abschließende Entscheidung). The three questions become: does the quote show that A is used as proof for B, is evidence_for the right type and direction, and does the link add something? No effect and no start.",
+  "readTogether": [
+    [
+      "R12-A01",
+      "R12-A02"
+    ],
+    [
+      "R12-A08",
+      "R12-A18"
+    ],
+    [
+      "R12-A13",
+      "R12-A17"
+    ],
+    [
+      "R12-A32",
+      "R12-B25"
+    ],
+    [
+      "R12-A57",
+      "R12-B21"
+    ]
+  ],
+  "alsoRead": {
+    "R12-A03": [
+      "§ 40 Abs. 2 SGB II",
+      "§ 330 Abs. 2 SGB III"
+    ],
+    "R12-A50": [
+      "§ 44 Abs. 1 SGB X",
+      "§ 44 Abs. 3 SGB X",
+      "§ 44 Abs. 4 SGB X"
+    ],
+    "R12-B10": [
+      "§ 62 SGB I"
+    ],
+    "R12-B27": [
+      "§ 41a Abs. 4 SGB II",
+      "§ 41a Abs. 5 SGB II"
+    ],
+    "R12-B42": [
+      "§ 16c Abs. 3 SGB II"
+    ]
+  },
+  "rule": "The votes of the first round stay valid. The new votes are added, and the rule of round 12 is applied to all votes for a case together: a change needs at least one Google and one OpenAI vote for the same result and at most one counted vote for anything else. Otherwise the graph stays as it is.",
+  "details": {
+    "settled": "A result counts as settled if it has one Google and one OpenAI vote behind it and at most one counted vote against it. A link that stays without this is listed as unsettled; it is not confirmed.",
+    "existing": "A link of release 0.7.0 with two counted votes for it stays, also if both new votes reject it. It is then listed as unsettled. A new link with two counted votes against it is not added.",
+    "newCase": "R12-C01 has only new votes: it is added only if Google and OpenAI both adopt it.",
+    "sideEffects": "The whole round is counted again with the new votes. If another case changes because of this, it is listed.",
+    "votes": "One new Google and one new OpenAI session, each with all 24 cases. No third vote is asked for after the result is known.",
+    "controls": "No hidden controls: every case here is open. Reviewers of the first vote accepted none of five."
+  },
+  "anthropic": "Claude built the cases. Votes from Claude models are not counted.",
+  "expert": "Model votes are no legal approval. evidenceStatus stays 'ausstehend'."
+}

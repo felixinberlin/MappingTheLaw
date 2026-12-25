@@ -1,0 +1,526 @@
+{
+  "reviewer": "gemini-helium-xhigh",
+  "provider": "google",
+  "date": "2026-12-24",
+  "part": "b",
+  "casesSha256": "ca2cf777aa8a8372180cbfe070cc24c4d0035d264c610eb6a549dca603df08f0",
+  "answers": [
+    {
+      "case": "R12-B01",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2017-01-01" },
+      "effect": "law",
+      "start": "occurs",
+      "reason": "§ 31b Abs. 1 Satz 2 SGB II regelt speziell für § 31 Abs. 2 Nr. 3, dass die Minderung kraft Gesetzes mit Beginn der Sperrzeit oder des Erlöschens eintritt (anders als beim allgemeinen Wirksamwerden des Bescheids).",
+      "fundstelle": "§ 31b Abs. 1 Satz 2 SGB II",
+      "fragment": "In den Fällen des § 31 Absatz 2 Nummer 3 tritt die Minderung mit Beginn der Sperrzeit oder mit dem Erlöschen des Anspruchs nach dem Dritten Buch ein.",
+      "exceptions": ["§ 31a Abs. 1 Satz 3 SGB II", "§ 31a Abs. 3 SGB II", "§ 31b Abs. 1 Satz 3 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B02",
+      "decision": "keep",
+      "reason": "§ 31a Abs. 2 Satz 1 SGB II nennt die Pflichtverletzung nicht und ordnet nur an, dass eine Anhörung nach § 24 SGB X vor der Feststellung auf Verlangen persönlich erfolgen soll; die Anhörungspflicht selbst folgt aus § 24 Abs. 1 SGB X vor Erlass eines belastenden Verwaltungsakts.",
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B03",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2023-07-01" },
+      "effect": "authority_should",
+      "start": "occurs",
+      "reason": "§ 15 Abs. 2 Satz 1 SGB II sieht als unmittelbaren nächsten Schritt unverzüglich nach der Potenzialanalyse die gemeinsame Erstellung eines Kooperationsplans vor (Soll-Vorschrift).",
+      "fundstelle": "§ 15 Abs. 2 Satz 1 SGB II",
+      "fragment": "Die Agentur für Arbeit soll im Einvernehmen mit dem kommunalen Träger unverzüglich nach der Potenzialanalyse mit jeder erwerbsfähigen leistungsberechtigten Person unter Berücksichtigung der Feststellungen nach Absatz 1 gemeinsam einen Kooperationsplan erstellen.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B04",
+      "decision": "keep",
+      "reason": "Nicht der begünstigende Verwaltungsakt selbst setzt die Jahresfrist in Gang, sondern erst die Kenntnis der Tatsachen, die seine Rücknahme für die Vergangenheit rechtfertigen (§ 45 Abs. 4 Satz 2 SGB X); das bestehende requires reicht.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B05",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2023-01-01" },
+      "effect": "authority_may",
+      "start": "not_followed",
+      "reason": "Nach der Regel für Nichtbefolgung darf eine schriftliche Aufforderung mit Hinweis und angemessener Frist die Versagung oder Entziehung nach § 66 Abs. 1 und 3 SGB I (Ermessensentscheidung: „kann“) auslösen.",
+      "fundstelle": "§ 66 Abs. 3 Satz 1 SGB I",
+      "fragment": "Sozialleistungen dürfen wegen fehlender Mitwirkung nur versagt oder entzogen werden, nachdem der Leistungsberechtigte auf diese Folge schriftlich hingewiesen worden ist und seiner Mitwirkungspflicht nicht innerhalb einer ihm gesetzten angemessenen Frist nachgekommen ist.",
+      "exceptions": ["§ 65 SGB I"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B06",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "law",
+      "start": "time_passes",
+      "reason": "Im Verfahren nach § 41a Abs. 3 SGB II verankert Satz 5 den spätesten Eintritt des Ausschlusses verspäteter Nachweise kraft Gesetzes am Tag nach Bekanntgabe des Widerspruchsbescheides (bei Verzicht auf Widerspruch früher mit Abschluss des Verwaltungsverfahrens).",
+      "fundstelle": "§ 41a Abs. 3 Satz 5 SGB II",
+      "fragment": "Die Berücksichtigung von Nachweisen und Auskünften, die zur abschließenden Entscheidung über den Leistungsanspruch nach Abschluss des Verwaltungsverfahrens, spätestens am Tag nach Bekanntgabe des Widerspruchsbescheides, zugegangen sind, ist ausgeschlossen.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B07",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2005-01-01" },
+      "effect": "authority_may",
+      "start": "not_followed",
+      "reason": "Wird trotz Aufforderung kein erforderlicher Antrag gestellt, können die SGB-II-Träger nach § 5 Abs. 3 Satz 1 SGB II neben der Antragstellung auch Rechtsbehelfe und Rechtsmittel einlegen.",
+      "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen sowie Rechtsbehelfe und Rechtsmittel einlegen.",
+      "exceptions": ["§ 12a Satz 2 SGB II", "§ 12a Satz 3 SGB II", "§ 65 Abs. 1 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B08",
+      "decision": "keep",
+      "reason": "Das Zitat aus § 31a Abs. 1 Satz 1 SGB II nennt nur die allgemeine Pflichtverletzung nach § 31, nicht die Arbeitsverweigerung nach Nr. 2; die Verbindung steht bereits am Oberbegriff Pflichtverletzung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B09",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2022-06-01" },
+      "effect": "law",
+      "start": "time_passes",
+      "reason": "Die Ausstellung einer Fiktionsbescheinigung im Sinne des § 74 SGB II (mit ED-Behandlung und Antrag nach § 24 Abs. 1 AufenthG) schließt AsylbLG-Leistungen nach § 1 Abs. 3a Satz 1 AsylbLG kraft Gesetzes mit Ablauf des Ausstellungsmonats aus und bewirkt den Rechtskreiswechsel ins SGB II.",
+      "fundstelle": "§ 1 Abs. 3a Satz 1 AsylbLG",
+      "fragment": "Sofern kein Fall des Absatzes 1 Nummer 8 vorliegt, sind Leistungen nach diesem Gesetz mit Ablauf des Monats ausgeschlossen, in dem Leistungsberechtigten, die gemäß § 49 des Aufenthaltsgesetzes erkennungsdienstlich behandelt worden sind und eine Aufenthaltserlaubnis nach § 24 Absatz 1 des Aufenthaltsgesetzes beantragt haben, eine entsprechende Fiktionsbescheinigung nach § 81 Absatz 5 in Verbindung mit Absatz 3 oder Absatz 4 des Aufenthaltsgesetzes ausgestellt worden ist.",
+      "exceptions": ["§ 1 Abs. 1 Nr. 8 AsylbLG", "§ 1 Abs. 3a Satz 3 AsylbLG", "§ 74 Abs. 3 SGB II", "§ 74 Abs. 4 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B10",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_may",
+      "start": "occurs",
+      "reason": "§ 32 Abs. 4 Satz 1 SGB II knüpft ausdrücklich an den Zeitpunkt des ersten Meldeversäumnisses an und ermächtigt das Jobcenter bei Anhaltspunkten für eine psychische Erkrankung zur Verpflichtung zu einer ärztlichen oder psychologischen Untersuchung (auch wenn das Zielbegriffspaar sonst an § 62 SGB I ausgerichtet ist).",
+      "fundstelle": "§ 32 Abs. 4 Satz 1 SGB II",
+      "fragment": "Liegen zum Zeitpunkt des ersten Meldeversäumnisses nach Absatz 1 Anhaltspunkte für eine psychische Erkrankung vor, die einer Überwindung oder Verringerung der Hilfebedürftigkeit entgegensteht, kann das Jobcenter erwerbsfähige Leistungsberechtigte zu einem ärztlichen oder psychologischen Untersuchungstermin verpflichten.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B11",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2018-12-20" },
+      "effect": "law",
+      "start": "occurs",
+      "reason": "Die Rücknahme ist eine Form der Aufhebung; soweit sie bereits erbrachte Leistungen betrifft, löst sie kraft Gesetzes die Erstattungspflicht nach § 50 Abs. 1 Satz 1 SGB X aus.",
+      "fundstelle": "§ 50 Abs. 1 Satz 1 SGB X",
+      "fragment": "Soweit ein Verwaltungsakt aufgehoben worden ist, sind bereits erbrachte Leistungen zu erstatten.",
+      "exceptions": ["§ 40 Abs. 1 Satz 3 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B12",
+      "decision": "keep",
+      "reason": "Falsches Zielkonzept: § 65a Abs. 1 Satz 1 SGB I betrifft den allgemeinen Auslagenersatz für Untersuchungen nach § 62 SGB I (bereits als Verbindung zu CONCEPT_AUFWENDUNGSERSETZUNG vorhanden), nicht die Kosten eines gesonderten Attests über die Unmöglichkeit des Erscheinens zum Meldetermin (§ 59 SGB II).",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B13",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-10-01" },
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "§ 22 Abs. 7 Satz 1 SGB II verpflichtet den Träger zwingend („ist … zu zahlen“), auf Antrag der leistungsberechtigten Person direkt an den Vermieter oder andere Empfangsberechtigte zu zahlen.",
+      "fundstelle": "§ 22 Abs. 7 Satz 1 SGB II",
+      "fragment": "Soweit Grundsicherungsgeld für den Bedarf für Unterkunft und Heizung geleistet wird, ist es auf Antrag der leistungsberechtigten Person an den Vermieter oder andere Empfangsberechtigte zu zahlen.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B14",
+      "decision": "keep",
+      "reason": "Das Bruttoeinkommen löst kein Nettoeinkommen als Rechtsfolge aus, sondern ist Ausgangsgröße der Berechnung (§ 2 Abs. 1 GrusiGV nennt Nettoeinkommen nicht); das bestehende requires trifft die Beziehung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B15",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_must",
+      "start": "not_followed",
+      "reason": "Wird der Aufforderung mit Fristsetzung und Rechtsfolgenbelehrung nicht (vollständig oder fristgemäß) nachgekommen, setzt der Träger den Anspruch nach § 41a Abs. 3 Satz 3 SGB II zwingend nur in der nachgewiesenen Höhe abschließend fest.",
+      "fundstelle": "§ 41a Abs. 3 Satz 3 SGB II",
+      "fragment": "trotz angemessener Fristsetzung und schriftlicher Belehrung über die Rechtsfolgen nicht fristgemäß nach, setzen die Träger der Grundsicherung für Arbeitsuchende den Leistungsanspruch für diejenigen Kalendermonate nur in der Höhe abschließend fest",
+      "exceptions": ["§ 65 SGB I"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B16",
+      "decision": "keep",
+      "reason": "Das Zitat aus § 5 Abs. 3 Satz 1 SGB II trägt die Versagung oder Entziehung nicht; diese wird erst durch die bestandskräftige Versagung oder Entziehung des anderen Trägers nach § 66 SGB I ausgelöst (§ 5 Abs. 3 Satz 3 SGB II), nicht durch die bloße Aufforderung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B17",
+      "decision": "keep",
+      "reason": "Die bloße Teilnahme löst die Weiterbildungsprämie nicht aus, sondern erst das Bestehen der Zwischen- oder Abschlussprüfung (§ 87a Abs. 1 Satz 1 Nr. 1 und 2 SGB III); Teilnahme ist nur Hintergrundvoraussetzung (requires).",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B18",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "law",
+      "start": "not_followed",
+      "reason": "§ 32 Abs. 1 Satz 1 SGB II nennt ausdrücklich die Folge, wenn einer Meldeaufforderung wiederholt nicht nachgekommen wird (Minderung kraft Gesetzes); zulässig nach der Nichtbefolgungsregel, auch wenn erst wiederholtes Nichterscheinen ausreicht.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "Kommen Leistungsberechtigte trotz schriftlicher Belehrung über die Rechtsfolgen oder deren Kenntnis einer Aufforderung des zuständigen Trägers, sich bei ihm zu melden oder bei einem ärztlichen oder psychologischen Untersuchungstermin zu erscheinen, wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs.",
+      "exceptions": ["§ 32 Abs. 1 Satz 2 SGB II", "§ 32 Abs. 3 Satz 1 SGB II", "§ 31a Abs. 3 SGB II", "§ 31a Abs. 4 SGB II", "§ 31b Abs. 1 Satz 3 SGB II", "§ 65a Abs. 2 SGB II"],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B19",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2023-07-01" },
+      "effect": "authority_should",
+      "start": "time_passes",
+      "reason": "Ein erstellter Kooperationsplan soll nach § 15 Abs. 3 Satz 2 SGB II spätestens nach Ablauf von jeweils sechs Monaten gemeinsam aktualisiert und fortgeschrieben werden.",
+      "fundstelle": "§ 15 Abs. 3 Satz 2 SGB II",
+      "fragment": "Der Kooperationsplan soll spätestens nach Ablauf von jeweils sechs Monaten gemeinsam aktualisiert und fortgeschrieben werden.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B20",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2005-01-01" },
+      "effect": "authority_may",
+      "start": "not_followed",
+      "reason": "Wird der Aufforderung zur Beantragung vorrangiger Leistungen nicht entsprochen, kann der SGB-II-Träger nach § 5 Abs. 3 Satz 1 SGB II den Antrag ersatzweise selbst stellen.",
+      "fundstelle": "§ 5 Abs. 3 Satz 1 SGB II",
+      "fragment": "Stellen Leistungsberechtigte trotz Aufforderung einen erforderlichen Antrag auf Leistungen eines anderen Trägers nicht, können die Leistungsträger nach diesem Buch den Antrag stellen",
+      "exceptions": ["§ 12a Satz 2 SGB II", "§ 12a Satz 3 SGB II", "§ 65 Abs. 1 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B21",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Ergibt die Angemessenheitsprüfung ein Überschreiten der abstrakten Grenze, verpflichtet § 22 Abs. 1a Satz 2 SGB II den kommunalen Träger zwingend zur Mitteilung und Unterrichtung.",
+      "fundstelle": "§ 22 Abs. 1a Satz 2 SGB II",
+      "fragment": "Übersteigen die Aufwendungen für Unterkunft und Heizung den abstrakt angemessenen Umfang, teilt der kommunale Träger dies den Leistungsberechtigten mit und unterrichtet sie über die Dauer und die Voraussetzungen für die Anerkennung unangemessener Aufwendungen.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B22",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "law",
+      "start": "time_passes",
+      "reason": "Der feststellende Minderungsbescheid löst nach § 31b Abs. 1 Satz 1 SGB II den Beginn des Minderungszeitraums kraft Gesetzes mit dem auf sein Wirksamwerden folgenden Kalendermonat aus.",
+      "fundstelle": "§ 31b Abs. 1 Satz 1 SGB II",
+      "fragment": "Der Auszahlungsanspruch mindert sich mit Beginn des Kalendermonats, der auf das Wirksamwerden des Verwaltungsaktes folgt, der die Pflichtverletzung und den Umfang der Minderung der Leistung feststellt.",
+      "exceptions": ["§ 31b Abs. 1 Satz 2 SGB II", "§ 31b Abs. 2 Satz 2 SGB II", "§ 31b Abs. 3 SGB II", "§ 65a Abs. 2 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B23",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2022-06-01" },
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Im Fall der Fiktionsbescheinigung nach § 74 Abs. 1 SGB II ordnet Satz 3 zwingend („ist … zu verkürzen“) die Begrenzung des Bewilligungszeitraums auf längstens sechs Monate an.",
+      "fundstelle": "§ 74 Abs. 1 Satz 3 SGB II",
+      "fragment": "Der Bewilligungszeitraum ist abweichend von § 41 Absatz 3 Satz 1 auf längstens sechs Monate zu verkürzen.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B24",
+      "decision": "keep",
+      "reason": "Das Zitat aus § 31a Abs. 1 Satz 1 SGB II nennt nur die allgemeine Pflichtverletzung nach § 31, nicht den fehlenden Nachweis von Eigenbemühungen nach Nr. 1; die Verbindung steht bereits am Oberbegriff Pflichtverletzung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B25",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_must",
+      "start": "not_followed",
+      "reason": "Kann der Kooperationsplan nicht fortgeschrieben werden, verpflichtet die Agentur für Arbeit nach § 15a Abs. 3 SGB II zwingend durch schriftlichen Verwaltungsakt (Nachfolgeregelung zum bis 30.06.2026 befristeten Schlichtungsverfahren am selben Begriff).",
+      "fundstelle": "§ 15a Abs. 3 SGB II",
+      "fragment": "Wenn ein Kooperationsplan nicht zustande kommt oder nicht fortgeschrieben werden kann, verpflichtet die Agentur für Arbeit die erwerbsfähige leistungsberechtigte Person durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B26",
+      "decision": "adopt",
+      "applicability": { "mode": "bounded", "from": "2023-01-01", "until": "2023-12-31" },
+      "effect": "person_may",
+      "start": "occurs",
+      "reason": "Für 2023 fällige Heizkosten-Nachzahlungen eröffnen nach § 37 Abs. 2 Satz 3 und 4 SGB II die Möglichkeit eines rückwirkenden einmonatigen Antrags bis zum Ablauf des dritten Monats nach Fälligkeit (nur für Heizkosten, nicht sonstige Betriebskosten).",
+      "fundstelle": "§ 37 Abs. 2 Satz 3 SGB II",
+      "fragment": "Wird ein Antrag auf Leistungen zur Sicherung des Lebensunterhalts für einen einzelnen Monat gestellt, in dem aus Jahresabrechnungen von Heizenergiekosten oder aus der angemessenen Bevorratung mit Heizmitteln resultierende Aufwendungen für die Heizung fällig sind, wirkt dieser Antrag",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B27",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Nach einer vorläufigen Entscheidung verpflichtet § 41a Abs. 3 Satz 1 SGB II die Träger bei Abweichung oder auf Antrag zwingend zur abschließenden Entscheidung (Soll-Zeitpunkt nach Abs. 4: nach Ablauf des Bewilligungszeitraums).",
+      "fundstelle": "§ 41a Abs. 3 Satz 1 SGB II",
+      "fragment": "Die Träger der Grundsicherung für Arbeitsuchende entscheiden abschließend über den monatlichen Leistungsanspruch, sofern die vorläufig bewilligte Leistung nicht der abschließend festzustellenden entspricht oder die leistungsberechtigte Person eine abschließende Entscheidung beantragt.",
+      "exceptions": ["§ 41a Abs. 5 SGB II", "§ 41a Abs. 7 Satz 2 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B28",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "law",
+      "start": "occurs",
+      "reason": "Das Zitat aus § 32 Abs. 1 Satz 1 SGB II verknüpft beide Enden direkt und ordnet die Minderung kraft Gesetzes an; die Abkürzung darf daher trotz des längeren Wegs über den Minderungsbescheid bestehen.",
+      "fundstelle": "§ 32 Abs. 1 Satz 1 SGB II",
+      "fragment": "wiederholt nicht nach, mindert sich das Grundsicherungsgeld jeweils um 30 Prozent des für sie nach § 20 maßgebenden Regelbedarfs.",
+      "exceptions": ["§ 32 Abs. 1 Satz 2 SGB II", "§ 32 Abs. 3 Satz 1 SGB II", "§ 31a Abs. 3 SGB II", "§ 31a Abs. 4 SGB II", "§ 31b Abs. 1 Satz 3 SGB II", "§ 65a Abs. 2 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B29",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2018-12-20" },
+      "effect": "law",
+      "start": "time_passes",
+      "reason": "Mit Ablauf von vier Jahren nach Ende des Kalenderjahres der Unanfechtbarkeit des Erstattungsbescheids nach § 50 Abs. 3 SGB X verjährt der Erstattungsanspruch kraft Gesetzes (§ 50 Abs. 4 Satz 1 SGB X).",
+      "fundstelle": "§ 50 Abs. 4 Satz 1 SGB X",
+      "fragment": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+      "exceptions": ["§ 50 Abs. 4 Satz 2 SGB X", "§ 50 Abs. 4 Satz 3 SGB X", "§ 52 SGB X"],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B30",
+      "decision": "adopt",
+      "applicability": { "mode": "atemporal" },
+      "effect": "person_may",
+      "start": "time_passes",
+      "reason": "Bleibt ein Antrag ohne zureichenden Grund unbeschieden, wird die Untätigkeitsklage nach Ablauf von sechs Monaten seit Antragstellung zulässig (§ 88 Abs. 1 Satz 1 SGG); spiegelbildlich zur bereits vorhandenen Widerspruchs-Verbindung.",
+      "fundstelle": "§ 88 Abs. 1 Satz 1 SGG",
+      "fragment": "Ist ein Antrag auf Vornahme eines Verwaltungsakts ohne zureichenden Grund in angemessener Frist sachlich nicht beschieden worden, so ist die Klage nicht vor Ablauf von sechs Monaten seit dem Antrag auf Vornahme des Verwaltungsakts zulässig.",
+      "exceptions": ["§ 88 Abs. 1 Satz 2 SGG"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B31",
+      "decision": "keep",
+      "reason": "§ 37 Abs. 1 Satz 1 SGB II nennt nur das Antragserfordernis (requires) und erwähnt keinen Bewilligungsbescheid; ein Antrag löst für sich ohne Prüfung der materiellen Voraussetzungen keine Bewilligung aus.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B32",
+      "decision": "keep",
+      "reason": "Das Zitat aus § 50 Abs. 3 Satz 1 SGB X beschreibt nur die Festsetzung des Erstattungsbescheids selbst und nennt weder Zahlungsaufforderung noch Mahnung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B33",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2018-12-20" },
+      "effect": "law",
+      "start": "time_passes",
+      "reason": "§ 50 Abs. 4 Satz 1 SGB X knüpft die vierjährige Verjährung unmittelbar an den Ablauf des Kalenderjahres an, in dem der festsetzende Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+      "fundstelle": "§ 50 Abs. 4 Satz 1 SGB X",
+      "fragment": "Der Erstattungsanspruch verjährt in vier Jahren nach Ablauf des Kalenderjahres, in dem der Verwaltungsakt nach Absatz 3 unanfechtbar geworden ist.",
+      "exceptions": ["§ 50 Abs. 4 Satz 2 SGB X", "§ 50 Abs. 4 Satz 3 SGB X", "§ 52 SGB X"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B34",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "law",
+      "start": "occurs",
+      "reason": "§ 31a Abs. 1 Satz 1 SGB II ordnet für Pflichtverletzungen nach § 31 kraft Gesetzes die Minderung des Grundsicherungsgeldes um 30 Prozent des maßgebenden Regelbedarfs an.",
+      "fundstelle": "§ 31a Abs. 1 Satz 1 SGB II",
+      "fragment": "Bei einer Pflichtverletzung nach § 31 mindert sich das Grundsicherungsgeld um 30 Prozent des nach § 20 jeweils maßgebenden Regelbedarfs.",
+      "exceptions": ["§ 31 Abs. 1 Satz 2 SGB II", "§ 31a Abs. 1 Satz 3 SGB II", "§ 31a Abs. 3 SGB II", "§ 31a Abs. 4 SGB II", "§ 31a Abs. 7 SGB II", "§ 31b Abs. 1 Satz 3 SGB II", "§ 65a Abs. 2 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B35",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2012-11-01" },
+      "effect": "court_may",
+      "start": "occurs",
+      "reason": "Nach § 86b Abs. 1 Satz 1 SGG eröffnet der eingelegte Widerspruch dem Gericht der Hauptsache auf Antrag die Entscheidung über die sofortige Vollziehung oder aufschiebende Wirkung (auch bereits vor Klageerhebung).",
+      "fundstelle": "§ 86b Abs. 1 Satz 1 SGG",
+      "fragment": "Das Gericht der Hauptsache kann auf Antrag 1. in den Fällen, in denen Widerspruch oder Anfechtungsklage aufschiebende Wirkung haben, die sofortige Vollziehung ganz oder teilweise anordnen, 2. in den Fällen, in denen Widerspruch oder Anfechtungsklage keine aufschiebende Wirkung haben, die aufschiebende Wirkung ganz oder teilweise anordnen",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B36",
+      "decision": "keep",
+      "reason": "Das Zitat aus § 22 Abs. 7 Satz 2 SGB II nennt die Schuldenübernahme nach Abs. 8 nicht; Auslöser der Direktzahlung sind Miet- oder Energiekostenrückstände bzw. Zweifel an der zweckentsprechenden Verwendung, nicht die Schuldenübernahme.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B37",
+      "decision": "adopt",
+      "applicability": { "mode": "atemporal" },
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "§ 37 Abs. 1 Satz 1 SGB X verpflichtet die Behörde zwingend („ist … bekannt zu geben“), einen erlassenen Verwaltungsakt dem bestimmten oder betroffenen Beteiligten bekannt zu geben.",
+      "fundstelle": "§ 37 Abs. 1 Satz 1 SGB X",
+      "fragment": "Ein Verwaltungsakt ist demjenigen Beteiligten bekannt zu geben, für den er bestimmt ist oder der von ihm betroffen wird.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B38",
+      "decision": "keep",
+      "reason": "Das Zitat aus § 31a Abs. 1 Satz 1 SGB II nennt nur die allgemeine Pflichtverletzung nach § 31, nicht den Nichtantritt oder Abbruch einer Maßnahme nach Nr. 3; die Verbindung steht bereits am Oberbegriff Pflichtverletzung.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B39",
+      "decision": "keep",
+      "reason": "Falsches Zielkonzept: Das Ziel beschreibt den Wegfall des Anspruchs bei ungenehmigter Abwesenheit außerhalb des näheren Bereichs (§ 7b Abs. 2 SGB II), nicht die Fiktion der Nichterreichbarkeit nach drei aufeinanderfolgenden versäumten Jobcenter-Meldeterminen (§ 7b Abs. 4 SGB II); zudem nennt das Zitat keinen Anspruchswegfall.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B40",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_must",
+      "start": "not_followed",
+      "reason": "Erbringt die leistungsberechtigte Person die aus dem Kooperationsplan folgenden Schritte nicht, verpflichtet die Agentur für Arbeit sie nach § 15a Abs. 2 SGB II zwingend durch schriftlichen Verwaltungsakt.",
+      "fundstelle": "§ 15a Abs. 2 SGB II",
+      "fragment": "Erbringt die erwerbsfähige leistungsberechtigte Person die aus dem Kooperationsplan folgenden Schritte zur Eingliederung in Arbeit nicht, verpflichtet die Agentur für Arbeit sie durch schriftlichen Verwaltungsakt zur Vornahme der erforderlichen Mitwirkungshandlungen.",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B41",
+      "decision": "keep",
+      "reason": "Bei der Endgültigkeitsfiktion (§ 41a Abs. 5 SGB II) gelten die vorläufigen Leistungen als abschließend festgesetzt, sodass keine Anrechnung, Saldierung oder Erstattung ausgelöst wird; das Zitat aus Abs. 6 Satz 1 erwähnt die Fiktion nicht.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B42",
+      "decision": "adopt",
+      "applicability": { "mode": "atemporal" },
+      "effect": "authority_may",
+      "start": "occurs",
+      "reason": "Spiegelbildlich zur vorhandenen Einstiegsgeld-Verbindung eröffnet die Aufnahme oder Ausübung einer selbständigen, hauptberuflichen Tätigkeit nach § 16c Abs. 1 Satz 1 SGB II die Ermessensförderung („können … erhalten“); wirtschaftliche Tragfähigkeit bleibt weitere Voraussetzung nach Abs. 3.",
+      "fundstelle": "§ 16c Abs. 1 Satz 1 SGB II",
+      "fragment": "Erwerbsfähige Leistungsberechtigte, die eine selbständige, hauptberufliche Tätigkeit aufnehmen oder ausüben, können Darlehen und Zuschüsse für die Beschaffung von Sachgütern erhalten",
+      "exceptions": ["§ 5 Abs. 4 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B43",
+      "decision": "keep",
+      "reason": "Nach der Modellierungsregel zur Nichtbefolgung löst eine Aufforderung niemals den Verstoß (das Meldeversäumnis) selbst aus, sondern nur die gesetzlich vorgesehene Rechtsfolge; das bestehende requires genügt.",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B44",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_should",
+      "start": "occurs",
+      "reason": "§ 31a Abs. 2 Satz 3 SGB II knüpft unmittelbar an die Prüfung eines dritten aufeinanderfolgenden Meldeversäumnisses (Teilfall des wiederholten Meldeversäumnisses) an und sieht eine Gelegenheit zur persönlichen Anhörung vor (Soll-Vorschrift).",
+      "fundstelle": "§ 31a Abs. 2 Satz 3 SGB II",
+      "fragment": "Eine Gelegenheit zur persönlichen Anhörung soll erfolgen, wenn ein drittes aufeinander folgendes Meldeversäumnis geprüft wird.",
+      "exceptions": [],
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B45",
+      "decision": "keep",
+      "reason": "Nicht die Versagung oder Entziehung selbst löst ihre rückwirkende Aufhebung aus, sondern erst die nachgeholte Mitwirkung gegenüber dem anderen Träger (§ 5 Abs. 3 Satz 5 SGB II); die Versagung ist nur der Gegenstand der Aufhebung (requires).",
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B46",
+      "decision": "keep",
+      "reason": "„Bei vorheriger Zusicherung“ in § 22 Abs. 6 Satz 1 SGB II ist eine Voraussetzung (requires), kein Auslöser von Umzugskosten; zudem beschreibt der Ausgangsbegriff laut Definition und Normangabe die Zusicherung nach § 22 Abs. 4 SGB II (künftige laufende Kosten, neuer Träger).",
+      "confidence": "medium"
+    },
+    {
+      "case": "R12-B47",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2023-01-01" },
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Wird die vorrangige Leistung auf einen Ersatzantrag hin vom anderen Träger nach § 66 SGB I bestandskräftig versagt oder entzogen, sind die SGB-II-Leistungen nach § 5 Abs. 3 Satz 3 SGB II zwingend ganz oder teilweise zu entziehen oder zu versagen.",
+      "fundstelle": "§ 5 Abs. 3 Satz 3 SGB II",
+      "fragment": "Wird eine Leistung aufgrund eines Antrages nach Satz 1 von einem anderen Träger nach § 66 des Ersten Buches bestandskräftig entzogen oder versagt, sind die Leistungen zur Sicherung des Lebensunterhalts nach diesem Buch ganz oder teilweise so lange zu entziehen oder zu versagen",
+      "exceptions": ["§ 5 Abs. 3 Satz 4 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B48",
+      "decision": "adopt",
+      "applicability": { "mode": "atemporal" },
+      "effect": "person_may",
+      "start": "occurs",
+      "reason": "Gemäß der Regel, den Widerspruch am allgemeinen Verwaltungsakt zu verankern, eröffnet ein Verwaltungsakt nach § 84 Abs. 1 Satz 1 SGG die Möglichkeit des Widerspruchs.",
+      "fundstelle": "§ 84 Abs. 1 Satz 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "exceptions": ["§ 78 Abs. 1 Satz 2 SGG"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B49",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2023-01-01" },
+      "effect": "authority_must",
+      "start": "occurs",
+      "reason": "Erfüllt die Person nachträglich ihre Pflichten oder erklärt sich ernsthaft und nachhaltig dazu bereit, ist die Minderung nach § 31a Abs. 1 Satz 2 SGB II zwingend aufzuheben.",
+      "fundstelle": "§ 31a Abs. 1 Satz 2 SGB II",
+      "fragment": "Minderungen sind aufzuheben, sobald erwerbsfähige Leistungsberechtigte ihre Pflichten erfüllen oder sich nachträglich ernsthaft und nachhaltig dazu bereit erklären, diesen künftig nachzukommen.",
+      "exceptions": ["§ 31b Abs. 2 Satz 2 SGB II", "§ 31b Abs. 3 SGB II"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B50",
+      "decision": "adopt",
+      "applicability": { "mode": "atemporal" },
+      "effect": "person_may",
+      "start": "occurs",
+      "reason": "Die Bekanntgabe des Verwaltungsakts setzt nach § 84 Abs. 1 Satz 1 SGG die einmonatige Widerspruchsfrist in Lauf und eröffnet den fristgebundenen Widerspruch unmittelbar mit ihrem Eintritt.",
+      "fundstelle": "§ 84 Abs. 1 Satz 1 SGG",
+      "fragment": "Der Widerspruch ist binnen eines Monats, nachdem der Verwaltungsakt dem Beschwerten bekanntgegeben worden ist",
+      "exceptions": ["§ 78 Abs. 1 Satz 2 SGG"],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B51",
+      "decision": "adopt",
+      "applicability": { "mode": "open_ended", "from": "2026-07-01" },
+      "effect": "authority_may",
+      "start": "not_followed",
+      "reason": "Wird eine Einladung zu einem Gespräch ohne wichtigen Grund nicht wahrgenommen, kann die Agentur für Arbeit nach § 15a Abs. 1 Satz 1 SGB II durch schriftlichen Verwaltungsakt zu Eingliederungshandlungen verpflichten.",
+      "fundstelle": "§ 15a Abs. 1 Satz 1 SGB II",
+      "fragment": "Wird eine Einladung zu einem Gespräch durch die erwerbsfähige leistungsberechtigte Person ohne wichtigen Grund nicht wahrgenommen, kann die Agentur für Arbeit diese Person durch schriftlichen Verwaltungsakt",
+      "exceptions": [],
+      "confidence": "high"
+    },
+    {
+      "case": "R12-B52",
+      "decision": "keep",
+      "reason": "Beitragszeiten sind nur eine von mehreren kumulativen Voraussetzungen der vollen Erwerbsminderungsrente (§ 43 Abs. 2 Satz 1 SGB VI erfordert zudem volle Erwerbsminderung und allgemeine Wartezeit); sie lösen die Rente nicht aus (requires).",
+      "confidence": "high"
+    }
+  ],
+  "general": "Modellprüfung (keine Rechtsberatung, keine Fachstimme). Auffällige fast gleiche oder stark überschneidende Begriffspaare in Teil B: CONCEPT_SGB2_LEISTUNGSMINDERUNG / LEISTUNGSMINDERUNG_SGB_II / CONCEPT_SGB2_SANKTION_PFLICHTVERLETZUNG (sowie Nähe zu LEISTUNGSMINDERUNG_30_PROZENT); DEC_SANCTION_BREACH_SGBII_31 / decision.sanktion.pflichtverletzung__ROW_269; DECISION_FINAL_SGB2_41A / CONCEPT_SGB2_ABSCHLIESSENDE_EINSCHEIDUNG (exact_match); DECISION_TEMPORARY_SGB2_41A / CONCEPT_SGB2_VORLAUFIGE_LEISTUNG (close_match); CONCEPT_VERSAGUNG_ENTZIEHUNG / DEC_REFUSAL_SGBI_66 (close_match, Nähe zu decision.versagung__ROW_270); ANHOERUNG_MINDERUNG / CONCEPT_SGB2_ANHOERUNG_LEISTUNGSMINDERUNG; CONCEPT_SGB2_ERSTATTUNGSBESCHEID / SGB10_P50_ABS3_FESTSETZUNG_VA (beide § 50 Abs. 3 SGB X, derzeit part_of); CONCEPT_ERSTATTUNGSPFLICHT / SGB10_P50_ABS1_ERSTATTUNG_AUFGEHOBENER_VA (derzeit broader_than); CONCEPT_SGB2_EINLEGUNG_RECHTSBEHELFE_JC / CONCEPT_SGB2_PROZESSSTANDSCHAFT_JC; CONCEPT_SGB2_KD_INFO_LETTER / CONCEPT_KOSTENSENKUNG_AUFFORDERUNG / CONCEPT_SGB2_KD_COST_REDUCTION; SPERRZEIT_SGB3_FESTGESTELLT / PFLICHTVERLETZUNG_SPERRZEIT_SGB_III. Außerdem fehlen eigene Zielbegriffe für § 7b Abs. 4 SGB II (Nichterreichbarkeitsfiktion nach drei versäumten Meldeterminen) und für die Untersuchungspflicht nach § 32 Abs. 4 SGB II."
+}
