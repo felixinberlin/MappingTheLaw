@@ -17,7 +17,7 @@ const at = (hash: string) => {
 
 describe("explorer", () => {
   it("shows the whole release", () => {
-    expect(at("")).toContain(`${graph.concepts.length + graph.norms.length} Knoten · 837 Beziehungen`);
+    expect(at("")).toContain(`${graph.concepts.length + graph.norms.length} Knoten · 838 Beziehungen`);
   });
   it("opens every kind of statement from its link, with separate rows for models and experts", () => {
     const relation = at(`#relation=${encodeURIComponent(graph.relations[0]!.id)}`);
@@ -28,13 +28,16 @@ describe("explorer", () => {
   });
   it("shows where a later round did not fully support a relation", () => {
     const doubted = graph.relations.filter((r) => r.modelAssessment.later);
-    expect(doubted).toHaveLength(10);
-    for (const { id, modelAssessment: { later } } of doubted) expect(at(`#relation=${encodeURIComponent(id)}`)).toContain(`Runde 11: ${later!.agree} von 2 Prüfern für diese Verbindung`);
+    expect(doubted).toHaveLength(16);
+    for (const { id, modelAssessment: { later } } of doubted) {
+      const round = later!.round.replace("pruefrunde-", "");
+      expect(at(`#relation=${encodeURIComponent(id)}`)).toContain(`Runde ${round}: ${later!.agree} von ${later!.asked} Prüfern für diese Verbindung`);
+    }
     expect(at(`#relation=${encodeURIComponent(graph.relations.find((r) => !r.modelAssessment.later)!.id)}`)).not.toContain("Prüfern für diese Verbindung");
   });
-  it("separates exceptions from support on every relation that has them", () => {
+  it("separates exceptions from support on every relation that has them", { timeout: 15_000 }, () => {
     const limited = graph.relations.filter((r) => r.evidence?.some((e) => e.kind === "authored" && /^[^„]+: „/.test(e.note ?? "")));
-    expect(limited).toHaveLength(21);
+    expect(limited).toHaveLength(51);
     for (const { id, evidence } of limited) {
       const text = at(`#relation=${encodeURIComponent(id)}`);
       const [support, limits] = [text.slice(0, text.indexOf("Ausnahmen und Sonderregeln")), text.slice(text.indexOf("Ausnahmen und Sonderregeln"))];

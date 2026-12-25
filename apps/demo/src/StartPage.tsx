@@ -79,9 +79,9 @@ export function StartPage({ explorerUrl = "./explorer/" }: { explorerUrl?: strin
       <section aria-labelledby="graph-preview">
         <h2 id="graph-preview">{pick("Blick in den veröffentlichten Graphen", "A look into the published graph")}</h2>
         <p>
-          {pick("Release 0.7.0 umfasst 269 Begriffe, 335 Normen und 837 Verbindungen. Für 180 Normen nennt es Fassung und Stelle im amtlichen RIS-Text. Im Explorer lassen sich die Normen und ihre Verbindungen als Karte oder Liste lesen.",
-            "Release 0.7.0 has 269 terms, 335 provisions and 837 relations. For 180 provisions it names the version and place in the official RIS text. In the explorer the provisions and their relations can be read as a map or a list.")}
-          {" "}<a href={`./${releasePath}/`}>{pick("Daten und Downloads zu Release 0.7.0", "Data and downloads for release 0.7.0")}</a>.
+          {pick("Release 0.8.0 umfasst 269 Begriffe, 335 Normen und 838 Verbindungen. Für 180 Normen nennt es Fassung und Stelle im amtlichen RIS-Text. Im Explorer lassen sich die Normen und ihre Verbindungen als Karte oder Liste lesen.",
+            "Release 0.8.0 has 269 terms, 335 provisions and 838 relations. For 180 provisions it names the version and place in the official RIS text. In the explorer the provisions and their relations can be read as a map or a list.")}
+          {" "}<a href={`./${releasePath}/`}>{pick("Daten und Downloads zu Release 0.8.0", "Data and downloads for release 0.8.0")}</a>.
         </p>
         <p>
           {pick("Was bedeutet „setzt voraus“, „kann auslösen“ oder „ist Ausnahme zu“, und warum gibt es diese Verbindungen?", "What do “requires”, “can trigger” or “is an exception to” mean, and why do these relations exist?")}{" "}
