@@ -1,6 +1,6 @@
 # Eine Verbesserung in den Graphen bringen
 
-Ein Beitrag beginnt mit einer überprüfbaren Änderung an einem Begriff, einer Norm oder einer Verbindung. Für den aktuellen Stand Release 0.7.0 stehen [Graph und Quellen](../data/releases/0.7.0/), [Änderungsprotokoll](../data/releases/0.7.0/CHANGELOG.md) und [Modellentscheidungen](../data/releases/0.7.0/review.json) bereit (frühere Stände wie 0.6.0 bleiben im selben Verzeichnis erhalten). Nenne diese Version in deinem Vorschlag. Dadurch können andere dieselbe Aussage finden, auch wenn sie in einer späteren Fassung geändert wurde.
+Ein Beitrag beginnt mit einer überprüfbaren Änderung an einem Begriff, einer Norm oder einer Verbindung. Für den aktuellen Stand Release 0.8.0 stehen [Graph und Quellen](../data/releases/0.8.0/), [Änderungsprotokoll](../data/releases/0.8.0/CHANGELOG.md) und [Modellentscheidungen](../data/releases/0.8.0/review.json) bereit (frühere Stände wie 0.7.0 bleiben im selben Verzeichnis erhalten). Nenne diese Version in deinem Vorschlag. Dadurch können andere dieselbe Aussage finden, auch wenn sie in einer späteren Fassung geändert wurde.
 
 ## 1. Einen kleinen Vorschlag beschreiben
 
@@ -41,20 +41,20 @@ npm ci
 npm run build
 ```
 
-Der Build erzeugt `apps/demo/dist/data/releases/0.7.0/graph-package.json`. Das folgende Beispiel ändert nur eine Bezeichnung in einer Kopie. Die Begriffs-ID und damit die Verbindungen bleiben erhalten.
+Der Build erzeugt `apps/demo/dist/data/releases/0.8.0/graph-package.json`. Das folgende Beispiel ändert nur eine Bezeichnung in einer Kopie. Die Begriffs-ID und damit die Verbindungen bleiben erhalten.
 
 ```sh
 node --input-type=module - <<'NODE'
 import { readFileSync, writeFileSync } from 'node:fs';
 import { readGraphPackage } from '@mappingthelaw/core';
 
-const file = 'apps/demo/dist/data/releases/0.7.0/graph-package.json';
+const file = 'apps/demo/dist/data/releases/0.8.0/graph-package.json';
 const graph = readGraphPackage(JSON.parse(readFileSync(file, 'utf8')));
 const concept = graph.concepts.find(({ id }) => id === 'CONCEPT_SGB2_KD_APPLICATION');
 if (!concept) throw new Error('Der Beispielbegriff fehlt.');
 concept.label = 'Antrag auf Unterkunfts- und Heizleistungen';
-graph.package = 'Prüfstand 0.7.0 · Bezeichnung';
-writeFileSync('/tmp/mtl-0.7.0-bezeichnung.json', JSON.stringify(readGraphPackage(graph), null, 2) + '\n');
+graph.package = 'Prüfstand 0.8.0 · Bezeichnung';
+writeFileSync('/tmp/mtl-0.8.0-bezeichnung.json', JSON.stringify(readGraphPackage(graph), null, 2) + '\n');
 NODE
 npm run dev
 ```
@@ -82,7 +82,7 @@ Für die 470 noch offenen Vorschläge der dritten Runde sind vorhandene Zuordnun
 1. **Vorschlag abgeben.** Ein Issue reicht für eine konkrete Korrektur. Ein Pull Request kann zusätzlich einen kleinen reproduzierbaren Prüfstand enthalten. Nenne Basisversion, passende IDs, Quellenstand, Entscheidung und den Befehl für den lokalen Test.
 2. **Diff prüfen.** Bezeichnungen und Belege können sich bei gleicher Aussage-ID ändern. Wenn Subjekt, Art oder Objekt wechselt, wird die ID mit `releaseRelationId` aus dem Kern neu abgeleitet. Änderungen an Belegen oder Zeiträumen können auch bei gleicher ID den Digest ändern. Für die Prüfhistorie gehören alte und neue ID beziehungsweise der Fassungsvergleich in den Diff.
 3. **Prüfstatus ableiten.** Belege, Modellbewertungen und Fachstatus haben eigene Felder. Bei einer geänderten Aussage zählt nur eine Modellbewertung, die sich auf diese Fassung bezieht. Den Fachstatus errechnet der Kern aus passenden Fachstimmen. Geänderte Fassungen oder Quellenstände können eine frühere Stimme veralten lassen. [Datenmodell](data-model.md) · [Fachabstimmung](expert-voting.md)
-4. **Neue Fassung bauen.** Der gewählte Basisrelease bleibt unverändert. Übernommene Vorschläge fließen in einen neuen versionierten Ordner mit Manifest, Prüfsummen, Rechtevermerk, Änderungsprotokoll und maschinenlesbarem Diff ein. Der Builder für 0.7.0 reproduziert genau diese Fassung. Für eine Folgefassung werden Basis, Version und Quellenstand ausdrücklich erfasst. [Bau von 0.7.0](../data/reviews/release-0.7.0/README.md#lokal-nachbauen-und-prüfen)
+4. **Neue Fassung bauen.** Der gewählte Basisrelease bleibt unverändert. Übernommene Vorschläge fließen in einen neuen versionierten Ordner mit Manifest, Prüfsummen, Rechtevermerk, Änderungsprotokoll und maschinenlesbarem Diff ein. Der Builder für 0.8.0 reproduziert genau diese Fassung. Für eine Folgefassung werden Basis, Version und Quellenstand ausdrücklich erfasst. [Bau von 0.8.0](../data/reviews/release-0.8.0/README.md#lokal-nachbauen-und-prüfen)
 5. **Prüfen und integrieren.** `npm run check` prüft Schemas, Daten und Oberflächen. Bei neuen Gesetzeszitaten den Offline-Abgleich mit den archivierten XML-Dateien ausführen. Beim Export prüfen, ob Richtung, Fundstelle und Fachstatus erhalten bleiben. Der Maintainer kuratiert die freigegebenen Änderungen für `main` und scannt die genaue Commit-Spanne vor dem Push. [Prüfbefehle](../AGENTS.md#checks)
 
 Zusammengehörige Sachfragen können in mehreren kleinen Prüfpaketen reifen. Ein veröffentlichter Stand kann bereits nutzbar und nachvollziehbar sein, während weitere Vorschläge geprüft werden.

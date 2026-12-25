@@ -18,7 +18,7 @@ Forschungsstand 12.12.2026. Mapping the Law entwickelt offene Infrastruktur, um 
 
 ## Stand und nächste Schritte
 
-**Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und [Release 0.7.0](../data/releases/0.7.0/) sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `837`)**, und echte Stimmen nimmt das Projekt noch nicht an.
+**Kurz:** Kern, Austauschformat, Abstimmungsregeln, offene Standard-Exporte und [Release 0.8.0](../data/releases/0.8.0/) sind da. Demo (`/`), [Graph-Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/) (`/explorer/`) und statische [Referenzanwendung](https://felixinberlin.github.io/MappingTheLaw/reference/) (`/reference/`) bilden eine gemeinsame Website und verweisen aufeinander. Das Stimmformular und ein vollständiger synthetischer Durchlauf (`npm run walkthrough`) lassen sich ausprobieren. **Noch hat keine Fachperson eine Verbindung geprüft (`0` von `838`)**, und echte Stimmen nimmt das Projekt noch nicht an.
 
 ✅ fertig · 🟡 teilweise · ⬜ nicht begonnen
 
@@ -30,7 +30,7 @@ Forschungsstand 12.12.2026. Mapping the Law entwickelt offene Infrastruktur, um 
 | **M2b** Gemeinsamer Kern | 🟡 Gemeinsamer Kern und wiederverwendbare Graph-Ansicht verfügbar | Daten aus Releases (nach M8), Pakete auf npm |
 | **M3** Fachabstimmung | 🟡 Regeln, Speicherprüfung und Enthaltungsregel | Entscheidungen E3, E5 und E13 |
 | **M4** Offene Standards | 🟡 PROV-O (`@mappingthelaw/prov`), [FIM](integrations/fim.md) (3 Beispiele), SSSOM (`@mappingthelaw/term-links`), ELI/LegalDocML.de/NeuRIS (Offline-Kern, 71/186 SGB-II-Normen), CSV/JSON-LD/RDF/OWL/SKOS, SHACL, SPARQL (5 Abfragen), CPSV-AP/CCCEV, Neo4j/Cypher (Doppel-Import geprüft), DCAT-AP.de-Export, OpenAPI, LegalRuleML-Spezifikation sowie `#standards`-Durchlauf | weitere Gesetze (SGB I/X), Fassungszeiträume, externer DCAT-AP.de-Validator, Rechte an allen FIM-Links (E25), Festlegung E26 |
-| **M5** Daten-Releases | 🟡 0.1.0 bis 0.7.0. 837 Verbindungen, 180 Normen mit ELI-Markern | Fachprüfung, ELI (`unresolved`), Rechteprüfung weiterer Quellen (E8), signierte Tags (E7) |
+| **M5** Daten-Releases | 🟡 0.1.0 bis 0.8.0. 838 Verbindungen, 180 Normen mit ELI-Markern | Fachprüfung, ELI (`unresolved`), Rechteprüfung weiterer Quellen (E8), signierte Tags (E7) |
 | **M6** Explorer | 🟡 online: erkunden, Angaben lesen, Links zwischen Liste und Graph, Formular ausprobieren | siehe unten |
 | **M7** Referenzanwendung | ✅ veröffentlicht in Demo und offline | – |
 | **M8** Rechteprüfung | 🟡 Vorprüfung | Sichtung der markierten Einträge, Freigaben (E8) |
@@ -39,13 +39,32 @@ Forschungsstand 12.12.2026. Mapping the Law entwickelt offene Infrastruktur, um 
 
 ### Als Nächstes
 
-Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein Vorschlag.
+Die Reihenfolge ist ein Vorschlag. Wo vorher etwas zu klären ist, steht es dabei.
 
-1. **Explorer absichern (M6):** automatische Prüfungen für den ganzen Ablauf (Suche → Verbindung → Stimmen-Datei) und für Barrierefreiheit (die Größe beim Seitenstart prüft bereits ein Test), dazu eine Prüfung von Hand mit Tastatur und Screenreader. Brauchen sie ein neues Werkzeug, wird es vorher abgestimmt.
-2. **Blind-Modus (M6):** Das Modellergebnis bleibt bis zur Abgabe verborgen. Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute).
-3. **Formular für Zuordnungen zu Normen (M6):** Die 366 Verbindungen zu Normen haben noch keines.
-4. **Graphprüfung (M5)** · Die [Runden 7 bis 10](../data/reviews/release-0.6.0/README.md) haben 0.6.0 auf 366 Normzuordnungen gebracht; 252 von 269 Begriffen haben jetzt eine Norm. [Runde 11](../data/reviews/release-0.7.0/README.md) hat für 0.7.0 alle Voraussetzungen (`requires`) geprüft: jetzt 101. Fünf angenommene Verbindungen warten auf klarere Definitionen (Pflichtverletzung, Sperrzeit, vorläufige Entscheidung, Mehrbedarf). Von 837 Verbindungen bleiben 140 thematisch. Als Nächstes: eine kurze Abstimmung über den Wortlaut von [59 Definitionen, von denen 18 schon berichtigt sind,](../data/reviews/round-10/README.md#offen-für-später) und sieben Paare möglicher doppelter Begriffe. Danach offen: 17 Begriffe ohne Norm, 12 Paare aus gröberer und genauerer Norm am selben Begriff ([Hintergrund](governed-by.md#wie-genau-soll-die-stelle-sein)), Zeiträume der Minderungsbegriffe, die Trennung von Bezeichnung und Vorlage bei Beweismitteln, der Zeitraum des Antrags zur Direktzahlung, Attestkosten, die Versagungsbegriffe, der Zyklus um Verwaltungsakt und Widerspruch sowie 470 Gegenproben aus Runde 3. [Leitfaden](graph-weiterentwickeln.md) · [Downloads](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.7.0/)
-5. **Fundstellen (M4, M5):** Nach dem XML-Beispiel zu § 59 SGB II amtliche Fassungsverläufe prüfen. Die nächsten Schritte für ELI und SSSOM stehen im [Standardsplan](standards-plan.md).
+Jeder Schritt endet mit etwas, das man ansehen kann. Die Einzelheiten stehen in [Standards und Integration](integrations.md).
+
+1. **Automatische Prüfungen (M6):** der Weg von der Suche bis zur Stimmen-Datei, Barrierefreiheit und Dateigröße; außerdem eine Prüfung von Hand mit Tastatur und Screenreader. Ein neues Werkzeug wird vorher abgestimmt (E24).
+2. **Verwaltungsleistungen (M4):** Die Seite „FIM“ mit drei Beispielen ist fertig; im Graphen stehen sie bei ihren Normen. FIM-Leistungen an allen Normen folgen erst, wenn die Rechte geklärt sind (E25).
+3. **Graphprüfung (M5)** · Die [Runden 7 bis 10](../data/reviews/release-0.6.0/README.md) haben 0.6.0 auf 366 Normzuordnungen gebracht; 252 von 269 Begriffen haben jetzt eine Norm. [Runde 11](../data/reviews/release-0.7.0/README.md) hat für 0.7.0 alle Voraussetzungen (`requires`) geprüft: jetzt 101. [Runde 12](../data/reviews/release-0.8.0/README.md) hat für 0.8.0 alle Auslöser (`triggers`) geprüft: jetzt 63, mit `effect` und `start` in `review.json`; fünf angenommene Verbindungen sind zurückgestellt, fünf behaltene bleiben sichtbar strittig. Von 838 Verbindungen bleiben 140 thematisch. Als Nächstes: eine kurze Abstimmung über den Wortlaut von [59 Definitionen, von denen 18 schon berichtigt sind,](../data/reviews/round-10/README.md#offen-für-später) und sieben Paare möglicher doppelter Begriffe. Danach offen: 17 Begriffe ohne Norm, 12 Paare aus gröberer und genauerer Norm am selben Begriff ([Hintergrund](governed-by.md#wie-genau-soll-die-stelle-sein)), Zeiträume der Minderungsbegriffe, die Trennung von Bezeichnung und Vorlage bei Beweismitteln, der Zeitraum des Antrags zur Direktzahlung, Attestkosten, die Versagungsbegriffe, der Zyklus um Verwaltungsakt und Widerspruch sowie 470 Gegenproben aus Runde 3. [Leitfaden](graph-weiterentwickeln.md) · [Downloads](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.8.0/)
+4. **Formular für Zuordnungen zu Normen (M6):** für die 366 Verbindungen zu Normen. Vorher ist zu klären, was „andere Beziehung“ dort bedeutet.
+5. **Fundstellen (M4, M5):** ELI-Kennungen auflösen, soweit amtliche Quellen sie belegen.
+
+Der **Blind-Modus** (M6) ist die Voraussetzung für die [Trefferquote](#strang-f-freiwillige-fachleute). Er folgt, sobald das Format festhält, ob eine Stimme blind entstand (E23).
+
+### Vom Prüfpaket zum nächsten Release
+
+**Vorschlag für die Reihenfolge.** Der Ausgangspunkt ist Release 0.2.0 mit 666 Verbindungen. Demo, Explorer, Referenzanwendung und mehrere Austauschformate sind veröffentlicht. Bisher hat keine Fachperson eine Verbindung geprüft. Das erste Ziel ist ein nachvollziehbarer Weg von einem externen Einwand bis zu einer neuen, nachnutzbaren Fassung.
+
+| Arbeitspaket | Was zu tun ist | Woran der Abschluss erkennbar ist |
+| --- | --- | --- |
+| 1. Nachnutzung und Bedienung absichern (M2b, M6) | In einem leeren Verbraucherprojekt die Pakete installieren, die öffentlichen Typen prüfen und eine Fundstelle auflösen. Im Explorer den Weg von der Suche bis zur synthetischen Stimmen-Datei testen, auch mit Tastatur und Screenreader. | Eine zweite Person kann die Installationsanleitung ausführen. Die Datei aus dem Explorer besteht die Speicherprüfung. Festgestellte Bedienhindernisse sind dokumentiert und behoben. |
+| 2. Belege und Rechte für das erste Prüfpaket klären (M4, M5, M8) | Bei „Mitwirkung“ mit den vorgesehenen Normen aus §§ 60–67 SGB I beginnen. Für die ausgewählten Verbindungen Fundstelle, Quellenstand, Geltungszeitraum und Nutzungsrechte dokumentieren. Ungeklärte Zuordnungen kennzeichnen. | Ein Manifest benennt den Umfang. Für jeden zur Veröffentlichung vorgesehenen Beleg liegt eine dokumentierte Rechteentscheidung vor (E8). Datierte Aussagen lassen sich auf die verwendete Fassung zurückführen. |
+| 3. Fachprüfung vorbereiten (M3, M6, Strang F) | Parallel Fachleute gewinnen, den Einwilligungstext prüfen lassen und Identität, Übergabeweg, Stimmenablage, Quorum und Eingrenzungen entscheiden (E3–E6, E13, E14). Den Ablauf zunächst mit synthetischen Stimmen erproben. | Der Leitfaden beschreibt Einreichung und Widerruf. Ein Probelauf zeigt, wie Einwand, Enthaltung und veraltete Stimme im Explorer erscheinen. Die Aufnahme der ersten Fachleute ist möglich. |
+| 4. Einen externen Einwand bis zum Release begleiten (M5, M9) | Mit einer aufgenommenen Fachperson das erste Paket prüfen. Einen belegten Einwand bearbeiten, die Entscheidung begründen und nach Klärung von Signatur und Tag (E7) einen versionierten Release erstellen. | Von der Verbindung führen Verweise zu Quelle, Einwand, Entscheidung und Release-Diff. Bei fehlendem Quorum bleibt der Fachstatus offen. Zwei unabhängig gepflegte Anwendungen lesen dieselbe Fassung und geben ihren Fachstatus korrekt wieder. |
+
+**Solange Fachleute fehlen**, können die Installations- und Bedienprüfungen, die Quellensichtung und der synthetische Probelauf beginnen. Die externe Prüfung in Schritt 4 setzt tatsächlich gewonnene Fachleute voraus. Eine Trefferquote für Modellvorschläge braucht zusätzlich Blind-Modus, gekennzeichnete Stimmen (E23) und die im Strang F beschriebene Stichprobe.
+
+**Standards erst bei echtem Bedarf vertiefen.** Die Austausch-, Prüf- und Abfrageformate (JSON-LD, RDF/OWL, SKOS, SHACL, fünf SPARQL-Abfragen, PROV-O, Neo4j-Doppelimport, CPSV-AP/CCCEV, DCAT-AP.de-Katalogentwurf und OpenAPI) sind lokal gegen unabhängige Werkzeuge geprüft. Offen bleiben gespeicherte amtliche XML-Fassungen weiterer Gesetze (`SGB I`, `SGB X`) für datierte Fassungsverläufe, feste Tag-Adressen (`E7`) samt externer Prüfung im DCAT-AP.de-Validator sowie echte fachlich bestätigte Verbindungen, bevor ausführbarer Regelcode (`LegalRuleML`) entsteht. Der [Standardplan](standards-plan.md#order-and-status) dokumentiert jeden Block einzeln.
 
 ### Entscheidungen, die etwas aufhalten
 
@@ -53,6 +72,8 @@ Diese Schritte hängen an keiner offenen Entscheidung. Die Reihenfolge ist ein V
 | --- | --- |
 | **Echte Stimmen** | Übergabe der Datei (E14), geprüfter Einwilligungstext (E6), Identität der Fachleute (E4), Ablage und Reihenfolge der Stimmen (E3), Quorum (E5), Eingrenzungen (E13) |
 | **Daten-Releases signieren** | Signatur und Tags (E7) |
+| **Blind-Modus** | Kennzeichnung blinder Stimmen (E23) |
+| **Automatische Browser-Prüfungen** | Werkzeug (E24) |
 | **Mehr als drei FIM-Beispiele veröffentlichen** | Rechte an den Angaben aus dem FIM-Portal (E25) |
 
 Alle Einzelheiten stehen unter [Offene Entscheidungen](#offene-entscheidungen).
@@ -703,7 +724,7 @@ Mit zehn Freiwilligen sind die schwachen Stellen des Graphen also nach knapp dre
 | E21 | Sprachen | Daten und Pakete bleiben deutsch; Pakete nehmen Texte einer Anwendung entgegen. Die Website (Demo, Explorer) hat zusätzlich eine englische Oberfläche (`?lang=en`); Begriffe, Normen und Zitate bleiben deutsch. | M6 | **entschieden** (29.11.2026, geändert 07.12.2026: englische Oberfläche der Website) |
 | E22 | Wo wird der Explorer veröffentlicht? | Neben der Demo auf GitHub Pages, unter `/explorer/` | Explorer online | **entschieden** (29.11.2026) |
 | E23 | Wie hält eine Stimme fest, dass sie blind entstand? | Feld in der Stimmen-Datei (Schema), beim Erzeugen gesetzt; es ändert den Fachstatus nicht | Blind-Modus | offen |
-| E24 | Werkzeug für automatische Browser-Prüfungen | Playwright als Entwicklungswerkzeug, nicht Teil der Pakete | automatische Browser-Prüfungen (M6) | offen |
+| E24 | Werkzeug für automatische Browser-Prüfungen | Playwright als Entwicklungswerkzeug, nicht Teil der Pakete | Schritt 1 unter „Als Nächstes“ | offen |
 | E25 | Dürfen weitere FIM-Verknüpfungen veröffentlicht werden? | Die Demo zeigt drei Beispiele mit Schlüssel, Name, Status, Link, Rechtsgrundlage und zugeordneten Normen. Für die Daten im FIM-Portal haben wir keine Lizenz gefunden, und das Portal schließt bestimmte KI-Agenten in seiner `robots.txt` aus. Alles Weitere bleibt außerhalb des Repositorys, bis die Rechte geklärt sind, am besten mit der FITKO ([Einzelheiten](integrations/fim.md#warum-nur-beispiele)). | weitere FIM-Verknüpfungen | offen |
 | E26 | Werkzeuge für unabhängige Prüfungen (RDF, SHACL) | RDFLib und pySHACL in festen Versionen mit `uv` ausführen, getrennt von npm; lokal für S5–S10 und S12 bereits im Einsatz, während `npm run check` rein offline ohne Python bleibt ([Standardsplan](standards-plan.md)) | verbindliche Festlegung für Beitragende | offen |
 | E27 | Dürfen ELI-Kennungen aus RIS veröffentlicht und RIS-Daten per Programm abgerufen werden? | Ja. ELI-Kennungen, Element-Kennungen (eIds) und SHA-256-Prüfsummen sind Tatsachenangaben zu amtlichen Werken (§ 5 Abs. 1 UrhG). NeuRIS stellt die Daten öffentlich bereit (§ 2 Abs. 1 Nr. 3 DNG); sie dürfen für jeden Zweck genutzt werden (§ 4 Abs. 1 DNG), und öffentliche Stellen berufen sich nicht auf § 87b UrhG (§ 2 Abs. 5 DNG). Kein vollständiges XML-Korpus, keine Rechte Dritter. Abruf nur über die dokumentierte API und ihre Bulk-ZIP-Dateien, höchstens eine Anfrage pro Sekunde ([Regel](integrations/eli-legaldocml.md#rechte-und-abruf)). Nutzungsbedingungen von NeuRIS erneut prüfen, sobald veröffentlicht | M4, M5 | **entschieden** (11.12.2026) |

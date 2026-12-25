@@ -51,13 +51,13 @@ Eine Aussage aus drei Teilen: Begriff **s** steht in **Beziehung p** zu **o**. S
 
 Als Satz: „Versagung / Entziehung“ setzt „Aufforderung zur Mitwirkung“ voraus.
 
-Heute: Release 0.7.0 und Explorer (837 Verbindungen: 471 zwischen Begriffen und 366 `governed_by`-Zuordnungen zu Normen), Demo-Prüfpaket „Mitwirkung“ (25 zwischen Begriffen + 18 Normzuordnungen).
+Heute: Release 0.8.0 und Explorer (838 Verbindungen: 472 zwischen Begriffen und 366 `governed_by`-Zuordnungen zu Normen), Demo-Prüfpaket „Mitwirkung“ (25 zwischen Begriffen + 18 Normzuordnungen).
 
 ### Beziehungsart (predicate)
 
 Die Bedeutung von p. Jede Art ist genau eine Bedeutung; keine ist transitiv, und nichts wird aus ihr abgeleitet. Die deutschen Bezeichnungen stehen gebündelt in `packages/package-text` (`@mappingthelaw/package-text`).
 
-Anzahl in Release 0.7.0. Was jede Art bedeutet und warum es sie gibt, erklärt die Seite „Beziehungsarten“ der Demo (`#beziehungsarten`) mit Beispielen; sie zählt beim Bauen selbst nach (`apps/demo/src/relations`).
+Anzahl in Release 0.8.0. Was jede Art bedeutet und warum es sie gibt, erklärt die Seite „Beziehungsarten“ der Demo (`#beziehungsarten`) mit Beispielen; sie zählt beim Bauen selbst nach (`apps/demo/src/relations`).
 
 | Art | Bezeichnung | Anzahl | Hinweis |
 | --- | --- | ---: | --- |
@@ -65,10 +65,10 @@ Anzahl in Release 0.7.0. Was jede Art bedeutet und warum es sie gibt, erklärt d
 | `related_to` | hängt zusammen mit | 140 | schwach, symmetrisch, ohne rechtliche Folgerung |
 | `requires` | setzt voraus | 101 | Ausnahmen stehen als eigener Beleg, dessen Notiz mit „Ausnahme:“ beginnt |
 | `broader_than` | ist Oberbegriff zu | 72 | |
-| `triggers` | kann auslösen | 63 | |
+| `triggers` | kann auslösen | 63 | `effect` und `start` stehen daneben in `review.json`; Ausnahmen als eigener Beleg |
 | `exception_to` | ist Ausnahme zu | 35 | sagt nichts über den Einzelfall |
 | `part_of` | ist Teil von | 29 | |
-| `evidence_for` | kann belegen | 18 | sagt nichts darüber, ob der Nachweis genügt |
+| `evidence_for` | kann belegen | 19 | sagt nichts darüber, ob der Nachweis genügt |
 | `close_match` | entspricht weitgehend | 7 | symmetrisch |
 | `supersedes` | ersetzt | 2 | keine Gesetzesaufhebung |
 | `identifies` | kennzeichnet | 2 | z. B. BG-Nummer; sagt nichts über Rechte |

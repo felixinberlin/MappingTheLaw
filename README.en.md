@@ -6,7 +6,7 @@
 
 Mapping the Law is open infrastructure for legal knowledge in German social law: a knowledge graph that links statutory provisions, decisions, forms and procedural steps. Each relation is meant to carry its source and its period of validity. Experts from social advice, the legal profession, research and public administration can review every single statement, narrow it down or dispute it with evidence. Versioned, machine-readable releases are available under an open licence for any application, so that no project has to work out the same knowledge again behind closed doors, and digital tools can show honestly what they rely on.
 
-**[Open the graph explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/?lang=en)** · **[Interactive demo & review package](https://felixinberlin.github.io/MappingTheLaw/?lang=en)** · **[Reference app](https://felixinberlin.github.io/MappingTheLaw/reference/)** (German) · **[Download release 0.7.0](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.7.0/)** · **[Documentation](docs/README.md)** (German)
+**[Open the graph explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/?lang=en)** · **[Interactive demo & review package](https://felixinberlin.github.io/MappingTheLaw/?lang=en)** · **[Reference app](https://felixinberlin.github.io/MappingTheLaw/reference/)** (German) · **[Download release 0.8.0](https://felixinberlin.github.io/MappingTheLaw/data/releases/0.8.0/)** · **[Documentation](docs/README.md)** (German)
 
 > **Release 0.2.0 (2 December 2026)** contains 268 terms, 244 provisions and 666 relations. For 591 relations a quotation was found automatically in the official statute text. All 666 have the expert status "open". The reference app abstains on the question of the duty to cooperate. [What has improved](data/reviews/release-0.2.0/README.md) (German) · [Try the graph locally](docs/graph-ausprobieren.md) (German)
 >
@@ -19,6 +19,8 @@ Mapping the Law is open infrastructure for legal knowledge in German social law:
 > **Release 0.6.0 (22 December 2026)** closes many gaps between terms and the law: 252 of 269 terms now lead to at least one provision (0.5.0: 191). Four review rounds added 111 `governed_by` links and 57 provisions, removed 20 duplicate links and sharpened 27 definitions. The graph has 335 provisions and 821 relations; 180 provisions carry ELI markers. Only models have checked it so far; all 821 relations remain open for expert review. [Decisions and evidence in German](data/reviews/release-0.6.0/README.md)
 >
 > **Release 0.7.0 (23 December 2026)** checks what depends on what: all 89 "requires" relations and 41 further cases went through a review round. It adds 19 requirements, turns four into "related to" and drops three shortcuts. Exceptions now stand next to a relation as their own quoted evidence. Before publication a model read the finished release; five relations already adopted were then held back. All 837 relations remain open for expert review. [Decisions and evidence in German](data/reviews/release-0.7.0/README.md)
+>
+> **Release 0.8.0 (25 December 2026)** checks what triggers what: all 63 "triggers" relations and 52 further cases went through round 12 plus a 24-case follow-up vote. It adds 24 relations (including one `evidence_for`), removes 21, turns two into "related to" and holds back five adopted links after the second reading and pre-publication review. Next to each `triggers` relation, `review.json` records how the consequence follows (`effect`) and what sets it off (`start`). All 838 relations remain open for expert review. [Decisions and evidence in German](data/reviews/release-0.8.0/README.md)
 
 **Language.** The data is German: terms, provisions, quotations and most documentation come from German law and stay German. The demo and the explorer have an English interface (`?lang=en`, or the "English" link at the top right). The standards pages, the reference app and the figures are still German.
 
@@ -41,7 +43,7 @@ Anyone who receives a decision from the Jobcenter, struggles with a deadline or 
 
 ### 1. A neighbourhood in the explorer: *objection against an administrative act*
 
-In the [explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/?lang=en) you can search the whole release `0.7.0`, filter by reference date and relation type, and explore around any term or section, either as an interactive map or as an accessible list for keyboard and screen reader.
+In the [explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/?lang=en) you can search the whole release `0.8.0`, filter by reference date and relation type, and explore around any term or section, either as an interactive map or as an accessible list for keyboard and screen reader.
 
 ![Real neighbourhood from release 0.1.0 around "Widerspruch gegen einen Verwaltungsakt" (objection against an administrative act) with 17 direct relations (figure in German)](docs/images/explorer-widerspruch.svg)
 
@@ -80,7 +82,7 @@ Transparency is at the core of the project: everything that already runs with ch
 
 | Area | Available today | Open for the next steps |
 | --- | --- | --- |
-| **Graph & evidence** | [Release 0.7.0](data/releases/0.7.0/) with the official wording, quotation matching, model checks and a machine-readable diff (`CC BY 4.0`) | Individual evidence per relation, checked editorially against the official statute text (starting with `§§ 60–67 SGB I`), rights check of further source collections (`M8`, `E8`) |
+| **Graph & evidence** | [Release 0.8.0](data/releases/0.8.0/) with the official wording, quotation matching, model checks and a machine-readable diff (`CC BY 4.0`) | Individual evidence per relation, checked editorially against the official statute text (starting with `§§ 60–67 SGB I`), rights check of further source collections (`M8`, `E8`) |
 | **Expert review & community** | Deterministic status and quorum rules (`@mappingthelaw/core`), voting form in demo & explorer, [review guide](docs/reviewer-guide.md) with practice cases | Legally reviewed consent text (`E6`), confidential channel for handing in vote files (`E14`), binding quorum (`E5`), finding the first reviewers ([strand F](docs/roadmap.md#strang-f-freiwillige-fachleute)) |
 | **Interfaces & reuse** | [Explorer](https://felixinberlin.github.io/MappingTheLaw/explorer/?lang=en), [demo](https://felixinberlin.github.io/MappingTheLaw/?lang=en) (German and English interface), static [reference app](apps/reference/) with `shouldAbstain()`, reusable packages ([packages/README.md](packages/README.md)) | Form for `governed_by` links to provisions, blind mode without visible model values for independent samples (`E23`), automated browser and screen reader checks (`M6`, `E24`) |
 | **Official sources & standards** | Offline parsers and checkers for `LegalDocML.de` / `ELI` (71/186 SGB II provisions in the local pilot), 3 approved `FIM` examples, checked exports for JSON-LD, CSV, RDF/SHACL, SPARQL, PROV-O, Cypher, CPSV-AP/CCCEV, DCAT-AP.de and OpenAPI | Version histories in LegalDocML.de for further books (`SGB I`, `SGB X`), rights clearance for the full `FIM` catalogue (`E25`), signed release tag `data-v0.1.0` (`E7`) |
@@ -108,8 +110,8 @@ The project consists of small packages without cycles or hidden dependencies. Th
 | --- | --- |
 | [`packages/core`](packages/core/README.md) | Data-free core: graph model, status and voting rules, `shouldAbstain`, citation parser (`§ 59 SGB II i. V. m. …`), reference-date queries, drift detection and language checks |
 | [`schemas/`](schemas/README.md) | Open exchange format in JSON Schema Draft 2020-12 (terms, provisions, relations, evidence, model assessments, expert votes, register, release manifest) |
-| [`data/`](data/README.md) | Versioned graph releases from [`0.1.0`](data/releases/0.1.0/) to [`0.7.0`](data/releases/0.7.0/), and three checked examples of links to administrative services ([`fim-beispiele.json`](data/links/fim-beispiele.json)) |
-| [`apps/explorer`](apps/explorer/) | Interactive graph explorer for all 837 relations with search, reference-date filter, accessible list and a voting form to try out |
+| [`data/`](data/README.md) | Versioned graph releases from [`0.1.0`](data/releases/0.1.0/) to [`0.8.0`](data/releases/0.8.0/), and three checked examples of links to administrative services ([`fim-beispiele.json`](data/links/fim-beispiele.json)) |
+| [`apps/explorer`](apps/explorer/) | Interactive graph explorer for all 838 relations with search, reference-date filter, accessible list and a voting form to try out |
 | [`apps/demo`](apps/demo/) | Start page, the review package "Mitwirkung" as a list and a growth diagram, opening your own graph files locally, interactive standards walkthrough |
 | [`apps/reference`](apps/reference/) | Static reference app without JavaScript: reads only a release and shows how an application abstains while a status is unconfirmed |
 | [`packages/graph-viewer`](packages/graph-viewer/README.md) and others | Reusable Preact building blocks for the graph view, layout, relation details and voting form ([all packages at a glance](packages/README.md)). They ship German texts and take an application's own words for other languages |

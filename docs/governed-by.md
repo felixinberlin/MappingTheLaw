@@ -1,6 +1,6 @@
 # „Ist geregelt in“: wie ein Begriff zu seinem Gesetz kommt
 
-> Stand 23.12.2026 · Zahlen und Beispiele aus [Release 0.7.0](../data/releases/0.7.0/), an dieser Art seit 0.6.0 unverändert · Gesetzestexte vom 02.12.2026, BEEG vom 22.12.2026 · **Noch hat keine Fachperson eine dieser Verbindungen geprüft.**
+> Stand 25.12.2026 · Zahlen und Beispiele aus [Release 0.8.0](../data/releases/0.8.0/), an dieser Art seit 0.6.0 unverändert · Gesetzestexte vom 02.12.2026, BEEG vom 22.12.2026 · **Noch hat keine Fachperson eine dieser Verbindungen geprüft.**
 
 In einem Bescheid steht „vorläufige Entscheidung“, „Zusicherung“ oder „Erstattung“. Wer das Wort verstehen will, fragt bald: Wo steht das eigentlich? Die Beziehungsart `governed_by` gibt darauf eine Antwort. Sie führt von einem Begriff zu der Stelle im Gesetz, die ihn regelt.
 
@@ -9,7 +9,7 @@ flowchart LR
   B["Begriff<br/>Sonderregelung für Personen<br/>unter 25 Jahren"] -- "ist geregelt in" --> N["Norm<br/>§ 22 Abs. 5 SGB II"]
 ```
 
-Von den 837 Verbindungen in Release 0.7.0 sind 366 von dieser Art. Sie sind die einzigen, die zu einer Norm führen. Alle anderen verbinden zwei Begriffe.
+Von den 838 Verbindungen in Release 0.8.0 sind 366 von dieser Art. Sie sind die einzigen, die zu einer Norm führen. Alle anderen verbinden zwei Begriffe.
 
 ## Was die Verbindung sagt
 
@@ -44,7 +44,7 @@ So viele, wie der Gesetzestext trägt. Es gibt weder eine Mindest- noch eine Hö
 
 Nur wenn alle drei Antworten Ja lauten, gehört die Verbindung in den Graphen. Für die dritte Frage muss man die vorhandenen Normen des Begriffs kennen.
 
-| Release 0.7.0 | keine | eine | mehrere | höchstens |
+| Release 0.8.0 | keine | eine | mehrere | höchstens |
 | --- | ---: | ---: | ---: | ---: |
 | Normen je Begriff | 17 | 174 | 78 | 7 |
 | Begriffe je Norm | 105 | 159 | 71 | 12 |
@@ -112,7 +112,7 @@ Abgelehnt wurde auch „selbstständige Tätigkeit“ → § 3 Abs. 1 Satz 2 Gru
 
 ## In den Daten
 
-Eine Verbindung in [`relations.json`](../data/releases/0.7.0/relations.json), hier gekürzt:
+Eine Verbindung in [`relations.json`](../data/releases/0.8.0/relations.json), hier gekürzt:
 
 ```json
 {
@@ -130,7 +130,7 @@ Dieser Befehl zeigt im Hauptordner des Repositorys alle Normen eines Begriffs:
 ```sh
 node --input-type=module - <<'NODE'
 import { readFileSync } from 'node:fs';
-const read = (name) => JSON.parse(readFileSync(`data/releases/0.7.0/${name}.json`, 'utf8'));
+const read = (name) => JSON.parse(readFileSync(`data/releases/0.8.0/${name}.json`, 'utf8'));
 const norms = new Map(read('norms').map((n) => [`norm:${n.key}`, n.fundstelle]));
 for (const r of read('relations')) {
   if (r.p === 'governed_by' && r.s === 'concept:AUFHEBUNG_UND_ERSTATTUNG') console.log(norms.get(r.o));
